@@ -144,7 +144,11 @@ TERRITORY = 1            # a female breeds only with no other adult female
 PRED_MATE_RADIUS = 1     # how far (patches) a female looks for a mature male;
                          # separate from TERRITORY since round 3. Default 1
                          # keeps all earlier results identical.
-SCENT_RETENTION = 0.5    # --mate-search: share of female scent left after a step
+DMI_PAIRS = 10           # --dmi: Dobzhansky-Muller gene pairs (round 6)
+DMI_S = 0.5              # --dmi: viability cost per incompatible pair
+DMI_MU = 0.001           # --dmi: 0 <-> 1 flips per locus per gamete
+                         # (all three illustrative, NOT calibrated)
+SCENT_RETENTION = 0.5   # --mate-search: share of female scent left after a step
 SCENT_MIN = 0.01         # --mate-search: weakest scent a male can detect
                          # (both are model assumptions, NOT calibrated)
 INTERFERE = 0          # rivals within this many patches spoil a hunt
@@ -180,6 +184,9 @@ class Genetics:
                  dfe_shape=DFE_SHAPE, dfe_mean=DFE_MEAN, dominance_k=DOMINANCE_K):
         # loci: list of (name, chromosome, position in Morgans)
         order = sorted(range(len(loci)), key=lambda i: (loci[i][1], loci[i][2]))
+        self.slot_of = [0] * len(loci)       # input locus number -> allele slot
+        for slot, i in enumerate(order):
+            self.slot_of[i] = slot
         self.names = [loci[i][0] for i in order]
         self.chrom = [loci[i][1] for i in order]
         self.pos = [loci[i][2] for i in order]
@@ -251,6 +258,33 @@ class Genetics:
             harmful.append(frozenset(pick))
         return self.mutate(alleles, harmful, rate)
 
+    def assay_gamete(self, h1, h2, rng):
+        """Meiosis for MEASUREMENT only: uses its own random generator `rng`,
+        makes no mutations and changes no shared state (read-only)."""
+        a1, m1 = h1
+        a2, m2 = h2
+        alleles, harmful = [], []
+        for c in range(self.n_chrom):
+            lo, hi = self.slices[c]
+            first = rng.random() < 0.5
+            lam, k, p = math.exp(-self.chrom_len[c]), 0, rng.random()
+            while p > lam:                          # Poisson crossovers
+                k += 1
+                p *= rng.random()
+            if k == 0:
+                a, m = (a1, m1) if first else (a2, m2)
+                alleles.extend(a[lo:hi])
+                harmful.append(m[c])
+                continue
+            pts = sorted(rng.random() * self.chrom_len[c] for _ in range(k))
+            for i in range(lo, hi):
+                odd = bisect.bisect(pts, self.pos[i]) & 1
+                alleles.append(a1[i] if first != bool(odd) else a2[i])
+            pick = [x for x in m1[c] if first != bool(bisect.bisect(pts, self.where[x]) & 1)]
+            pick += [x for x in m2[c] if first == bool(bisect.bisect(pts, self.where[x]) & 1)]
+            harmful.append(frozenset(pick))
+        return tuple(alleles), tuple(harmful)
+
     def copy(self, h, rate=1.0):
         """Copy a haplotype with new mutations (asexual reproduction)."""
         return self.mutate(list(h[0]), list(h[1]), rate)
@@ -293,8 +327,23 @@ class Genetics:
         return hap[0], tuple(part - fixed if part & fixed else part for part in hap[1])
 
 
-def build_genetics(rate_scale=1.0, harmful_u=HARMFUL_U):
-    """The genome used by the world: same layout every run."""
+def dmi_factor(a1, a2, pairs, cost=None):
+    """Dobzhansky-Muller viability factor. For each pair (x, y) of allele
+    slots: at least one derived allele (1) at x AND at least one at y,
+    from either chromosome -> multiply by (1 - cost). Applies to every
+    offspring; ancestry or geography never enter."""
+    cost = DMI_S if cost is None else cost
+    w = 1.0
+    for x, y in pairs:
+        if (a1[x] or a2[x]) and (a1[y] or a2[y]):
+            w *= 1.0 - cost
+    return w
+
+
+def build_genetics(rate_scale=1.0, harmful_u=HARMFUL_U, dmi=False):
+    """The genome used by the world: same layout every run. With dmi=True,
+    DMI_PAIRS pairs of incompatibility loci are added from a SEPARATE layout
+    generator, so every existing locus keeps its position."""
     layout = random.Random(12345)     # fixed gene positions, not the run seed
     loci = []
 
@@ -315,7 +364,17 @@ def build_genetics(rate_scale=1.0, harmful_u=HARMFUL_U):
               "immune": (IMMUNE_MU, lambda old: random.randrange(IMMUNE_ALLELES))}
     for trait, (_, effect, _) in TRAITS.items():
         models[trait] = (TRAIT_MU, lambda old, e=effect: old + random.gauss(0, e))
-    return Genetics(loci, [CHROM_LEN] * N_CHROM, models, harmful_u * rate_scale)
+    first_dmi = len(loci)
+    if dmi:
+        dmi_layout = random.Random(2468)          # separate: existing loci unmoved
+        for _ in range(2 * DMI_PAIRS):            # X0, Y0, X1, Y1, ...
+            loci.append(("dmi", dmi_layout.randrange(N_CHROM),
+                         dmi_layout.random() * CHROM_LEN))
+        models["dmi"] = (DMI_MU, lambda old: 1 - old)   # functional-state flip 0 <-> 1
+    gen = Genetics(loci, [CHROM_LEN] * N_CHROM, models, harmful_u * rate_scale)
+    gen.dmi_pairs = [(gen.slot_of[first_dmi + 2 * i], gen.slot_of[first_dmi + 2 * i + 1])
+                     for i in range(DMI_PAIRS)] if dmi else []
+    return gen
 
 
 def build_predator_genetics(rate_scale=1.0, harmful_u=HARMFUL_U):
@@ -462,7 +521,7 @@ class World:
         self.args = args
         window = getattr(args, "diagnose", 0)
         self.diag = Diag(window) if window else None
-        self.gen = build_genetics()      # --mutation is applied per egg/sperm
+        self.gen = build_genetics(dmi=getattr(args, "dmi", False))  # --mutation: per gamete
         self.trait_idx = {t: self.gen.index[t] for t in TRAITS}
         self.immune_idx = self.gen.index["immune"]
         self.neutral_idx = self.gen.index["neutral"]
@@ -470,6 +529,9 @@ class World:
         self.loads = {}          # (region) -> {immune type: parasite load}
         self.births = self.deaths = self.miscarried = 0
         self.no_mate = self.rejected = 0
+        # matings after the barrier starts, by PEDIGREE lineage (anc < 0.5 = west):
+        # (same-lineage, cross-lineage) counts of matings, births, miscarriages
+        self.lineage = {"same": [0, 0, 0], "cross": [0, 0, 0]}
         self.death_ages = []
         self.barrier_on = False
         self.barrier_started = False
@@ -892,6 +954,8 @@ class World:
             else:
                 h1, h2 = gen.gamete(c.h1, c.h2, rate), gen.gamete(mate.h1, mate.h2, rate)
             w = gen.viability(h1, h2)
+            if gen.dmi_pairs:              # Dobzhansky-Muller incompatibilities
+                w *= dmi_factor(h1[0], h2[0], gen.dmi_pairs)
             if random.random() > w * gen.fixed_w:
                 self.miscarried += 1
                 continue
@@ -972,7 +1036,15 @@ class World:
                         if id(mate) not in living or mate.eaten \
                                 or max(abs(mate.x - c.x), abs(mate.y - c.y)) > 1:
                             d.add("invalid_prey_mate")
-                newborn.extend(self.breed(c, mate, step))
+                if self.barrier_started and mate is not None:   # bookkeeping only
+                    rec = self.lineage["same" if (c.anc < 0.5) == (mate.anc < 0.5) else "cross"]
+                    b0, m0 = self.births, self.miscarried
+                    newborn.extend(self.breed(c, mate, step))
+                    rec[0] += 1
+                    rec[1] += self.births - b0
+                    rec[2] += self.miscarried - m0
+                else:
+                    newborn.extend(self.breed(c, mate, step))
         self.pop = survivors + newborn
         if d:
             d.end_step(step, self)
@@ -1193,6 +1265,9 @@ def main():
     p.add_argument("--mate-radius", dest="mate_radius", type=int, default=PRED_MATE_RADIUS,
                    help="patches a predator female searches for a mature male "
                         f"(default {PRED_MATE_RADIUS}; territory stays {TERRITORY})")
+    p.add_argument("--dmi", action="store_true",
+                   help=f"{DMI_PAIRS} Dobzhansky-Muller gene pairs in prey: derived alleles "
+                        "at both loci of a pair cut embryo viability (round 6)")
     p.add_argument("--mate-search", dest="mate_search", action="store_true",
                    help="well-fed adult male predators follow female scent instead "
                         "of hunting when no adult female is within 1 patch (round 4)")
