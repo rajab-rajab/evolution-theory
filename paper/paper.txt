@@ -1,0 +1,302 @@
+An Honest Individual-Based Model for Teaching Evolution:
+Validation, Negative Results and a Transparent Review Process
+
+Rajab Baig
+
+Draft, 2 December 2026
+
+
+ABSTRACT
+========
+
+We present an open-source, individual-based model for teaching evolution that reports what it measured, what it assumed, and what it cannot show. The model has no target or fitness score. Diploid animals with recombining chromosomes, polygenic traits, and partially recessive harmful mutations live on a 20 x 30 grid with seasons, an optional ice age, parasites, and optional evolving predators.
+
+The genetics passed eight population-genetics benchmarks under their stated assumptions, including Hardy-Weinberg proportions, Haldane's map function, neutral and beneficial fixation probabilities, the mutation load of approximately e^-U, the breeder's equation, and the molecular clock. Eight classroom lessons are each tied to one reproducible command and seed. They cover cumulative selection, climate-tracking clines, genetic load, recombination, parasite pressure, predator-associated change, extinction, and Dobzhansky-Muller incompatibility with heterosis.
+
+Several results were negative or mixed, and we report them as such. Body size declined with latitude, the reverse of Bergmann's rule. Predators rarely persisted for the full run. A 6,300-step separation produced a small, measurable incompatibility between subpopulations, but hybrid vigour outweighed it in four of five simulated worlds.
+
+Development followed a documented process: designs fixed in writing before experiments, automatic accounting checks, and repeated independent review by a second AI system. That process caught and corrected several implementation errors, which we describe. Code, raw results and the teaching guide are released under tag v1.1.1.
+
+
+1. INTRODUCTION
+===============
+
+Simulations help students see evolution happen, but a simulation can teach the wrong lesson if it hides its assumptions. A common misconception is that evolution works toward a goal (Gregory 2009). Yet the best-known classroom demonstration, Dawkins's "weasel" program, evolves letters toward a fixed target phrase (Dawkins 1986). Dawkins presented it as an illustration of cumulative selection, not a model of nature. Students and critics alike can still misread it as one.
+
+Target-free tools exist, including agent-based environments such as NetLogo (Wilensky 1999) and digital-evolution platforms such as Avida-ED (Smith et al. 2016). In these, outcomes emerge from rules for reproduction, inheritance and survival rather than from a score. A second problem remains. Teaching models rarely say how well their mechanics match established theory, which of their constants were chosen by hand, or which expected patterns failed to appear.
+
+This paper describes a model built to address both problems. It has three aims:
+
+  1. No target. Selection arises only from which individuals survive and reproduce.
+  2. Checked genetics. The inheritance code is tested against textbook population-genetics results before it is used for teaching.
+  3. Honest reporting. Every classroom result is tied to a command and seed, with its assumptions and limits stated, and negative results are kept rather than tuned away.
+
+We also report how the model was developed. Designs were fixed in writing before experiments, automatic checks stopped runs that failed accounting identities, and each round was reviewed by an independent AI system. We describe the errors that process found, because they show why such checks matter for any teaching model.
+
+
+2. MODEL DESCRIPTION
+====================
+
+The package contains three models of increasing realism, written in plain Python 3 with no external dependencies.
+
+  Model              | File              | Purpose
+  -------------------|-------------------|--------------------------------------------------------------
+  1. Name evolver    | evolve_name.py    | Cumulative selection toward a target string (a toy, like the
+                     |                   | weasel program)
+  2. Simple world    | evolve_world.py   | Target-free world on a 40-cell strip; haploid genes; options
+                     |                   | for sex, males, parasites and clone competition
+  3. Nature model    | evolve_nature.py  | The main model, described below
+
+2.1 Genetics (model 3)
+----------------------
+
+Each animal is diploid. Its loci lie at fixed positions on four chromosomes of 1 Morgan each. Gametes form by meiosis with a Poisson number of crossovers per chromosome and no interference.
+
+  - Polygenic traits. Five traits (preferred temperature, log body size, speed, litter size, and colour) are each the sum of six additive loci in both copies, plus environmental noise. Each locus mutates at 0.004 per gamete with a Gaussian effect.
+  - Neutral markers. Sixteen infinite-allele loci (mutation rate 0.002) measure diversity and between-zone differentiation (Fst).
+  - Immune genes. Three tightly linked loci with four alleles each form an MHC-like block.
+  - Harmful mutations. New harmful mutations arise at U = 0.5 per diploid genome per generation. Effects s follow a gamma distribution (shape 0.3, mean 0.05, capped at 1), and dominance falls with effect size: h = 0.5 e^(-7s). Selection acts on embryo viability, so harmful combinations appear as miscarriages.
+
+2.2 Ecology (model 3)
+---------------------
+
+The world is a 20 x 30 grid running from about 30 C in the south to -10 C in the north. Seasons cycle every 24 steps, with larger swings further north. An optional ice age lowers all temperatures by 15 C between 45% and 70% of the run. Plants regrow logistically, faster when warm.
+
+  - Physiology. Metabolism scales as size^0.75 (Kleiber's law). Heat exchange costs 0.012 x |temperature - preferred| x size^(2/3) per step, after Newton's law of cooling through the skin. Fat stores are capped at 8 x size.
+  - Behaviour. Animals sample six patches within their speed range and move to the one with the most food. Larger animals usually feed first.
+  - Life history. Juveniles eat less until maturity at age 12. Mothers pass half their energy to the litter. Death risk rises with age following a Gompertz curve.
+  - Parasites. Parasite strains live in 5 x 5 regions and infect hosts whose immune haplotype they match, building up on common types.
+
+2.3 Predators (optional)
+------------------------
+
+Forty predators arrive at step 300. They carry their own diploid genes for preferred temperature, size (starting at 1.5) and speed (starting at 1.2). Catch chance falls with prey speed relative to predator speed, and with prey size relative to predator size. It is 17.5% for an equal match.
+
+After a kill, a predator spends five steps eating. Predators mature at age 24 and rest 12 steps between litters of two. A female breeds only if no other adult female holds the surrounding 3 x 3 area. Twenty percent of patches offer cover that hides two prey.
+
+These predator constants were chosen so that predators and prey can coexist. They are not calibrated to any species.
+
+2.4 Dobzhansky-Muller incompatibilities (optional)
+--------------------------------------------------
+
+Ten pairs of loci start in the ancestral state and flip between states at 0.001 per locus per gamete. A derived allele at one locus of a pair is harmless. An offspring carrying a derived allele at both loci of a pair has its embryo viability multiplied by 0.5. The rule applies to every offspring, never by ancestry or location.
+
+Inheritance is Mendelian, with no meiotic drive. All three DMI constants are illustrative assumptions.
+
+
+3. VALIDATION
+=============
+
+The genetics passed all eight benchmarks below, each run with the model's own meiosis, mutation and viability code inside a Wright-Fisher population (validate_nature.py, seed 1). Each benchmark holds only under its stated assumptions; passing them does not show that every genetic scenario is implemented correctly.
+
+  Benchmark                            | Test setting                           | Model           | Theory
+  -------------------------------------|----------------------------------------|-----------------|--------------------------
+  Hardy-Weinberg genotype proportions  | N = 4,000, one generation from         | chi-square 0.71 | < 5.99 (df 2, 5% level)
+                                       | 30% AA / 70% aa                        |                 |
+  Haldane's map function               | 20,000 gametes at 0.5 M                | 0.316           | 0.316
+  Drift: heterozygosity retained       | N = 50, 60 generations                 | 0.561           | 0.547
+  Neutral fixation probability         | N = 25                                 | 0.0225          | 1/(2N) = 0.0200
+  Beneficial fixation probability      | N = 25, s = 0.05, additive             | 0.0903          | 0.0958 (Kimura)
+  Mutation load                        | U = 0.5; s = 0.05 and 0.2, h = 0.5     | 0.598, 0.606    | e^-U = 0.607
+  Breeder's equation                   | truncation selection, top 20%          | R = 2.382       | h^2 S = 2.398
+  Molecular clock                      | mu = 0.002; N = 10 and 30              | 0.00185,0.00194 | mu = 0.00200
+
+3.1 Checks built into the experiments
+-------------------------------------
+
+Beyond these benchmarks, every experiment ran with automatic checks that stop a batch on failure:
+
+  - Offspring accounting. born = matured + died before maturity + still juvenile, for every run.
+  - Mate validity. No mate may be dead, eaten or out of range.
+  - Controls. With a new feature switched off, runs must reproduce the previous code exactly, compared against a pinned earlier commit.
+  - Assay isolation. Measurement code must leave the simulation's random-number state unchanged.
+
+The Dobzhansky-Muller rule had its own mechanism checks, which all passed. For example, an F1 x F1 cross gave a mean viability factor of 0.71906 against the theoretical 0.71875, and backcrosses gave 0.75012 and 0.74964 against 0.75.
+
+
+4. RESULTS
+==========
+
+4.1 Classroom lessons
+---------------------
+
+Each lesson is one command with a fixed seed. All were run from a fresh clone (CPython 3.12.11, Windows 11), and an independent reviewer reproduced them with CPython 3.12.10. Lessons 4-7 are single-seed demonstrations, not general findings.
+
+  1. Cumulative selection vs guessing (toy) -- evolve_name.py (seed 7)
+     Target name reached in 23 generations; random guessing would expect about 26^12, or 9.5 x 10^16, tries.
+  2. Genetics benchmarks -- validate_nature.py (seed 1)
+     8 of 8 passed (Section 3).
+  3. Adaptation and climate -- evolve_nature.py (seed 7)
+     Comfort-latitude correlation -0.61; southern comfort lagged at about 14 C against about 24 C after warming; 7,382 embryo losses; about 31 segregating harmful-allele copies per animal.
+  4. Recombination and reproductive costs -- evolve_world.py, 1,000 genes, mutation x5 (seed 7)
+     Asexual extinct at step 4,125; hermaphrodites persisted (160); separate sexes extinct at step 3,666.
+  5. Parasites and clones -- evolve_world.py --compete (seed 7)
+     Sexual animals lost by step 1,800 without parasites and by step 2,700 with them; clone and sexual infection rates had no consistent ratio.
+  6. Prey with and without predators -- evolve_nature.py --climate stable (seed 10, selected)
+     At step 3,000, prey size 0.72 vs 0.57 and speed 0.88 vs 0.63 with vs without predators; both runs below the founders' values of about 1.
+  7. Extinction -- evolve_nature.py --predators (seed 7)
+     Predators extinct before step 1,200; decline began before cooling; cause not established.
+  8. Hybrid incompatibility and heterosis -- experiments/round6_dmi.py
+     See Section 4.3.
+
+4.2 Predator persistence across seeds
+-------------------------------------
+
+Predators were fragile in every tested setting. Diagnostics (round 2) showed that adult food intake on average exceeded upkeep. Breeding, however, collapsed at low predator numbers: at 1-15 predators, 82% of ready female-steps found no adult male within one patch.
+
+The cause was then probed with three predeclared interventions on fresh seeds (10 seeds per cell; 3,000 steps). The cells marked "seeds 16-25" share one seed set, so they are not independent replications.
+
+  Setting                                      | Seeds | Stable: survived to step 3,000 | Ice age: survived
+  ---------------------------------------------|-------|--------------------------------|------------------
+  Baseline (mate search radius 1)              | 6-15  | 2 / 10                         | 0 / 10
+  Cost-free mate radius 2                      | 6-15  | 10 / 10                        | 1 / 10
+  Baseline                                     | 16-25 | 1 / 10                         | 0 / 10
+  Cost-free mate radius 2                      | 16-25 | 10 / 10                        | 0 / 10
+  Physical male search, scent retention 0.5    | 16-25 | 5 / 10                         | 0 / 10
+  Physical male search, retention 0.25         | 16-25 | 2 / 10                         | 0 / 10
+  Physical male search, retention 0.75         | 16-25 | 5 / 10                         | 0 / 10
+
+Persistence was therefore highly sensitive to mate access and to an uncalibrated scent parameter. The settings that helped did not rescue predators through the ice age. The ice-age cause was not isolated: cooling changes plants and prey as well as predator heat costs.
+
+4.3 Hybrid incompatibility and heterosis
+----------------------------------------
+
+A barrier split the prey from step 450 to step 6,750 of a 9,000-step run (seeds 1-5; stable climate; no predators). After the first barrier-open step, we assayed 20,000 offspring per cross type. The table gives cross-side minus within-side expected embryo viability, in percentage points, with 95% intervals. The intervals describe assay uncertainty within each simulated population; the five seeds are the evolutionary replicates.
+
+  Seed | DMI factor            | Harmful-mutation-only viability | Total viability
+  -----|-----------------------|---------------------------------|----------------------
+  1    | -4.84 [-5.05, -4.64]  | +2.11                           | -1.44 [-1.60, -1.27]
+  2    | -2.28 [-2.39, -2.17]  | +2.71                           | +0.91
+  3    | -0.08 [-0.13, -0.04]  | +2.39                           | +2.33
+  4    | -1.96 [-2.11, -1.81]  | +2.18                           | +0.70
+  5    | -1.08 [-1.20, -0.97]  | +2.08                           | +1.22
+
+Cross-side offspring had a lower DMI factor in all five simulated worlds, though the effect was very small in seed 3. They also had higher harmful-mutation-only viability, consistent with complementation of partially recessive harmful alleles. That mechanism's contribution was not separately quantified.
+
+Total viability is a per-offspring product of the two factors, not a difference of the columns. Total viability stayed higher across sides in four of five worlds.
+
+In control runs without DMI loci, the DMI factor was 1.000 everywhere. After contact, pedigree mixing became widespread in every run. No persistent reproductive isolation was demonstrated, and genomic ancestry was not measured.
+
+
+5. DEVELOPMENT AND REVIEW PROCESS
+=================================
+
+The model was developed with two AI systems in separate roles, coordinated by the author. Claude (Anthropic) wrote and ran the code and reported measured results. ChatGPT/Codex (OpenAI) reviewed designs, code and results against the public repository. The author decided what to pursue, relayed reviews between the systems, and approved every release.
+
+Each experimental round followed the same cycle:
+
+  1. Write a design and commit it before any comparison runs.
+  2. Run, with the automatic checks of Section 3.1.
+  3. Report every seed, including failures.
+  4. Obtain a review and correct both code and claims.
+
+The review history is part of the repository, so every correction can be traced.
+
+5.1 Errors found and corrected
+------------------------------
+
+  Round 1. Model 3 chose mates from a map built before hunting and movement: 24 eaten and 877 out-of-range mates among 5,283.
+           Found by external review, confirmed by instrumentation. Step order fixed; predator persistence changed.
+  Round 1. Catch probability described as 35%; the formula gives 17.5% for an equal match.
+           Found by external review. Description corrected; formula unchanged.
+  Round 1. --mutation scaled only harmful mutations.
+           Found by external review. Now scales all mutation classes.
+  Round 3. Offspring dying in the step they matured were counted in neither category (16, 207, 10 and 96 cases).
+           Found by external review. Definition fixed; accounting identity enforced.
+  Round 3. Medians wrong for even sample sizes; nonzero "no male anywhere" counts hidden by rounding to 0%.
+           Found by external review. Counts reported beside percentages; survivors treated as censored.
+  Round 4. A run stopped at prey extinction lost its last partial window (accounting gap of 19).
+           Found by the experiment's own hard check. Last window saved; runs continue after prey extinction.
+  Round 6. The historical control compared the current code with itself once committed.
+           Found by external review. Pinned to the pre-feature commit.
+  v1.0.    Model 2 had the same stale mate map: 61 dead and 2,245 out-of-range mates among 29,936.
+           Found by external review, confirmed by instrumentation. Fixed in v1.1; lesson 5 changed from about
+           2,100 vs 4,200 steps to about 1,800 vs 2,700.
+
+5.2 Claims narrowed after review
+--------------------------------
+
+Several statements were weakened because the evidence did not support their first wording:
+
+  - "Local adaptation" became "comfort cline", since no reciprocal-transplant test was done.
+  - "Gene swamping" became a hypothesis.
+  - "Arms race" now requires a fixed-trait control that was not run.
+  - "Not food" became "adult food limitation appears less prominent".
+  - "First step toward new species" became "hybrid incompatibility and heterosis".
+  - "Clones 2-3 times more infected" was withdrawn after the model 2 fix.
+
+One review suggestion was itself corrected: the guessing-space figure for the 12-letter target is 26^12, not 26^11.
+
+
+6. DISCUSSION
+=============
+
+The model's main teaching value is that it shows evolutionary patterns arising without a goal, and shows them honestly, including where they fail. Students can watch a population track a climate it was never told about, and pay a genetic load no one programmed as a number. They can also see a barrier to interbreeding begin to form from ordinary mutation, drift and selection.
+
+The negative results are as useful in class as the positive ones. Bergmann's rule did not appear, predators rarely persisted, and hybrid vigour outweighed incompatibility. Each gives a concrete reason to discuss what a model includes and what nature includes that the model does not.
+
+6.1 Suggested classroom use
+---------------------------
+
+  - Pair lessons. Run lesson 1 (a target) beside lesson 3 (no target), so the difference between a toy and a model becomes the discussion.
+  - Make seed variation visible. Have student groups run the same command with different seeds and compare.
+  - Read the guide's "cannot show" lines. Ask students what evidence from nature would test each claim.
+  - Keep the purpose clear. The models describe how populations change. They do not address questions of meaning or purpose, which belong to separate discussions.
+
+6.2 Limitations
+---------------
+
+  - Uncalibrated parameters. Many constants (predator catch rate, territories, scent decay, DMI cost) were chosen by hand, and some were tuned so that predators could coexist. Round 5 showed that outcomes can swing on such choices.
+  - Scale. Populations held a few hundred animals and runs lasted 3,000-9,000 steps. Generation length was not measured, and real speciation needs far more time than these runs.
+  - Single seeds. Classroom lessons use one seed each. Multi-seed evidence exists only for the predator and DMI experiments, with 5-10 seeds per setting.
+  - Partial validation. The benchmarks test the genetics only. The ecology (thermal physiology, plant growth, predation) was not validated against field data.
+  - Measurement limits. Pedigree ancestry is not genomic ancestry, and the DMI assay measures embryo viability, not lifetime reproductive success.
+  - Reproducibility scope. Results are reproducible only in a matching code and Python environment.
+
+6.3 Future work
+---------------
+
+Three questions remain open:
+
+  1. Separating the direct thermal cost of cooling from its effects on plants and prey.
+  2. Testing reinforcement through evolving mate choice.
+  3. Calibrating the predator constants to a named species.
+
+
+7. DATA AND CODE AVAILABILITY
+=============================
+
+All code, raw experimental results, design documents and the teaching guide are public at https://github.com/rajab-rajab/evolution-theory, release tag v1.1.1. The model needs Python 3.10 or later and no external packages. The lesson commands and their measured outcomes are listed in TEACHING_GUIDE.md. Multi-seed experiments, raw CSV and JSON results, and the scripts that produced them are in experiments/.
+
+
+8. USE OF AI TOOLS
+==================
+
+The code, experiments and a first draft of this manuscript were produced with AI assistance under the author's direction. Claude (Anthropic) wrote the code, ran the simulations and drafted the text. ChatGPT/Codex (OpenAI) reviewed the designs, code, results and teaching guide. The author set the goals, chose each next step, relayed reviews between the systems, and is responsible for the content. The full development history is preserved in the repository.
+
+
+REFERENCES
+==========
+
+To check before submission: every reference against the original source, especially volume and page numbers.
+
+Coyne JA, Orr HA (2004). Speciation. Sinauer Associates, Sunderland, MA.
+Dawkins R (1986). The Blind Watchmaker. Longman, Harlow.
+Eyre-Walker A, Keightley PD (2007). The distribution of fitness effects of new mutations. Nature Reviews Genetics 8: 610-618.
+Falconer DS, Mackay TFC (1996). Introduction to Quantitative Genetics, 4th edn. Longman, Harlow.
+Gregory TR (2009). Understanding natural selection: essential concepts and common misconceptions. Evolution: Education and Outreach 2: 156-175.
+Haldane JBS (1919). The combination of linkage values and the calculation of distances between the loci of linked factors. Journal of Genetics 8: 299-309.
+Haldane JBS (1937). The effect of variation on fitness. American Naturalist 71: 337-349.
+Kimura M (1962). On the probability of fixation of mutant genes in a population. Genetics 47: 713-719.
+Kimura M (1968). Evolutionary rate at the molecular level. Nature 217: 624-626.
+Kleiber M (1932). Body size and metabolism. Hilgardia 6: 315-353.
+Maynard Smith J (1978). The Evolution of Sex. Cambridge University Press.
+Muller HJ (1950). Our load of mutations. American Journal of Human Genetics 2: 111-176.
+Orr HA (1995). The population genetics of speciation: the evolution of hybrid incompatibilities. Genetics 139: 1805-1813.
+Phadnis N, Orr HA (2009). A single gene causes both male sterility and segregation distortion in Drosophila hybrids. Science 323: 376-379.
+Presgraves DC, Balagopalan L, Abmayr SM, Orr HA (2003). Adaptive evolution drives divergence of a hybrid inviability gene between two species of Drosophila. Nature 423: 715-719.
+Smith JJ, Johnson WR, Lark AM, Mead LS, Wiser MJ, Pennock RT (2016). An Avida-ED digital evolution curriculum for undergraduate biology. Evolution: Education and Outreach 9: 9.
+Turelli M, Orr HA (2000). Dominance, epistasis and the genetics of postzygotic isolation. Genetics 154: 1663-1679.
+Van Valen L (1973). A new evolutionary law. Evolutionary Theory 1: 1-30.
+Wilensky U (1999). NetLogo. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.
+Yang J, Mezmouk S, Baumgarten A, et al. (2017). Incomplete dominance of deleterious alleles contributes substantially to trait variation and heterosis in maize. PLoS Genetics 13: e1007019.
