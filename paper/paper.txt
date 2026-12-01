@@ -39,7 +39,7 @@ We also describe how the model was developed and checked, including AI-assisted 
 2. MODEL DESCRIPTION
 ====================
 
-The package contains three models of increasing realism, written in plain Python 3 with no external dependencies.
+The package contains three models of increasing biological detail, written in plain Python 3 with no external dependencies.
 
   Model              | File              | Purpose
   -------------------|-------------------|---------------------------------------------------------------
@@ -52,12 +52,12 @@ The package contains three models of increasing realism, written in plain Python
 2.1 Genetics (model 3)
 ----------------------
 
-Each animal is diploid. Its loci lie at fixed positions on four chromosomes of 1 Morgan each. Gametes form by meiosis with a Poisson number of crossovers per chromosome and no interference.
+Each animal is diploid. Its loci lie at fixed positions on four chromosomes of 1 Morgan each. Gametes form by meiosis with a Poisson number of crossovers per chromosome and no interference. Mutations are drawn as Poisson event counts per gamete, so a locus can be hit more than once; rates below are event rates per locus per gamete.
 
-  - Polygenic traits. Five traits (preferred temperature, log body size, speed, litter size and colour) are each the sum of six additive loci over both copies, plus environmental noise. Each trait locus mutates with probability 0.004 per gamete, with a Gaussian effect.
-  - Neutral markers. Sixteen infinite-allele loci (mutation probability 0.002 per gamete) measure diversity and between-zone differentiation (Fst).
-  - Immune genes. Three tightly linked loci with four alleles each form an MHC-like block.
-  - Harmful mutations. New harmful mutations are drawn per gamete from a Poisson distribution with mean 0.25, giving a mean of 0.5 per newly formed diploid offspring. Effects s follow a gamma distribution (shape 0.3, mean 0.05, capped at 1), a common shape for distributions of fitness effects (Eyre-Walker and Keightley 2007). Dominance falls with effect size, h = 0.5 e^(-7s), so strongly harmful mutations are mostly recessive (cf. Agrawal and Whitlock 2011). They act multiplicatively on embryo viability, so unlucky combinations appear as embryo losses.
+  - Polygenic traits. Five traits (preferred temperature, log body size, speed, litter size and colour) are each the sum of six additive loci over both copies, plus environmental noise. Trait loci mutate at a rate of 0.004 per locus per gamete, with a Gaussian effect.
+  - Neutral markers. Sixteen infinite-allele loci (rate 0.002) measure diversity and between-zone differentiation (Fst).
+  - Immune genes. Three tightly linked loci with four alleles each (rate 0.002) form an MHC-like block.
+  - Harmful mutations. New harmful mutations are drawn per gamete from a Poisson distribution with mean 0.25, giving a mean of 0.5 per newly formed diploid offspring. Effects s follow a gamma distribution (shape 0.3, mean 0.05, capped at 1). Dominance falls with effect size, h = 0.5 e^(-7s). These numbers are uncalibrated illustrative choices. Their qualitative forms are biologically motivated: distributions of fitness effects are commonly modelled as gamma-shaped (Eyre-Walker and Keightley 2007), and strongly harmful mutations tend to be more recessive (Agrawal and Whitlock 2011), but neither study calibrates these particular values or this function. Harmful mutations act multiplicatively on embryo viability, so unlucky combinations appear as embryo losses.
 
 2.2 Ecology and update order (model 3)
 --------------------------------------
@@ -67,53 +67,64 @@ The world is a 20 x 30 grid, from about 30 C in the south to -10 C in the north.
 Each step runs in a fixed order, which matters for the results:
 
   1. Climate update and plant regrowth.
-  2. Predators, if present: each hunts or, if physical search is enabled, may search for mates. It then pays its energy costs and may die.
-  3. Prey move, feed and pay their costs. Prey that were eaten, starved or died of old age are removed.
-  4. Breeding: first predators, then prey. Mates are found among the survivors at their current positions.
+  2. If predators are present: the scent map is updated (only when physical search is enabled). Each predator first faces ageing mortality; survivors then handle an existing kill, search or hunt, pay their costs, and face starvation.
+  3. Prey that were eaten are removed. Each remaining prey animal first faces ageing mortality; survivors then move, feed, pay their costs, and face starvation.
+  4. Breeding: predators first, then prey, using the surviving animals at their current positions.
   5. Parasite update.
 
 Other rules:
 
   - Physiology. Metabolism scales as size^0.75 (Kleiber 1932). The temperature cost is 0.012 x |local temperature - preferred temperature| x size^(2/3) per step. This is a heuristic inspired by heat flow through a surface area; preferred temperature is not a skin temperature, so it is not a calibrated application of Newton's law of cooling. Fat stores are capped at 8 x size.
-  - Movement. Each animal samples six random patches within its speed range and moves to the one with most food. Once predators are present, patches with cover count 1.3 times their food. Larger animals usually feed first.
-  - Life history. Juveniles eat less until maturity at age 12. Mothers give half their energy to the litter. Death risk rises with age following a Gompertz curve (Gompertz 1825).
+  - Prey movement. Each prey animal compares its current patch with six random patches within its speed range and moves to the one with most food. While predators are alive, patches with cover count 1.3 times their food. Larger prey usually feed first.
+  - Life history. Juveniles eat less until maturity at age 12. Mothers give half their energy to the litter. Ageing mortality rises with age following a Gompertz curve (Gompertz 1825).
   - Parasites. Parasite strains live in 5 x 5 regions and infect hosts whose immune haplotype they match, so they build up on common types.
 
 2.3 Predators (optional)
 ------------------------
 
-Forty predators arrive at step 300. They carry their own diploid genes for preferred temperature, size (starting at 1.5) and speed (starting at 1.2).
+Forty predators arrive at step 300. They carry their own diploid genes for preferred temperature, size (starting at 1.5) and speed (starting at 1.2). Their rules are summarised in the table below; "within 1 patch" means the surrounding 3 x 3 square, including diagonals. These predator constants were chosen so that predators and prey can coexist, and they are not calibrated to any species.
 
-  - Catch chance falls with prey speed relative to predator speed, and with prey size relative to predator size. It is 17.5% for an equal match.
-  - Feeding and breeding. After a kill, a predator spends five steps eating. Predators mature at age 24 and rest 12 steps between litters of two.
-  - Territory and mates. A female breeds only if no other adult female is within 1 patch, and only with an adult male within the mate-search radius: 1 patch by default, 2 in one experimental setting.
-  - Cover. Twenty percent of patches offer cover that hides two prey.
-  - Physical mate search (optional, round 4). An adult male searches instead of hunting when he is not eating a kill, his energy exceeds 4 x size^0.75, and no adult female is within 1 patch. Each adult female leaves one unit of scent in her patch each step. Scent keeps a fraction of its strength each step (the retention, 0.5 by default). A searching male moves to the patch with the most scent among those he samples, pays the normal movement cost, and makes no attack that step.
-
-These predator constants were chosen so that predators and prey can coexist; they are not calibrated to any species.
+  Hunting movement   Move to the patch with most prey among the current patch and six random patches within speed range.
+  Catch chance       Falls with prey speed relative to predator speed, and with prey size relative to predator size;
+                     17.5% for an equal match, before a reduction for other predators in the same patch.
+  Cover              20% of patches hide up to two prey from attack.
+  Handling           After a kill, five steps eating; no hunting or searching meanwhile.
+  Breeding           Maturity at age 24; 12 steps' rest between litters of two.
+  Territory          A female breeds only if no other adult female is within 1 patch.
+  Mates              An adult male within the mate-search radius: 1 patch by default, 2 in one experimental setting.
+  Physical mate      An adult male searches instead of hunting when he is not handling a kill, his energy exceeds
+  search (optional,  4 x size^0.75, and no adult female is within 1 patch.
+  round 4)
+  Scent              Updated before predator actions and fixed during that phase: each adult female adds one unit to her
+                     patch, and all scent is multiplied by the retention (default 0.5). Old scent remains after a female
+                     moves or dies.
+  Search move        Candidates are the current patch plus six random draws within reach; the male moves to the strongest
+                     scent. If no candidate exceeds 0.01, he takes the first valid random draw, or stays if none is valid.
+                     He pays the normal movement cost and makes no attack that step.
 
 2.4 Dobzhansky-Muller incompatibilities (optional)
 --------------------------------------------------
 
-Ten pairs of loci follow the classic two-locus model (Orr 1995; Turelli and Orr 2000). All start in the ancestral state and flip between states with probability 0.001 per locus per gamete. A derived allele at one locus of a pair is harmless. An offspring carrying a derived allele at both loci of a pair, from either parent, has its embryo viability multiplied by 0.5. The rule applies to every offspring, never by ancestry or location.
+Ten pairs of loci follow the classic two-locus model (Orr 1995; Turelli and Orr 2000). All start in the ancestral state and flip between states at an event rate of 0.001 per locus per gamete. A derived allele at one locus of a pair is harmless. An offspring carrying a derived allele at both loci of a pair, from either parent, has its embryo viability multiplied by 0.5. The rule applies to every offspring, never by ancestry or location.
 
 Inheritance is Mendelian. Meiotic drive, which can accompany hybrid incompatibility in nature (Phadnis and Orr 2009), was deliberately not modelled. All three DMI constants are illustrative assumptions.
 
 2.5 Main parameters
 -------------------
 
-  Parameter                                             | Value                         | Calibrated?
-  ------------------------------------------------------|-------------------------------|--------------------------
-  Grid; climate range                                   | 20 x 30; about 30 C to -10 C  | No
-  Harmful mutations per gamete                          | Poisson, mean 0.25            | Order of magnitude only
-  Gamma shape and mean effect of harmful mutations      | 0.3; 0.05                     | Shape typical of
-                                                        |                               | published estimates
-  Trait / marker / immune mutation per locus per gamete | 0.004 / 0.002 / 0.002         | No
-  Prey maturity; predator maturity                      | 12; 24 steps                  | No
-  Predator catch chance (equal match)                   | 17.5%                         | No
-  Predator territory; default mate radius               | 1 patch; 1 patch              | No
-  Cover patches; prey hidden per patch                  | 20%; 2                        | No
-  DMI pairs; cost per pair; flip probability            | 10; 0.5; 0.001                | No
+None of these values is calibrated to a species; all are illustrative choices.
+
+  Parameter                                                         | Value
+  ------------------------------------------------------------------|-------------------------------------
+  Grid; climate range                                               | 20 x 30; about 30 C to -10 C
+  Harmful mutations per gamete                                      | Poisson, mean 0.25
+  Gamma shape and mean effect of harmful mutations; dominance       | 0.3; 0.05; h = 0.5 e^(-7s)
+  Trait / marker / immune mutation event rate per locus per gamete  | 0.004 / 0.002 / 0.002
+  Prey maturity; predator maturity                                  | 12; 24 steps
+  Predator catch chance (equal match, before interference)          | 17.5%
+  Predator territory; default mate radius                           | 1 patch; 1 patch (3 x 3 squares)
+  Cover patches; prey hidden per patch                              | 20%; 2
+  DMI pairs; cost per pair; flip event rate                         | 10; 0.5; 0.001
 
 All values are in evolve_nature.py at tag v1.2.
 
@@ -146,10 +157,11 @@ In v1.1.1 and earlier, the Hardy-Weinberg threshold was wrongly set at 5.99 (df 
 3.1 Checks used in the experiments
 ----------------------------------
 
-Automatic checks were introduced and corrected during development, so the checks applied differ between experimental rounds. Section 5.1 lists the checks used in each round. Two kinds can be distinguished:
+Automatic checks were introduced and corrected during development, so the checks applied differ between rounds; Section 5 lists them round by round. In summary:
 
-  - Assertions enforced during a batch, which stop it on failure. These became standard from round 4: the offspring accounting identity (born = matured + died before maturity + still juvenile), the validity of every mate (alive, not eaten, within range), and, for physical search, movement and attack constraints.
-  - Checks run separately before a batch: controls showing that, with a new feature switched off, runs reproduce the earlier code (from round 6, compared against a pinned earlier commit); a check that measurement code leaves the simulation's random-number state unchanged; and mechanism checks for the DMI rule.
+  - Rounds 4 and 5 enforced predator offspring accounting, mate validity and search constraints during each batch, which stopped on any failure.
+  - Round 6 used separate mechanism, historical-control and assay-isolation checks. The precision reassay additionally stopped if it failed to reproduce the original assays.
+  - Round 3 checked the offspring accounting identity and printed any failure but did not stop the batch; all saved runs satisfied it.
 
 The DMI mechanism checks all passed. For example, an F1 x F1 cross gave a mean viability factor of 0.71906 against the theoretical 0.71875, and backcrosses gave 0.75012 and 0.74964 against 0.75.
 
@@ -212,11 +224,11 @@ The table reports the contrast at step 6,750 in percentage points, with 95% inte
 
   Seed | DMI viability factor  | Harmful-mutation-only viability | Total embryo viability
   -----|-----------------------|---------------------------------|-----------------------
-  1    | -4.84 [-5.05, -4.64]  | +2.11                           | -1.44 [-1.60, -1.27]
-  2    | -2.28 [-2.39, -2.17]  | +2.71                           | +0.91
-  3    | -0.08 [-0.13, -0.04]  | +2.39                           | +2.33
-  4    | -1.96 [-2.11, -1.81]  | +2.18                           | +0.70
-  5    | -1.08 [-1.20, -0.97]  | +2.08                           | +1.22
+  1    | -4.84 [-5.05, -4.64]  | +2.11 [+2.03, +2.18]            | -1.44 [-1.60, -1.27]
+  2    | -2.28 [-2.39, -2.17]  | +2.71 [+2.63, +2.79]            | +0.91 [+0.80, +1.03]
+  3    | -0.08 [-0.13, -0.04]  | +2.39 [+2.32, +2.47]            | +2.33 [+2.25, +2.41]
+  4    | -1.96 [-2.11, -1.81]  | +2.18 [+2.10, +2.25]            | +0.70 [+0.56, +0.83]
+  5    | -1.08 [-1.20, -0.97]  | +2.08 [+1.99, +2.17]            | +1.22 [+1.09, +1.34]
 
 After isolation, cross-side offspring had a lower DMI viability factor in all five simulated worlds; the effect was very small in seed 3. This column is one component of viability, not total viability. Cross-side offspring also had higher harmful-mutation-only viability, consistent with complementation of partially recessive harmful alleles (the dominance explanation of heterosis; for biological context see Yang et al. 2017). That mechanism's contribution was not separately quantified. Total viability is a per-offspring product, not a difference of columns, and it stayed higher across sides in four of five worlds.
 
@@ -252,20 +264,20 @@ The process was refined as it went. From round 4, designs were committed before 
      Corrections and reruns: none; 40 runs.
   Round 6 - design and code 30345f5, results b4f0e51, reassay c98aaf3
      Settings: DMI off vs on; seeds 1-5; barrier.
-     Checks: 12 mechanism checks; control pinned to 19f5aa7; assay isolation; exact reproduction of saved assays.
+     Checks: 12 mechanism, control and assay checks; control pinned to 19f5aa7; assay isolation; exact reproduction of saved assays.
      Corrections and reruns: control pinned; 10 worlds rebuilt for the larger assay.
 
 5.1 Errors found and corrected
 ------------------------------
 
   Round 1. Model 3 chose mates from a map built before hunting and movement. In a 500-step check, 877 of 5,283 chosen mates were out of range; separately, 24 chosen mates had already been eaten.
-           Found by AI-assisted review, confirmed by instrumentation. Step order changed. This removed invalid mates but also changed breeding timing, so predator persistence changed for both reasons.
+           Found by AI-assisted review, confirmed by instrumentation. Step order changed. The change removed invalid mates and altered breeding timing. The comparison measured their combined effect and did not identify their separate contributions.
   Round 1. Catch probability described as 35%; the formula gives 17.5% for an equal match.
            Found by AI-assisted review. Description corrected; formula unchanged.
   Round 1. --mutation scaled only harmful mutations.
            Found by AI-assisted review. Now scales all mutation classes.
   Round 3. Offspring dying in the step they matured were counted in neither category (16, 207, 10 and 96 cases across four groups).
-           Found by AI-assisted review. Definition fixed; identity enforced.
+           Found by AI-assisted review. Definition fixed; identity checked, and all saved runs satisfied it.
   Round 3. Medians miscomputed for even counts; nonzero "no adult male anywhere" counts hidden by rounding to 0%.
            Found by AI-assisted review. Counts shown beside percentages. Survival to step 3,000 became the primary outcome; medians are now reported among extinct runs only, not as survival-analysis medians that account for censoring.
   Round 4. A run stopped at prey extinction lost its last partial window (accounting gap of 19).
@@ -365,34 +377,50 @@ Corresponding author. Rajab Baig, rajab.baig@gmail.com
 APPENDIX A. LESSON COMMANDS (TAG v1.2)
 ======================================
 
-Run from the repository root after:
+Set up once, from a terminal:
+
   git clone https://github.com/rajab-rajab/evolution-theory.git
+  cd evolution-theory
   git checkout v1.2
 
-  Lesson 1: python evolve_name.py Rajab Ali Baig --seed 7
-  Lesson 2: python validate_nature.py
-  Lesson 3: python evolve_nature.py --seed 7
-  Lesson 4: python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5
-            (then the same with --sex, then with --males)
-  Lesson 5: python evolve_world.py --seed 7 --steps 6000 --compete
-            (then the same with --parasites)
-  Lesson 6: python evolve_nature.py --seed 10 --climate stable
-            (then the same with --predators)
-  Lesson 7: python evolve_nature.py --seed 7 --predators
-  Lesson 8: checks: python experiments/round6_dmi.py checks
-            regeneration (about 45 minutes each): python experiments/round6_dmi.py all,
-            then reassay_all, then reassay_summary
+Then run each lesson's commands from the repository root. Runtimes depend on the machine; those given were measured on one Windows 11 computer.
+
+  # Lesson 1
+  python evolve_name.py Rajab Ali Baig --seed 7
+  # Lesson 2 (about 2 minutes)
+  python validate_nature.py
+  # Lesson 3 (about 2 minutes)
+  python evolve_nature.py --seed 7
+  # Lesson 4
+  python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5
+  python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5 --sex
+  python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5 --males
+  # Lesson 5
+  python evolve_world.py --seed 7 --steps 6000 --compete
+  python evolve_world.py --seed 7 --steps 6000 --compete --parasites
+  # Lesson 6 (about 2.5 minutes each)
+  python evolve_nature.py --seed 10 --climate stable
+  python evolve_nature.py --seed 10 --climate stable --predators
+  # Lesson 7
+  python evolve_nature.py --seed 7 --predators
+  # Lesson 8: checks (about 3 minutes; needs full Git history)
+  python experiments/round6_dmi.py checks
+  # Lesson 8: regeneration (expensive: about 45 minutes each on the test machine)
+  python experiments/round6_dmi.py all
+  python experiments/round6_dmi.py reassay_all
+  # Lesson 8: summary (fast; reads the saved results)
+  python experiments/round6_dmi.py reassay_summary
 
 
 REFERENCES
 ==========
 
 Agrawal AF, Whitlock MC (2011). Inferences about the distribution of dominance drawn from yeast gene knockout data. Genetics 187: 553-566.
-Bergmann C (1847). Uber die Verhaltnisse der Warmeokonomie der Thiere zu ihrer Grosse. Gottinger Studien 3: 595-708.
+Bergmann C (1847). Über die Verhältnisse der Wärmeökonomie der Thiere zu ihrer Grösse. Göttinger Studien 3: 595-708.
 Dawkins R (1986). The Blind Watchmaker. Longman, Harlow.
 Eyre-Walker A, Keightley PD (2007). The distribution of fitness effects of new mutations. Nature Reviews Genetics 8: 610-618.
 Falconer DS, Mackay TFC (1996). Introduction to Quantitative Genetics, 4th edn. Longman, Harlow.
-Gompertz B (1825). On the nature of the function expressive of the law of human mortality. Philosophical Transactions of the Royal Society of London 115: 513-583.
+Gompertz B (1825). On the nature of the function expressive of the law of human mortality, and on a new mode of determining the value of life contingencies. Philosophical Transactions of the Royal Society of London 115: 513-583.
 Gregory TR (2009). Understanding natural selection: essential concepts and common misconceptions. Evolution: Education and Outreach 2: 156-175.
 Haldane JBS (1919). The combination of linkage values and the calculation of distances between the loci of linked factors. Journal of Genetics 8: 299-309.
 Haldane JBS (1937). The effect of variation on fitness. American Naturalist 71: 337-349.
