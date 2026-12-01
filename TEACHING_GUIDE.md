@@ -1,4 +1,4 @@
-# Teaching Guide - Evolution Models v1.1.1
+# Teaching Guide - Evolution Models v1.2
 
 Eight lessons. Each one gives the exact command, what it measured when tested, the assumptions built into the model, and what it **cannot** show. v1.1 replaces v1.0 after Codex's review: it fixes a mating bug in version 2 and tightens the wording.
 
@@ -9,7 +9,7 @@ Clone the **full** repository; the round-6 checks need its history:
 ```
 git clone https://github.com/rajab-rajab/evolution-theory.git
 cd evolution-theory
-git checkout v1.1.1
+git checkout v1.2
 ```
 
 Run every command from this repository root.
@@ -56,7 +56,7 @@ python validate_nature.py
 
 (about 2 minutes)
 
-**Measured: eight genetics benchmarks passed under their stated assumptions.**
+**Measured: "8 of 8 benchmarks passed under their stated assumptions."** The script exits with an error status if any benchmark fails.
 
 | Benchmark | What it checks |
 |---|---|
@@ -65,7 +65,7 @@ python validate_nature.py
 | Drift | loss of diversity at the rate 1/(2N) |
 | Neutral fixation | a new neutral mutation fixes with chance 1/(2N) |
 | Helpful-mutation fixation | a beneficial mutation fixes with chance about 2s |
-| Mutation load | mean fitness settles at about e^-U |
+| Mutation-selection balance | mean relative viability settles at about e^-U (the load is 1 - e^-U) |
 | Breeder's equation | response to selection R = h^2 S |
 | Molecular clock | neutral substitutions occur at the mutation rate |
 

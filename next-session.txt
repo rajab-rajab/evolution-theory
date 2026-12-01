@@ -553,3 +553,12 @@ VERSION 1.1.1 (2026-12-02) - FINAL TEACHING RELEASE
     lesson 3 founders start in the south centred around 20 C; lesson 8
     "all DMI loci start ancestral"). Codex: "the release can stand as the
     final teaching version." Code identical to v1.1.
+
+VERSION 1.2 (2026-12-02) - after Codex review of the paper draft
+    - MIT LICENSE added (author's choice).
+    - validate_nature.py: Hardy-Weinberg test uses df 1 (p estimated from
+      the offspring), critical value 3.84 (was 5.99); mutation-load test
+      relabelled "mean viability at mutation-selection balance e^-U" (load
+      = 1 - e^-U); script now exits with status 1 if any benchmark fails.
+      Still 8 of 8 (chi2 0.71; viability 0.598, 0.606 vs 0.607).
+    - Paper revised per Codex's 13 required corrections (doc + paper/paper.txt).

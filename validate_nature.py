@@ -53,7 +53,9 @@ def test_hardy_weinberg():
     chi2 = sum((o - e) ** 2 / e for o, e in zip(counts, expected))
     detail = (f"aa/Aa/AA observed {counts[0]}/{counts[1]}/{counts[2]}, expected "
               f"{expected[0]:.0f}/{expected[1]:.0f}/{expected[2]:.0f}  (chi2 {chi2:.2f})")
-    return chi2 < 5.99, detail
+    # p is estimated from the offspring themselves, so 3 classes - 1 - 1 = 1 degree
+    # of freedom; the 5% critical value is 3.84.
+    return chi2 < 3.84, detail + " vs critical 3.84 (df 1)"
 
 
 def test_recombination():
@@ -145,8 +147,9 @@ def test_fixation_beneficial():
 
 
 def test_mutation_load():
-    """Haldane-Muller: with harmful mutation rate U, average fitness settles
-    at e^-U - whatever the size of each mutation's effect."""
+    """Haldane-Muller: with harmful mutation rate U, MEAN RELATIVE VIABILITY at
+    mutation-selection balance settles at e^-U (the load is 1 - e^-U),
+    whatever the size of each mutation's effect."""
     n, gens, u = 400, 200, 0.5
     results = []
     for s in (0.05, 0.2):
@@ -237,7 +240,7 @@ TESTS = [
     ("Genetic drift", test_drift),
     ("Neutral fixation 1/(2N)", test_fixation_neutral),
     ("Helpful mutation fixation ~2s", test_fixation_beneficial),
-    ("Mutation load e^-U", test_mutation_load),
+    ("Mean viability at mutation-selection balance e^-U", test_mutation_load),
     ("Breeder's equation R = h2 S", test_breeders_equation),
     ("Molecular clock (rate = mu)", test_molecular_clock),
 ]
@@ -253,7 +256,9 @@ def main():
         ok, detail = test()
         passed += ok
         print(f"{verdict(ok)}  {name}\n      {detail}")
-    print(f"\n{passed} of {len(TESTS)} laws of population genetics reproduced.")
+    print(f"\n{passed} of {len(TESTS)} benchmarks passed under their stated assumptions.")
+    if passed < len(TESTS):
+        raise SystemExit(1)          # a failed benchmark gives a non-zero exit status
 
 
 if __name__ == "__main__":
