@@ -1,0 +1,36 @@
+Additional file 1. Lesson commands for tag v1.2
+
+Exact set-up and run commands for all eight lessons in:
+"An individual-based evolution model for teaching: genetic benchmarks, negative results and reproducible lessons" (R. Baig).
+
+git clone https://github.com/rajab-rajab/evolution-theory.git
+cd evolution-theory
+git checkout v1.2
+
+# Lesson 1
+python evolve_name.py Rajab Ali Baig --seed 7
+# Lesson 2 (about 2 minutes)
+python validate_nature.py
+# Lesson 3 (about 2 minutes)
+python evolve_nature.py --seed 7
+# Lesson 4
+python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5
+python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5 --sex
+python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5 --males
+# Lesson 5
+python evolve_world.py --seed 7 --steps 6000 --compete
+python evolve_world.py --seed 7 --steps 6000 --compete --parasites
+# Lesson 6 (about 2.5 minutes each)
+python evolve_nature.py --seed 10 --climate stable
+python evolve_nature.py --seed 10 --climate stable --predators
+# Lesson 7
+python evolve_nature.py --seed 7 --predators
+# Lesson 8: checks (about 3 minutes; needs full Git history)
+python experiments/round6_dmi.py checks
+# Lesson 8: regeneration (expensive: about 45 minutes each on the test machine)
+python experiments/round6_dmi.py all
+python experiments/round6_dmi.py reassay_all
+# Lesson 8: summary (fast; reads the saved results)
+python experiments/round6_dmi.py reassay_summary
+
+Runtimes depend on the machine; those given were measured on one Windows 11 computer.
