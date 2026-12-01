@@ -1,36 +1,54 @@
-# Teaching Guide - Evolution Models v1.0
+# Teaching Guide - Evolution Models v1.1
 
-Eight lessons. Each one gives the exact command, what it measured when tested, the assumptions built into the model, and what it **cannot** show.
+Eight lessons. Each one gives the exact command, what it measured when tested, the assumptions built into the model, and what it **cannot** show. v1.1 replaces v1.0 after Codex's review: it fixes a mating bug in version 2 and tightens the wording.
 
-**Version.** Tag `v1.0`. Every command was run on 2026-12-02 from a fresh clone of this repository at commit `142a951`. The code in `v1.0` is identical to that commit; only this guide and the README were added. Python 3.10 or later, no extra packages.
+## Setup
 
-**Same seed, same result.** A run with the same seed and settings gives the same numbers every time. A different seed is a different "history" and can turn out differently, so do not draw conclusions from one seed. The `experiments/` folder holds the multi-seed evidence, and `next-session.txt` records the full history.
+Clone the **full** repository; the round-6 checks need its history:
 
-**General limits of all lessons**
+```
+git clone https://github.com/rajab-rajab/evolution-theory.git
+cd evolution-theory
+git checkout v1.1
+```
 
-- These are models: the rules and numbers were chosen by people, and many are **not calibrated** to any real species.
+Run every command from this repository root.
+
+- **Requirements:** Python 3.10 or later, no extra packages. Lesson 8's checks also need Git and a clone whose history includes commit `19f5aa7`. A ZIP download or a shallow clone is **not** enough for that check.
+- **Tested environment:** Windows 11 with CPython 3.12.11, on 2026-12-02. Codex independently reproduced the v1.0 commands with CPython 3.12.10.
+
+**Same seed, same result, only in a matching environment.** With the same code, Python version and seed, a run gives the same numbers. Python does not guarantee identical random results across versions. Version 2 also uses `random.binomialvariate` on Python 3.12+ and a different method on older versions. A different seed is a different "history" and can turn out differently, so do not draw conclusions from one seed. The `experiments/` folder holds the multi-seed evidence, and `next-session.txt` records the full history.
+
+**Two kinds of commands:**
+
+- **Classroom commands:** Lessons 1-7, and the checks in Lesson 8. Each takes seconds to about 3 minutes.
+- **Regeneration commands:** Lesson 8's full batches, about 45 minutes each. Their results are already saved.
+
+**General limits**
+
+- These are models. The rules and numbers were chosen by people, and many are **not calibrated** to any real species.
 - Populations are a few hundred animals, and runs are a few thousand steps. The number of generations was not measured, so time is given in steps.
-- A model can show that a mechanism **can** produce a pattern. It cannot prove that the same mechanism caused that pattern in nature. That proof comes from fossils, DNA and field observation.
+- A model can show that a mechanism **can** produce a pattern under its rules. Explanations of real living things have to be tested against independent evidence from nature: fossils, DNA and field observation.
 
 ---
 
-## Lesson 1 - Selection is not random guessing
+## Lesson 1 - Cumulative selection vs random guessing (a toy problem)
 
 ```
 python evolve_name.py Rajab Ali Baig --seed 7
 ```
 
-**Measured:** "Rajab Ali Baig" evolved from random letters in **23 generations** (2,400 individuals). Pure random guessing would need about 9.5 x 10^16 tries.
+**Measured:** "Rajab Ali Baig" was reached from random letters in **23 generations** (2,400 individuals in total). The comparison figure, about 9.5 x 10^16, is 26^12: the expected number of independent uniform guesses for the 12 letters, with the spaces held fixed.
 
-**Shows:** keeping the small improvements in each generation is vastly faster than chance. That answers the claim that evolution is "too improbable".
+**Shows:** this illustrates why cumulative selection, which keeps small improvements each generation, differs from independent random guessing, **in a target-based toy problem**.
 
-**Assumptions:** there is a fixed **target**, and the program scores every string against it.
+**Assumptions:** there is a fixed **target**, and every string is scored against it.
 
-**Cannot show:** that evolution works. Nature has no target, so this is the weakest lesson. Lessons 3-8 use models without a target.
+**Cannot show:** that evolution works in nature. Nature has no target. Lessons 3-8 use models without one.
 
 ---
 
-## Lesson 2 - The genetics follows real laws
+## Lesson 2 - Eight genetics benchmarks
 
 ```
 python validate_nature.py
@@ -38,26 +56,26 @@ python validate_nature.py
 
 (about 2 minutes)
 
-**Measured: 8 of 8 laws reproduced.**
+**Measured: eight genetics benchmarks passed under their stated assumptions.**
 
-| Law | What it says |
+| Benchmark | What it checks |
 |---|---|
-| Hardy-Weinberg | gene shares after random mating |
-| Haldane's map law | how often genes are shuffled by crossing over |
-| Genetic drift | diversity is lost by chance at the rate 1/(2N) |
-| Neutral fixation | a new neutral mutation takes over with chance 1/(2N) |
-| Helpful-mutation fixation | a helpful mutation takes over with chance about 2s |
-| Mutation load | average fitness settles at e^-U |
+| Hardy-Weinberg | genotype proportions after random mating |
+| Haldane's map law | recombination fraction vs map distance |
+| Drift | loss of diversity at the rate 1/(2N) |
+| Neutral fixation | a new neutral mutation fixes with chance 1/(2N) |
+| Helpful-mutation fixation | a beneficial mutation fixes with chance about 2s |
+| Mutation load | mean fitness settles at about e^-U |
 | Breeder's equation | response to selection R = h^2 S |
-| Molecular clock | neutral changes accumulate at the mutation rate |
+| Molecular clock | neutral substitutions occur at the mutation rate |
 
-**Shows:** the inheritance code behaves like real genetics in these textbook situations.
+**Shows:** the inheritance code matches these textbook results in the test populations used. The formulas (1/(2N), about 2s, e^-U and so on) hold only under the particular population-size and selection assumptions of each test.
 
-**Cannot show:** that the **ecology** (food, temperature, predators) is realistic. These checks test the genetics only.
+**Cannot show:** that every genetic scenario is implemented correctly, or that the **ecology** (food, temperature, predators) is realistic.
 
 ---
 
-## Lesson 3 - Adaptation without a target, the ice age, and hidden mutations
+## Lesson 3 - Adaptation without a target, the ice age, and harmful mutations
 
 ```
 python evolve_nature.py --seed 7
@@ -67,31 +85,33 @@ python evolve_nature.py --seed 7
 
 **Measured:**
 
-- **Preferred temperature tracks the climate.** It starts at 20 C everywhere. By step 1,500, deep in the ice age, it is about 15 C. At the end it differs by zone: about 14 C in the south, 10 C in the middle and 9 C in the north. Correlation with latitude **-0.61**: a cline, colder-tolerant animals further north.
-- **Evolution lags behind the climate.** After warming, southern animals still prefer about 14 C while living at about 24 C.
-- **Hidden harmful mutations:** about **31 per animal**, causing **7,382 miscarriages** in total. Viability is about 0.80.
-- **Body size was smaller in the cold** (correlation -0.65), the opposite of Bergmann's rule. The cold north grows less food in this model. This was deliberately **not** tuned away.
+- **Comfort cline.** Preferred temperature starts at 20 C everywhere. It was about 15 C at step 1,500, deep in the ice age. At the end it was about 14 C in the south, 10 C in the middle and 9 C in the north. The program reports a comfort-latitude correlation of **-0.61**: a cline.
+- **Lag.** After warming, southern animals still preferred about 14 C while living at about 24 C.
+- **Harmful mutations.**
+  - **Cumulative embryo losses** over the run: **7,382** miscarriages.
+  - **In the final population:** about **31 segregating harmful-allele copies per animal**, counting both copies of a gene and whether or not they are recessive. Mean viability was about 0.80.
+- **Body size was smaller further north** (correlation -0.65), the opposite of Bergmann's rule. The cold north grows less food in this model. This was deliberately not tuned away.
 
-**Shows:** no gene value was ever chosen as "correct", yet the population adapted. It also shows how genetic load and miscarriage arise from partially recessive harmful mutations.
+**Shows:** no gene value was ever chosen as "correct", yet the population changed with the climate. Genetic load and embryo loss arise from the harmful-mutation rules.
 
 **Assumptions:**
 
 - Two copies of every gene, on chromosomes with crossing over.
 - Traits are made of several genes.
-- Harmful mutations follow a gamma distribution, with serious ones recessive.
+- Harmful mutations follow a gamma distribution, with serious ones mostly recessive.
 - Physics rules: Kleiber's law for metabolism, heat loss through the skin, fat stores in proportion to mass.
 
 **Cannot show:**
 
-- that this cline is local adaptation in the strict sense; that would need a reciprocal-transplant test, which was not done;
-- why comfort lags (gene flow is a hypothesis only);
+- that the cline is local adaptation in the strict sense; that needs a reciprocal-transplant test, not done;
+- why comfort lags (gene flow is only a hypothesis);
 - how fast real species adapt.
 
 ---
 
-## Lesson 4 - Why sex exists: shuffling genes, and the twofold cost of males
+## Lesson 4 - Recombination and reproductive costs in a simplified model
 
-Version 2 model, same seed:
+Version 2 model, one seed:
 
 ```
 python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5
@@ -99,48 +119,60 @@ python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5 --sex
 python evolve_world.py --seed 7 --steps 6000 --genes 1000 --mutation 5 --males
 ```
 
-**Measured:**
+**Measured (v1.1 code):**
 
 | Run | Outcome |
 |---|---|
-| Asexual | **extinct at step 3,532**; broken genes pile up (error catastrophe) |
-| Sexual hermaphrodites | **survived** (204 at step 6,000) |
-| Males and females | **extinct at step 3,426**, even earlier than asexual: only half the population gives birth |
+| Asexual | **died out at step 4,125**, with about 26 broken genes per animal shortly before |
+| Sexual hermaphrodites | **survived** (160 at step 6,000), with about 10-19 broken genes per animal |
+| Males and females | **died out at step 3,666**, earlier than the asexual run |
 
-**Shows:**
+**Shows:** in this seed and model, recombination kept the number of broken genes lower, and the hermaphrodite population persisted while the asexual one did not. The male/female population, where only females give birth, died out earliest.
 
-- Sex can rescue a population from a heavy mutation load, because shuffling genes can produce children with fewer broken genes than either parent.
-- Males impose a "twofold cost" that sex must pay for.
+**Assumptions:**
 
-**Assumptions:** version 2 uses simplified genetics (one copy of each gene). Every broken gene costs the same 15%. Males give no help.
+- One copy of each gene (simplified genetics).
+- Each broken gene adds **15% of the baseline maintenance (energy) cost**; it is not a direct reduction in survival.
+- Males give no help.
+- The climate includes an ice age.
 
-**Cannot show:** the real-world size of these effects. Earlier sessions tested this on 1-3 seeds (see `next-session.txt`).
+**Cannot show:**
+
+- **why sex evolved in nature;**
+- that the male/female extinction was caused specifically by the twofold cost (mate availability, climate and other factors also act);
+- anything general from a **single seed**.
+
+**v1.1 note:** v1.0 and earlier sessions used code that could pair animals with mates that had already died or moved out of range. v1.1 fixed this, which changed the numbers (asexual 3,532 -> 4,125, males 3,426 -> 3,666) but not the pattern for this seed.
 
 ---
 
-## Lesson 5 - The Red Queen: parasites and the value of sex
+## Lesson 5 - Parasites and asexual clones (Red Queen idea), one seed
 
 ```
 python evolve_world.py --seed 7 --steps 6000 --compete
 python evolve_world.py --seed 7 --steps 6000 --compete --parasites
 ```
 
-**Measured:**
+**Measured (v1.1 code):**
 
-- **Without parasites:** asexual clones appeared from step 500 and **replaced the sexual animals by about step 2,100**.
-- **With parasites:** sexual animals held out **until about step 4,200**. Clones were usually about **2-3 times more often infected** than sexual animals (for example 77% vs 26%, and 59% vs 20%). In the end the clones still won, here during the ice-age crash.
+- **Without parasites:** asexual clones appeared from step 500. The sexual animals were **gone by step 1,800**.
+- **With parasites:** the sexual animals lasted **until about step 2,700**.
+- **Infection rates** of clones vs sexual animals varied between reports. For example, 7% vs 30% at step 900 and 78% vs 9% at step 2,400. There is no consistent ratio.
 
-**Shows:** parasites that adapt to the most common immune types favour genetic variety, so sex holds on longer (the Red Queen hypothesis).
+**Shows:** in this seed, sexual animals persisted longer when parasites that track common immune types were present.
 
-**Assumptions:** 256 immune types; parasites shared across the whole world in version 2; one parasite species.
+**Assumptions:** 256 immune types; parasites shared across the whole world; one parasite species; an ice age during the run.
 
-**Cannot show:** that parasites are *the* reason sex exists in nature. It is one well-supported hypothesis among several.
+**Cannot show:**
+
+- that parasites are *the* reason sex exists in nature (the Red Queen is one hypothesis among several);
+- any general rule from one seed.
+
+**v1.1 note:** v1.0 reported about 2,100 vs about 4,200 steps and clones "2-3 times more infected". Those numbers came from the mating bug fixed in v1.1.
 
 ---
 
-## Lesson 6 - Predators and prey shape each other
-
-Same seed, without and with predators:
+## Lesson 6 - Prey with and without predators (one selected seed)
 
 ```
 python evolve_nature.py --seed 10 --climate stable
@@ -151,11 +183,11 @@ python evolve_nature.py --seed 10 --climate stable --predators
 
 | | Without predators | With predators |
 |---|---|---|
-| Prey average size | 0.57 | **0.72** |
-| Prey average speed | 0.63 | **0.88** |
-| Predators | - | 73 alive (about 1 per 6 prey); predator speed rose from 1.2 to **1.66** |
+| Prey average size | 0.57 | 0.72 |
+| Prey average speed | 0.63 | 0.88 |
+| Predators | - | 73 alive (about 1 per 6 prey); mean predator speed 1.66, from a starting value near 1.2 |
 
-**Shows:** where predators persist, prey evolve to be bigger and faster, and the predators get faster too. This is consistent with coevolution.
+**Shows:** in this selected seed, prey were larger and faster at step 3,000 than in the run without predators. Both runs ended **below** the founders' starting size and speed of about 1, so prey did not become larger or faster than their ancestors. The comparison is consistent with predator-associated evolutionary change.
 
 **Assumptions:**
 
@@ -166,8 +198,8 @@ python evolve_nature.py --seed 10 --climate stable --predators
 
 **Cannot show:**
 
-- **An arms race:** that would need a comparison with predators whose traits are held fixed.
-- **Typical outcomes.** Seed 10 is one where predators survive. With the default settings, predators survived the full run in only about 1-2 of every 10 stable-climate seeds (`experiments/`, rounds 3-4).
+- reciprocal coevolution or an arms race (that would need predators whose traits are held fixed);
+- typical outcomes. Seed 10 was **chosen** because its predators survive; with default settings, predators survived the full run in about 1-2 of every 10 stable-climate seeds (`experiments/`, rounds 3-4).
 
 ---
 
@@ -179,17 +211,17 @@ python evolve_nature.py --seed 7 --predators
 
 (with an ice age)
 
-**Measured:** predators arrived at step 300 and peaked early. They fell to 26 by step 600 and 5 by step 900, and were **extinct before step 1,200**, during the early cooling. Prey survived (576 at the end).
+**Measured:** predators arrived at step 300. There were 26 at step 600 and 5 at step 900, and they were extinct before step 1,200. The prey survived (576 at the end).
 
 **Shows:** populations can die out even though nothing "wanted" them to.
 
-**Cannot show:** **why** they died out. In this seed the decline began before the cooling did. Across many seeds, predators rarely survived the full run in this model even in a stable climate (`experiments/` rounds 2-5). The diagnostics pointed to difficulty finding mates when numbers were low. Cold, food supply and breeding were not separated, so the ice age is **not** established as the cause.
+**Cannot show:** **why** they died out. The decline began before the cooling did. Across many seeds, predators rarely survived the full run in this model even in a stable climate. The diagnostics pointed to difficulty finding mates at low numbers. Cold, food supply and breeding were not separated, so the ice age is **not** established as the cause.
 
 ---
 
-## Lesson 8 - The first step toward new species: hybrid incompatibility and hybrid vigour
+## Lesson 8 - Hybrid incompatibility and hybrid vigour
 
-**Check the mechanism** (about 3 minutes):
+**Classroom check of the mechanism** (about 3 minutes; needs a full Git clone):
 
 ```
 python experiments/round6_dmi.py checks
@@ -197,10 +229,10 @@ python experiments/round6_dmi.py checks
 
 12 of 12 checks passed. For example:
 
-- crossing `AAbb x aaBB` gives offspring with viability factor 0.5;
+- crossing `AAbb x aaBB` gives offspring with DMI viability factor 0.5;
 - hybrid x hybrid offspring average 0.71875, matching theory.
 
-**The full experiment** (about 45 minutes; results already saved in `experiments/results/round6b_summary.txt`):
+**Regeneration commands** (about 45 minutes each; results already saved in `experiments/results/round6b_summary.txt`):
 
 ```
 python experiments/round6_dmi.py all
@@ -208,25 +240,30 @@ python experiments/round6_dmi.py reassay_all
 python experiments/round6_dmi.py reassay_summary
 ```
 
-**Measured:** a sea split the prey for steps 450-6,750. The prey carried 10 gene pairs; each changed gene is harmless alone, but changed genes at both loci of a pair cut embryo survival in half. All genes started in their original form, and nothing was planted.
+**Measured:** a sea split the prey for steps 450-6,750. They carried 10 Dobzhansky-Muller gene pairs.
 
-- After the first step without the sea, cross-side offspring had a lower gene-clash survival factor than within-side offspring in **all five simulated worlds**: between -0.08 and -4.8 percentage points, with assay intervals excluding zero. The effect was very small in one world.
-- Cross-side offspring also had **higher** survival from the point of view of harmful mutations, by +2 to +4.6 points. This is **hybrid vigour**, consistent with each side's recessive harmful mutations being masked in hybrids.
-- Total survival remained higher across sides in **four of five** worlds.
-- After contact, the sides mixed widely.
+- **Starting state:** every gene starts in its original form; nothing was planted.
+- **The rule:** an imposed, multiplicative **embryo-viability** rule halves survival for each pair where both loci carry a changed allele. It applies to **within-side and cross-side offspring alike**.
+- **Incompatibility:** after the first step without the sea, cross-side offspring had a lower DMI viability factor than within-side offspring in **all five simulated worlds**: from -0.08 to -4.8 percentage points. The effect was very small in one world. The confidence intervals excluded zero, but they describe **assay uncertainty within these five simulated populations**, nothing wider.
+- **Hybrid vigour:** cross-side offspring had **higher** harmful-mutation-only viability, by +2 to +4.6 points. This is consistent with complementation of partially recessive harmful alleles, the dominance explanation of heterosis. It emerged under the model's programmed harmful-mutation rules; its contribution was not separately measured.
+- **Net effect:** total expected embryo viability remained higher across sides in **four of five** worlds.
 
-**Shows:** while two groups are apart, barriers to interbreeding can begin to build up from ordinary mutation, drift and selection, with no planning. Hybrids may still be **fitter** at first.
+**Shows:** while two groups are apart, combinations that lower hybrid embryo viability can build up under mutation, drift and selection, with no planning. Meanwhile, cross-side offspring may still have **higher expected embryo viability** overall.
 
-**Assumptions:** 10 gene pairs; a 50% cost per clashing pair; a 0.001 flip rate. All are illustrative, not calibrated.
+**Assumptions:** 10 gene pairs, a 50% cost per active pair and a 0.001 flip rate, all illustrative and not calibrated.
 
-**Cannot show:** that **new species formed**. They did not; the sides merged again. It also says nothing about how fast real species form, because real isolation usually lasts far longer.
+**Cannot show:**
+
+- **Persistent isolation.** These runs did not demonstrate persistent reproductive isolation. They showed widespread pedigree mixing after contact; genomic ancestry was not measured.
+- **Lifetime fitness.** The assay measures embryo viability only, not lifetime reproductive success.
+- **Real-world timescales.** The parameters are uncalibrated, and the conversion from steps to generations was not measured.
 
 ---
 
 ## For teachers: how to use the results honestly
 
-1. Show the **command and seed**, so anyone can check.
+1. Show the **command, seed and environment**, so anyone can check.
 2. Separate **what was measured** from **how it is explained**.
-3. Mention the **assumption** behind each lesson.
-4. For big conclusions, point to the **multi-seed** evidence in `experiments/`, not one run.
+3. Mention the **assumptions** behind each lesson.
+4. For big conclusions, point to the **multi-seed** evidence in `experiments/`, not one run. Lessons 4-7 are single-seed demonstrations.
 5. Faith questions are separate from these mechanisms. The models describe *how* populations change; they do not answer questions of meaning or purpose.

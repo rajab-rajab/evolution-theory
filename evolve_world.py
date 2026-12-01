@@ -365,11 +365,8 @@ def main():
             food[x] = min(MAX_FOOD, food[x] + plant_growth(temperature(x, shift)))
 
         random.shuffle(pop)  # nobody always eats first
-        if args.sex:          # who is where, so creatures can find a mate
-            by_cell = [[] for _ in range(WORLD)]
-            for c in pop:
-                by_cell[c.cell].append(c)
         clone_chance = CLONE_CHANCE if args.compete and step >= CLONE_START else 0.0
+        # Phase 1: everyone moves, eats and may die.
         survivors = []
         for c in pop:
             sickness = (args.virulence * infection_rate(loads.get(c.immune, 0.0))
@@ -378,6 +375,15 @@ def main():
                 deaths += 1
                 continue
             survivors.append(c)
+        # Phase 2: breeding. Mates are found among LIVING creatures at their
+        # CURRENT cells (fixed in v1.1; before, a map made at the start of the
+        # step could pick mates that had died or moved away).
+        if args.sex:
+            by_cell = [[] for _ in range(WORLD)]
+            for c in survivors:
+                by_cell[c.cell].append(c)
+        parents = list(survivors)
+        for c in parents:
             if c.energy > 4.0 * c.size and not c.male:   # well fed: reproduce
                 mate = None
                 if args.sex and not c.asex:

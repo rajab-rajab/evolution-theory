@@ -2,7 +2,7 @@
 
 Teaching models of evolution, written in plain Python (3.10+, no extra packages).
 
-**Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.0`.
+**Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.1`.
 
 | File | What it is |
 |---|---|

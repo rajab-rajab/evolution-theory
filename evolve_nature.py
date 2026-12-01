@@ -1224,13 +1224,13 @@ def run(args, seed, quiet=False):
         print(f"  Bergmann's rule (bigger bodies in the cold): size-latitude "
               f"correlation {s['size_lat']:+.2f}"
               + ("  -> yes" if s["size_lat"] > 0.1 else "  -> not seen"))
-        print(f"  Local adaptation (cold-tolerant in the north): comfort-latitude "
-              f"correlation {s['comfort_lat']:+.2f}"
-              + ("  -> yes" if s["comfort_lat"] < -0.1 else "  -> not seen"))
-        print(f"  Isolation by distance: Fst between zones {s['fst']:.3f}"
-              f" (real animal species: often 0.01-0.3)")
-        print(f"  Hidden harmful mutations per animal: {s['load']:.1f}"
-              f" (humans: roughly 100 damaging variants, a few lethal ones each)")
+        print(f"  Comfort cline (lower preferred temperature further north): "
+              f"comfort-latitude correlation {s['comfort_lat']:+.2f}"
+              + ("  -> cline present" if s["comfort_lat"] < -0.1 else "  -> no cline")
+              + " (a cline alone does not prove local adaptation)")
+        print(f"  Between-zone genetic differentiation (Fst, neutral markers): {s['fst']:.3f}")
+        print(f"  Segregating harmful-allele copies per animal: {s['load']:.1f}"
+              " (both copies counted, recessive or not)")
         if args.predators:
             print(f"  Prey: average size {s['size']:.2f}, speed {s['speed']:.2f}"
                   f" (compare with a run without --predators)")
