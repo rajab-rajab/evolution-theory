@@ -403,9 +403,52 @@ def make_creature(world, x, y, energy, h1, h2, w, male, asex, anc):
     return c
 
 
+class Diag:
+    """Observe-only counters for diagnosing predator decline.
+
+    It never calls the random number generator and never changes an animal,
+    so a run gives exactly the same results with or without it. Counters are
+    summed over windows of `window` steps; at the end of each window one row
+    is stored, with population snapshots taken at that moment."""
+
+    def __init__(self, window):
+        self.window, self.rows, self.c = window, [], {}
+
+    def add(self, key, value=1):
+        self.c[key] = self.c.get(key, 0) + value
+
+    def end_step(self, step, world):
+        if step % self.window:
+            return
+        row = {"step": step}
+        row.update(self.c)
+        pr, prey = world.preds, world.pop
+        row["prey"] = len(prey)
+        row["predators"] = len(pr)
+        row["pred_adult_f"] = sum(not p.male and p.age >= PRED_MATURE for p in pr)
+        row["pred_adult_m"] = sum(p.male and p.age >= PRED_MATURE for p in pr)
+        row["pred_juvenile"] = sum(p.age < PRED_MATURE for p in pr)
+        if pr:
+            n = len(pr)
+            row["pred_mean_y"] = sum(p.y for p in pr) / n
+            row["pred_mean_energy"] = sum(p.energy for p in pr) / n
+            row["pred_mean_fat_cap"] = sum(FAT * p.size for p in pr) / n
+            row["pred_mean_speed"] = sum(p.speed for p in pr) / n
+            row["pred_mean_size"] = sum(p.size for p in pr) / n
+            row["pred_mean_comfort"] = sum(p.comfort for p in pr) / n
+        if prey:
+            row["prey_mean_y"] = sum(c.y for c in prey) / len(prey)
+            row["prey_mean_speed"] = sum(c.speed for c in prey) / len(prey)
+            row["prey_mean_size"] = sum(c.size for c in prey) / len(prey)
+        self.rows.append(row)
+        self.c = {}
+
+
 class World:
     def __init__(self, args):
         self.args = args
+        window = getattr(args, "diagnose", 0)
+        self.diag = Diag(window) if window else None
         self.gen = build_genetics()      # --mutation is applied per egg/sperm
         self.trait_idx = {t: self.gen.index[t] for t in TRAITS}
         self.immune_idx = self.gen.index["immune"]
@@ -444,14 +487,21 @@ class World:
         for p in self.preds:
             pred_cell.setdefault((p.x, p.y), []).append(p)
         alive = []
+        d = self.diag                     # observe-only counters (or None)
         for p in self.preds:
             if random.random() < GOMPERTZ_A * math.exp(GOMPERTZ_B * p.age):
                 pred_cell[(p.x, p.y)].remove(p)            # died: no longer a rival
+                if d:
+                    d.add("death_ageing")
                 continue
             moved = 0.0
             if p.full:
                 p.full -= 1                                # still eating
+                if d:
+                    d.add("handling_steps")
             else:
+                if d:
+                    d.add("hunting_steps")
                 reach = int(p.speed) + (1 if random.random() < p.speed % 1 else 0)
                 bx, by = p.x, p.y
                 best = len(prey_cell.get((p.x, p.y), ()))
@@ -468,8 +518,12 @@ class World:
                 p.x, p.y = bx, by
                 pred_cell.setdefault((p.x, p.y), []).append(p)
                 here = [c for c in prey_cell.get((p.x, p.y), ()) if not c.eaten]
+                if d and here:
+                    d.add("prey_present")
                 if (p.x, p.y) in self.cover:      # the first few are safely hidden
                     here = here[COVER_SLOTS:]
+                    if d and not here and prey_cell.get((p.x, p.y)):
+                        d.add("prey_all_hidden")
                 # Other predators nearby get in the way and scare prey off
                 # (interference, territories).
                 r = INTERFERE
@@ -477,21 +531,48 @@ class World:
                              for q in pred_cell.get((p.x + dx, p.y + dy), ()))
                 if here:
                     prey = random.choice(here)
-                    if random.random() < catch_chance(p, prey) / (1 + max(0, rivals)):
+                    chance = catch_chance(p, prey) / (1 + max(0, rivals))
+                    if d:
+                        d.add("attacks")
+                        d.add("catch_chance_sum", chance)
+                        d.add("rivals_sum", rivals)
+                    if random.random() < chance:
                         prey.eaten = True
                         self.kills += 1
-                        p.energy += PRED_GAIN * (BODY_ENERGY * prey.size + max(0.0, prey.energy))
+                        gain = PRED_GAIN * (BODY_ENERGY * prey.size + max(0.0, prey.energy))
+                        before = p.energy
+                        p.energy += gain
                         p.energy = min(p.energy, FAT * p.size)
                         p.full = HANDLING
+                        if d:
+                            d.add("kills")
+                            d.add("energy_gain_offered", gain)
+                            d.add("energy_gain_kept", p.energy - before)
+            # Energy costs. Summed in the same order as before, so the
+            # numbers are bit-for-bit identical with or without diagnostics.
+            meta = 0.10 * p.m75
             stress = HEAT_COST * abs(temps[p.y] - p.comfort) * p.surf
-            p.energy -= (0.10 * p.m75 + stress + 0.05 * moved * p.m75
-                         + SPEED_COST * p.speed * p.m75)
+            walk = 0.05 * moved * p.m75
+            muscle = SPEED_COST * p.speed * p.m75
+            p.energy -= (meta + stress + walk + muscle)
+            if d:
+                d.add("cost_metabolism", meta)
+                d.add("cost_temperature", stress)
+                d.add("cost_movement", walk)
+                d.add("cost_speed", muscle)
+                d.add("predator_steps")
             p.age += 1
             if p.rest:
                 p.rest -= 1
             if p.energy <= 0:
                 pred_cell[(p.x, p.y)].remove(p)            # starved
+                if d:
+                    d.add("death_starvation")
+                    d.add("death_starvation_juvenile" if p.age < PRED_MATURE
+                          else "death_starvation_adult")
                 continue
+            if d and p.age == PRED_MATURE:
+                d.add("reached_maturity")
             alive.append(p)
         self.preds = alive
 
@@ -503,29 +584,52 @@ class World:
             pred_cell.setdefault((p.x, p.y), []).append(p)
         rate = self.args.mutation
         born = []
+        d = self.diag
+        living = {id(p) for p in self.preds} if d else None
         for p in self.preds:
+            if d and not p.male:          # why each female did or did not breed
+                if p.age < PRED_MATURE:
+                    d.add("female_immature")
+                elif p.rest:
+                    d.add("female_resting")
+                elif p.energy <= 4.0 * p.m75:
+                    d.add("female_low_energy")
             if not p.male and p.age >= PRED_MATURE and not p.rest and p.energy > 4.0 * p.m75:
                 near = [m for dx in range(-TERRITORY, TERRITORY + 1)
                         for dy in range(-TERRITORY, TERRITORY + 1)
                         for m in pred_cell.get((p.x + dx, p.y + dy), ())
                         if m is not p and m.age >= PRED_MATURE and self.same_side(p.x, m.x)]
                 if sum(not m.male for m in near) >= 1:
+                    if d:
+                        d.add("female_no_territory")
                     continue               # no territory of her own: no young
                 males = [m for m in near if m.male]
                 if not males:
+                    if d:
+                        d.add("female_no_male")
                     continue
                 mate = random.choice(males)
+                if d:
+                    d.add("female_bred")
+                    if id(mate) not in living or max(abs(mate.x - p.x), abs(mate.y - p.y)) > TERRITORY:
+                        d.add("invalid_predator_mate")
                 give = 0.5 * p.energy
                 p.energy -= give
                 p.rest = PRED_REST
                 for _ in range(PRED_LITTER):
                     h1 = self.pgen.gamete(p.h1, p.h2, rate)
                     h2 = self.pgen.gamete(mate.h1, mate.h2, rate)
+                    if d:
+                        d.add("offspring_attempted")
                     if random.random() > self.pgen.viability(h1, h2) * self.pgen.fixed_w:
+                        if d:
+                            d.add("offspring_embryo_lost")
                         continue
                     born.append(make_predator(self, p.x, p.y, give / PRED_LITTER,
                                               h1, h2, random.random() < 0.5))
                     self.pred_births += 1
+                    if d:
+                        d.add("offspring_born")
         self.preds += born
 
     def founder(self, i):
@@ -740,6 +844,8 @@ class World:
             for c in survivors:
                 mates.setdefault((c.x, c.y), []).append(c)
         newborn = []
+        d = self.diag
+        living = {id(c) for c in survivors} if d else None
         for c in survivors:
             if (not c.male and c.age >= MATURE and not c.rest
                     and c.energy > 4.0 * c.m75):
@@ -748,8 +854,15 @@ class World:
                     mate = self.find_mate(c, mates)
                     if mate is None:
                         continue
+                    if d:
+                        d.add("prey_matings")
+                        if id(mate) not in living or mate.eaten \
+                                or max(abs(mate.x - c.x), abs(mate.y - c.y)) > 1:
+                            d.add("invalid_prey_mate")
                 newborn.extend(self.breed(c, mate, step))
         self.pop = survivors + newborn
+        if d:
+            d.end_step(step, self)
         if a.parasites:
             self.update_parasites()
         if step % 100 == 0 and self.pop:

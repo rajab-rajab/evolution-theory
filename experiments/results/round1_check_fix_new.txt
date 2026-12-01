@@ -1,0 +1,5 @@
+=== NEW
+1. mates chosen 5228: invalid -> {'eaten': 0, 'dead': 0, 'out of range': 0}
+2. --mutation 0.0: new allele values 0, harmful mutations carried 0
+2. --mutation 1.0: new allele values 295, harmful mutations carried 2314
+3. catch chance: equal match 0.175, start predator vs start prey 0.323, slow tiny prey 0.698

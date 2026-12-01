@@ -206,6 +206,48 @@ ROUND 1 WITH CHATGPT (2026-12-01): fixes to evolve_nature.py
     MAIN LESSON: predator persistence is fragile in both versions. The
     earlier "seed 7 coexisted for the whole run" came from the old code.
 
+ROUND 2 WITH CHATGPT (2026-12-01): why do predators die out?
+    Observe-only diagnostics added (Diag class; --diagnose window in the
+    args). Proof they change nothing: world state identical at every
+    checkpoint and random generator identical at the end, with and without
+    them (seed 3 stable 1500 steps, seed 4 iceage 1200 steps). The 10
+    diagnostic runs also reproduced every round 1 extinction step exactly.
+    Scripts, commands and raw CSVs: experiments/ (see experiments/README.md).
+    Findings (seeds 1-5, both climates):
+    - Not food. Predators kept ~0.39-0.49 energy per step from kills and
+      spent ~0.27-0.32 (metabolism ~0.13, temperature ~0.08-0.12, speed
+      ~0.03, movement ~0.02). Prey were in the patch in ~100% of hunts;
+      kills per attack 23-33%. Ready females lacked energy in only 1-7% of
+      female-steps.
+    - Most deaths were from ageing (70-83%); starvation 17-47%, mostly
+      juveniles. 75-80% of predators born reached maturity.
+    - Breeding is the bottleneck: females bred in only 2% of female-steps.
+      Of the steps when a female was adult, rested and fed, she was blocked
+      by another female nearby (no territory) or by no adult male within
+      1 patch most of the time.
+    - Allee effect (experiments/round2_density.py, windows grouped by
+      predator count at the start):
+         predators  births/100  deaths/100   net    ready females: bred / no territory / no male
+           1-15       1.15        2.70     -1.55       2% / 16% / 82%
+          16-30       1.96        2.32     -0.36       5% / 50% / 45%
+          31-50       2.11        2.06     +0.04       7% / 50% / 43%
+          51+         2.10        2.27     -0.16       8% / 57% / 35%
+      Births only about match deaths even at 31-50 predators, and fall
+      sharply when numbers are low because females cannot find a male.
+      So there is no force pulling a small population back up; a run of
+      bad luck pushes it into a mate-finding spiral.
+    - Ice age is not the main cause: stable and ice-age runs of seeds 3-5
+      are identical until cooling starts (step 900) and die out at similar
+      times; seed 4 dies at step 815 in both.
+    Caveats: pooled windows are not independent; stable and ice-age runs
+    share the same first 900 steps, so those windows are counted twice.
+    Code fact found while diagnosing: predator mate search uses the SAME
+    radius as the territory (TERRITORY = 1, a 3x3 area). Prey also look
+    only 1 patch away for mates.
+    Candidate controlled change for round 3 (NOT done; to discuss): give
+    predator mate search its own radius, separate from territory size,
+    and test whether that alone removes the low-density breeding collapse.
+
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small
 numbers, ~40-110); prey only learn "cover is safer", not to flee; no

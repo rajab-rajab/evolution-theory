@@ -1,0 +1,170 @@
+
+=== iceage_1: peak 62 predators at step 600, last predator window ends step 1350
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:54(18f/14m/22j) 500:31(9f/9m/13j) 600:62(20f/18m/24j) 700:38(7f/11m/20j) 800:42(10f/11m/21j) 900:27(11f/6m/10j) 1000:24(8f/8m/8j) 1100:25(12f/5m/8j) 1200:14(4f/5m/5j) 1300:2(0f/2m/0j)
+  RISE (arrival to peak) (350 steps, 13288 predator-steps)
+    deaths: ageing 194, starvation 72 (juvenile 62, adult 10)  -> 27% starved
+    energy per predator-step: kept from kills 0.442 (offered 0.543); spent 0.294 = metabolism 0.137 + temperature 0.099 + movement 0.023 + speed 0.035
+    hunting: 49% of steps hunting; prey in patch 99% of hunts (all hidden 11%); attacks 87%; kills per attack 25% (mean chance 24%, rivals 0.76)
+    females (share of female-steps): immature 45%, resting 20%, low_energy 5%, no_territory 17%, no_male 12%, bred 2%
+    offspring: attempted 294, embryo lost 6, born 288, reached maturity 217
+    invalid mates: prey 0 of 2833, predators 0
+  DECLINE (after peak to extinction) (750 steps, 19736 predator-steps)
+    deaths: ageing 364, starvation 102 (juvenile 86, adult 16)  -> 22% starved
+    energy per predator-step: kept from kills 0.424 (offered 0.530); spent 0.282 = metabolism 0.137 + temperature 0.085 + movement 0.023 + speed 0.037
+    hunting: 47% of steps hunting; prey in patch 100% of hunts (all hidden 10%); attacks 90%; kills per attack 26% (mean chance 26%, rivals 0.78)
+    females (share of female-steps): immature 40%, resting 23%, low_energy 5%, no_territory 17%, no_male 11%, bred 2%
+    offspring: attempted 434, embryo lost 30, born 404, reached maturity 308
+    invalid mates: prey 0 of 5067, predators 0
+
+=== iceage_2: peak 53 predators at step 350, last predator window ends step 1550
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:52(12f/15m/25j) 500:38(15f/10m/13j) 600:50(15f/14m/21j) 700:45(15f/13m/17j) 800:49(15f/16m/18j) 900:42(8f/11m/23j) 1000:41(9f/10m/22j) 1100:45(12f/16m/17j) 1200:35(12f/9m/14j) 1300:28(12f/6m/10j) 1400:24(10f/8m/6j) 1500:3(1f/2m/0j)
+  RISE (arrival to peak) (100 steps, 1968 predator-steps)
+    deaths: ageing 10, starvation 9 (juvenile 9, adult 0)  -> 47% starved
+    energy per predator-step: kept from kills 0.485 (offered 0.608); spent 0.315 = metabolism 0.137 + temperature 0.123 + movement 0.022 + speed 0.033
+    hunting: 45% of steps hunting; prey in patch 96% of hunts (all hidden 14%); attacks 83%; kills per attack 32% (mean chance 29%, rivals 0.30)
+    females (share of female-steps): immature 54%, resting 12%, low_energy 1%, no_territory 12%, no_male 19%, bred 2%
+    offspring: attempted 32, embryo lost 0, born 32, reached maturity 40
+    invalid mates: prey 0 of 805, predators 0
+  DECLINE (after peak to extinction) (1200 steps, 42488 predator-steps)
+    deaths: ageing 741, starvation 200 (juvenile 160, adult 40)  -> 21% starved
+    energy per predator-step: kept from kills 0.416 (offered 0.518); spent 0.271 = metabolism 0.137 + temperature 0.079 + movement 0.022 + speed 0.034
+    hunting: 49% of steps hunting; prey in patch 100% of hunts (all hidden 12%); attacks 88%; kills per attack 25% (mean chance 24%, rivals 0.89)
+    females (share of female-steps): immature 41%, resting 21%, low_energy 7%, no_territory 18%, no_male 11%, bred 2%
+    offspring: attempted 958, embryo lost 70, born 888, reached maturity 667
+    invalid mates: prey 0 of 8056, predators 0
+
+=== iceage_3: peak 60 predators at step 600, last predator window ends step 1000
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:55(17f/14m/24j) 500:42(12f/15m/15j) 600:60(15f/12m/33j) 700:50(16f/13m/21j) 800:23(6f/12m/5j) 900:4(1f/1m/2j) 1000:0(0f/0m/0j)
+  RISE (arrival to peak) (350 steps, 14250 predator-steps)
+    deaths: ageing 223, starvation 75 (juvenile 69, adult 6)  -> 25% starved
+    energy per predator-step: kept from kills 0.428 (offered 0.537); spent 0.285 = metabolism 0.134 + temperature 0.095 + movement 0.023 + speed 0.033
+    hunting: 50% of steps hunting; prey in patch 99% of hunts (all hidden 12%); attacks 87%; kills per attack 24% (mean chance 24%, rivals 0.76)
+    females (share of female-steps): immature 48%, resting 21%, low_energy 4%, no_territory 12%, no_male 13%, bred 2%
+    offspring: attempted 322, embryo lost 4, born 318, reached maturity 239
+    invalid mates: prey 0 of 2955, predators 0
+  DECLINE (after peak to extinction) (400 steps, 10503 predator-steps)
+    deaths: ageing 194, starvation 67 (juvenile 56, adult 11)  -> 26% starved
+    energy per predator-step: kept from kills 0.385 (offered 0.504); spent 0.273 = metabolism 0.131 + temperature 0.087 + movement 0.022 + speed 0.032
+    hunting: 51% of steps hunting; prey in patch 100% of hunts (all hidden 12%); attacks 87%; kills per attack 23% (mean chance 24%, rivals 0.88)
+    females (share of female-steps): immature 40%, resting 18%, low_energy 6%, no_territory 19%, no_male 15%, bred 2%
+    offspring: attempted 204, embryo lost 3, born 201, reached maturity 168
+    invalid mates: prey 0 of 3334, predators 0
+
+=== iceage_4: peak 49 predators at step 400, last predator window ends step 850
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:49(14f/15m/20j) 500:38(14f/7m/17j) 600:34(4f/15m/15j) 700:5(0f/2m/3j) 800:1(1f/0m/0j)
+  RISE (arrival to peak) (150 steps, 4373 predator-steps)
+    deaths: ageing 57, starvation 18 (juvenile 17, adult 1)  -> 24% starved
+    energy per predator-step: kept from kills 0.453 (offered 0.579); spent 0.288 = metabolism 0.135 + temperature 0.098 + movement 0.022 + speed 0.032
+    hunting: 48% of steps hunting; prey in patch 98% of hunts (all hidden 12%); attacks 86%; kills per attack 27% (mean chance 27%, rivals 0.46)
+    females (share of female-steps): immature 52%, resting 18%, low_energy 2%, no_territory 8%, no_male 17%, bred 2%
+    offspring: attempted 84, embryo lost 0, born 84, reached maturity 80
+    invalid mates: prey 0 of 1180, predators 0
+  DECLINE (after peak to extinction) (450 steps, 10616 predator-steps)
+    deaths: ageing 197, starvation 59 (juvenile 46, adult 13)  -> 23% starved
+    energy per predator-step: kept from kills 0.396 (offered 0.520); spent 0.273 = metabolism 0.133 + temperature 0.088 + movement 0.022 + speed 0.031
+    hunting: 50% of steps hunting; prey in patch 100% of hunts (all hidden 9%); attacks 91%; kills per attack 23% (mean chance 24%, rivals 0.76)
+    females (share of female-steps): immature 41%, resting 20%, low_energy 6%, no_territory 14%, no_male 16%, bred 2%
+    offspring: attempted 216, embryo lost 9, born 207, reached maturity 163
+    invalid mates: prey 0 of 3761, predators 0
+
+=== iceage_5: peak 58 predators at step 550, last predator window ends step 1050
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:37(12f/10m/15j) 500:39(10f/10m/19j) 600:52(16f/20m/16j) 700:34(11f/11m/12j) 800:22(12f/4m/6j) 900:10(2f/4m/4j) 1000:3(1f/2m/0j)
+  RISE (arrival to peak) (300 steps, 10608 predator-steps)
+    deaths: ageing 141, starvation 59 (juvenile 45, adult 14)  -> 30% starved
+    energy per predator-step: kept from kills 0.431 (offered 0.533); spent 0.299 = metabolism 0.136 + temperature 0.107 + movement 0.023 + speed 0.033
+    hunting: 49% of steps hunting; prey in patch 98% of hunts (all hidden 10%); attacks 88%; kills per attack 25% (mean chance 25%, rivals 0.66)
+    females (share of female-steps): immature 45%, resting 17%, low_energy 5%, no_territory 15%, no_male 16%, bred 2%
+    offspring: attempted 220, embryo lost 2, born 218, reached maturity 168
+    invalid mates: prey 0 of 2602, predators 0
+  DECLINE (after peak to extinction) (500 steps, 12290 predator-steps)
+    deaths: ageing 226, starvation 70 (juvenile 55, adult 15)  -> 24% starved
+    energy per predator-step: kept from kills 0.415 (offered 0.493); spent 0.297 = metabolism 0.138 + temperature 0.104 + movement 0.022 + speed 0.033
+    hunting: 49% of steps hunting; prey in patch 100% of hunts (all hidden 8%); attacks 92%; kills per attack 23% (mean chance 24%, rivals 0.81)
+    females (share of female-steps): immature 41%, resting 19%, low_energy 7%, no_territory 17%, no_male 14%, bred 2%
+    offspring: attempted 248, embryo lost 10, born 238, reached maturity 194
+    invalid mates: prey 0 of 4551, predators 0
+
+=== stable_1: peak 93 predators at step 1650, last predator window ends step 3000
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:54(18f/14m/22j) 500:31(9f/9m/13j) 600:62(20f/18m/24j) 700:38(7f/11m/20j) 800:42(10f/11m/21j) 900:27(11f/6m/10j) 1000:20(7f/4m/9j) 1100:41(13f/5m/23j) 1200:73(20f/18m/35j) 1300:69(18f/23m/28j) 1400:55(11f/19m/25j) 1500:70(18f/25m/27j) 1600:85(21f/30m/34j) 1700:70(25f/20m/25j) 1800:49(13f/15m/21j) 1900:59(21f/9m/29j) 2000:65(20f/14m/31j) 2100:47(16f/11m/20j) 2200:42(12f/12m/18j) 2300:53(15f/15m/23j) 2400:70(17f/20m/33j) 2500:81(25f/25m/31j) 2600:64(21f/17m/26j) 2700:59(22f/13m/24j) 2800:50(22f/13m/15j) 2900:51(11f/17m/23j) 3000:28(11f/8m/9j)
+  RISE (arrival to peak) (1400 steps, 69287 predator-steps)
+    deaths: ageing 1130, starvation 335 (juvenile 290, adult 45)  -> 23% starved
+    energy per predator-step: kept from kills 0.423 (offered 0.515); spent 0.282 = metabolism 0.132 + temperature 0.090 + movement 0.024 + speed 0.036
+    hunting: 47% of steps hunting; prey in patch 100% of hunts (all hidden 11%); attacks 88%; kills per attack 26% (mean chance 26%, rivals 0.81)
+    females (share of female-steps): immature 43%, resting 23%, low_energy 5%, no_territory 17%, no_male 10%, bred 2%
+    offspring: attempted 1642, embryo lost 124, born 1518, reached maturity 1121
+    invalid mates: prey 0 of 11884, predators 0
+  DECLINE (after peak to extinction) (1350 steps, 77623 predator-steps)
+    deaths: ageing 1380, starvation 287 (juvenile 245, adult 42)  -> 17% starved
+    energy per predator-step: kept from kills 0.420 (offered 0.503); spent 0.278 = metabolism 0.129 + temperature 0.085 + movement 0.024 + speed 0.040
+    hunting: 43% of steps hunting; prey in patch 100% of hunts (all hidden 14%); attacks 86%; kills per attack 33% (mean chance 33%, rivals 0.65)
+    females (share of female-steps): immature 41%, resting 23%, low_energy 6%, no_territory 17%, no_male 12%, bred 2%
+    offspring: attempted 1908, embryo lost 306, born 1602, reached maturity 1244
+    invalid mates: prey 0 of 12429, predators 0
+
+=== stable_2: peak 54 predators at step 1000, last predator window ends step 1400
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:52(12f/15m/25j) 500:38(15f/10m/13j) 600:50(15f/14m/21j) 700:45(15f/13m/17j) 800:49(15f/16m/18j) 900:42(8f/11m/23j) 1000:54(17f/16m/21j) 1100:36(9f/7m/20j) 1200:24(7f/9m/8j) 1300:15(8f/2m/5j) 1400:0(0f/0m/0j)
+  RISE (arrival to peak) (750 steps, 30267 predator-steps)
+    deaths: ageing 487, starvation 152 (juvenile 124, adult 28)  -> 24% starved
+    energy per predator-step: kept from kills 0.441 (offered 0.543); spent 0.290 = metabolism 0.138 + temperature 0.096 + movement 0.023 + speed 0.034
+    hunting: 48% of steps hunting; prey in patch 100% of hunts (all hidden 11%); attacks 89%; kills per attack 26% (mean chance 25%, rivals 0.78)
+    females (share of female-steps): immature 44%, resting 20%, low_energy 5%, no_territory 17%, no_male 12%, bred 2%
+    offspring: attempted 686, embryo lost 33, born 653, reached maturity 489
+    invalid mates: prey 0 of 6413, predators 0
+  DECLINE (after peak to extinction) (400 steps, 9817 predator-steps)
+    deaths: ageing 190, starvation 47 (juvenile 43, adult 4)  -> 20% starved
+    energy per predator-step: kept from kills 0.436 (offered 0.548); spent 0.296 = metabolism 0.138 + temperature 0.101 + movement 0.022 + speed 0.035
+    hunting: 45% of steps hunting; prey in patch 100% of hunts (all hidden 12%); attacks 88%; kills per attack 28% (mean chance 28%, rivals 0.61)
+    females (share of female-steps): immature 36%, resting 20%, low_energy 4%, no_territory 16%, no_male 21%, bred 2%
+    offspring: attempted 210, embryo lost 27, born 183, reached maturity 148
+    invalid mates: prey 0 of 3575, predators 0
+
+=== stable_3: peak 60 predators at step 600, last predator window ends step 1000
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:55(17f/14m/24j) 500:42(12f/15m/15j) 600:60(15f/12m/33j) 700:50(16f/13m/21j) 800:23(6f/12m/5j) 900:4(1f/1m/2j) 1000:0(0f/0m/0j)
+  RISE (arrival to peak) (350 steps, 14250 predator-steps)
+    deaths: ageing 223, starvation 75 (juvenile 69, adult 6)  -> 25% starved
+    energy per predator-step: kept from kills 0.428 (offered 0.537); spent 0.285 = metabolism 0.134 + temperature 0.095 + movement 0.023 + speed 0.033
+    hunting: 50% of steps hunting; prey in patch 99% of hunts (all hidden 12%); attacks 87%; kills per attack 24% (mean chance 24%, rivals 0.76)
+    females (share of female-steps): immature 48%, resting 21%, low_energy 4%, no_territory 12%, no_male 13%, bred 2%
+    offspring: attempted 322, embryo lost 4, born 318, reached maturity 239
+    invalid mates: prey 0 of 2955, predators 0
+  DECLINE (after peak to extinction) (400 steps, 10497 predator-steps)
+    deaths: ageing 194, starvation 67 (juvenile 56, adult 11)  -> 26% starved
+    energy per predator-step: kept from kills 0.386 (offered 0.504); spent 0.273 = metabolism 0.131 + temperature 0.088 + movement 0.022 + speed 0.032
+    hunting: 51% of steps hunting; prey in patch 100% of hunts (all hidden 13%); attacks 87%; kills per attack 23% (mean chance 24%, rivals 0.88)
+    females (share of female-steps): immature 40%, resting 18%, low_energy 6%, no_territory 18%, no_male 16%, bred 2%
+    offspring: attempted 204, embryo lost 3, born 201, reached maturity 168
+    invalid mates: prey 0 of 3424, predators 0
+
+=== stable_4: peak 49 predators at step 400, last predator window ends step 850
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:49(14f/15m/20j) 500:38(14f/7m/17j) 600:34(4f/15m/15j) 700:5(0f/2m/3j) 800:1(1f/0m/0j)
+  RISE (arrival to peak) (150 steps, 4373 predator-steps)
+    deaths: ageing 57, starvation 18 (juvenile 17, adult 1)  -> 24% starved
+    energy per predator-step: kept from kills 0.453 (offered 0.579); spent 0.288 = metabolism 0.135 + temperature 0.098 + movement 0.022 + speed 0.032
+    hunting: 48% of steps hunting; prey in patch 98% of hunts (all hidden 12%); attacks 86%; kills per attack 27% (mean chance 27%, rivals 0.46)
+    females (share of female-steps): immature 52%, resting 18%, low_energy 2%, no_territory 8%, no_male 17%, bred 2%
+    offspring: attempted 84, embryo lost 0, born 84, reached maturity 80
+    invalid mates: prey 0 of 1180, predators 0
+  DECLINE (after peak to extinction) (450 steps, 10616 predator-steps)
+    deaths: ageing 197, starvation 59 (juvenile 46, adult 13)  -> 23% starved
+    energy per predator-step: kept from kills 0.396 (offered 0.520); spent 0.273 = metabolism 0.133 + temperature 0.088 + movement 0.022 + speed 0.031
+    hunting: 50% of steps hunting; prey in patch 100% of hunts (all hidden 9%); attacks 91%; kills per attack 23% (mean chance 24%, rivals 0.76)
+    females (share of female-steps): immature 41%, resting 20%, low_energy 6%, no_territory 14%, no_male 16%, bred 2%
+    offspring: attempted 216, embryo lost 9, born 207, reached maturity 163
+    invalid mates: prey 0 of 3761, predators 0
+
+=== stable_5: peak 58 predators at step 550, last predator window ends step 1000
+  predators every 100 steps (adult females/adult males/juveniles): 300:40(0f/0m/40j) 400:37(12f/10m/15j) 500:39(10f/10m/19j) 600:52(16f/20m/16j) 700:34(11f/11m/12j) 800:22(12f/4m/6j) 900:10(2f/4m/4j) 1000:0(0f/0m/0j)
+  RISE (arrival to peak) (300 steps, 10608 predator-steps)
+    deaths: ageing 141, starvation 59 (juvenile 45, adult 14)  -> 30% starved
+    energy per predator-step: kept from kills 0.431 (offered 0.533); spent 0.299 = metabolism 0.136 + temperature 0.107 + movement 0.023 + speed 0.033
+    hunting: 49% of steps hunting; prey in patch 98% of hunts (all hidden 10%); attacks 88%; kills per attack 25% (mean chance 25%, rivals 0.66)
+    females (share of female-steps): immature 45%, resting 17%, low_energy 5%, no_territory 15%, no_male 16%, bred 2%
+    offspring: attempted 220, embryo lost 2, born 218, reached maturity 168
+    invalid mates: prey 0 of 2602, predators 0
+  DECLINE (after peak to extinction) (450 steps, 12152 predator-steps)
+    deaths: ageing 223, starvation 70 (juvenile 55, adult 15)  -> 24% starved
+    energy per predator-step: kept from kills 0.415 (offered 0.492); spent 0.298 = metabolism 0.138 + temperature 0.105 + movement 0.022 + speed 0.033
+    hunting: 49% of steps hunting; prey in patch 100% of hunts (all hidden 8%); attacks 92%; kills per attack 23% (mean chance 24%, rivals 0.82)
+    females (share of female-steps): immature 40%, resting 19%, low_energy 7%, no_territory 16%, no_male 17%, bred 2%
+    offspring: attempted 244, embryo lost 9, born 235, reached maturity 191
+    invalid mates: prey 0 of 4270, predators 0
