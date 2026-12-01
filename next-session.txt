@@ -208,19 +208,26 @@ ROUND 1 WITH CHATGPT (2026-12-01): fixes to evolve_nature.py
 
 ROUND 2 WITH CHATGPT (2026-12-01): why do predators die out?
     Observe-only diagnostics added (Diag class; --diagnose window in the
-    args). Proof they change nothing: world state identical at every
-    checkpoint and random generator identical at the end, with and without
-    them (seed 3 stable 1500 steps, seed 4 iceage 1200 steps). The 10
+    args). Evidence they change nothing: selected totals (prey and predator
+    counts, kills, births, summed energy) matched at every 100-step
+    checkpoint and the random generator matched at the end, with and
+    without them (seed 3 stable 1500 steps, seed 4 iceage 1200 steps). This
+    compares selected totals, not the entire world state. The 10
     diagnostic runs also reproduced every round 1 extinction step exactly.
     Scripts, commands and raw CSVs: experiments/ (see experiments/README.md).
     Findings (seeds 1-5, both climates):
-    - Not food. Predators kept ~0.39-0.49 energy per step from kills and
-      spent ~0.27-0.32 (metabolism ~0.13, temperature ~0.08-0.12, speed
-      ~0.03, movement ~0.02). Prey were in the patch in ~100% of hunts;
-      kills per attack 23-33%. Ready females lacked energy in only 1-7% of
-      female-steps.
+    - Adult food limitation appears less prominent (corrected from "not
+      food"): on AVERAGE predators kept ~0.39-0.49 energy per step from
+      kills and spent ~0.27-0.32 on upkeep (metabolism ~0.13, temperature
+      ~0.08-0.12, speed ~0.03, movement ~0.02). That spending figure leaves
+      out energy mothers give to litters, and averages can hide individual
+      shortages. Prey were in the patch in ~100% of hunts; kills per attack
+      23-33%. Ready females lacked energy in only 1-7% of female-steps.
     - Most deaths were from ageing (70-83%); starvation 17-47%, mostly
-      juveniles. 75-80% of predators born reached maturity.
+      juveniles - juvenile starvation is substantial.
+      (Withdrawn: "75-80% of predators born reached maturity". That counter
+      included founders and mixed cohorts across windows. Round 3 tracks
+      offspring from birth to maturity properly.)
     - Breeding is the bottleneck: females bred in only 2% of female-steps.
       Of the steps when a female was adult, rested and fed, she was blocked
       by another female nearby (no territory) or by no adult male within
@@ -241,12 +248,49 @@ ROUND 2 WITH CHATGPT (2026-12-01): why do predators die out?
       times; seed 4 dies at step 815 in both.
     Caveats: pooled windows are not independent; stable and ice-age runs
     share the same first 900 steps, so those windows are counted twice.
+    ChatGPT recalculated without the duplicated windows: at 1-15 predators,
+    births 1.05 and deaths 2.75 per 100 predator-steps, 81.4% of ready
+    female-steps blocked by no male - the pattern holds. These are pooled
+    descriptive observations, not experiments showing cause; "no male" did
+    not yet separate "no male nearby" from "no male anywhere".
     Code fact found while diagnosing: predator mate search uses the SAME
     radius as the territory (TERRITORY = 1, a 3x3 area). Prey also look
     only 1 patch away for mates.
     Candidate controlled change for round 3 (NOT done; to discuss): give
     predator mate search its own radius, separate from territory size,
     and test whether that alone removes the low-density breeding collapse.
+
+ROUND 3 WITH CHATGPT (2026-12-01): mate radius test (proposal 3)
+    New setting PRED_MATE_RADIUS / --mate-radius (default 1 = old behaviour;
+    3 re-runs matched all 45 earlier CSV columns exactly). Predeclared:
+    seeds 6-15, both climates, radius 1 vs 2. Radius 2 is a DIAGNOSTIC
+    perturbation with cost-free mating, not a biological estimate.
+    Full per-seed table: experiments/results/round3_summary.txt.
+                                    stable r1   stable r2   iceage r1   iceage r2
+      predators survived to 3000      2/10       10/10        0/10        1/10
+      median extinction step           925         -           967        1829
+      ready females that bred           7%         14%          6%         12%
+      blocked: territory               60%         75%         54%         76%
+      blocked: no male within radius   33%         11%         40%         12%
+      blocked: no adult male anywhere   0%          0%          0%          0%
+      offspring born (all seeds)     11,332      62,516       5,013      26,649
+      offspring reaching maturity       76%         66%         74%         66%
+      final prey, median                529         323         576         420
+    Paired by seed: radius 2 lasted longer in 8/10 stable (2 tied, both
+    survived) and 10/10 ice age; never shorter. Invalid mates: 0 in all runs.
+    Readings:
+    - Mate failures were always "males exist, but out of range" (nearest
+      ~3-4 patches away), never "no adult male anywhere".
+    - Predator persistence is very SENSITIVE to mate access in this model.
+      That shows sensitivity, not realism (ChatGPT's point): radius 2 is
+      cost-free and not calibrated to any species.
+    - With radius 2, territory becomes the main block (75%), juvenile
+      survival falls (76% -> 66%) and prey numbers drop (median 529 -> 323
+      stable): density dependence now acts on predators and prey feel them.
+    - Ice age still kills predators with radius 2 (9/10), all after cooling
+      begins (extinctions at steps 1514-2132; deep cold is 1350-2100).
+    Next biological question (not done): how real movement, encounter
+    chance, time and energy cost should give predators mate access.
 
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small

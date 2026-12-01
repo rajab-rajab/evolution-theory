@@ -1,0 +1,2 @@
+climate,seed,radius,pred_extinct_step,pred_survived,prey_extinct_step,peak_preds,final_preds,final_prey,cohort_unfinished,female_bred,female_no_territory,female_no_male,female_no_male_in_radius,female_no_male_anywhere,nearest_male_distance_sum,female_low_energy,offspring_born,cohort_matured,cohort_died_juvenile,kills,death_ageing,death_starvation,invalid_predator_mate,invalid_prey_mate
+stable,6,2,,1,,152,121,304,62,3683.0,19242.0,2594.0,2594.0,0.0,10569.0,8348.0,6516.0,4202.0,2236.0,26386.0,4212.0,2223.0,0.0,0.0

@@ -1,0 +1,2 @@
+climate,seed,radius,pred_extinct_step,pred_survived,prey_extinct_step,peak_preds,final_preds,final_prey,cohort_unfinished,female_bred,female_no_territory,female_no_male,female_no_male_in_radius,female_no_male_anywhere,nearest_male_distance_sum,female_low_energy,offspring_born,cohort_matured,cohort_died_juvenile,kills,death_ageing,death_starvation,invalid_predator_mate,invalid_prey_mate
+iceage,6,1,615,0,,45,0,656,0,79.0,513.0,672.0,672.0,0.0,2366.0,97.0,157.0,108.0,49.0,951.0,149.0,48.0,0.0,0.0

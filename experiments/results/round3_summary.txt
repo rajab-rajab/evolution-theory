@@ -1,0 +1,48 @@
+
+=== STABLE (seeds 6-15, each seed a replicate)
+seed | radius 1: extinct  peak  bred/ready  matured  |  radius 2: extinct  peak  bred/ready  matured
+   6 |            615    45         6%      69%  |     never(121)   152        14%      65%  
+   7 |            925    52         5%      77%  |      never(80)   147        14%      65%  
+   8 |            809    46         5%      73%  |      never(86)   159        13%      68%  
+   9 |           1983    87         8%      76%  |     never(115)   151        13%      68%  
+  10 |      never(73)   105         9%      77%  |     never(109)   165        14%      65%  
+  11 |           1033    55         7%      73%  |     never(115)   166        14%      66%  
+  12 |           1100    57         5%      78%  |      never(64)   171        14%      66%  
+  13 |            633    54         6%      76%  |     never(129)   142        15%      70%  
+  14 |      never(62)   113         7%      78%  |     never(110)   172        15%      66%  
+  15 |            856    54         5%      66%  |      never(93)   180        14%      65%  
+  radius 1: predators survived to 3000 in 2 of 10; median extinction step 925 (of 8 extinct)
+    ready females that bred 7%, blocked by territory 60%, no male in radius 33%, no adult male anywhere 0%
+    when males were out of range, nearest was 3.2 patches away on average
+    offspring born 11332; of those with a known fate, 76% reached maturity (8593 matured, 2662 died young, 61 still juvenile at the end)
+    invalid mates: predators 0, prey 0
+  radius 2: predators survived to 3000 in 10 of 10; median extinction step None (of 0 extinct)
+    ready females that bred 14%, blocked by territory 75%, no male in radius 11%, no adult male anywhere 0%
+    when males were out of range, nearest was 4.1 patches away on average
+    offspring born 62516; of those with a known fate, 66% reached maturity (41088 matured, 20746 died young, 475 still juvenile at the end)
+    invalid mates: predators 0, prey 0
+  paired by seed: radius 2 lasted longer in 8, shorter in 0, same in 2 (survivors counted as lasting to step 3001)
+
+=== ICEAGE (seeds 6-15, each seed a replicate)
+seed | radius 1: extinct  peak  bred/ready  matured  |  radius 2: extinct  peak  bred/ready  matured
+   6 |            615    45         6%      69%  |           1801   157        12%      66%  
+   7 |            932    52         5%      77%  |           1975   147        12%      66%  
+   8 |            809    46         5%      73%  |           1654   159        12%      66%  
+   9 |           1425    77         7%      74%  |           1829   123        11%      65%  
+  10 |           1421    97         7%      75%  |     never(122)   165        13%      65%  
+  11 |            967    55         7%      73%  |           1883   140        12%      65%  
+  12 |           1039    57         5%      78%  |           1660   185        11%      66%  
+  13 |            633    54         6%      76%  |           1891   122        14%      66%  
+  14 |           1443    71         7%      75%  |           1514   182        11%      66%  
+  15 |            856    54         5%      66%  |           2132   128        12%      65%  
+  radius 1: predators survived to 3000 in 0 of 10; median extinction step 967 (of 10 extinct)
+    ready females that bred 6%, blocked by territory 54%, no male in radius 40%, no adult male anywhere 0%
+    when males were out of range, nearest was 3.5 patches away on average
+    offspring born 5013; of those with a known fate, 74% reached maturity (3711 matured, 1292 died young, 0 still juvenile at the end)
+    invalid mates: predators 0, prey 0
+  radius 2: predators survived to 3000 in 1 of 10; median extinction step 1829 (of 9 extinct)
+    ready females that bred 12%, blocked by territory 76%, no male in radius 12%, no adult male anywhere 0%
+    when males were out of range, nearest was 4.4 patches away on average
+    offspring born 26649; of those with a known fate, 66% reached maturity (17376 matured, 9115 died young, 62 still juvenile at the end)
+    invalid mates: predators 0, prey 0
+  paired by seed: radius 2 lasted longer in 10, shorter in 0, same in 0 (survivors counted as lasting to step 3001)

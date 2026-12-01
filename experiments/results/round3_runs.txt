@@ -1,0 +1,40 @@
+stable seed 6 radius 1: predators died out at 615
+stable seed 6 radius 2: predators survived (121 left)
+stable seed 7 radius 1: predators died out at 925
+stable seed 7 radius 2: predators survived (80 left)
+stable seed 8 radius 1: predators died out at 809
+stable seed 8 radius 2: predators survived (86 left)
+stable seed 9 radius 1: predators died out at 1983
+stable seed 9 radius 2: predators survived (115 left)
+stable seed 10 radius 1: predators survived (73 left)
+stable seed 10 radius 2: predators survived (109 left)
+stable seed 11 radius 1: predators died out at 1033
+stable seed 11 radius 2: predators survived (115 left)
+stable seed 12 radius 1: predators died out at 1100
+stable seed 12 radius 2: predators survived (64 left)
+stable seed 13 radius 1: predators died out at 633
+stable seed 13 radius 2: predators survived (129 left)
+stable seed 14 radius 1: predators survived (62 left)
+stable seed 14 radius 2: predators survived (110 left)
+stable seed 15 radius 1: predators died out at 856
+stable seed 15 radius 2: predators survived (93 left)
+iceage seed 6 radius 1: predators died out at 615
+iceage seed 6 radius 2: predators died out at 1801
+iceage seed 7 radius 1: predators died out at 932
+iceage seed 7 radius 2: predators died out at 1975
+iceage seed 8 radius 1: predators died out at 809
+iceage seed 8 radius 2: predators died out at 1654
+iceage seed 9 radius 1: predators died out at 1425
+iceage seed 9 radius 2: predators died out at 1829
+iceage seed 10 radius 1: predators died out at 1421
+iceage seed 10 radius 2: predators survived (122 left)
+iceage seed 11 radius 1: predators died out at 967
+iceage seed 11 radius 2: predators died out at 1883
+iceage seed 12 radius 1: predators died out at 1039
+iceage seed 12 radius 2: predators died out at 1660
+iceage seed 13 radius 1: predators died out at 633
+iceage seed 13 radius 2: predators died out at 1891
+iceage seed 14 radius 1: predators died out at 1443
+iceage seed 14 radius 2: predators died out at 1514
+iceage seed 15 radius 1: predators died out at 856
+iceage seed 15 radius 2: predators died out at 2132

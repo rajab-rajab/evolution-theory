@@ -141,7 +141,10 @@ PRED_MATURE = 24         # predators grow up later than prey
 PRED_REST = 12           # and breed less often
 TERRITORY = 1            # a female breeds only with no other adult female
                          # within 1 patch (a 3 x 3 territory)
-INTERFERE = 0            # rivals within this many patches spoil a hunt
+PRED_MATE_RADIUS = 1     # how far (patches) a female looks for a mature male;
+                         # separate from TERRITORY since round 3. Default 1
+                         # keeps all earlier results identical.
+INTERFERE = 0           # rivals within this many patches spoil a hunt
 COVER_FRAC = 0.2         # share of patches with hiding places (burrows, thickets)
 COVER_SLOTS = 2          # animals that can hide in one such patch
 FEAR = 1.3               # once predators exist, prey value covered patches
@@ -357,13 +360,14 @@ class Creature:
 
 class Predator:
     __slots__ = ("x", "y", "energy", "age", "rest", "full", "h1", "h2", "male",
-                 "comfort", "size", "speed", "m75", "surf")
+                 "comfort", "size", "speed", "m75", "surf", "born_step")
 
 
 def make_predator(world, x, y, energy, h1, h2, male):
     p = Predator()
     p.x, p.y, p.energy, p.age, p.rest, p.full = x, y, energy, 0, 0, 0
     p.h1, p.h2, p.male = h1, h2, male
+    p.born_step = None            # set for predators born in the world; None = founder
     g = {t: sum(h1[0][i] + h2[0][i] for i in idx) for t, idx in world.pred_idx.items()}
     p.comfort = PRED_TRAITS["comfort"] + g["comfort"] + random.gauss(0, TRAITS["comfort"][2])
     p.size = math.exp(PRED_TRAITS["size"] + g["size"] + random.gauss(0, TRAITS["size"][2]))
@@ -493,6 +497,8 @@ class World:
                 pred_cell[(p.x, p.y)].remove(p)            # died: no longer a rival
                 if d:
                     d.add("death_ageing")
+                    if p.born_step is not None and p.age < PRED_MATURE:
+                        d.add("cohort_died_juvenile")
                 continue
             moved = 0.0
             if p.full:
@@ -570,22 +576,28 @@ class World:
                     d.add("death_starvation")
                     d.add("death_starvation_juvenile" if p.age < PRED_MATURE
                           else "death_starvation_adult")
+                    if p.born_step is not None and p.age < PRED_MATURE:
+                        d.add("cohort_died_juvenile")
                 continue
             if d and p.age == PRED_MATURE:
-                d.add("reached_maturity")
+                d.add("reached_maturity")              # includes founders
+                if p.born_step is not None:
+                    d.add("cohort_matured")            # born here, reached maturity
             alive.append(p)
         self.preds = alive
 
-    def breed_predators(self):
+    def breed_predators(self, step=0):
         """Phase 3: surviving predators breed. Territories and mates are
         looked up among LIVING predators at their CURRENT positions."""
         pred_cell = {}
         for p in self.preds:
             pred_cell.setdefault((p.x, p.y), []).append(p)
         rate = self.args.mutation
+        mate_r = getattr(self.args, "mate_radius", PRED_MATE_RADIUS)
         born = []
         d = self.diag
         living = {id(p) for p in self.preds} if d else None
+        adult_males = [m for m in self.preds if m.male and m.age >= PRED_MATURE] if d else None
         for p in self.preds:
             if d and not p.male:          # why each female did or did not breed
                 if p.age < PRED_MATURE:
@@ -595,27 +607,40 @@ class World:
                 elif p.energy <= 4.0 * p.m75:
                     d.add("female_low_energy")
             if not p.male and p.age >= PRED_MATURE and not p.rest and p.energy > 4.0 * p.m75:
-                near = [m for dx in range(-TERRITORY, TERRITORY + 1)
-                        for dy in range(-TERRITORY, TERRITORY + 1)
-                        for m in pred_cell.get((p.x + dx, p.y + dy), ())
-                        if m is not p and m.age >= PRED_MATURE and self.same_side(p.x, m.x)]
-                if sum(not m.male for m in near) >= 1:
+                rivals = [m for dx in range(-TERRITORY, TERRITORY + 1)
+                          for dy in range(-TERRITORY, TERRITORY + 1)
+                          for m in pred_cell.get((p.x + dx, p.y + dy), ())
+                          if m is not p and not m.male and m.age >= PRED_MATURE
+                          and self.same_side(p.x, m.x)]
+                if rivals:
                     if d:
                         d.add("female_no_territory")
                     continue               # no territory of her own: no young
-                males = [m for m in near if m.male]
+                males = [m for dx in range(-mate_r, mate_r + 1)
+                         for dy in range(-mate_r, mate_r + 1)
+                         for m in pred_cell.get((p.x + dx, p.y + dy), ())
+                         if m.male and m.age >= PRED_MATURE and self.same_side(p.x, m.x)]
                 if not males:
                     if d:
                         d.add("female_no_male")
+                        reachable = [m for m in adult_males if self.same_side(p.x, m.x)]
+                        if reachable:   # males exist, just out of range
+                            d.add("female_no_male_in_radius")
+                            d.add("nearest_male_distance_sum",
+                                  min(max(abs(m.x - p.x), abs(m.y - p.y)) for m in reachable))
+                        else:           # no mature male in the whole population
+                            d.add("female_no_male_anywhere")
                     continue
                 mate = random.choice(males)
                 if d:
                     d.add("female_bred")
-                    if id(mate) not in living or max(abs(mate.x - p.x), abs(mate.y - p.y)) > TERRITORY:
+                    if id(mate) not in living or max(abs(mate.x - p.x), abs(mate.y - p.y)) > mate_r:
                         d.add("invalid_predator_mate")
                 give = 0.5 * p.energy
                 p.energy -= give
                 p.rest = PRED_REST
+                if d:
+                    d.add("energy_to_litters", give)
                 for _ in range(PRED_LITTER):
                     h1 = self.pgen.gamete(p.h1, p.h2, rate)
                     h2 = self.pgen.gamete(mate.h1, mate.h2, rate)
@@ -625,8 +650,10 @@ class World:
                         if d:
                             d.add("offspring_embryo_lost")
                         continue
-                    born.append(make_predator(self, p.x, p.y, give / PRED_LITTER,
-                                              h1, h2, random.random() < 0.5))
+                    kid = make_predator(self, p.x, p.y, give / PRED_LITTER,
+                                        h1, h2, random.random() < 0.5)
+                    kid.born_step = step
+                    born.append(kid)
                     self.pred_births += 1
                     if d:
                         d.add("offspring_born")
@@ -838,7 +865,7 @@ class World:
         # Phase 3: breeding. Mates are looked up among LIVING animals at
         # their CURRENT positions (a fresh map, built after everyone moved).
         if self.preds:
-            self.breed_predators()
+            self.breed_predators(step)
         mates = {}
         if a.sexual:
             for c in survivors:
@@ -1077,6 +1104,9 @@ def main():
                    help="sea from fraction A to B of the run, e.g. 0.2,0.8")
     p.add_argument("--predators", action="store_true",
                    help=f"predators that also evolve arrive at step {PRED_START}")
+    p.add_argument("--mate-radius", dest="mate_radius", type=int, default=PRED_MATE_RADIUS,
+                   help="patches a predator female searches for a mature male "
+                        f"(default {PRED_MATE_RADIUS}; territory stays {TERRITORY})")
     p.add_argument("--no-parasites", dest="parasites", action="store_false")
     p.add_argument("--virulence", type=float, default=0.15)
     p.add_argument("--no-seasons", dest="seasons", action="store_false")
