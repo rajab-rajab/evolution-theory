@@ -267,30 +267,47 @@ ROUND 3 WITH CHATGPT (2026-12-01): mate radius test (proposal 3)
     perturbation with cost-free mating, not a biological estimate.
     Full per-seed table: experiments/results/round3_summary.txt.
                                     stable r1   stable r2   iceage r1   iceage r2
-      predators survived to 3000      2/10       10/10        0/10        1/10
-      median extinction step           925         -           967        1829
-      ready females that bred           7%         14%          6%         12%
-      blocked: territory               60%         75%         54%         76%
-      blocked: no male within radius   33%         11%         40%         12%
-      blocked: no adult male anywhere   0%          0%          0%          0%
-      offspring born (all seeds)     11,332      62,516       5,013      26,649
-      offspring reaching maturity       76%         66%         74%         66%
+      (corrected after Codex review - see below)
+      PRIMARY: survived to 3000       2/10       10/10        0/10        1/10
+      median extinction step,
+        extinct runs only (censored)  890.5         -          949.5       1829
+      ready female-steps (count)     84,376     254,062      40,464     118,524
+      bred                         6,230 7.4% 35,386 13.9% 2,584 6.4% 14,338 12.1%
+      blocked: territory (checked 1st)  59.8%      75.2%       53.5%      75.7%
+      blocked: no male within radius    32.7%      10.8%       39.6%      11.8%
+      blocked: no adult male anywhere 121 0.1%     0 0%     201 0.5%   470 0.4%
+      offspring born                 11,332      62,516       5,013      26,649
+        = matured + died young + still juvenile (identity holds in all 4)
+      matured, of known fate              76%         66%         74%         65%
       final prey, median                529         323         576         420
     Paired by seed: radius 2 lasted longer in 8/10 stable (2 tied, both
     survived) and 10/10 ice age; never shorter. Invalid mates: 0 in all runs.
+    Codex review corrections (all confirmed in the data, fixed):
+    - "Mate failures were always spatial" was FALSE: 121 / 201 / 470
+      ready female-steps had no adult male anywhere (hidden by rounding to
+      0%). Counts are now shown next to percentages.
+    - Offspring dying in the step they turned 24 were counted nowhere
+      (16 / 207 / 10 / 96). Definition fixed: maturity = SURVIVING the step
+      in which age becomes 24. All 40 runs re-run: outcomes identical,
+      identity born = matured + died young + still juvenile now holds.
+    - Medians were wrong for even counts (now 890.5 and 949.5) and exclude
+      survivors; survival to 3000 is the primary comparison.
+    - Territory is checked first, so its 75% share is NOT evidence that
+      territory is now the main causal bottleneck.
     Readings:
-    - Mate failures were always "males exist, but out of range" (nearest
-      ~3-4 patches away), never "no adult male anywhere".
+    - Mate failures were mostly "males exist, but out of range" (nearest
+      ~3-4 patches away); "no adult male anywhere" was rare but not zero.
     - Predator persistence is very SENSITIVE to mate access in this model.
       That shows sensitivity, not realism (ChatGPT's point): radius 2 is
       cost-free and not calibrated to any species.
-    - With radius 2, territory becomes the main block (75%), juvenile
-      survival falls (76% -> 66%) and prey numbers drop (median 529 -> 323
-      stable): density dependence now acts on predators and prey feel them.
+    - With radius 2, more ready females are blocked by territory (75%, but
+      see the check-order caveat), juvenile survival falls (76% -> 66%) and
+      prey numbers drop (median 529 -> 323 stable).
     - Ice age still kills predators with radius 2 (9/10), all after cooling
       begins (extinctions at steps 1514-2132; deep cold is 1350-2100).
-    Next biological question (not done): how real movement, encounter
-    chance, time and energy cost should give predators mate access.
+    Next: Codex Proposal 4 (physical mate search). Predeclared DRAFT design
+    in experiments/round4_design.md - to be reviewed before it is built
+    or run. Default stays mate radius 1.
 
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small

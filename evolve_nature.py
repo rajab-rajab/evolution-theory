@@ -573,10 +573,14 @@ class World:
             if p.energy <= 0:
                 pred_cell[(p.x, p.y)].remove(p)            # starved
                 if d:
+                    # Definition: an animal "reaches maturity" only by SURVIVING
+                    # the step in which its age becomes PRED_MATURE. Dying in
+                    # that step (age now == PRED_MATURE) counts as juvenile.
+                    juvenile = p.age <= PRED_MATURE
                     d.add("death_starvation")
-                    d.add("death_starvation_juvenile" if p.age < PRED_MATURE
+                    d.add("death_starvation_juvenile" if juvenile
                           else "death_starvation_adult")
-                    if p.born_step is not None and p.age < PRED_MATURE:
+                    if p.born_step is not None and juvenile:
                         d.add("cohort_died_juvenile")
                 continue
             if d and p.age == PRED_MATURE:

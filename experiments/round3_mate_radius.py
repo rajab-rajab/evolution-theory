@@ -15,6 +15,7 @@ import csv
 import glob
 import os
 import random
+import statistics
 import subprocess
 import sys
 import types
@@ -58,6 +59,10 @@ def run(seed, climate, radius):
             totals[k] += r.get(k, 0)
     # offspring still juvenile when the run ended: their fate is unknown
     unfinished = sum(p.born_step is not None and p.age < E.PRED_MATURE for p in w.preds)
+    gap = totals["offspring_born"] - totals["cohort_matured"] - totals["cohort_died_juvenile"] - unfinished
+    if gap:
+        print(f"ACCOUNTING ERROR {climate} seed {seed} radius {radius}: "
+              f"born != matured + died young + still juvenile (off by {gap:.0f})")
     row = {"climate": climate, "seed": seed, "radius": radius,
            "pred_extinct_step": pred_out or "", "pred_survived": int(pred_out is None),
            "prey_extinct_step": prey_out or "", "peak_preds": peak,
@@ -103,6 +108,9 @@ def summary():
     def share(a, b):
         return f"{a / b:.0%}" if b else "-"
 
+    def count_share(a, b):
+        return f"{a:,.0f} ({a / b:.1%})" if b else f"{a:,.0f}"
+
     for climate in CLIMATES:
         print(f"\n=== {climate.upper()} (seeds {SEEDS[0]}-{SEEDS[-1]}, each seed a replicate)")
         print("seed | radius 1: extinct  peak  bred/ready  matured  |  radius 2: extinct  peak"
@@ -122,25 +130,30 @@ def summary():
         for radius in RADII:
             sel = [x for x in rows if x["climate"] == climate and int(x["radius"]) == radius]
             surv = sum(int(x["pred_survived"]) for x in sel)
-            ext = sorted(int(x["pred_extinct_step"]) for x in sel if x["pred_extinct_step"])
-            med = ext[len(ext) // 2] if ext else None
+            ext = [int(x["pred_extinct_step"]) for x in sel if x["pred_extinct_step"]]
+            med = statistics.median(ext) if ext else None
             tot = {k: sum(num(x, k) for x in sel) for k in SUM_KEYS}
             ready = tot["female_bred"] + tot["female_no_territory"] + tot["female_no_male"]
             done = tot["cohort_matured"] + tot["cohort_died_juvenile"]
             unfinished = sum(int(x["cohort_unfinished"]) for x in sel)
-            print(f"  radius {radius}: predators survived to {STEPS} in {surv} of {len(sel)}; "
-                  f"median extinction step {med} (of {len(ext)} extinct)")
-            print(f"    ready females that bred {share(tot['female_bred'], ready)}, blocked by"
-                  f" territory {share(tot['female_no_territory'], ready)}, no male in radius"
-                  f" {share(tot['female_no_male_in_radius'], ready)}, no adult male anywhere"
-                  f" {share(tot['female_no_male_anywhere'], ready)}")
+            gap = tot["offspring_born"] - done - unfinished
+            print(f"  radius {radius}: PRIMARY - predators survived to {STEPS} in {surv} of {len(sel)}."
+                  f" Median extinction step among the {len(ext)} extinct runs: {med}"
+                  f" (survivors are censored at {STEPS} and NOT included)")
+            print(f"    ready female-steps {ready:,.0f}: bred {count_share(tot['female_bred'], ready)},"
+                  f" blocked by territory {count_share(tot['female_no_territory'], ready)},"
+                  f" no male in radius {count_share(tot['female_no_male_in_radius'], ready)},"
+                  f" no adult male anywhere {count_share(tot['female_no_male_anywhere'], ready)}")
+            print("    (territory is checked FIRST, so territory-blocked females never reach"
+                  " the mate check: the shares are not causal weights)")
             nm = tot["female_no_male_in_radius"]
             print(f"    when males were out of range, nearest was {tot['nearest_male_distance_sum'] / nm:.1f}"
                   f" patches away on average" if nm else "    no out-of-range cases")
-            print(f"    offspring born {tot['offspring_born']:.0f}; of those with a known fate,"
-                  f" {share(tot['cohort_matured'], done)} reached maturity"
-                  f" ({tot['cohort_matured']:.0f} matured, {tot['cohort_died_juvenile']:.0f} died young,"
-                  f" {unfinished} still juvenile at the end)")
+            print(f"    offspring born {tot['offspring_born']:,.0f} = matured {tot['cohort_matured']:,.0f}"
+                  f" + died before maturity {tot['cohort_died_juvenile']:,.0f}"
+                  f" + still juvenile at the end {unfinished}"
+                  + ("  [identity holds]" if gap == 0 else f"  [ACCOUNTING GAP {gap:,.0f}]")
+                  + f"; of those with a known fate {share(tot['cohort_matured'], done)} matured")
             print(f"    invalid mates: predators {tot['invalid_predator_mate']:.0f},"
                   f" prey {tot['invalid_prey_mate']:.0f}")
         # paired comparison, seed by seed
