@@ -544,3 +544,12 @@ VERSION 1.1 (2026-12-02) - after Codex review of v1.0
     - TEACHING_GUIDE.md rewritten per Codex's 8 corrections (setup and
       environment, toy-problem framing, conditional benchmarks, narrowed
       lessons 4-6 and 8). Tagged v1.1; v1.0 superseded.
+
+VERSION 1.1.1 (2026-12-02) - FINAL TEACHING RELEASE
+    Codex final review of v1.1: version 2 fix confirmed correct (48,960
+    matings instrumented: zero dead, out-of-range, clone/sex, self or
+    newborn mates); lessons 4-5 reproduced from a fresh clone. Three text
+    fixes applied (lesson 5 infection figure is at step 600, not 900;
+    lesson 3 founders start in the south centred around 20 C; lesson 8
+    "all DMI loci start ancestral"). Codex: "the release can stand as the
+    final teaching version." Code identical to v1.1.

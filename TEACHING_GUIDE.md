@@ -1,4 +1,4 @@
-# Teaching Guide - Evolution Models v1.1
+# Teaching Guide - Evolution Models v1.1.1
 
 Eight lessons. Each one gives the exact command, what it measured when tested, the assumptions built into the model, and what it **cannot** show. v1.1 replaces v1.0 after Codex's review: it fixes a mating bug in version 2 and tightens the wording.
 
@@ -9,7 +9,7 @@ Clone the **full** repository; the round-6 checks need its history:
 ```
 git clone https://github.com/rajab-rajab/evolution-theory.git
 cd evolution-theory
-git checkout v1.1
+git checkout v1.1.1
 ```
 
 Run every command from this repository root.
@@ -85,7 +85,7 @@ python evolve_nature.py --seed 7
 
 **Measured:**
 
-- **Comfort cline.** Preferred temperature starts at 20 C everywhere. It was about 15 C at step 1,500, deep in the ice age. At the end it was about 14 C in the south, 10 C in the middle and 9 C in the north. The program reports a comfort-latitude correlation of **-0.61**: a cline.
+- **Comfort cline.** Founders begin in the warm south, with preferred temperatures centred around 20 C. Preferred temperature was about 15 C at step 1,500, deep in the ice age. At the end it was about 14 C in the south, 10 C in the middle and 9 C in the north. The program reports a comfort-latitude correlation of **-0.61**: a cline.
 - **Lag.** After warming, southern animals still preferred about 14 C while living at about 24 C.
 - **Harmful mutations.**
   - **Cumulative embryo losses** over the run: **7,382** miscarriages.
@@ -157,7 +157,7 @@ python evolve_world.py --seed 7 --steps 6000 --compete --parasites
 
 - **Without parasites:** asexual clones appeared from step 500. The sexual animals were **gone by step 1,800**.
 - **With parasites:** the sexual animals lasted **until about step 2,700**.
-- **Infection rates** of clones vs sexual animals varied between reports. For example, 7% vs 30% at step 900 and 78% vs 9% at step 2,400. There is no consistent ratio.
+- **Infection rates** of clones vs sexual animals varied between reports. For example, 7% vs 30% at step 600 and 78% vs 9% at step 2,400. There is no consistent ratio.
 
 **Shows:** in this seed, sexual animals persisted longer when parasites that track common immune types were present.
 
@@ -242,7 +242,7 @@ python experiments/round6_dmi.py reassay_summary
 
 **Measured:** a sea split the prey for steps 450-6,750. They carried 10 Dobzhansky-Muller gene pairs.
 
-- **Starting state:** every gene starts in its original form; nothing was planted.
+- **Starting state:** all DMI loci start in the ancestral state; no derived DMI alleles were planted.
 - **The rule:** an imposed, multiplicative **embryo-viability** rule halves survival for each pair where both loci carry a changed allele. It applies to **within-side and cross-side offspring alike**.
 - **Incompatibility:** after the first step without the sea, cross-side offspring had a lower DMI viability factor than within-side offspring in **all five simulated worlds**: from -0.08 to -4.8 percentage points. The effect was very small in one world. The confidence intervals excluded zero, but they describe **assay uncertainty within these five simulated populations**, nothing wider.
 - **Hybrid vigour:** cross-side offspring had **higher** harmful-mutation-only viability, by +2 to +4.6 points. This is consistent with complementation of partially recessive harmful alleles, the dominance explanation of heterosis. It emerged under the model's programmed harmful-mutation rules; its contribution was not separately measured.
