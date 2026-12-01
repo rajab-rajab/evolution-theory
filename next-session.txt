@@ -520,3 +520,10 @@ New for version 3:
   and questions (science explains the mechanism; faith questions are
   separate).
 - Keep the session text file in the folder up to date when asked.
+
+VERSION 1.0 (2026-12-02)
+    TEACHING_GUIDE.md: 8 lessons, each with command + seed, measured
+    result, assumptions and what it cannot show. Every command was run
+    from a fresh clone of commit 142a951 (all exit 0); code unchanged in
+    the tag. Tagged v1.0 on GitHub. Further changes only for a specific
+    teaching question, as a separate version 2 effort.

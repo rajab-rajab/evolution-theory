@@ -2,6 +2,8 @@
 
 Teaching models of evolution, written in plain Python (3.10+, no extra packages).
 
+**Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.0`.
+
 | File | What it is |
 |---|---|
 | `evolve_name.py` | Version 1: evolves a name from random letters (has a target). |
