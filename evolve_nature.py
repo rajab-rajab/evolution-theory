@@ -62,8 +62,8 @@ OPTIONS
                     and see whether they still interbreed when it goes.
     --predators     40 predators arrive at step 300. They have their own
                     genes (comfort, size, speed) and evolve too. A hunt
-                    works best on slower, smaller prey (catch chance ~35%
-                    for an even match, like lions ~25%). Predators eat for
+                    works best on slower, smaller prey (17.5% for an equal
+                    match, about 32% at the start, up to 70%). Predators eat for
                     a few steps after a kill, grow up later and breed less
                     often than prey, and a female needs her own territory
                     to breed. 20% of patches have hiding places for 2
@@ -131,7 +131,8 @@ SPEED_COST = 0.02        # keeping fast muscles costs energy, used or not
 # predators (--predators)
 PRED_TRAITS = {"comfort": 20.0, "size": math.log(1.5), "speed": 1.2}  # start values
 PRED_START, PRED_COUNT = 300, 40   # step they arrive, how many
-PRED_CATCH = 0.35       # chance an even-matched attack succeeds (lions ~25%)
+PRED_CATCH = 0.35       # scales the catch chance; see catch_chance() for
+                         # what it means in practice (17.5% equal match)
 HANDLING = 5             # steps spent eating after a kill (no hunting meanwhile)
 BODY_ENERGY = 15.0       # energy in a prey body, per unit of size
 PRED_GAIN = 0.3          # share of that energy the predator gets
@@ -373,7 +374,10 @@ def make_predator(world, x, y, energy, h1, h2, male):
 
 def catch_chance(pred, prey):
     """Faster prey escape more often; prey much bigger than the predator
-    are hard to bring down (why adult elephants are rarely hunted)."""
+    are hard to bring down (why adult elephants are rarely hunted).
+    With PRED_CATCH = 0.35: equal speed and equal size -> 17.5%;
+    a starting predator (size 1.5, speed 1.2) on a starting prey
+    (size 1, speed 1) -> about 32%; slow tiny prey -> up to 70%."""
     run = 1 / (1 + math.exp(2.0 * (prey.speed - pred.speed)))
     fight = 1 / (1 + (prey.size / pred.size) ** 3)
     return PRED_CATCH * 2 * run * fight
@@ -402,7 +406,7 @@ def make_creature(world, x, y, energy, h1, h2, w, male, asex, anc):
 class World:
     def __init__(self, args):
         self.args = args
-        self.gen = build_genetics(args.mutation)
+        self.gen = build_genetics()      # --mutation is applied per egg/sperm
         self.trait_idx = {t: self.gen.index[t] for t in TRAITS}
         self.immune_idx = self.gen.index["immune"]
         self.neutral_idx = self.gen.index["neutral"]
@@ -419,7 +423,7 @@ class World:
         self.cover = {(x, y) for x in range(W) for y in range(H)
                       if cover_map.random() < COVER_FRAC}
         if args.predators:
-            self.pgen = build_predator_genetics(args.mutation)
+            self.pgen = build_predator_genetics()
             self.pred_idx = {t: self.pgen.index[t] for t in PRED_TRAITS}
 
     def release_predators(self):
@@ -433,14 +437,16 @@ class World:
                                             i % 2 == 1))
 
     def hunt_step(self, temps, prey_cell):
-        """Every predator moves, hunts, pays its costs and may breed."""
+        """Phase 1: every predator moves, hunts and pays its costs.
+        Breeding comes later (breed_predators), once we know who is alive."""
         random.shuffle(self.preds)
         pred_cell = {}
         for p in self.preds:
             pred_cell.setdefault((p.x, p.y), []).append(p)
-        alive, born = [], []
+        alive = []
         for p in self.preds:
             if random.random() < GOMPERTZ_A * math.exp(GOMPERTZ_B * p.age):
+                pred_cell[(p.x, p.y)].remove(p)            # died: no longer a rival
                 continue
             moved = 0.0
             if p.full:
@@ -458,7 +464,9 @@ class World:
                         if n > best:
                             bx, by, best = nx, ny, n
                 moved = math.hypot(bx - p.x, by - p.y)
+                pred_cell[(p.x, p.y)].remove(p)            # keep the rival map current
                 p.x, p.y = bx, by
+                pred_cell.setdefault((p.x, p.y), []).append(p)
                 here = [c for c in prey_cell.get((p.x, p.y), ()) if not c.eaten]
                 if (p.x, p.y) in self.cover:      # the first few are safely hidden
                     here = here[COVER_SLOTS:]
@@ -482,8 +490,20 @@ class World:
             if p.rest:
                 p.rest -= 1
             if p.energy <= 0:
+                pred_cell[(p.x, p.y)].remove(p)            # starved
                 continue
             alive.append(p)
+        self.preds = alive
+
+    def breed_predators(self):
+        """Phase 3: surviving predators breed. Territories and mates are
+        looked up among LIVING predators at their CURRENT positions."""
+        pred_cell = {}
+        for p in self.preds:
+            pred_cell.setdefault((p.x, p.y), []).append(p)
+        rate = self.args.mutation
+        born = []
+        for p in self.preds:
             if not p.male and p.age >= PRED_MATURE and not p.rest and p.energy > 4.0 * p.m75:
                 near = [m for dx in range(-TERRITORY, TERRITORY + 1)
                         for dy in range(-TERRITORY, TERRITORY + 1)
@@ -499,14 +519,14 @@ class World:
                 p.energy -= give
                 p.rest = PRED_REST
                 for _ in range(PRED_LITTER):
-                    h1 = self.pgen.gamete(p.h1, p.h2)
-                    h2 = self.pgen.gamete(mate.h1, mate.h2)
+                    h1 = self.pgen.gamete(p.h1, p.h2, rate)
+                    h2 = self.pgen.gamete(mate.h1, mate.h2, rate)
                     if random.random() > self.pgen.viability(h1, h2) * self.pgen.fixed_w:
                         continue
                     born.append(make_predator(self, p.x, p.y, give / PRED_LITTER,
                                               h1, h2, random.random() < 0.5))
                     self.pred_births += 1
-        self.preds = alive + born
+        self.preds += born
 
     def founder(self, i):
         """Starting animals: a natural population already has some variety."""
@@ -642,7 +662,7 @@ class World:
         return None
 
     def breed(self, c, mate, step):
-        gen, rate = self.gen, 1.0
+        gen, rate = self.gen, self.args.mutation   # scales ALL kinds of mutation
         n = max(1, min(8, round(c.litter)))
         give = 0.5 * c.energy
         c.energy -= give
@@ -691,16 +711,17 @@ class World:
         # Who feeds first: bigger animals usually win contests over food
         # (a pecking order), but luck plays a part.
         self.pop.sort(key=lambda c: -c.size * math.exp(random.gauss(0, CONTEST)))
+        # Phase 1: predators hunt prey where the prey are right now.
         by_cell = {}
-        if a.sexual or a.predators:
+        if a.predators:
             for c in self.pop:
                 by_cell.setdefault((c.x, c.y), []).append(c)
-        if a.predators:
             if step == PRED_START:
                 self.release_predators()
             if self.preds:
                 self.hunt_step(temps, by_cell)
-        survivors, newborn = [], []
+        # Phase 2: prey move, eat and pay their costs. Some die.
+        survivors = []
         for c in self.pop:
             if c.eaten:
                 self.deaths += 1
@@ -710,11 +731,21 @@ class World:
                 self.death_ages.append(c.age)
                 continue
             survivors.append(c)
+        # Phase 3: breeding. Mates are looked up among LIVING animals at
+        # their CURRENT positions (a fresh map, built after everyone moved).
+        if self.preds:
+            self.breed_predators()
+        mates = {}
+        if a.sexual:
+            for c in survivors:
+                mates.setdefault((c.x, c.y), []).append(c)
+        newborn = []
+        for c in survivors:
             if (not c.male and c.age >= MATURE and not c.rest
                     and c.energy > 4.0 * c.m75):
                 mate = None
                 if a.sexual and not c.asex:
-                    mate = self.find_mate(c, by_cell)
+                    mate = self.find_mate(c, mates)
                     if mate is None:
                         continue
                 newborn.extend(self.breed(c, mate, step))
@@ -920,7 +951,9 @@ def main():
     p.add_argument("--seeds", type=int, default=0,
                    help="run this many seeds (from --seed on) and print averages")
     p.add_argument("--report", type=int, default=300)
-    p.add_argument("--mutation", type=float, default=1.0, help="mutation strength")
+    p.add_argument("--mutation", type=float, default=1.0,
+                   help="scales ALL mutation rates: trait, marker, immune and "
+                        "harmful (0 = no new mutations, 1 = normal)")
     p.add_argument("--asexual", action="store_true")
     p.add_argument("--hermaphrodite", action="store_true")
     p.add_argument("--compete", action="store_true",

@@ -42,12 +42,14 @@ Ecology:
 
 Predators (`--predators`):
 - A second species that evolves too (own genes for comfort, size, speed). 40 arrive at step 300.
-- Catch chance = 0.35 x 2 x logistic(speed difference) x 1/(1 + (prey size / predator size)^3).
+- Catch chance = 0.35 x 2 x logistic(speed difference) x 1/(1 + (prey size / predator size)^3). In practice: 17.5% for an equal match, about 32% for a starting predator against a starting prey, up to 70% for slow tiny prey.
 - 5 steps eating after a kill. They gain 30% of a prey body worth 15 x size. Maturity at 24, rest 12 steps between litters.
 - A female breeds only if no other adult female is within her 3x3 territory.
 - 20% of patches are cover that hides 2 prey. Prey value cover 1.3x once predators exist.
 
 ## Validation (all pass, 8 of 8)
+These checks validate the genetics engine in these specific textbook scenarios. They do NOT validate the ecology (predators, thermal physiology, plant growth) or the whole simulation.
+
 | Law | Model | Theory |
 |---|---|---|
 | Hardy-Weinberg after one generation | chi2 0.71 | < 5.99 |
@@ -60,13 +62,13 @@ Predators (`--predators`):
 | Molecular clock (mu = 0.002) | 0.00185 / 0.00194 | 0.00200 |
 
 ## Results so far (3000 steps; seeds 1, 3, 7 unless stated)
-- **Local adaptation every time:** the comfort-latitude correlation was -0.2 to -0.7. During the ice age, comfort fell from 20 C to about 5-14 C, and it lagged behind when the climate warmed.
-- **Comfort drift:** comfort stays below the southern temperature even in a stable climate. We think the cause is gene flow from the colder middle zone ("gene swamping"); without seasons the drift is smaller (17 C south, 13.5 C middle).
+- **A comfort cline every time:** the comfort-latitude correlation was -0.2 to -0.7. That is a cline, not yet proof of local adaptation; a reciprocal-transplant test (Kawecki & Ebert 2004) is still to do. During the ice age, comfort fell from 20 C to about 5-14 C, and it lagged behind when the climate warmed.
+- **Comfort drift:** comfort stays below the southern temperature even in a stable climate. One HYPOTHESIS is gene flow from the colder middle zone ("gene swamping"). It is not tested: removing seasons made the drift smaller (17 C south, 13.5 C middle), but that does not isolate migration as the cause.
 - **Body size:** without predators it shrinks from 1.0 to about 0.4-0.6, and is SMALLER in the cold (the reverse of Bergmann's rule). The cold north grows less food (a resource rule). We did not tune this away.
 - **Genetic load:** about 30-39 harmful mutations per animal; viability about 0.78.
 - **Fst between zones:** about 0.01.
 - **Barrier:** under the sea, Fst between west and east rose to 0.16. Once the sea went, the two sides fully interbred within about 300 steps. No speciation (there are no Dobzhansky-Muller incompatibilities yet).
-- **Predators, stable climate, seed 7:** predators coexisted for the whole run (85-110 of them). Prey size 0.55 -> 0.93 and prey speed 0.63 -> 1.03 compared with no predators. Predators sped up from 1.2 to about 1.4 (an arms race). On seed 3 they lasted to about step 2700; on seed 1 they died out at about step 900.
+- **Predators, stable climate, seed 7:** predators coexisted for the whole run (85-110 of them). Prey size 0.55 -> 0.93 and prey speed 0.63 -> 1.03 compared with no predators. Predators sped up from 1.2 to about 1.4. This is consistent with an arms race but does not prove one; the proper test compares evolving predators with predators whose traits are held fixed. On seed 3 they lasted to about step 2700; on seed 1 they died out at about step 900.
 - **Predators with an ice age:** they died out in all 3 seeds. They never followed the prey north.
 - **Without territories and hiding places**, predators either ate every prey animal or starved (classic predator-prey instability).
 

@@ -128,7 +128,8 @@ Parasites + competition (--compete), seeds 1/3/7, step when sex lost:
 
 
 Version 3 first results (2026-12-01, 3000 steps, seeds 1/3/7):
-    Local adaptation every time: comfort-latitude correlation -0.30 to -0.67;
+    Comfort cline every time (a cline, not proof of local adaptation -
+    a reciprocal-transplant test is still to do): correlation -0.30 to -0.67;
     comfort fell from 20 C to about 5-14 C in the ice age and lagged
     behind when it warmed again (evolutionary lag, as in real climate change).
     Body size shrank (1.0 -> 0.4-0.56) and was SMALLER in the cold
@@ -142,7 +143,8 @@ Version 3 first results (2026-12-01, 3000 steps, seeds 1/3/7):
 
 Predators (--predators, added 2026-12-01 later in session 2):
     Predators evolve (own genes for comfort, size, speed). Arrive at step
-    300. Real limits were needed to stop boom-and-bust: catch ~35%, eating
+    300. Real limits were needed to stop boom-and-bust: catch 17.5% for an
+    equal match (about 32% at the start, up to 70%), eating
     time after a kill, later maturity, territories (a female breeds only
     with no other adult female in her 3x3 area), and hiding places (20% of
     patches hold 2 animals; prey favour them when predators exist). Every
@@ -157,12 +159,52 @@ Predators (--predators, added 2026-12-01 later in session 2):
     Ice age: predators died out in all 3 seeds (~step 1000-2000); they
     stayed in the south and could not adapt to cold fast enough. Where they
     lasted, prey got faster (0.95 -> 1.10, 0.70 -> 0.96) and bigger, and
-    predators got faster (1.2 -> 1.38-1.48): an evolutionary arms race.
+    predators got faster (1.2 -> 1.38-1.48). Consistent with an arms race,
+    not proof: compare with predators whose traits are held fixed.
     Comfort drift: prey comfort falls well below the southern temperature
     even in a stable climate. Checked: not a bug - smaller without seasons
     (17 C south, 13.5 C middle); cold-tolerance genes spread from the
-    colder middle into the south (gene flow / "gene swamping").
+    colder middle into the south (gene flow / "gene swamping"). This is a
+    HYPOTHESIS only: removing seasons does not isolate migration as the cause.
     Theory checks still 8 of 8 after these changes.
+
+ROUND 1 WITH CHATGPT (2026-12-01): fixes to evolve_nature.py
+    ChatGPT found 3 problems; all confirmed in the code:
+    a) Mates were picked from a map made BEFORE hunting and moving.
+       Old code, 500 steps, predators from step 50, seed 5: of 5,283 mates,
+       24 had been eaten and 877 (16.6%) were alive but had moved out of
+       range. (Deaths from old age could not be detected by this check.)
+       FIX: each step is now 3 phases - (1) predators hunt, (2) prey move,
+       eat, die, (3) breeding, with fresh maps of LIVING animals at their
+       CURRENT positions (prey mates and predator territories/mates).
+       New code: 0 eaten, 0 dead, 0 out of range.
+    b) Catch chance labels were wrong: the formula gives 17.5% for an equal
+       match, ~32% for a starting predator vs starting prey, up to 70%.
+       FIX: description only; the formula is unchanged (checked by diff).
+    c) --mutation only scaled harmful mutations. FIX: it now scales trait,
+       marker, immune and harmful mutations, for prey and predators.
+       --mutation 0 now gives 0 new allele values (old code: 307).
+       At the default 1.0 the rates are the same as before.
+    Old vs new, seeds 1-5, 3000 steps, --predators (prey never went extinct):
+       climate seed  predators died out (old / new)   peak predators
+       stable   1      871 / survived (28 left)         51 / 105
+       stable   2      survived (4 left) / 1381         119 / 65
+       stable   3     2627 / 955                       121 / 63
+       stable   4     1688 / 815                        80 / 59
+       stable   5     2193 / 994                       103 / 72
+       iceage   1      871 / 1303                       51 / 73
+       iceage   2     1683 / 1517                      113 / 65
+       iceage   3     1616 / 969                       109 / 63
+       iceage   4     1503 / 815                        80 / 59
+       iceage   5     1555 / 1012                      103 / 72
+    Predators lasted the full run in 1 of 10 runs in each version.
+    With the fixed step order they died out earlier in 8 of 10 seed/climate
+    pairs and peaked lower. Note: this measures the whole new update order
+    (timing changed too), not only removing invalid mates. Cause not tested.
+    Prey size/speed showed no consistent direction between versions.
+    Theory checks after the fix: 8 of 8.
+    MAIN LESSON: predator persistence is fragile in both versions. The
+    earlier "seed 7 coexisted for the whole run" came from the old code.
 
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small
