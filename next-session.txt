@@ -1,0 +1,214 @@
+NEXT SESSION - EVOLUTION THEORY
+===============================
+Written 2026-11-30 at the end of the first session. Paste or point Claude at
+this file to carry on from here.
+
+Folder: C:\Users\RAJAB BAIG\Documents\GitHub\BAIG\Evolution Theory
+
+
+1. FILES IN THIS FOLDER
+-----------------------
+Evolution Theory Session.txt
+    The whole first conversation, word for word (44 questions). Rebuilt from
+    the session transcript. The final reply of the first session (the one
+    that wrote this file) is not in it.
+
+evolve_name.py
+    Version 1: evolves a name from random letters (26 letters, spaces stay
+    fixed). Has a TARGET - it scores strings against the name.
+        python evolve_name.py Rajab Ali Baig
+        python evolve_name.py Muhammad --population 50 --mutation 0.1 --seed 7
+
+evolve_world.py
+    Version 2: evolution with NO target. Creatures live on a 40-cell strip
+    (warm south about 30 C, cold north about -10 C), eat plants, spend
+    energy, reproduce and die. An ice age runs from 30% to 85% of the run
+    (-15 C at its deepest, from 45% to 70%).
+    Genes: comfort (preferred temperature), size, speed.
+    Options (all off by default, so plain runs reproduce earlier results):
+        --steps N --seed N --report N --start N
+        --mutation X      mutation strength (1 = normal)
+        --genes N         N housekeeping genes that mutations can break
+        --sex             hermaphrodite sex (any two creatures can mate)
+        --males           males and females, only females give birth
+                          (the twofold cost of males); implies --sex
+        --parasites       4 immune genes x 4 versions = 256 immune types;
+                          parasites build up on COMMON types (Red Queen)
+        --virulence X     energy lost per step when infected (default 0.15)
+        --compete         all sexual at first; from step 500 a daughter can
+                          be born an asexual clone (0.2% chance); implies --males
+
+evolve_nature.py   (added 2026-12-01, session 2)
+    Version 3: built to follow real biology. evolve_world.py is unchanged,
+    so all earlier results still reproduce.
+    Genetics: two copies of every gene, 4 chromosomes with crossing over,
+    traits made by 6 genes each + environment (comfort, size, speed,
+    litter size, colour), realistic harmful mutations (0.5 per child,
+    gamma-distributed harm, serious ones recessive -> miscarriages),
+    16 neutral DNA markers (diversity, Fst), 3 linked immune genes.
+    Ecology: 20 x 30 map, seasons, ice age, logistic plant growth,
+    Kleiber's law (metabolism ~ size^0.75), heat through the skin
+    (Newton's cooling), fat stores ~ mass, bigger animals feed first,
+    young eat less (litter-size trade-off), ageing (Gompertz), local
+    parasites per 5x5 region, separate sexes.
+        python evolve_nature.py --seed 7
+        python evolve_nature.py --seed 2 --barrier 0.1,0.8 --choosy 0.5 --climate stable
+        python evolve_nature.py --seeds 5 --steps 2000      (averages over seeds)
+    Other options: --asexual --hermaphrodite --compete --no-parasites
+    --no-seasons --mutation X --virulence X. A 3000-step run takes ~1 min.
+
+validate_nature.py
+    Runs the same genetics code in textbook populations and checks 8 laws:
+    Hardy-Weinberg, Haldane's map law, drift 1/(2N), neutral fixation
+    1/(2N), helpful fixation ~2s, mutation load e^-U, breeder's equation,
+    molecular clock. Result 2026-12-01: 8 of 8 pass (about 1 minute).
+
+session_to_text.py
+    Turns an exported session transcript (.jsonl) into the text file.
+    To refresh the text file in a later session: export the session
+    transcript (zip goes to Downloads), unzip it into an empty folder, then
+        python -I session_to_text.py <unzipped>\<session-id>.jsonl "Evolution Theory Session.txt"
+    and remove the ** bold markers.
+
+Export zips left in C:\Users\RAJAB BAIG\Downloads (can be deleted):
+    session-export-1795995612230.zip, session-export-1795998524394.zip,
+    and one more made while writing this file.
+
+
+2. WHAT WE COVERED (explanations, in the session text file)
+------------------------------------------------------------
+- Evolution basics, evidence, misconceptions
+- Origin of life (RNA world, LUCA) and speciation
+- Single cells -> bacteria/archaea -> eukaryotes (endosymbiosis) -> multicellular
+- Cambrian Explosion; life moving onto land (Tiktaalik); dinosaurs; mammals;
+  human evolution (Lucy, Homo erectus, Neanderthals, Denisovans, Homo sapiens)
+- A one-page summary from the first cell to humans
+- Answers to the critics' claim "DNA cannot change"
+- Honest comment: the name program answers the "too improbable" objection
+  but does NOT prove evolution; the target-free world is a fairer model;
+  real proof is fossils, DNA and observation.
+
+
+3. KEY RESULTS SO FAR
+---------------------
+Name program (generations to evolve the name, one run each):
+    Ali 3, Haq 37 (unlucky; usually ~3), Ham 4, Shem 1 (lucky start),
+    Noah 4, Baig 4, Rajab 5, Moses 5, Jesus 6, David 6, Allah 8,
+    Ayesha 6, Fatima 6, Mughal 6, Naeema 11, Rahman 12, Abraham 9,
+    Japheth 9, Bilquees 8, Muhammad 10, Rajab Baig 12, Rajab Ali Baig 20.
+
+World, seed 7, 6000 steps, mutation strength (final population):
+    1 -> 595   2 -> 485   5 -> 305   10 -> 232   20 -> 128
+    Mutation 2 tracked the climate best; high mutation blurred adaptation,
+    and weakly selected traits (speed, size) were lost first. No extinction
+    with only 3 genes, even at 20.
+
+Genome size (--genes), seed 7, 6000 steps:
+    1000 genes: mutation 1-2 survive; 5, 10, 20 go extinct (error catastrophe).
+    Mutation 2: 100/1000/2000 genes survive (2000 barely); 3000 and 5000 die.
+
+Sex (--sex, hermaphrodites) vs asexual, seed 7:
+    1000 genes mutation 5: asexual extinct at 3532, sex survived (204).
+    3000 genes mutation 2: asexual extinct at 4211, sex survived (231).
+    5000 genes mutation 2: sex only delayed extinction (2514 -> 4172).
+    Broken genes levelled off at ~9-15 with sex, kept climbing without.
+
+Twofold cost (--males), seeds 1/3/7, 1000 genes mutation 5:
+    asexual extinct, hermaphrodites survived, males+females extinct EARLIER
+    than asexual every time. Births halved (51,617 -> 26,259).
+
+Parasites + competition (--compete), seeds 1/3/7, step when sex lost:
+    no parasites:    1800 / 900 / 1900
+    virulence 0.15:  3800 / 4200 / 4000
+    virulence 0.3:   3800 / 3800 / 3000
+    virulence 0.5:   3100 / sex won / sex won
+    Clones were about 2-3x more infected than sexual creatures (e.g. 48-73%
+    vs 10-24%). Sex mostly lost during ice-age crashes, when females could
+    not find males (Allee effect).
+
+
+Version 3 first results (2026-12-01, 3000 steps, seeds 1/3/7):
+    Local adaptation every time: comfort-latitude correlation -0.30 to -0.67;
+    comfort fell from 20 C to about 5-14 C in the ice age and lagged
+    behind when it warmed again (evolutionary lag, as in real climate change).
+    Body size shrank (1.0 -> 0.4-0.56) and was SMALLER in the cold
+    (correlation -0.38 to -0.58): the opposite of Bergmann's rule, because
+    the cold north grows less food (the "resource rule"). Not tuned away.
+    Hidden harmful mutations ~31-39 per animal, viability ~0.78.
+    Fst between zones ~0.01 (low end of real species).
+    Barrier, seed 2: Fst west/east rose to 0.16 under the sea, then the two
+    sides fully interbred within ~300 steps of it opening - no speciation
+    in this short time (real speciation usually takes far longer).
+
+Predators (--predators, added 2026-12-01 later in session 2):
+    Predators evolve (own genes for comfort, size, speed). Arrive at step
+    300. Real limits were needed to stop boom-and-bust: catch ~35%, eating
+    time after a kill, later maturity, territories (a female breeds only
+    with no other adult female in her 3x3 area), and hiding places (20% of
+    patches hold 2 animals; prey favour them when predators exist). Every
+    animal now pays a small energy cost for fast muscles.
+    Without territories + hiding places: predators either wiped out all
+    prey (step 571) or starved - simple predator-prey systems are unstable.
+    Stable climate, 3000 steps (prey size / speed, without -> with predators):
+        seed 7: predators lasted the whole run (~85-110); size 0.55 -> 0.93,
+                speed 0.63 -> 1.03
+        seed 3: predators lasted to ~2700; size 0.54 -> 0.73
+        seed 1: predators died out ~step 900; little difference
+    Ice age: predators died out in all 3 seeds (~step 1000-2000); they
+    stayed in the south and could not adapt to cold fast enough. Where they
+    lasted, prey got faster (0.95 -> 1.10, 0.70 -> 0.96) and bigger, and
+    predators got faster (1.2 -> 1.38-1.48): an evolutionary arms race.
+    Comfort drift: prey comfort falls well below the southern temperature
+    even in a stable climate. Checked: not a bug - smaller without seasons
+    (17 C south, 13.5 C middle); cold-tolerance genes spread from the
+    colder middle into the south (gene flow / "gene swamping").
+    Theory checks still 8 of 8 after these changes.
+
+4. KNOWN LIMITS OF THE MODEL
+Version 3 limits: predators are one species and often die out (small
+numbers, ~40-110); prey only learn "cover is safer", not to flee; no
+Dobzhansky-Muller incompatibilities yet, so speciation can only come from
+colour choice; runs cover ~100 generations, far less than real evolution;
+harmful mutations have not reached balance by the end of a run;
+populations of ~300-700 are far smaller than real species.
+Version 2 limits:
+----------------------------
+- The world rules (costs, plant growth) are written by us; it is a model.
+- Broken genes have a flat 15% cost each (no interaction between them).
+- Males only eat and mate; they give no help.
+- Parasites are global (not per location); one parasite species.
+- Most comparisons use 1-3 seeds.
+- A shell-script quirk printed some step numbers twice in one test
+  ("1800 1800"); the real values are the single numbers listed above.
+
+
+5. IDEAS FOR NEXT TIME (offered, not done yet)
+----------------------------------------------
+Done in version 3: local parasites, multi-seed averages (--seeds),
+realistic harmful mutations, barrier for speciation.
+New for version 3:
+- Predators: DONE (--predators). Next: run --seeds averages with them;
+  let predators follow prey north during the ice age.
+- Dobzhansky-Muller gene pairs so hybrids can become less fit.
+- Females evolving their own choosiness (reinforcement).
+- Longer runs / faster code so more generations fit.
+- Parasites that live per location instead of world-wide.
+- Run every comparison over many seeds and print averages.
+- Let broken genes interact (two broken genes hurt more than double),
+  which theory says helps sex purge mutations.
+- Males that help (bring food), to see if that pays the twofold cost.
+- A batch mode for evolve_name.py that takes a list of names and prints
+  the comparison table.
+- Speciation: split the world with a barrier and see if the two sides
+  become unable to interbreed.
+
+
+6. HOW THE USER LIKES TO WORK
+-----------------------------
+- Asks short follow-ups ("run for Noah", "run it with mutation 5"):
+  run it, show the output, explain what happened in plain words, compare
+  with earlier runs in a table.
+- Wants honest limits stated, and respectful handling of religious names
+  and questions (science explains the mechanism; faith questions are
+  separate).
+- Keep the session text file in the folder up to date when asked.
