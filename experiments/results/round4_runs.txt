@@ -1,0 +1,60 @@
+stable seed 16 A: predators died out at 2407
+stable seed 16 B: predators survived (113 left)
+stable seed 16 C: predators survived (76 left)
+stable seed 17 A: predators survived (83 left)
+stable seed 17 B: predators survived (102 left)
+stable seed 17 C: predators died out at 1329
+stable seed 18 A: predators died out at 1103
+stable seed 18 B: predators survived (86 left)
+stable seed 18 C: predators died out at 1603
+stable seed 19 A: predators died out at 898
+stable seed 19 B: predators survived (3 left)
+stable seed 19 C: predators survived (116 left)
+stable seed 20 A: predators died out at 1376
+stable seed 20 B: predators survived (84 left)
+stable seed 20 C: predators survived (57 left)
+stable seed 21 A: predators died out at 1020
+stable seed 21 B: predators survived (78 left)
+stable seed 21 C: predators survived (90 left)
+stable seed 22 A: predators died out at 1963
+stable seed 22 B: predators survived (104 left)
+stable seed 22 C: predators survived (37 left)
+stable seed 23 A: predators died out at 1038
+stable seed 23 B: predators survived (85 left)
+stable seed 23 C: predators died out at 1115
+stable seed 24 A: predators died out at 1608
+stable seed 24 B: predators survived (37 left)
+stable seed 24 C: predators died out at 1252
+stable seed 25 A: predators died out at 1447
+stable seed 25 B: predators survived (76 left)
+stable seed 25 C: predators died out at 2290
+iceage seed 16 A: predators died out at 1467
+iceage seed 16 B: predators died out at 1417
+iceage seed 16 C: predators died out at 1538
+iceage seed 17 A: predators died out at 1445
+iceage seed 17 B: predators died out at 2646
+iceage seed 17 C: predators died out at 1124
+iceage seed 18 A: predators died out at 994
+iceage seed 18 B: predators died out at 1562
+iceage seed 18 C: predators died out at 1428
+iceage seed 19 A: predators died out at 898
+iceage seed 19 B: predators died out at 2840
+iceage seed 19 C: predators died out at 1543
+iceage seed 20 A: predators died out at 1751
+iceage seed 20 B: predators died out at 1538
+iceage seed 20 C: predators died out at 1672
+iceage seed 21 A: predators died out at 1384
+iceage seed 21 B: predators died out at 1857
+iceage seed 21 C: predators died out at 1572
+iceage seed 22 A: predators died out at 1532
+iceage seed 22 B: predators died out at 2006
+iceage seed 22 C: predators died out at 1551
+iceage seed 23 A: predators died out at 1032
+iceage seed 23 B: predators died out at 1640
+iceage seed 23 C: predators died out at 1385
+iceage seed 24 A: predators died out at 1497
+iceage seed 24 B: predators died out at 1799
+iceage seed 24 C: predators died out at 1539
+iceage seed 25 A: predators died out at 1483
+iceage seed 25 B: predators died out at 1526
+iceage seed 25 C: predators died out at 1780

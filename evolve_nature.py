@@ -144,7 +144,10 @@ TERRITORY = 1            # a female breeds only with no other adult female
 PRED_MATE_RADIUS = 1     # how far (patches) a female looks for a mature male;
                          # separate from TERRITORY since round 3. Default 1
                          # keeps all earlier results identical.
-INTERFERE = 0           # rivals within this many patches spoil a hunt
+SCENT_RETENTION = 0.5    # --mate-search: share of female scent left after a step
+SCENT_MIN = 0.01         # --mate-search: weakest scent a male can detect
+                         # (both are model assumptions, NOT calibrated)
+INTERFERE = 0          # rivals within this many patches spoil a hunt
 COVER_FRAC = 0.2         # share of patches with hiding places (burrows, thickets)
 COVER_SLOTS = 2          # animals that can hide in one such patch
 FEAR = 1.3               # once predators exist, prey value covered patches
@@ -360,7 +363,7 @@ class Creature:
 
 class Predator:
     __slots__ = ("x", "y", "energy", "age", "rest", "full", "h1", "h2", "male",
-                 "comfort", "size", "speed", "m75", "surf", "born_step")
+                 "comfort", "size", "speed", "m75", "surf", "born_step", "searched")
 
 
 def make_predator(world, x, y, energy, h1, h2, male):
@@ -368,6 +371,7 @@ def make_predator(world, x, y, energy, h1, h2, male):
     p.x, p.y, p.energy, p.age, p.rest, p.full = x, y, energy, 0, 0, 0
     p.h1, p.h2, p.male = h1, h2, male
     p.born_step = None            # set for predators born in the world; None = founder
+    p.searched = False            # True in a step where he searched for mates
     g = {t: sum(h1[0][i] + h2[0][i] for i in idx) for t, idx in world.pred_idx.items()}
     p.comfort = PRED_TRAITS["comfort"] + g["comfort"] + random.gauss(0, TRAITS["comfort"][2])
     p.size = math.exp(PRED_TRAITS["size"] + g["size"] + random.gauss(0, TRAITS["size"][2]))
@@ -421,8 +425,13 @@ class Diag:
     def add(self, key, value=1):
         self.c[key] = self.c.get(key, 0) + value
 
-    def end_step(self, step, world):
-        if step % self.window:
+    def finish(self, step, world):
+        """Save the last, partial window (call once when a run stops)."""
+        if self.c:
+            self.end_step(step, world, force=True)
+
+    def end_step(self, step, world, force=False):
+        if step % self.window and not force:
             return
         row = {"step": step}
         row.update(self.c)
@@ -466,6 +475,7 @@ class World:
         self.barrier_started = False
         self.pop = [self.founder(i) for i in range(args.start)]
         self.preds, self.kills, self.pred_births = [], 0, 0
+        self.scent = {}          # female scent per patch (only with --mate-search)
         cover_map = random.Random(777)            # same hiding places every run
         self.cover = {(x, y) for x in range(W) for y in range(H)
                       if cover_map.random() < COVER_FRAC}
@@ -483,6 +493,63 @@ class World:
             self.preds.append(make_predator(self, home.x, home.y, 4.0, haps[0], haps[1],
                                             i % 2 == 1))
 
+    # ---------------------------------------------- male mate search (round 4)
+    def update_scent(self):
+        """scent_new = retention x scent_old + adult females in the patch now.
+        No diffusion; old scent stays after females move or die."""
+        keep = getattr(self.args, "scent_retention", SCENT_RETENTION)
+        scent = {k: v * keep for k, v in self.scent.items() if v * keep > 1e-6}
+        for p in self.preds:
+            if not p.male and p.age >= PRED_MATURE:
+                scent[(p.x, p.y)] = scent.get((p.x, p.y), 0.0) + 1.0
+        self.scent = scent
+
+    def female_near(self, p, pred_cell):
+        """Is any adult female (in any state) within 1 patch, on his side?"""
+        return any(not q.male and q.age >= PRED_MATURE and self.same_side(p.x, q.x)
+                   for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+                   for q in pred_cell.get((p.x + dx, p.y + dy), ()))
+
+    def wants_to_search(self, p, pred_cell):
+        """Fixed rule: adult male, well fed, no adult female within 1 patch.
+        (Handling a kill is checked before this is called.)"""
+        return (p.male and p.age >= PRED_MATURE and p.energy > 4.0 * p.m75
+                and not self.female_near(p, pred_cell))
+
+    def search_move(self, p, reach, pred_cell):
+        """One search step: sample own patch + LOOK random patches in reach,
+        go to the one with most (frozen) scent; no attack this step."""
+        scent = self.scent
+        bx, by = p.x, p.y
+        best = scent.get((p.x, p.y), 0.0)
+        first_valid = None
+        for _ in range(LOOK):
+            nx = p.x + random.randint(-reach, reach)
+            ny = p.y + random.randint(-reach, reach)
+            if 0 <= nx < W and 0 <= ny < H and not self.sea(nx) and self.same_side(p.x, nx):
+                if first_valid is None:
+                    first_valid = (nx, ny)
+                s = scent.get((nx, ny), 0.0)
+                if s > best:                      # ties keep the earlier candidate
+                    bx, by, best = nx, ny, s
+        if best <= SCENT_MIN:                     # no scent signal: random sampled patch
+            bx, by = first_valid if first_valid else (p.x, p.y)
+        moved = math.hypot(bx - p.x, by - p.y)
+        if moved > reach * math.sqrt(2) + 1e-9 or not self.same_side(p.x, bx) or self.sea(bx):
+            raise RuntimeError("search move broke a physical constraint")
+        pred_cell[(p.x, p.y)].remove(p)
+        p.x, p.y = bx, by
+        pred_cell.setdefault((p.x, p.y), []).append(p)
+        p.searched = True
+        d = self.diag
+        if d:
+            d.add("search_steps")                 # = hunting opportunities forgone
+            d.add("search_distance", moved)
+            d.add("search_energy", 0.05 * moved * p.m75)
+            if best <= SCENT_MIN:
+                d.add("search_no_scent")
+        return moved
+
     def hunt_step(self, temps, prey_cell):
         """Phase 1: every predator moves, hunts and pays its costs.
         Breeding comes later (breed_predators), once we know who is alive."""
@@ -492,6 +559,9 @@ class World:
             pred_cell.setdefault((p.x, p.y), []).append(p)
         alive = []
         d = self.diag                     # observe-only counters (or None)
+        search_on = getattr(self.args, "mate_search", False)
+        if search_on:
+            self.update_scent()           # frozen for the rest of this phase
         for p in self.preds:
             if random.random() < GOMPERTZ_A * math.exp(GOMPERTZ_B * p.age):
                 pred_cell[(p.x, p.y)].remove(p)            # died: no longer a rival
@@ -501,14 +571,18 @@ class World:
                         d.add("cohort_died_juvenile")
                 continue
             moved = 0.0
+            p.searched = False
+            if not p.full:     # same random draw, same moment as before round 4
+                reach = int(p.speed) + (1 if random.random() < p.speed % 1 else 0)
             if p.full:
                 p.full -= 1                                # still eating
                 if d:
                     d.add("handling_steps")
+            elif search_on and self.wants_to_search(p, pred_cell):
+                moved = self.search_move(p, reach, pred_cell)   # instead of hunting
             else:
                 if d:
                     d.add("hunting_steps")
-                reach = int(p.speed) + (1 if random.random() < p.speed % 1 else 0)
                 bx, by = p.x, p.y
                 best = len(prey_cell.get((p.x, p.y), ()))
                 for _ in range(LOOK):                      # look for prey
@@ -602,6 +676,12 @@ class World:
         d = self.diag
         living = {id(p) for p in self.preds} if d else None
         adult_males = [m for m in self.preds if m.male and m.age >= PRED_MATURE] if d else None
+        if d:      # encounters: after everyone moved and survived, before breeding
+            for m in self.preds:
+                if m.searched:
+                    d.add("searchers_alive")
+                    if self.female_near(m, pred_cell):
+                        d.add("search_encounters")
         for p in self.preds:
             if d and not p.male:          # why each female did or did not breed
                 if p.age < PRED_MATURE:
@@ -638,6 +718,8 @@ class World:
                 mate = random.choice(males)
                 if d:
                     d.add("female_bred")
+                    if mate.searched:
+                        d.add("matings_with_searcher")
                     if id(mate) not in living or max(abs(mate.x - p.x), abs(mate.y - p.y)) > mate_r:
                         d.add("invalid_predator_mate")
                 give = 0.5 * p.energy
@@ -1111,6 +1193,11 @@ def main():
     p.add_argument("--mate-radius", dest="mate_radius", type=int, default=PRED_MATE_RADIUS,
                    help="patches a predator female searches for a mature male "
                         f"(default {PRED_MATE_RADIUS}; territory stays {TERRITORY})")
+    p.add_argument("--mate-search", dest="mate_search", action="store_true",
+                   help="well-fed adult male predators follow female scent instead "
+                        "of hunting when no adult female is within 1 patch (round 4)")
+    p.add_argument("--scent-retention", dest="scent_retention", type=float,
+                   default=SCENT_RETENTION, help="share of scent left after a step")
     p.add_argument("--no-parasites", dest="parasites", action="store_false")
     p.add_argument("--virulence", type=float, default=0.15)
     p.add_argument("--no-seasons", dest="seasons", action="store_false")

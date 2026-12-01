@@ -1,0 +1,4 @@
+control stable seed 6 radius 1: identical to round 3
+control stable seed 6 radius 2: identical to round 3
+control iceage seed 9 radius 1: identical to round 3
+control iceage seed 9 radius 2: identical to round 3

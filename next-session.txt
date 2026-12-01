@@ -309,6 +309,49 @@ ROUND 3 WITH CHATGPT (2026-12-01): mate radius test (proposal 3)
     in experiments/round4_design.md - to be reviewed before it is built
     or run. Default stays mate radius 1.
 
+ROUND 4 WITH CHATGPT/CODEX (2026-12-01): physical male mate search
+    Design reviewed by Codex and committed BEFORE any code (0002de3):
+    experiments/round4_design.md. New switch --mate-search (adult males,
+    when well fed, not handling a kill and with no adult female within
+    1 patch, follow frozen female scent instead of hunting; scent retention
+    0.5 and detection 0.01 are NOT calibrated). Controls: with search off,
+    4/4 saved round 3 runs reproduced exactly.
+    Bug caught by the hard checks: when prey died out the runner stopped
+    mid-window, losing the last window's counts (accounting gap 19) and
+    would have called predators still alive "survived". Fixed (measurement
+    only): last partial window saved, runs continue after prey extinction.
+    All 60 runs re-run; every hard check passed.
+    Seeds 16-25, 3000 steps. A = baseline radius 1, B = cost-free radius 2
+    benchmark, C = radius 1 + physical male search.
+                                          A        B        C
+      STABLE  predators survived          1/10    10/10     5/10
+              extinct runs, median step   1376      -       1329 (censored)
+              ready females that bred     7.6%    13.5%     8.8%
+              matured of known fate        74%      65%      74%
+              final prey median            506      317      466
+              paired vs A: C only-C 5, only-A 1, both died 4 (C later 3/4)
+      ICE AGE predators survived          0/10     0/10     0/10
+              median extinction step      1456     1720     1541
+              prey wiped out by predators    0        1        0
+              paired vs A: C later in 8/10, B later in 8/10
+    Search costs (C): 5.5-5.9% of predator-steps were searches (= hunting
+    opportunities forgone); mean move ~1.1 patch, ~0.07 energy each; about
+    half of searches found no scent; 24-28% of searchers ended within
+    1 patch of an adult female; 17-18% of all matings were with a male who
+    searched that step.
+    Readings:
+    - Physical search helped persistence in the stable climate (5/10 vs
+      1/10) but less than cost-free radius 2 (10/10), and it can hurt:
+      seed 17 survived without search and died with it.
+    - It tests the COMBINED search policy; without an unguided-search
+      control, the benefit of scent itself is not isolated.
+    - Ice age: no treatment saved the predators; searching and radius 2
+      only delayed extinction.
+    - First prey extinction seen: ice age seed 24 with radius 2 - predators
+      ate every prey animal by step 1770 and starved by 1799.
+    Default stays A (radius 1, no search). Predeclared round 5: scent
+    retention 0.25 / 0.5 / 0.75, all reported, no best-pick default.
+
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small
 numbers, ~40-110); prey only learn "cover is safer", not to flee; no
