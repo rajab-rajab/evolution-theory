@@ -431,23 +431,41 @@ ROUND 6 (2026-12-01): Dobzhansky-Muller hybrid incompatibility (--dmi)
        3    -0.08 [-0.13,-0.04]   +2.39               +2.33                +4.11
        4    -1.96 [-2.11,-1.81]   +2.18               +0.70                +4.20
        5    -1.08 [-1.20,-0.97]   +2.08               +1.22                +1.96
-    - The DMI component was lower across sides in all 5 seeds at opening,
-      with CIs excluding zero (seed 3 very small: -0.08).
-    - HYBRID VIGOUR: offspring of west x east parents had HIGHER
-      harmful-only viability (+2 to +4.6 points) in every run, D0 and D1.
-      Each side carries different recessive harmful mutations, and a
-      cross-side child rarely gets two bad copies of the same one (the
-      dominance explanation of heterosis). This emerged; it was not
-      programmed.
-    - Net effect: hybrid vigour outweighed the DMI cost in 4 of 5 seeds;
-      only seed 1 had lower total viability across sides.
-    - Step 8250 (parents grouped by current side, after mixing): all
-      contrasts within about 0.3 points of zero.
-    Conclusion: "In all five worlds a small, measurable incompatibility
-    cost had built up between the separated sides by the time the barrier
-    opened, but hybrid vigour from masking each side's recessive harmful
-    mutations usually outweighed it. These settings did not prevent
-    widespread pedigree mixing after contact."
+    Codex results review (checked code, recalculated all contrasts,
+    replayed 3 assays from saved genomes: identical up to ~3e-16):
+    - The DMI component was lower across sides in all five SIMULATED
+      worlds at opening, conditional CIs excluding zero. Seed 3 is very
+      small (-0.084, CI -0.131 to -0.037): detectable, not shown to matter.
+      The CIs measure assay uncertainty within these populations only.
+    - Cross-side offspring had higher harmful-mutation-only viability in
+      every opening assay. "The cross-side viability advantage emerged
+      under the model's programmed, partially recessive harmful-mutation
+      rules. It is consistent with complementation of harmful alleles
+      (the dominance explanation of heterosis, with empirical support e.g.
+      in maize, Yang et al. 2017); the contribution of that mechanism was
+      not separately quantified." There is no explicit bonus for being a
+      hybrid, but the rules able to produce the benefit were deliberately
+      implemented.
+    - Total viability is a per-offspring PRODUCT, so contrasts cannot be
+      subtracted: e.g. seed 1 harmful-only +2.11, total -1.44, so the extra
+      cross-side DMI loss on the total scale is about 3.54 points, not 4.84.
+    - Total viability higher across sides in 4 D1 worlds, lower in seed 1;
+      all five total-viability CIs exclude zero.
+    - Step 8250: point estimates within about 0.3 points of zero, but some
+      intervals still exclude zero - not "all differences disappeared".
+    FINAL CONCLUSION (Codex wording): "After the first barrier-open step,
+    cross-side offspring had a lower mean DMI viability factor in all five
+    simulated worlds, with conditional assay intervals excluding zero. The
+    effect varied substantially and was very small in seed 3. Cross-side
+    offspring also had higher harmful-mutation-only viability, consistent
+    with complementation of partially recessive harmful alleles. Their
+    total expected embryo viability remained higher in four of five
+    worlds. These settings did not prevent widespread pedigree mixing
+    after contact."
+    Teach this as hybrid incompatibility and heterosis, NOT as new species
+    forming. Speciation line CLOSED here; next: v1.0 teaching guide.
+    (A future replay-from-saved-genomes check should allow a tiny
+    floating-point tolerance rather than exact equality.)
     Measurement caveats: lineage mating counters split at anc < 0.5 and
     become misleading as ancestry converges near 0.5; cell overlap
     likewise. The DMI-off control check compared HEAD with itself once
