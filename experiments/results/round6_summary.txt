@@ -1,0 +1,64 @@
+
+=== D0: DMI off; barrier steps 450-6750; assays at (6750, 8250)
+seed 1
+   assay step 6750: WfxWm total 0.614 dmi 1.000 | EfxEm total 0.648 dmi 1.000 | WfxEm total 0.679 dmi 1.000 | EfxWm total 0.673 dmi 1.000
+   assay step 8250: WfxWm total 0.676 dmi 1.000 | EfxEm total 0.683 dmi 1.000 | WfxEm total 0.674 dmi 1.000 | EfxWm total 0.681 dmi 1.000
+   at opening: west 230, east 312; mixed ancestry 0%, cell overlap 0%
+   +1500: west 351, east 349; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 98,240 (births 221,398, miscarried 86,404); cross 3,557 (births 7,418, miscarried 3,715)
+seed 2
+   assay step 6750: WfxWm total 0.765 dmi 1.000 | EfxEm total 0.680 dmi 1.000 | WfxEm total 0.748 dmi 1.000 | EfxWm total 0.749 dmi 1.000
+   assay step 8250: WfxWm total 0.768 dmi 1.000 | EfxEm total 0.767 dmi 1.000 | WfxEm total 0.771 dmi 1.000 | EfxWm total 0.765 dmi 1.000
+   at opening: west 318, east 290; mixed ancestry 0%, cell overlap 0%
+   +1500: west 342, east 306; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 96,817 (births 208,265, miscarried 59,502); cross 1,133 (births 2,401, miscarried 827)
+seed 3
+   assay step 6750: WfxWm total 0.669 dmi 1.000 | EfxEm total 0.640 dmi 1.000 | WfxEm total 0.693 dmi 1.000 | EfxWm total 0.696 dmi 1.000
+   assay step 8250: WfxWm total 0.639 dmi 1.000 | EfxEm total 0.621 dmi 1.000 | WfxEm total 0.635 dmi 1.000 | EfxWm total 0.635 dmi 1.000
+   at opening: west 280, east 229; mixed ancestry 0%, cell overlap 1%
+   +1500: west 350, east 337; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 87,710 (births 206,135, miscarried 86,254); cross 2,134 (births 5,217, miscarried 2,669)
+seed 4
+   assay step 6750: WfxWm total 0.705 dmi 1.000 | EfxEm total 0.712 dmi 1.000 | WfxEm total 0.746 dmi 1.000 | EfxWm total 0.743 dmi 1.000
+   assay step 8250: WfxWm total 0.724 dmi 1.000 | EfxEm total 0.738 dmi 1.000 | WfxEm total 0.734 dmi 1.000 | EfxWm total 0.733 dmi 1.000
+   at opening: west 216, east 222; mixed ancestry 0%, cell overlap 0%
+   +1500: west 330, east 335; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 78,773 (births 206,340, miscarried 65,951); cross 1,092 (births 2,979, miscarried 1,094)
+seed 5
+   assay step 6750: WfxWm total 0.695 dmi 1.000 | EfxEm total 0.761 dmi 1.000 | WfxEm total 0.743 dmi 1.000 | EfxWm total 0.751 dmi 1.000
+   assay step 8250: WfxWm total 0.720 dmi 1.000 | EfxEm total 0.706 dmi 1.000 | WfxEm total 0.714 dmi 1.000 | EfxWm total 0.714 dmi 1.000
+   at opening: west 292, east 286; mixed ancestry 0%, cell overlap 0%
+   +1500: west 310, east 312; mixed ancestry 100%, cell overlap 6%
+   matings after barrier start (pedigree lineage): same 100,634 (births 194,341, miscarried 67,233); cross 3,098 (births 6,661, miscarried 2,672)
+
+=== D1: DMI on; barrier steps 450-6750; assays at (6750, 8250)
+seed 1
+   assay step 6750: WfxWm total 0.692 dmi 0.970 | EfxEm total 0.689 dmi 0.988 | WfxEm total 0.683 dmi 0.943 | EfxWm total 0.674 dmi 0.935
+   assay step 8250: WfxWm total 0.699 dmi 0.995 | EfxEm total 0.686 dmi 0.993 | WfxEm total 0.698 dmi 0.996 | EfxWm total 0.690 dmi 0.995
+   at opening: west 303, east 295; DMI loci >90% derived: west 0, east 0; active pairs per animal west 0.026, east 0.007; mixed ancestry 0%, cell overlap 1%
+   +1500: west 350, east 343; DMI loci >90% derived: west 0, east 0; active pairs per animal west 0.014, east 0.012; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 97,051 (births 189,864, miscarried 72,907); cross 2,221 (births 5,007, miscarried 2,584)
+seed 2
+   assay step 6750: WfxWm total 0.765 dmi 0.994 | EfxEm total 0.724 dmi 0.998 | WfxEm total 0.764 dmi 0.982 | EfxWm total 0.754 dmi 0.975
+   assay step 8250: WfxWm total 0.742 dmi 0.993 | EfxEm total 0.754 dmi 0.978 | WfxEm total 0.750 dmi 0.980 | EfxWm total 0.748 dmi 0.987
+   at opening: west 273, east 235; DMI loci >90% derived: west 2, east 1; active pairs per animal west 0.004, east 0.0; mixed ancestry 0%, cell overlap 0%
+   +1500: west 331, east 328; DMI loci >90% derived: west 0, east 0; active pairs per animal west 0.012, east 0.04; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 81,584 (births 226,425, miscarried 68,026); cross 3,366 (births 10,249, miscarried 3,609)
+seed 3
+   assay step 6750: WfxWm total 0.720 dmi 0.998 | EfxEm total 0.699 dmi 1.000 | WfxEm total 0.734 dmi 0.998 | EfxWm total 0.738 dmi 1.000
+   assay step 8250: WfxWm total 0.681 dmi 0.981 | EfxEm total 0.694 dmi 0.986 | WfxEm total 0.693 dmi 0.981 | EfxWm total 0.686 dmi 0.977
+   at opening: west 292, east 251; DMI loci >90% derived: west 0, east 0; active pairs per animal west 0.003, east 0.0; mixed ancestry 1%, cell overlap 0%
+   +1500: west 329, east 336; DMI loci >90% derived: west 0, east 0; active pairs per animal west 0.027, east 0.012; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 96,800 (births 196,571, miscarried 67,727); cross 1,808 (births 3,944, miscarried 1,522)
+seed 4
+   assay step 6750: WfxWm total 0.697 dmi 0.982 | EfxEm total 0.723 dmi 0.993 | WfxEm total 0.707 dmi 0.962 | EfxWm total 0.723 dmi 0.976
+   assay step 8250: WfxWm total 0.663 dmi 0.960 | EfxEm total 0.676 dmi 0.968 | WfxEm total 0.675 dmi 0.973 | EfxWm total 0.671 dmi 0.960
+   at opening: west 260, east 259; DMI loci >90% derived: west 0, east 1; active pairs per animal west 0.027, east 0.012; mixed ancestry 0%, cell overlap 0%
+   +1500: west 358, east 339; DMI loci >90% derived: west 0, east 0; active pairs per animal west 0.031, east 0.024; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 96,991 (births 191,889, miscarried 70,341); cross 1,605 (births 2,989, miscarried 1,339)
+seed 5
+   assay step 6750: WfxWm total 0.725 dmi 0.987 | EfxEm total 0.784 dmi 0.998 | WfxEm total 0.768 dmi 0.985 | EfxWm total 0.762 dmi 0.983
+   assay step 8250: WfxWm total 0.739 dmi 0.991 | EfxEm total 0.747 dmi 0.982 | WfxEm total 0.733 dmi 0.970 | EfxWm total 0.746 dmi 0.990
+   at opening: west 383, east 297; DMI loci >90% derived: west 2, east 2; active pairs per animal west 0.005, east 0.0; mixed ancestry 0%, cell overlap 0%
+   +1500: west 310, east 338; DMI loci >90% derived: west 2, east 2; active pairs per animal west 0.016, east 0.044; mixed ancestry 100%, cell overlap 0%
+   matings after barrier start (pedigree lineage): same 90,547 (births 196,545, miscarried 58,686); cross 2,079 (births 4,689, miscarried 1,482)

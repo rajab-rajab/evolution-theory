@@ -378,6 +378,43 @@ ROUND 5 (2026-12-01): scent retention sensitivity (predeclared)
     uncalibrated assumption (and seed-level results are unstable). No
     default chosen. This closes the predator mate-search line for now.
 
+ROUND 6 (2026-12-01): Dobzhansky-Muller hybrid incompatibility (--dmi)
+    Design reviewed once by Codex: experiments/round6_design.md. 10 pairs,
+    dominant x dominant, cost 0.5 per active pair, flip rate 0.001, plain
+    Mendelian inheritance (no drive), all loci start ancestral, penalty
+    applies to every offspring. 12/12 mechanism checks pass (F1 x F1
+    0.71875, backcross 0.75, linkage, DMI off = previous code, assay leaves
+    the run unchanged); genetics checks 8/8.
+    Runs: seeds 1-5, stable climate, no predators, sea from step 450 to
+    6750 of 9000; D0 = DMI off, D1 = DMI on. Raw JSON: results/round6/.
+    PRIMARY, D1, DMI viability factor at barrier opening (step 6750),
+    mean of the 2 within-side crosses vs mean of the 2 cross-side crosses
+    (500 sampled offspring per cross type; sampling SE about 0.005):
+        seed 1: within 0.979, cross 0.939  (-0.040)
+        seed 2: within 0.996, cross 0.979  (-0.018)
+        seed 3: within 0.999, cross 0.999  ( 0.000)
+        seed 4: within 0.988, cross 0.969  (-0.019)
+        seed 5: within 0.993, cross 0.984  (-0.009)
+    D0: DMI factor 1.000 everywhere, as it must be.
+    - A small DMI-specific drop in cross-side viability arose in 4 of 5
+      seeds (about 1-4 percentage points). It is NOT visible in TOTAL
+      viability, which is dominated by harmful-mutation differences
+      (cross types ranged about 0.67-0.78 in both D0 and D1).
+    - Very little divergence: 0-2 DMI loci per side were >90% derived at
+      opening; under 0.03 active incompatible pairs per animal.
+    - 1,500 steps after opening, every run (D0 and D1) had 100% mixed
+      pedigree ancestry and the cross-side DMI drop was gone or tiny: no
+      persistent reproductive isolation. No lineage was lost.
+    Reading: under these illustrative settings and about 300 generations,
+    the mechanism produced a weak, early start of hybrid incompatibility
+    from random mutation and drift alone, far too weak to keep the sides
+    apart after contact. This matches the expectation that speciation
+    needs much longer isolation; it is not evidence about how fast real
+    species form.
+    Measurement caveats: "mixed ancestry" is a pedigree average, not
+    genomic introgression; the cell-overlap measure is meaningless once
+    nearly everyone has ancestry near 0.5.
+
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small
 numbers, ~40-110); prey only learn "cover is safer", not to flee; no

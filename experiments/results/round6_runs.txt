@@ -1,0 +1,10 @@
+seed 1 D0: done; final west 292, east 296
+seed 1 D1: done; final west 291, east 274
+seed 2 D0: done; final west 294, east 300
+seed 2 D1: done; final west 250, east 283
+seed 3 D0: done; final west 280, east 294
+seed 3 D1: done; final west 288, east 317
+seed 4 D0: done; final west 291, east 280
+seed 4 D1: done; final west 267, east 288
+seed 5 D0: done; final west 290, east 287
+seed 5 D1: done; final west 268, east 264

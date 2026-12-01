@@ -1,0 +1,300 @@
+{
+ "seed": 4,
+ "dmi": false,
+ "snaps": [
+  {
+   "step": 750,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     2158,
+     4410,
+     395
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 253,
+   "n_E": 229,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 1500,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     7912,
+     16773,
+     2187
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 294,
+   "n_E": 240,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 2250,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     14056,
+     31076,
+     5109
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 277,
+   "n_E": 244,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 3000,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     20327,
+     48214,
+     8868
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 228,
+   "n_E": 206,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 3750,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     26899,
+     67014,
+     14044
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 222,
+   "n_E": 234,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 4500,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     33551,
+     86415,
+     19806
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 284,
+   "n_E": 251,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 5250,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     39814,
+     105632,
+     25826
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 239,
+   "n_E": 224,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 6000,
+   "barrier": true,
+   "lineage": {
+    "same": [
+     45924,
+     124204,
+     32175
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 178,
+   "n_E": 208,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 6750,
+   "barrier": false,
+   "lineage": {
+    "same": [
+     52511,
+     142384,
+     40099
+    ],
+    "cross": [
+     0,
+     0,
+     0
+    ]
+   },
+   "n_W": 216,
+   "n_E": 222,
+   "mixed_ancestry": 0.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 7500,
+   "barrier": false,
+   "lineage": {
+    "same": [
+     59291,
+     159731,
+     46977
+    ],
+    "cross": [
+     1092,
+     2979,
+     1094
+    ]
+   },
+   "n_W": 349,
+   "n_E": 349,
+   "mixed_ancestry": 1.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 8250,
+   "barrier": false,
+   "lineage": {
+    "same": [
+     69279,
+     184110,
+     57013
+    ],
+    "cross": [
+     1092,
+     2979,
+     1094
+    ]
+   },
+   "n_W": 330,
+   "n_E": 335,
+   "mixed_ancestry": 1.0,
+   "overlap": 0.0
+  },
+  {
+   "step": 9000,
+   "barrier": false,
+   "lineage": {
+    "same": [
+     78773,
+     206340,
+     65951
+    ],
+    "cross": [
+     1092,
+     2979,
+     1094
+    ]
+   },
+   "n_W": 291,
+   "n_E": 280,
+   "mixed_ancestry": 1.0,
+   "overlap": 0.0
+  }
+ ],
+ "assays": {
+  "6750": {
+   "Wf_x_Wm": {
+    "total": 0.7052900469990654,
+    "dmi": 1.0,
+    "n_female": 87,
+    "n_male": 73
+   },
+   "Ef_x_Em": {
+    "total": 0.7115551742069754,
+    "dmi": 1.0,
+    "n_female": 75,
+    "n_male": 80
+   },
+   "Wf_x_Em": {
+    "total": 0.7462412214750357,
+    "dmi": 1.0,
+    "n_female": 87,
+    "n_male": 80
+   },
+   "Ef_x_Wm": {
+    "total": 0.7426834460890257,
+    "dmi": 1.0,
+    "n_female": 75,
+    "n_male": 73
+   }
+  },
+  "8250": {
+   "Wf_x_Wm": {
+    "total": 0.7239937081053528,
+    "dmi": 1.0,
+    "n_female": 106,
+    "n_male": 92
+   },
+   "Ef_x_Em": {
+    "total": 0.7378758827416086,
+    "dmi": 1.0,
+    "n_female": 103,
+    "n_male": 80
+   },
+   "Wf_x_Em": {
+    "total": 0.7338387560621339,
+    "dmi": 1.0,
+    "n_female": 106,
+    "n_male": 80
+   },
+   "Ef_x_Wm": {
+    "total": 0.7329687041487962,
+    "dmi": 1.0,
+    "n_female": 103,
+    "n_male": 92
+   }
+  }
+ }
+}
