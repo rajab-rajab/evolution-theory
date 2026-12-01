@@ -1,0 +1,54 @@
+
+=== STABLE - seeds 16-25 (sensitivity on the round 4 seed set, not independent replication); search on, radius 1
+seed | retention 0.25: extinct  peak | 0.5 (=round 4 C): extinct  peak | 0.75: extinct  peak
+  16 |           survived(77)   113 |           survived(76)   117 |                   1517    80
+  17 |                   1437    57 |                   1329    57 |           survived(68)   115
+  18 |                   1201    90 |                   1603    71 |           survived(24)    99
+  19 |          survived(112)   172 |          survived(116)   134 |                   2038    97
+  20 |                   1536    78 |           survived(57)   141 |                   2496    79
+  21 |                   2618    88 |           survived(90)   122 |           survived(51)   125
+  22 |                   2394    77 |           survived(37)   111 |           survived(80)   116
+  23 |                   1899   106 |                   1115    73 |                   2668    97
+  24 |                   2435    82 |                   1252   119 |           survived(53)   142
+  25 |                   2123    96 |                   2290    92 |                   2485   109
+  retention 0.25: PRIMARY survived to 3000: 2/10; extinct runs only (survivors censored) median step 2011.0 (n=8); prey became extinct in 0; final prey median 519.5
+     ready female-steps 130,134: bred 11,139 (8.6%); offspring 20,403, matured of known fate 73%
+     search effort: 56,956 search steps (6.1% of predator-steps, = hunting opportunities forgone); no scent found 43,077 (75.6%); mean move 1.22
+     encounters 13,765 (24.2%) of surviving searchers; matings with a searcher 2,120 (19.0%) (association only)
+  retention 0.5: PRIMARY survived to 3000: 5/10; extinct runs only (survivors censored) median step 1329 (n=5); prey became extinct in 0; final prey median 466.0
+     ready female-steps 165,920: bred 14,671 (8.8%); offspring 26,375, matured of known fate 74%
+     search effort: 66,243 search steps (5.5% of predator-steps, = hunting opportunities forgone); no scent found 32,678 (49.3%); mean move 1.11
+     encounters 18,561 (28.0%) of surviving searchers; matings with a searcher 2,516 (17.1%) (association only)
+  retention 0.75: PRIMARY survived to 3000: 5/10; extinct runs only (survivors censored) median step 2485 (n=5); prey became extinct in 0; final prey median 512.5
+     ready female-steps 176,965: bred 15,552 (8.8%); offspring 28,083, matured of known fate 75%
+     search effort: 75,381 search steps (5.7% of predator-steps, = hunting opportunities forgone); no scent found 15,617 (20.7%); mean move 0.85
+     encounters 18,376 (24.4%) of surviving searchers; matings with a searcher 2,597 (16.7%) (association only)
+  paired 0.25 vs 0.5: both survived 2; only 0.25 survived 0; only 0.5 survived 3; both died out 5 (0.25 later 3, 0.5 later 2, same 0)
+  paired 0.75 vs 0.5: both survived 2; only 0.75 survived 3; only 0.5 survived 3; both died out 2 (0.75 later 2, 0.5 later 0, same 0)
+
+=== ICEAGE - seeds 16-25 (sensitivity on the round 4 seed set, not independent replication); search on, radius 1
+seed | retention 0.25: extinct  peak | 0.5 (=round 4 C): extinct  peak | 0.75: extinct  peak
+  16 |                   1657    94 |                   1538    70 |                   1499    80
+  17 |                   1442    57 |                   1124    57 |                   1476    89
+  18 |                   1065    90 |                   1428    71 |                   1441    99
+  19 |                   1705    98 |                   1543   114 |                   1591    89
+  20 |                   1457    78 |                   1672   100 |                   1592    86
+  21 |                   1544    83 |                   1572   108 |                   1441    76
+  22 |                   1463    69 |                   1551    68 |                   1479    61
+  23 |                   1605   106 |                   1385    73 |                   1508    97
+  24 |                   1548    80 |                   1539   119 |                   1629   116
+  25 |                   1976    94 |                   1780    92 |                   1657    91
+  retention 0.25: PRIMARY survived to 3000: 0/10; extinct runs only (survivors censored) median step 1546.0 (n=10); prey became extinct in 0; final prey median 471.5
+     ready female-steps 78,599: bred 6,470 (8.2%); offspring 12,230, matured of known fate 71%
+     search effort: 33,129 search steps (5.9% of predator-steps, = hunting opportunities forgone); no scent found 25,213 (76.1%); mean move 1.19
+     encounters 7,962 (24.0%) of surviving searchers; matings with a searcher 1,225 (18.9%) (association only)
+  retention 0.5: PRIMARY survived to 3000: 0/10; extinct runs only (survivors censored) median step 1541.0 (n=10); prey became extinct in 0; final prey median 519.0
+     ready female-steps 74,951: bred 6,131 (8.2%); offspring 11,623, matured of known fate 72%
+     search effort: 31,825 search steps (5.9% of predator-steps, = hunting opportunities forgone); no scent found 17,810 (56.0%); mean move 1.04
+     encounters 7,651 (24.0%) of surviving searchers; matings with a searcher 1,092 (17.8%) (association only)
+  retention 0.75: PRIMARY survived to 3000: 0/10; extinct runs only (survivors censored) median step 1503.5 (n=10); prey became extinct in 0; final prey median 566.0
+     ready female-steps 77,439: bred 6,180 (8.0%); offspring 11,708, matured of known fate 73%
+     search effort: 32,128 search steps (5.9% of predator-steps, = hunting opportunities forgone); no scent found 7,642 (23.8%); mean move 0.77
+     encounters 7,150 (22.3%) of surviving searchers; matings with a searcher 1,005 (16.3%) (association only)
+  paired 0.25 vs 0.5: both survived 0; only 0.25 survived 0; only 0.5 survived 0; both died out 10 (0.25 later 6, 0.5 later 4, same 0)
+  paired 0.75 vs 0.5: both survived 0; only 0.75 survived 0; only 0.5 survived 0; both died out 10 (0.75 later 5, 0.5 later 5, same 0)

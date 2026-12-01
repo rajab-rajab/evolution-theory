@@ -1,0 +1,40 @@
+stable seed 16 retention 0.25: predators survived (77 left)
+stable seed 16 retention 0.75: predators died out at 1517
+stable seed 17 retention 0.25: predators died out at 1437
+stable seed 17 retention 0.75: predators survived (68 left)
+stable seed 18 retention 0.25: predators died out at 1201
+stable seed 18 retention 0.75: predators survived (24 left)
+stable seed 19 retention 0.25: predators survived (112 left)
+stable seed 19 retention 0.75: predators died out at 2038
+stable seed 20 retention 0.25: predators died out at 1536
+stable seed 20 retention 0.75: predators died out at 2496
+stable seed 21 retention 0.25: predators died out at 2618
+stable seed 21 retention 0.75: predators survived (51 left)
+stable seed 22 retention 0.25: predators died out at 2394
+stable seed 22 retention 0.75: predators survived (80 left)
+stable seed 23 retention 0.25: predators died out at 1899
+stable seed 23 retention 0.75: predators died out at 2668
+stable seed 24 retention 0.25: predators died out at 2435
+stable seed 24 retention 0.75: predators survived (53 left)
+stable seed 25 retention 0.25: predators died out at 2123
+stable seed 25 retention 0.75: predators died out at 2485
+iceage seed 16 retention 0.25: predators died out at 1657
+iceage seed 16 retention 0.75: predators died out at 1499
+iceage seed 17 retention 0.25: predators died out at 1442
+iceage seed 17 retention 0.75: predators died out at 1476
+iceage seed 18 retention 0.25: predators died out at 1065
+iceage seed 18 retention 0.75: predators died out at 1441
+iceage seed 19 retention 0.25: predators died out at 1705
+iceage seed 19 retention 0.75: predators died out at 1591
+iceage seed 20 retention 0.25: predators died out at 1457
+iceage seed 20 retention 0.75: predators died out at 1592
+iceage seed 21 retention 0.25: predators died out at 1544
+iceage seed 21 retention 0.75: predators died out at 1441
+iceage seed 22 retention 0.25: predators died out at 1463
+iceage seed 22 retention 0.75: predators died out at 1479
+iceage seed 23 retention 0.25: predators died out at 1605
+iceage seed 23 retention 0.75: predators died out at 1508
+iceage seed 24 retention 0.25: predators died out at 1548
+iceage seed 24 retention 0.75: predators died out at 1629
+iceage seed 25 retention 0.25: predators died out at 1976
+iceage seed 25 retention 0.75: predators died out at 1657

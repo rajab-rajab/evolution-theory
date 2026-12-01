@@ -1,0 +1,3 @@
+retention 0.5 stable seed 16: identical to round 4 C
+retention 0.5 iceage seed 19: identical to round 4 C
+retention 0.5 stable seed 24: identical to round 4 C

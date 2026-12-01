@@ -338,19 +338,45 @@ ROUND 4 WITH CHATGPT/CODEX (2026-12-01): physical male mate search
     opportunities forgone); mean move ~1.1 patch, ~0.07 energy each; about
     half of searches found no scent; 24-28% of searchers ended within
     1 patch of an adult female; 17-18% of all matings were with a male who
-    searched that step.
-    Readings:
-    - Physical search helped persistence in the stable climate (5/10 vs
-      1/10) but less than cost-free radius 2 (10/10), and it can hurt:
-      seed 17 survived without search and died with it.
+    searched that step (an ASSOCIATION, not the share caused by searching).
+    Readings (corrected after Codex review):
+    - Physical search improved persistence in the stable climate on this
+      seed set (5/10 vs 1/10) but less than cost-free radius 2 (10/10), and
+      it hurt in 2 stable seeds: 17 (A survived, C died at 1329) and 24
+      (C 1252 vs A 1608). It did not reliably prevent extinction.
+    - The lower stable median for C (1329) does not contradict its better
+      survival: that median excludes the 5 surviving C runs.
     - It tests the COMBINED search policy; without an unguided-search
       control, the benefit of scent itself is not isolated.
-    - Ice age: no treatment saved the predators; searching and radius 2
-      only delayed extinction.
-    - First prey extinction seen: ice age seed 24 with radius 2 - predators
-      ate every prey animal by step 1770 and starved by 1799.
-    Default stays A (radius 1, no search). Predeclared round 5: scent
-    retention 0.25 / 0.5 / 0.75, all reported, no best-pick default.
+    - Ice age, these seeds: all predator populations died out in every
+      treatment. C delayed extinction in 8/10 pairs and hastened it in 2;
+      B likewise 8/10 later, 2 earlier. (Round 3 had 1/10 ice-age survivor
+      with radius 2, so "never" applies only to this seed set.)
+    - The CAUSE of ice-age extinction is NOT established: cooling changes
+      plant growth and prey as well as predator heat costs, and baseline
+      seed 19 lost its predators at step 898, before cooling starts (900).
+      A later round should separate direct temperature costs from
+      cooling's effects on plants and prey.
+    - First prey extinction seen: ice age seed 24 with radius 2 - prey
+      became extinct at step 1770 and the predators died out by 1799.
+      (The cause of the prey deaths was not recorded; the runner only
+      sees that the prey population is empty.)
+    Default stays A (radius 1, no search).
+
+ROUND 5 (2026-12-01): scent retention sensitivity (predeclared)
+    Search on, radius 1, seeds 16-25 again (sensitivity on the same seed
+    set, NOT independent replication). 0.5 reused from round 4 C after
+    3/3 runs reproduced exactly. Retention changes both how long scent
+    lasts and how strong it builds up. experiments/round5_*.
+                                 retention 0.25    0.5     0.75
+      STABLE predators survived        2/10       5/10     5/10
+             searches finding no scent  76%        49%      21%
+      ICE AGE predators survived       0/10       0/10     0/10
+    Paired 0.75 vs 0.5 (stable): both survived 2, only 0.75 3, only 0.5 3
+    - which seeds survive changes a lot between settings.
+    Conclusion: the search policy's outcome is SENSITIVE to this
+    uncalibrated assumption (and seed-level results are unstable). No
+    default chosen. This closes the predator mate-search line for now.
 
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small

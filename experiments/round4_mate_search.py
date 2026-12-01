@@ -37,11 +37,11 @@ SUM_KEYS = ("female_bred", "female_no_territory", "female_no_male", "female_no_m
 
 
 def simulate(seed, climate, settings, out_dir=OUT, tag=None):
-    args = types.SimpleNamespace(steps=STEPS, start=300, mutation=1.0, sexual=True,
-                                 sexes=True, compete=False, choosy=0.0, barrier=None,
-                                 parasites=True, virulence=0.15, seasons=True,
-                                 climate=climate, predators=True, diagnose=50,
-                                 scent_retention=E.SCENT_RETENTION, **settings)
+    a = dict(steps=STEPS, start=300, mutation=1.0, sexual=True, sexes=True, compete=False,
+             choosy=0.0, barrier=None, parasites=True, virulence=0.15, seasons=True,
+             climate=climate, predators=True, diagnose=50, scent_retention=E.SCENT_RETENTION)
+    a.update(settings)
+    args = types.SimpleNamespace(**a)
     random.seed(seed)
     w = E.World(args)
     pred_out = prey_out = None
@@ -160,7 +160,7 @@ def summary():
             unfinished = sum(int(x["cohort_unfinished"]) for x in sel)
             prey = sorted(int(x["final_prey"]) for x in sel)
             prey_gone = [x["seed"] for x in sel if x["prey_extinct_step"]]
-            print(f"  {t}: prey went extinct (predators ate them all) in {len(prey_gone)} runs"
+            print(f"  {t}: prey became extinct in {len(prey_gone)} runs"
                   + (f" (seeds {', '.join(prey_gone)})" if prey_gone else ""))
             print(f"  {t}: PRIMARY survived to {STEPS}: {surv}/10. Extinction step, extinct runs"
                   f" only (survivors censored): median {statistics.median(ext) if ext else '-'}"
@@ -183,7 +183,8 @@ def summary():
                     print(f"     encounters: {cs(tot['search_encounters'], tot['searchers_alive'])}"
                           f" of surviving searchers ended within 1 patch of an adult female;"
                           f" matings with a male who searched that step:"
-                          f" {cs(tot['matings_with_searcher'], tot['female_bred'])} of all matings")
+                          f" {cs(tot['matings_with_searcher'], tot['female_bred'])} of all matings"
+                          " (an association, not the share caused by searching)")
         for t in ("C", "B"):
             both_s = only_t = only_a = both_e = t_later = a_later = tie = 0
             for seed in SEEDS:
