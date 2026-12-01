@@ -1,0 +1,10 @@
+seed 1 D0: original assays reproduced exactly; 20,000-offspring assay saved
+seed 1 D1: original assays reproduced exactly; 20,000-offspring assay saved
+seed 2 D0: original assays reproduced exactly; 20,000-offspring assay saved
+seed 2 D1: original assays reproduced exactly; 20,000-offspring assay saved
+seed 3 D0: original assays reproduced exactly; 20,000-offspring assay saved
+seed 3 D1: original assays reproduced exactly; 20,000-offspring assay saved
+seed 4 D0: original assays reproduced exactly; 20,000-offspring assay saved
+seed 4 D1: original assays reproduced exactly; 20,000-offspring assay saved
+seed 5 D0: original assays reproduced exactly; 20,000-offspring assay saved
+seed 5 D1: original assays reproduced exactly; 20,000-offspring assay saved

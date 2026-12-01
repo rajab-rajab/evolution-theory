@@ -387,33 +387,72 @@ ROUND 6 (2026-12-01): Dobzhansky-Muller hybrid incompatibility (--dmi)
     the run unchanged); genetics checks 8/8.
     Runs: seeds 1-5, stable climate, no predators, sea from step 450 to
     6750 of 9000; D0 = DMI off, D1 = DMI on. Raw JSON: results/round6/.
-    PRIMARY, D1, DMI viability factor at barrier opening (step 6750),
-    mean of the 2 within-side crosses vs mean of the 2 cross-side crosses
-    (500 sampled offspring per cross type; sampling SE about 0.005):
+    PRIMARY, D1, DMI viability factor in the assay run after the first
+    barrier-open step (6750), mean of the 2 within-side crosses vs mean of
+    the 2 cross-side crosses (500 sampled offspring per cross type; the
+    "SE about 0.005" was an unverified guess - variances were not saved):
         seed 1: within 0.979, cross 0.939  (-0.040)
         seed 2: within 0.996, cross 0.979  (-0.018)
         seed 3: within 0.999, cross 0.999  ( 0.000)
         seed 4: within 0.988, cross 0.969  (-0.019)
         seed 5: within 0.993, cross 0.984  (-0.009)
     D0: DMI factor 1.000 everywhere, as it must be.
-    - A small DMI-specific drop in cross-side viability arose in 4 of 5
-      seeds (about 1-4 percentage points). It is NOT visible in TOTAL
-      viability, which is dominated by harmful-mutation differences
-      (cross types ranged about 0.67-0.78 in both D0 and D1).
+    Corrected after Codex review (recalculated: total embryo viability,
+    cross minus within: seed 1 -1.2, 2 +1.4, 3 +2.6, 4 +0.5, 5 +1.1 points):
+    - "Four of five opening assays ESTIMATED a small cross-side
+      disadvantage in the DMI component, although total embryo viability
+      was lower across sides in only one seed. Sampling uncertainty was
+      unquantified." (Precision reassay below.)
+    - These differences developed under Mendelian inheritance, mutation,
+      drift AND selection (the penalty itself removes offspring), without
+      meiotic drive or planted divergence.
     - Very little divergence: 0-2 DMI loci per side were >90% derived at
       opening; under 0.03 active incompatible pairs per animal.
-    - 1,500 steps after opening, every run (D0 and D1) had 100% mixed
-      pedigree ancestry and the cross-side DMI drop was gone or tiny: no
-      persistent reproductive isolation. No lineage was lost.
-    Reading: under these illustrative settings and about 300 generations,
-    the mechanism produced a weak, early start of hybrid incompatibility
-    from random mutation and drift alone, far too weak to keep the sides
-    apart after contact. This matches the expectation that speciation
-    needs much longer isolation; it is not evidence about how fast real
-    species form.
-    Measurement caveats: "mixed ancestry" is a pedigree average, not
-    genomic introgression; the cell-overlap measure is meaningless once
-    nearly everyone has ancestry near 0.5.
+    - "These settings did not prevent widespread pedigree mixing after
+      contact." Every run had 100% of animals with pedigree ancestry
+      between 0.2 and 0.8 at step 8250 (a genealogical measure, not
+      genomic ancestry). The step-8250 assay groups parents by CURRENT
+      side, which no longer represents the original populations, so it
+      does not show the original incompatibilities disappeared.
+    - Both original sides still contribute to recorded pedigrees (not a
+      claim that their genetic variation was kept).
+    - Time is reported in steps; generation length was not measured, so
+      "about 300 generations" is withdrawn.
+    PRECISION REASSAY (round 6b, Codex's recommendation): the 10 worlds
+    were rebuilt (deterministic; all original 500-offspring assays
+    reproduced EXACTLY), then 20,000 offspring per cross type were assayed,
+    saving means and variances; adult genomes saved for later reassays.
+    Cross minus within, percentage points, 95% CI (conditional on each
+    simulated population; the 5 seeds are the only evolutionary replicates).
+    After the first barrier-open step (6750):
+      seed  D1 DMI factor         D1 harmful-only     D1 total        D0 total
+       1    -4.84 [-5.05,-4.64]   +2.11               -1.44 [-1.60,-1.27]  +4.56
+       2    -2.28 [-2.39,-2.17]   +2.71               +0.91                +2.48
+       3    -0.08 [-0.13,-0.04]   +2.39               +2.33                +4.11
+       4    -1.96 [-2.11,-1.81]   +2.18               +0.70                +4.20
+       5    -1.08 [-1.20,-0.97]   +2.08               +1.22                +1.96
+    - The DMI component was lower across sides in all 5 seeds at opening,
+      with CIs excluding zero (seed 3 very small: -0.08).
+    - HYBRID VIGOUR: offspring of west x east parents had HIGHER
+      harmful-only viability (+2 to +4.6 points) in every run, D0 and D1.
+      Each side carries different recessive harmful mutations, and a
+      cross-side child rarely gets two bad copies of the same one (the
+      dominance explanation of heterosis). This emerged; it was not
+      programmed.
+    - Net effect: hybrid vigour outweighed the DMI cost in 4 of 5 seeds;
+      only seed 1 had lower total viability across sides.
+    - Step 8250 (parents grouped by current side, after mixing): all
+      contrasts within about 0.3 points of zero.
+    Conclusion: "In all five worlds a small, measurable incompatibility
+    cost had built up between the separated sides by the time the barrier
+    opened, but hybrid vigour from masking each side's recessive harmful
+    mutations usually outweighed it. These settings did not prevent
+    widespread pedigree mixing after contact."
+    Measurement caveats: lineage mating counters split at anc < 0.5 and
+    become misleading as ancestry converges near 0.5; cell overlap
+    likewise. The DMI-off control check compared HEAD with itself once
+    committed; it is now pinned to pre-DMI commit 19f5aa7 (Codex
+    independently confirmed the controls pass against 19f5aa7).
 
 4. KNOWN LIMITS OF THE MODEL
 Version 3 limits: predators are one species and often die out (small

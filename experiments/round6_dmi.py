@@ -21,6 +21,9 @@ sys.path.insert(0, REPO)
 import evolve_nature as E  # noqa: E402
 
 OUT = os.path.join(HERE, "results", "round6")
+OUT_B = os.path.join(HERE, "results", "round6b")      # precision reassay
+PRE_DMI_COMMIT = "19f5aa7"                            # last commit before --dmi existed
+BIG_N = 20_000                                        # offspring per cross type (reassay)
 STEPS, BARRIER = 9000, (0.05, 0.75)
 OPEN = int(BARRIER[1] * STEPS)            # 6750: first step without the sea
 ASSAY_STEPS = (OPEN, OPEN + 1500)
@@ -172,8 +175,12 @@ def checks():
     new = sorted((n_, c, p) for n_, c, p in zip(g1.names, g1.chrom, g1.pos) if n_ != "dmi")
     report("5 existing loci keep their positions with DMI on", old == new)
     # DMI off reproduces the previous implementation (committed code)
-    prev = subprocess.run(["git", "show", "HEAD:evolve_nature.py"], capture_output=True,
-                          text=True, cwd=os.path.join(HERE, "..")).stdout
+    # pinned pre-DMI commit (HEAD would compare the code with itself once committed)
+    git = subprocess.run(["git", "show", f"{PRE_DMI_COMMIT}:evolve_nature.py"], capture_output=True,
+                         text=True, cwd=os.path.join(HERE, ".."))
+    if git.returncode or "class World" not in git.stdout:
+        raise SystemExit(f"could not load evolve_nature.py from commit {PRE_DMI_COMMIT}")
+    prev = git.stdout
     spec_dir = os.path.join(OUT, "_prev")
     os.makedirs(spec_dir, exist_ok=True)
     with open(os.path.join(spec_dir, "evolve_nature_prev.py"), "w") as fh:
@@ -210,6 +217,127 @@ def checks():
     report("6 cross assay leaves the simulation unchanged", run_with(False) == run_with(True))
     if not ok:
         raise SystemExit("CHECKS FAILED")
+
+
+# ------------------------------------------------------------------ precision reassay
+def big_assay(w, rng, n=BIG_N):
+    """Like cross_assay, but keeps per-offspring sums of squares so means AND
+    variances are saved, for three quantities on the SAME offspring:
+    dmi = DMI factor, harm = harmful-mutation viability only, total = harm x dmi."""
+    gen = w.gen
+    adults = {(s, sex): [c for c in w.pop if c.age >= E.MATURE and side(c) == s and c.male == sex]
+              for s in "WE" for sex in (False, True)}
+    out = {}
+    for fs, ms in CROSSES:
+        fem, mal = adults[(fs, False)], adults[(ms, True)]
+        key = f"{fs}f_x_{ms}m"
+        if not fem or not mal:
+            out[key] = None
+            continue
+        acc = {q: [0.0, 0.0] for q in ("dmi", "harm", "total")}
+        for _ in range(n):
+            f, m = rng.choice(fem), rng.choice(mal)
+            h1, h2 = gen.assay_gamete(f.h1, f.h2, rng), gen.assay_gamete(m.h1, m.h2, rng)
+            d = E.dmi_factor(h1[0], h2[0], gen.dmi_pairs) if gen.dmi_pairs else 1.0
+            hv = gen.fixed_w * gen.viability(h1, h2)
+            for q, v in (("dmi", d), ("harm", hv), ("total", hv * d)):
+                acc[q][0] += v
+                acc[q][1] += v * v
+        stats = {"n": n, "n_female": len(fem), "n_male": len(mal)}
+        for q, (s1, s2) in acc.items():
+            mean = s1 / n
+            stats[q] = {"mean": mean, "var": max(0.0, (s2 - n * mean * mean) / (n - 1))}
+        out[key] = stats
+    return out
+
+
+def save_genomes(w, path):
+    """Immutable copy of every adult's genome plus the genetic information
+    needed to assay them again without re-running the world."""
+    import gzip
+    import pickle
+    gen = w.gen
+    data = {"adults": [(side(c), c.male, c.h1, c.h2) for c in w.pop if c.age >= E.MATURE],
+            "s": dict(gen.s), "h": dict(gen.h), "where": dict(gen.where),
+            "fixed_w": gen.fixed_w, "dmi_pairs": gen.dmi_pairs, "slices": gen.slices,
+            "pos": gen.pos, "chrom_len": gen.chrom_len, "names": gen.names}
+    with gzip.open(path, "wb") as f:
+        pickle.dump(data, f)
+
+
+def reassay(seed, tag):
+    """Rebuild the world (deterministic), confirm the original 500-offspring
+    assays reproduce EXACTLY, then run the 20,000-offspring assay."""
+    with open(os.path.join(OUT, f"run_seed{seed}_{tag}.json")) as f:
+        saved = json.load(f)
+    random.seed(seed)
+    w = E.World(make_args(tag == "D1"))
+    rng_orig = random.Random(10_000 + seed)      # same assay generator as round 6
+    rec = {"seed": seed, "tag": tag, "assays": {}}
+    os.makedirs(OUT_B, exist_ok=True)
+    for s in range(1, STEPS + 1):
+        w.step(s)
+        if s in ASSAY_STEPS:
+            orig = cross_assay(w, rng_orig)
+            if json.loads(json.dumps(orig)) != saved["assays"][str(s)]:
+                raise SystemExit(f"seed {seed} {tag} step {s}: original assay NOT reproduced")
+            big = big_assay(w, random.Random(1_000_000 * seed + 10 * s + (tag == "D1")))
+            rec["assays"][s] = {"original_reproduced": True, "big": big}
+            save_genomes(w, os.path.join(OUT_B, f"genomes_seed{seed}_{tag}_step{s}.pkl.gz"))
+    with open(os.path.join(OUT_B, f"reassay_seed{seed}_{tag}.json"), "w") as f:
+        json.dump(rec, f, indent=1)
+    print(f"seed {seed} {tag}: original assays reproduced exactly; 20,000-offspring assay saved")
+
+
+def contrast(big, q):
+    """Cross-side mean minus within-side mean, with SE = 1/2 sqrt(sum var_j/n_j)."""
+    if any(big[f"{a}f_x_{b}m"] is None for a, b in CROSSES):
+        return None
+    g = {k: big[k][q] for k in big}
+    n = {k: big[k]["n"] for k in big}
+    delta = (g["Wf_x_Em"]["mean"] + g["Ef_x_Wm"]["mean"]
+             - g["Wf_x_Wm"]["mean"] - g["Ef_x_Em"]["mean"]) / 2
+    se = 0.5 * math.sqrt(sum(g[k]["var"] / n[k] for k in g))
+    return delta, se
+
+
+def reassay_all():
+    jobs = [(s, d) for s in SEEDS for d in ("D0", "D1")]
+
+    def one(j):
+        p = subprocess.run([sys.executable, __file__, "reassay", str(j[0]), j[1]],
+                           capture_output=True, text=True)
+        if p.returncode:
+            raise RuntimeError(f"reassay {j} FAILED:\n{p.stdout}{p.stderr}")
+        return p.stdout.strip()
+
+    with cf.ThreadPoolExecutor(max(2, (os.cpu_count() or 4) - 1)) as ex:
+        for line in ex.map(one, jobs):
+            print(line, flush=True)
+
+
+def reassay_summary():
+    print(f"Precision reassay: {BIG_N:,} offspring per cross type, parents redrawn for each"
+          " offspring. Contrast = cross-side mean - within-side mean, in percentage points,"
+          " with 95% CI (+/- 1.96 SE). CIs are CONDITIONAL on each simulated population;"
+          " the 5 seeds remain the only evolutionary replicates.")
+    print("Assay 1 runs after the first barrier-open step (6750); assay 2 at step 8250,"
+          " with parents grouped by CURRENT geographic side.")
+    for step in ASSAY_STEPS:
+        print(f"\n=== step {step}")
+        print("seed tag | DMI factor             | harmful-only viability | total viability")
+        for seed in SEEDS:
+            for tag in ("D0", "D1"):
+                with open(os.path.join(OUT_B, f"reassay_seed{seed}_{tag}.json")) as f:
+                    r = json.load(f)
+                big = r["assays"][str(step)]["big"]
+                cells = []
+                for q in ("dmi", "harm", "total"):
+                    c = contrast(big, q)
+                    cells.append("unavailable" if c is None else
+                                 f"{100 * c[0]:+6.2f} [{100 * (c[0] - 1.96 * c[1]):+6.2f},"
+                                 f"{100 * (c[0] + 1.96 * c[1]):+6.2f}]")
+                print(f"{seed:>4} {tag}  | " + " | ".join(cells))
 
 
 # ------------------------------------------------------------------ batch + summary
@@ -276,5 +404,11 @@ if __name__ == "__main__":
               + (f"; PREY EXTINCT at {r['prey_extinct_step']}" if r.get("prey_extinct_step") else ""))
     elif cmd == "all":
         run_all()
+    elif cmd == "reassay":
+        reassay(int(sys.argv[2]), sys.argv[3])
+    elif cmd == "reassay_all":
+        reassay_all()
+    elif cmd == "reassay_summary":
+        reassay_summary()
     else:
         summary()
