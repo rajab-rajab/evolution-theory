@@ -562,3 +562,30 @@ VERSION 1.2 (2026-12-02) - after Codex review of the paper draft
       = 1 - e^-U); script now exits with status 1 if any benchmark fails.
       Still 8 of 8 (chi2 0.71; viability 0.598, 0.606 vs 0.607).
     - Paper revised per Codex's 13 required corrections (doc + paper/paper.txt).
+
+RESEARCH PAPER (2026-12-02) - submission paused by the author
+    Target: Developmental Biology Advances, Evolution, Education, and
+    Outreach section; collection "Advances in Evolution Education:
+    Teaching, Learning, and Assessment"; Research article; collection
+    deadline 20 January 2027 (check it is still open before submitting).
+    Files in paper/ (see paper/README.md):
+      manuscript_DBA.md    source text of the submission version
+      manuscript_DBA.docx  journal layout (double spacing, line and page
+                           numbers, editable tables); rebuild with
+                           node paper/build_docx.js
+      manuscript_DBA.pdf   PDF copy exported from Word
+      additional_file_1.txt  Additional file 1 (lesson commands)
+      paper.txt            earlier working draft
+    Also in Claude Docs: "An Individual-Based Evolution Model for
+    Teaching" (tab 1 working draft, tab 2 submission version).
+    Reviewed by Codex through three rounds; last verdict: ready after
+    the affiliation and a public archive DOI are added.
+    TO DO BEFORE SUBMITTING:
+      1. Affiliation placeholder on the title page.
+      2. Public archive with DOI (e.g. Zenodo from the GitHub release,
+         plus a Git bundle so the history is kept); fill the
+         [repository name] / [version] / [DOI] placeholders in
+         "Availability of data and materials" and "Availability and
+         requirements".
+      3. Rebuild the .docx (and re-export the PDF), final visual check.
+      4. Upload manuscript_DBA.docx + additional_file_1.txt.
