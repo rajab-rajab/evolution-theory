@@ -1,13 +1,53 @@
 NEXT SESSION - EVOLUTION THEORY
 ===============================
-Written 2026-11-30 at the end of the first session. Paste or point Claude at
-this file to carry on from here.
+Started 2026-11-30; last updated 2026-12-02 (end of session 2). Point Claude
+at this file ("read next session txt") to carry on from here.
 
 Folder: C:\Users\RAJAB BAIG\Documents\GitHub\BAIG\Evolution Theory
+GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
+        This folder is its own git repo (separate from the BAIG repo).
+
+
+0. START HERE - CURRENT STATUS (2026-12-02)
+-------------------------------------------
+THE MODEL IS FINISHED (teaching release). Latest tag: v1.2
+    v1.1.1 = final teaching release (signed off by Codex).
+    v1.2   = adds MIT license + benchmark fixes (df 1 Hardy-Weinberg test,
+             relabelled mutation-load test, exit status 1 on failure).
+    Simulation code is unchanged since v1.1. Change it only if a specific
+    teaching question needs it, as a separate "version 2" project.
+    Start with TEACHING_GUIDE.md: 8 tested lessons (command, seed, measured
+    result, assumptions, what it cannot show).
+
+THE RESEARCH PAPER IS READY BUT NOT SUBMITTED (author paused, 2026-12-02).
+    Target: Developmental Biology Advances (Springer), Evolution, Education,
+    and Outreach section; collection "Advances in Evolution Education:
+    Teaching, Learning, and Assessment"; article type Research.
+    Collection deadline: 20 JANUARY 2027 (check it is still open).
+    Files: paper/manuscript_DBA.docx (submission file), .pdf (copy),
+    .md (source), additional_file_1.txt. Details: section 7 below.
+    STILL TO DO before submitting:
+      1. Fill in the affiliation (title page).
+      2. Make a public archive with a DOI (e.g. Zenodo from the GitHub
+         release, plus a Git bundle: git bundle create evolution-theory.bundle --all)
+         and fill the [repository name] / [version] / [DOI] placeholders.
+      3. Rebuild: node paper/build_docx.js ; re-export the PDF; final look.
+      4. Upload manuscript_DBA.docx + additional_file_1.txt.
+    Codex's last verdict: ready once the affiliation and DOI are added.
+
+HOW WE WORK (see section 6): Claude builds and runs; ChatGPT/Codex reviews
+(design once, results once per round); the user relays between them.
+Keep testing lean - no repeated batches or unnecessary checks.
 
 
 1. FILES IN THIS FOLDER
 -----------------------
+TEACHING_GUIDE.md   8 lessons, tested from a fresh clone (start here)
+README.md           overview of the repo; LICENSE = MIT
+CHATGPT_PROMPT.md   the original prompt that introduced the project to ChatGPT
+experiments/        scripts, designs, raw results for rounds 1-6 (README inside)
+paper/              research paper files (README inside)
+
 Evolution Theory Session.txt
     The whole first conversation, word for word (44 questions). Rebuilt from
     the session transcript. The final reply of the first session (the one
@@ -57,11 +97,17 @@ evolve_nature.py   (added 2026-12-01, session 2)
     Other options: --asexual --hermaphrodite --compete --no-parasites
     --no-seasons --mutation X --virulence X. A 3000-step run takes ~1 min.
 
+    Later additions (all off by default): --predators, --mate-radius N,
+    --mate-search, --scent-retention X, --dmi, --barrier A,B, --choosy X.
+    (The file description above is from early session 2; see the rounds
+    below and the teaching guide for current behaviour.)
+
 validate_nature.py
-    Runs the same genetics code in textbook populations and checks 8 laws:
-    Hardy-Weinberg, Haldane's map law, drift 1/(2N), neutral fixation
-    1/(2N), helpful fixation ~2s, mutation load e^-U, breeder's equation,
-    molecular clock. Result 2026-12-01: 8 of 8 pass (about 1 minute).
+    Runs the same genetics code in textbook populations and checks 8
+    benchmarks: Hardy-Weinberg (df 1, critical 3.84), Haldane's map law,
+    drift 1/(2N), neutral fixation 1/(2N), helpful fixation ~2s, mean
+    viability at mutation-selection balance e^-U, breeder's equation,
+    molecular clock. v1.2: 8 of 8 pass; exits 1 if any fails (~2 minutes).
 
 session_to_text.py
     Turns an exported session transcript (.jsonl) into the text file.
@@ -89,8 +135,12 @@ Export zips left in C:\Users\RAJAB BAIG\Downloads (can be deleted):
   real proof is fossils, DNA and observation.
 
 
-3. KEY RESULTS SO FAR
----------------------
+3. KEY RESULTS - DETAILED HISTORY
+---------------------------------
+NOTE: the version 2 (evolve_world.py) results in this section came from
+code with a mating bug that was fixed in v1.1 (see VERSION 1.1 below). For
+current numbers, use TEACHING_GUIDE.md and the rounds/versions further down.
+
 Name program (generations to evolve the name, one run each):
     Ali 3, Haq 37 (unlucky; usually ~3), Ham 4, Shem 1 (lucky start),
     Noah 4, Baig 4, Rajab 5, Moses 5, Jesus 6, David 6, Allah 8,
@@ -472,43 +522,41 @@ ROUND 6 (2026-12-01): Dobzhansky-Muller hybrid incompatibility (--dmi)
     committed; it is now pinned to pre-DMI commit 19f5aa7 (Codex
     independently confirmed the controls pass against 19f5aa7).
 
-4. KNOWN LIMITS OF THE MODEL
-Version 3 limits: predators are one species and often die out (small
-numbers, ~40-110); prey only learn "cover is safer", not to flee; no
-Dobzhansky-Muller incompatibilities yet, so speciation can only come from
-colour choice; runs cover ~100 generations, far less than real evolution;
-harmful mutations have not reached balance by the end of a run;
-populations of ~300-700 are far smaller than real species.
-Version 2 limits:
-----------------------------
-- The world rules (costs, plant growth) are written by us; it is a model.
-- Broken genes have a flat 15% cost each (no interaction between them).
-- Males only eat and mate; they give no help.
-- Parasites are global (not per location); one parasite species.
-- Most comparisons use 1-3 seeds.
-- A shell-script quirk printed some step numbers twice in one test
-  ("1800 1800"); the real values are the single numbers listed above.
+4. KNOWN LIMITS OF THE MODEL (current, v1.2)
+--------------------------------------------
+- Many constants are uncalibrated choices (predator catch rate,
+  territories, scent retention, DMI cost); some were tuned so predators
+  could coexist. Outcomes can swing on them (round 5).
+- Populations of a few hundred; runs of 3,000-9,000 steps; generation
+  length not measured, so no real-world timescales.
+- Classroom lessons use one seed each; multi-seed evidence only for the
+  predator and DMI experiments (5-10 seeds, some shared).
+- Genetics verified by 8 benchmarks; ecology NOT compared with field data.
+- Predators often die out (Allee effect in mate finding); the cause of
+  ice-age extinction is not established.
+- Prey do not flee from predators (they only favour cover).
+- Pedigree ancestry is not genomic ancestry; the DMI assay measures
+  embryo viability, not lifetime fitness.
+- Identical numbers need the same code and Python version.
+- Version 2 (evolve_world.py): haploid, flat 15% maintenance cost per
+  broken gene, parasites world-wide, males give no help.
 
 
-5. IDEAS FOR NEXT TIME (offered, not done yet)
-----------------------------------------------
-Done in version 3: local parasites, multi-seed averages (--seeds),
-realistic harmful mutations, barrier for speciation.
-New for version 3:
-- Predators: DONE (--predators). Next: run --seeds averages with them;
-  let predators follow prey north during the ice age.
-- Dobzhansky-Muller gene pairs so hybrids can become less fit.
+5. IDEAS FOR LATER (not done; only if a teaching question needs them)
+--------------------------------------------------------------------
+Done: local parasites, --seeds averages, realistic harmful mutations,
+barrier, predators, mate radius and physical mate search, DMI gene pairs,
+teaching guide, research paper.
+Open:
+- Separate the direct cold cost from cooling's effect on plants and prey
+  (why predators die in the ice age).
 - Females evolving their own choosiness (reinforcement).
+- Fixed-trait predator control (to test an "arms race" properly).
+- Reciprocal-transplant test (to test "local adaptation" properly).
+- Prey that flee from predators.
 - Longer runs / faster code so more generations fit.
-- Parasites that live per location instead of world-wide.
-- Run every comparison over many seeds and print averages.
-- Let broken genes interact (two broken genes hurt more than double),
-  which theory says helps sex purge mutations.
-- Males that help (bring food), to see if that pays the twofold cost.
-- A batch mode for evolve_name.py that takes a list of names and prints
-  the comparison table.
-- Speciation: split the world with a barrier and see if the two sides
-  become unable to interbreed.
+- Broken genes that interact (synergistic epistasis); males that help.
+- Evaluate the lessons with real learners.
 
 
 6. HOW THE USER LIKES TO WORK
@@ -519,7 +567,35 @@ New for version 3:
 - Wants honest limits stated, and respectful handling of religious names
   and questions (science explains the mechanism; faith questions are
   separate).
-- Keep the session text file in the folder up to date when asked.
+- Keep this file up to date when asked; commit and push changes to GitHub.
+- Collaboration loop: Claude builds, runs and reports; the user pastes
+  Claude's report to ChatGPT/Codex and pastes its review back; Claude
+  checks every claim in the review against the code before acting.
+  Designs are fixed in writing before runs; nothing is tuned to get a
+  wanted result.
+- Keep it lean: re-run only what a change affects, no repeated batches,
+  theory checks only when genetics code changes, short reports.
+- Often asks "write prompt for codex to review ..." - give a paste-ready
+  prompt with commit links, what changed, and specific questions.
+
+
+7. RESEARCH PAPER FILES
+-----------------------
+Claude Docs: "An Individual-Based Evolution Model for Teaching"
+    https://claude.ai/artifact/9kk4uKSiq2D4QkxknbcKcQ
+    tab 1 = working draft; tab 2 = "Submission (Developmental Biology
+    Advances)" version (same text as paper/manuscript_DBA.md).
+paper/manuscript_DBA.md     source of the submission version
+paper/manuscript_DBA.docx   built by: node paper/build_docx.js
+                            (double spacing, line + page numbers,
+                            editable unshaded tables; checked in Word)
+paper/manuscript_DBA.pdf    PDF exported from Word (20 pages)
+paper/additional_file_1.txt lesson commands (upload as Additional file 1)
+paper/paper.txt             earlier working draft (pre-journal format)
+Declarations: no funding; no competing interests; corresponding author
+Rajab Baig (Gmail); AI use described in Methods. Journal Research rules:
+abstract <= 350 words (Background/Results/Conclusions), Vancouver refs,
+8 declaration subheadings, data in a public repository before review.
 
 VERSION 1.0 (2026-12-02)
     TEACHING_GUIDE.md: 8 lessons, each with command + seed, measured
