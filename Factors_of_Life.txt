@@ -1,0 +1,480 @@
+FACTORS OF LIFE
+==============================================================================
+
+Sixteen factors that caused and sustain life on Earth
+Date: 4 December 2026
+
+==============================================================================
+
+==============================================================================
+INTRODUCTION
+==============================================================================
+
+Life on Earth depends on many things working together. Some of them caused life to begin about 4 billion years ago, and all of them are needed for life to survive today. This document explains sixteen factors of life: fifteen physical and biological factors, and Spirit, which many people believe, by faith, is the giver of life.
+
+(A picture of this diagram is saved as Factors_of_Life_Diagram.png in the same folder.)
+
+                     16. SPIRIT  (giver of life, by faith)
+                                      |
+                                      v
+      +----------------------- LIFE ON EARTH -----------------------+
+      |                                                             |
+      |   1. Sun         2. Earth        3. Water       4. Air      |
+      |   5. Energy      6. Protection   7. Gravity     8. DNA/RNA  |
+      |   9. Cells      10. Bacteria    11. Plants     12. Food &   |
+      |                                                    Soil     |
+      |  13. Time       14. Fire        15. Semen                   |
+      |                                                             |
+      +-------------------------------------------------------------+
+
+The sixteen factors at a glance
+-------------------------------
+
+  # | Factor | Main role
+  1 | Sun | Source of light and heat
+  2 | Earth | Elements, minerals and a home for life
+  3 | Water | Where life began; needed by all life
+  4 | Air | Oxygen, carbon dioxide and nitrogen
+  5 | Energy | Powers every life process
+  6 | Protection (magnetic field and ozone layer) | Shields life from radiation
+  7 | Gravity | Holds air and water on Earth
+  8 | DNA / RNA | Instructions of life and inheritance
+  9 | Cells | The basic unit of every living thing
+  10 | Bacteria | First life, oxygen makers, recyclers
+  11 | Plants | Food and oxygen for others
+  12 | Food and soil | Energy and nutrients
+  13 | Time | Billions of years for life to begin and evolve
+  14 | Fire | Warmth, cooking and protection for humans; renewal of some forests
+  15 | Semen | Reproduction in many animals, including humans
+  16 | Spirit | Believed by many faiths to be the giver and essence of life
+
+==============================================================================
+1. SUN
+==============================================================================
+
+The Sun is a star, a huge ball of hot gas about 150 million km from Earth. It formed about 4.6 billion years ago. In its core, hydrogen fuses into helium, releasing enormous energy as light and heat. That light takes about 8 minutes and 20 seconds to reach Earth.
+
+How it helped life begin
+------------------------
+- Its heat kept Earth warm enough for liquid water.
+- Its ultraviolet (UV) light powered chemical reactions that may have helped form the building blocks of life.
+- Earth sits in the Sun's "habitable zone": not so close that water boils away, not so far that it freezes.
+
+Why life needs it today
+-----------------------
+- Photosynthesis: plants, algae and cyanobacteria use sunlight to make food and oxygen. Almost every food chain starts with sunlight.
+- Climate and weather: the Sun drives winds, rain, ocean currents and the water cycle.
+- Seasons and day length control when plants grow, animals breed and birds migrate.
+- Vitamin D: human skin makes vitamin D in sunlight, which keeps bones healthy.
+
+Interesting fact: when life began, the young Sun was only about 70% as bright as today. Greenhouse gases in the early air kept Earth warm enough.
+
+==============================================================================
+2. EARTH
+==============================================================================
+
+Earth formed about 4.54 billion years ago. It's the only planet known to have life.
+
+How it helped life begin
+------------------------
+- Earth's rocks and minerals supplied the chemical elements of life, often remembered as CHNOPS: carbon, hydrogen, nitrogen, oxygen, phosphorus and sulfur.
+- Phosphorus, needed for DNA, RNA and ATP, came from rocks and meteorites.
+- Hydrothermal vents on the sea floor gave heat, minerals and natural chemical energy, one of the most likely places where life began.
+- Clay and metal minerals (iron, nickel) helped speed up early chemical reactions.
+
+Why life needs it today
+-----------------------
+- Earth is the home of all known life: land, oceans, caves and even deep rock.
+- Plate tectonics recycles carbon between rocks, oceans and air, which acts like a natural thermostat that keeps the climate stable over millions of years.
+- Volcanoes release gases and minerals that enrich soil and the atmosphere.
+- Earth is the right size: big enough for its gravity to hold an atmosphere, small enough not to become a gas giant.
+
+==============================================================================
+3. WATER
+==============================================================================
+
+Water (H₂O) covers about 71% of Earth's surface. Every known living thing needs liquid water.
+
+How it helped life begin
+------------------------
+- Life most likely began in water, in oceans, ponds or hot springs.
+- Water dissolves many substances, letting chemicals meet and react. This is why it's called the "universal solvent".
+- Wet–dry cycles in ponds helped join building blocks into long chains like RNA.
+
+Why life needs it today
+-----------------------
+- About 60% of the human body is water, and most cells are about 70% water.
+- Water carries nutrients in blood and plant sap, and removes wastes.
+- It controls body temperature through sweating.
+- Ice floats, so lakes freeze from the top down and fish survive underneath.
+- Water stores a lot of heat, so oceans keep the climate stable.
+- Plants use water in photosynthesis.
+
+Survival fact: a person can survive about 3 days without water, but weeks without food.
+
+==============================================================================
+4. AIR
+==============================================================================
+
+Air is the atmosphere, the layer of gases around Earth. Today it's about 78% nitrogen, 21% oxygen, 0.9% argon and about 0.04% carbon dioxide.
+
+How it helped life begin
+------------------------
+- Early Earth's air had no oxygen. It had gases like carbon dioxide, nitrogen, methane, ammonia and water vapour.
+- Lightning in this air helped make amino acids (the Miller–Urey experiment, 1952).
+- Oxygen came later, made by cyanobacteria, and filled the air during the Great Oxidation Event about 2.4 billion years ago.
+
+Why life needs it today
+-----------------------
+- Oxygen: animals and humans breathe it to release energy from food. People can survive only a few minutes without it.
+- Carbon dioxide: plants use it to make food by photosynthesis.
+- Nitrogen: needed to build proteins and DNA. Bacteria "fix" nitrogen from the air so plants can use it.
+- Greenhouse warming: without its natural greenhouse gases, Earth's average temperature would be about −18 °C instead of about 15 °C.
+- Air carries rain clouds, pollen, seeds and sound.
+
+==============================================================================
+5. ENERGY
+==============================================================================
+
+Energy is the ability to do work. Life needs a constant supply of it. Energy comes in many forms: light, heat, chemical and electrical.
+
+How it helped life begin
+------------------------
+- Lightning (electrical energy), UV light, heat from volcanoes and chemical energy at hydrothermal vents powered the reactions that made the first building blocks of life.
+- The first cells probably got energy from natural chemical gradients at deep-sea vents.
+
+Why life needs it today
+-----------------------
+- Every cell uses a molecule called ATP, the energy currency of life, to grow, move, repair and reproduce.
+- Plants capture light energy and store it as chemical energy (sugar).
+- Animals get chemical energy by eating plants or other animals.
+- Some microbes at deep-sea vents live by chemosynthesis, using chemical energy without sunlight.
+- Electrical signals run the nerves, brain and heart.
+- The human brain alone uses about 20% of the body's energy.
+
+Energy in food chains: only about 10% of energy passes from one level to the next (plants → plant-eaters → meat-eaters), which is why there are far fewer lions than zebras.
+
+==============================================================================
+6. PROTECTION (MAGNETIC FIELD AND OZONE LAYER)
+==============================================================================
+
+Life on Earth is protected by two invisible shields.
+
+The magnetic field
+------------------
+- Made by liquid iron moving in Earth's outer core (the geodynamo).
+- It deflects the solar wind, a stream of charged particles from the Sun that would otherwise strip away the atmosphere and water.
+- Mars lost most of its magnetic field about 4 billion years ago and then lost most of its air and water.
+- The auroras (northern and southern lights) are solar particles being guided by the magnetic field.
+- Birds, sea turtles, salmon and bees use the magnetic field to navigate.
+
+The ozone layer
+---------------
+- A layer of ozone (O₃) gas about 15–35 km above the ground.
+- It formed after oxygen filled the air, so it's also a gift of cyanobacteria.
+- It blocks most harmful ultraviolet (UV) radiation, which damages DNA and causes skin cancer.
+- Life could spread onto land only after the ozone layer became thick enough.
+- In the 1980s, man-made chemicals (CFCs) caused an ozone hole. The Montreal Protocol (1987) banned them, and the ozone layer is now slowly healing.
+
+==============================================================================
+7. GRAVITY
+==============================================================================
+
+Gravity is the force that pulls objects toward each other. Earth's gravity pulls everything toward its center.
+
+How it helped life begin
+------------------------
+- Gravity pulled together dust and rock to form Earth itself.
+- It held the early atmosphere and oceans on Earth, so chemistry could happen in water.
+
+Why life needs it today
+-----------------------
+- It holds the air we breathe and the oceans on the planet. To escape Earth's gravity, an object needs a speed of about 11.2 km per second, which gas molecules can rarely reach.
+- Tides (caused mainly by the Moon's gravity) mix ocean nutrients and create rich tide-pool habitats.
+- Bodies are shaped by gravity: bones, muscles and hearts are built to work against it.
+- Plants sense gravity: roots grow down and shoots grow up (gravitropism).
+- Rain falls and rivers flow because of gravity, spreading water across the land.
+
+Space fact: astronauts in low gravity lose about 1–1.5% of their bone mass per month. Our bodies need gravity to stay strong.
+
+==============================================================================
+8. DNA / RNA
+==============================================================================
+
+DNA (deoxyribonucleic acid) and RNA (ribonucleic acid) are the molecules of information in every living thing. They're written in a four-letter chemical alphabet: A, T (or U in RNA), G and C.
+
+How they helped life begin
+--------------------------
+- Life probably started in an RNA World, where RNA both stored information and acted as an enzyme.
+- Once RNA could copy itself, natural selection began, and that was the start of evolution.
+- Later, DNA took over storage because it's more stable.
+
+Why life needs them today
+-------------------------
+- DNA holds the instructions for building and running every cell.
+- RNA carries those instructions to the ribosomes, where proteins are made.
+- DNA is passed from parents to offspring, so children resemble their parents.
+- Small changes in DNA (mutations) create variation, the raw material of evolution.
+- All living things use the same genetic code, strong evidence that all life shares one common ancestor (LUCA).
+
+Numbers: the human genome has about 3.1 billion DNA letters and about 20,000 protein-making genes. The DNA in one human cell, stretched out, would be about 2 metres long.
+
+==============================================================================
+9. CELLS
+==============================================================================
+
+The cell is the basic unit of life, the smallest thing that is truly alive.
+
+Cell theory
+-----------
+- 1838–1839: Matthias Schleiden (plants) and Theodor Schwann (animals) showed that all living things are made of cells.
+- 1855: Rudolf Virchow added that all cells come from other cells.
+
+How cells helped life begin
+---------------------------
+- The first life formed when RNA and other molecules became enclosed in a fatty membrane, the first protocell.
+- LUCA, the common ancestor of all life, was a single cell.
+
+Why life needs them today
+-------------------------
+- Every living thing is made of one or more cells.
+- Two main types:
+  - Prokaryotic cells (bacteria and archaea): simple, no nucleus.
+  - Eukaryotic cells (plants, animals, fungi): complex, with a nucleus and organelles such as mitochondria.
+- Cells take in food, release energy, grow, repair and divide.
+- In large organisms, cells specialize: nerve cells, muscle cells, blood cells, leaf cells.
+
+Numbers: the human body has about 37 trillion cells, plus about 38 trillion bacteria living in and on it.
+
+==============================================================================
+10. BACTERIA
+==============================================================================
+
+Bacteria are tiny single-celled organisms without a nucleus. They're the oldest and most successful form of life on Earth.
+
+How they helped life begin and evolve
+-------------------------------------
+- Bacteria (and archaea) were among the first life, at least 3.5 billion years ago.
+- Cyanobacteria invented oxygen-producing photosynthesis and filled the air with oxygen.
+- A bacterium living inside another cell became the mitochondrion, the power plant of our cells.
+- Another bacterium (a cyanobacterium) became the chloroplast in plants.
+
+Why life needs them today
+-------------------------
+- Oxygen: ocean microbes, including cyanobacteria, still produce a large share of Earth's oxygen.
+- Nitrogen fixation: bacteria turn nitrogen from the air into forms plants can use, without which plants couldn't grow.
+- Decomposition: bacteria break down dead plants and animals and return nutrients to the soil.
+- Digestion and health: gut bacteria help digest food, make vitamins (such as vitamin K) and protect against harmful germs.
+- Food and medicine: bacteria are used to make yogurt, cheese, vinegar, antibiotics and insulin.
+- Some bacteria cause disease (for example tuberculosis and cholera), but most are harmless or helpful.
+
+Numbers: bacteria make up the second-largest share of living mass on Earth, after plants.
+
+==============================================================================
+11. PLANTS
+==============================================================================
+
+Plants are living things that make their own food from sunlight, water and carbon dioxide. Their ancestors were green algae, and plants moved onto land about 470 million years ago.
+
+Photosynthesis
+--------------
+
+    6 CO₂  +  6 H₂O  +  sunlight  →  C₆H₁₂O₆ (sugar)  +  6 O₂ (oxygen)
+
+Why life needs them today
+-------------------------
+- Food: plants are the base of most food chains. Everything we eat comes from plants directly (grains, fruit, vegetables) or indirectly (animals that eat plants).
+- Oxygen: land plants and ocean algae release the oxygen we breathe.
+- Biomass: plants make up about 80% of all living mass on Earth.
+- Climate: forests absorb carbon dioxide and help control rainfall.
+- Soil: roots hold soil in place and prevent erosion.
+- Homes: forests and grasslands are habitats for countless animals.
+- Materials and medicine: wood, cotton, paper and many medicines (for example aspirin, first derived from willow bark).
+
+Numbers: there are about 380,000+ known plant species.
+
+==============================================================================
+12. FOOD AND SOIL
+==============================================================================
+
+
+Food
+----
+Food gives living things energy and the materials to grow and repair:
+
+  Nutrient | Role
+  Carbohydrates | Main source of energy
+  Proteins | Build muscles, enzymes and tissues
+  Fats | Stored energy, cell membranes, brain tissue
+  Vitamins | Help the body's chemical reactions
+  Minerals | Bones (calcium), blood (iron) and more
+  Water | Needed for all body processes
+
+Soil
+----
+Soil is a mix of broken rock, minerals, water, air, dead plant and animal matter (humus) and living organisms.
+
+- About 95% of our food is grown, directly or indirectly, in soil.
+- Soil holds water and nutrients for plants.
+- A single handful of healthy soil contains billions of microbes, plus fungi, worms and insects.
+- Soil microbes and worms recycle nutrients from dead matter.
+- Soil forms very slowly: a few centimetres can take hundreds to a thousand years, so protecting it is vital.
+
+==============================================================================
+13. TIME
+==============================================================================
+
+Time may not seem like a "thing", but life needed enormous amounts of it, called deep time.
+
+The timeline of life
+--------------------
+
+  Time ago | Event
+  4.54 billion years | Earth forms
+  ~4.0–3.5 billion years | First life (single cells)
+  ~2.4 billion years | Oxygen fills the air
+  ~2 billion years | Complex cells (with nucleus and mitochondria)
+  ~1 billion years | First multicellular life
+  ~538 million years | Cambrian Explosion: most animal groups appear
+  ~470 million years | Plants on land
+  ~375 million years | Fish move onto land
+  66 million years | Dinosaurs (except birds) die out; mammals rise
+  ~300,000 years | Homo sapiens (modern humans) appear
+
+Why time matters
+----------------
+- Evolution is slow: small changes add up over millions of generations.
+- For about 3 billion years, life was only microscopic.
+- If Earth's history were one 24-hour day, humans would appear only in the last few seconds before midnight.
+- The idea of deep time was first developed by geologist James Hutton in the 1700s.
+
+==============================================================================
+14. FIRE
+==============================================================================
+
+Fire is a chemical reaction (burning) that needs three things, the fire triangle: fuel, heat and oxygen.
+
+Fire in Earth's history
+-----------------------
+- Fire couldn't exist on early Earth because there was no oxygen and no plants to burn.
+- The oldest evidence of wildfire (fossil charcoal) is about 430–420 million years old, soon after plants spread onto land.
+- So fire didn't cause life to begin, but it became important later.
+
+Why some life needs fire
+------------------------
+- Human evolution: humans controlled fire by about 1 million years ago and used it regularly by about 400,000 years ago.
+  - Cooking made food softer, safer and richer in energy, which helped the human brain grow larger.
+  - Warmth let humans live in cold climates.
+  - Light extended the day for talking, teaching and storytelling.
+  - Protection kept predators away at night.
+  - Technology: hardened spears, glue, pottery and later metals.
+- Fire-adapted ecosystems: some forests and grasslands need fire to stay healthy.
+  - Some pine cones open and release seeds only after fire.
+  - Eucalyptus trees and savanna grasses regrow quickly after burning.
+  - Fire clears dead material and returns nutrients to the soil.
+
+Caution: uncontrolled wildfires destroy homes, forests and wildlife, and smoke harms health.
+
+==============================================================================
+15. SEMEN
+==============================================================================
+
+Semen is the fluid produced by male animals (including humans) that carries sperm cells. It's part of sexual reproduction.
+
+How sexual reproduction works
+-----------------------------
+- A sperm cell from the father joins an egg cell from the mother. This is fertilization.
+- Each parent gives half of the baby's DNA.
+- The fertilized egg divides again and again to form a new individual.
+- Semen contains millions of sperm, plus sugars and other substances that nourish and protect them, but usually only one sperm fertilizes the egg.
+
+In Earth's history
+------------------
+- Sexual reproduction evolved over 1 billion years ago. The oldest known example is a red alga about 1.05 billion years old.
+- Before that, and still today in many organisms, life reproduced without sex:
+  - Bacteria split in two (binary fission).
+  - Plants use pollen (their "male" cells), plus seeds, cuttings and runners.
+  - Fungi use spores.
+
+Why it matters
+--------------
+- Sexual reproduction mixes DNA from two parents, so every child is unique.
+- This variation helps species adapt to change and resist diseases.
+- For humans and many animals, it's the only way to have offspring, and so it's essential for the survival of the species.
+
+==============================================================================
+16. SPIRIT
+==============================================================================
+
+Spirit (or soul) is a faith-based factor. Many religions teach that life is a gift from God, and that a living being is more than its body.
+
+Spirit in different faiths
+--------------------------
+  Faith | Teaching
+  Islam | Allah created Adam and breathed into him of His spirit (ruh) (Qur'an 15:29; 38:72). Life and death are in Allah's hands.
+  Christianity and Judaism | God formed man from the dust and breathed into him the "breath of life", and he became a living being (Genesis 2:7).
+  Hinduism | Every living being has an eternal soul (atman) that passes through many lives.
+  Other traditions | Many cultures speak of a life force or soul that gives life to the body.
+
+What spirit means to believers
+------------------------------
+- It is the source of life: the difference between a living body and a dead one.
+- It gives life meaning and purpose.
+- It is connected with conscience, morality, love and worship.
+- Many believe the spirit continues after death.
+
+Spirit and science
+------------------
+- Science studies how life works: chemistry, cells, DNA and evolution.
+- Faith addresses questions such as why life exists, its purpose and meaning.
+- Science can't measure or test the spirit, so it can neither prove nor disprove it.
+- Many great scientists were religious. Examples: Gregor Mendel, a monk, founded genetics; Georges Lemaître, a Catholic priest, first proposed the Big Bang theory; and medieval Muslim scholars such as Ibn al-Haytham and Ibn Sina made major advances in science and medicine.
+- For many believers, science and faith work together: science explains the process, and faith gives it meaning.
+
+==============================================================================
+HOW THE SIXTEEN FACTORS WORK TOGETHER
+==============================================================================
+
+    SPIRIT (giver of life, by faith)
+       ↓
+    SUN (light + heat)  →  EARTH (elements, home)  →  WATER + AIR
+       ↓                                            ↓
+    ENERGY  ←—— PROTECTION (magnetic field, ozone) ——  GRAVITY (holds air + water)
+       ↓
+    TIME (billions of years)
+       ↓
+    DNA / RNA  →  CELLS  →  BACTERIA  →  PLANTS  →  FOOD & SOIL
+       ↓
+    Complex life  →  animals  →  humans (FIRE, SEMEN / reproduction)
+
+- The Sun, Earth, water, air, energy, protection and gravity created the conditions for life.
+- Over time, chemistry became DNA/RNA and the first cells.
+- Bacteria filled the air with oxygen and gave rise to complex cells.
+- Plants fed the world with food and oxygen, growing in soil.
+- Animals and humans evolved, using reproduction to continue and, for humans, fire to thrive.
+- For believers, Spirit is the giver of life behind all of it.
+
+==============================================================================
+SUMMARY
+==============================================================================
+
+  # | Factor | Caused life? | Needed for survival?
+  1 | Sun | ✅ | ✅
+  2 | Earth | ✅ | ✅
+  3 | Water | ✅ | ✅
+  4 | Air | ✅ | ✅
+  5 | Energy | ✅ | ✅
+  6 | Protection | Helped | ✅
+  7 | Gravity | ✅ | ✅
+  8 | DNA / RNA | ✅ | ✅
+  9 | Cells | ✅ | ✅
+  10 | Bacteria | ✅ | ✅
+  11 | Plants | Later | ✅
+  12 | Food and soil | Later | ✅
+  13 | Time | ✅ | ✅
+  14 | Fire | ❌ | Humans and some ecosystems
+  15 | Semen | ❌ | Animals, including humans
+  16 | Spirit | By faith | By faith
+
+In short: life on Earth is the result of many factors working together: a warm Sun, a rocky Earth rich in elements, liquid water, a protective atmosphere with oxygen, energy, magnetic and ozone shields, gravity, and billions of years of time. From these came DNA, cells and bacteria, then plants, food and soil, and finally animals and humans, who continue through reproduction and, in the human case, learned to use fire. For people of faith, the Spirit is the giver of life behind it all.
+
