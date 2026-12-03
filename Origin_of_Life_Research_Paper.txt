@@ -30,11 +30,12 @@ in shallow pools on land.
 
 The review then sets out the open questions, including why life uses only left-handed
 amino acids, how the genetic code arose, and whether life exists elsewhere. Finally, it
-places the science beside the teachings of the major faiths, in which God is the giver of
-life. Science studies how life arose; faith answers why there is life at all.
+places the science beside the teachings of the major faiths, in which God is the Creator
+and giver of life, and Adam and Eve are the father and mother of all humankind. Science
+studies how life arose; faith answers why there is life at all.
 
 Keywords: origin of life, abiogenesis, Miller–Urey, RNA world, ribozyme, protocell,
-hydrothermal vent, LUCA, genetic code, Spirit
+hydrothermal vent, LUCA, genetic code, Adam and Eve, Spirit
 
 
 ==========================================================================================
@@ -573,7 +574,54 @@ Qur'an speaks of humans created from clay, and clay minerals such as montmorillo
 studied as helpers in joining the first RNA chains (Section 6.3). These are readings by
 believers, not claims made by science.
 
-10.2 Spirit, the giver of life
+10.2 Adam and Eve: the first parents of humankind
+-------------------------------------------------
+
+Islam, Judaism and Christianity share one teaching on the origin of humankind. God, the
+one Creator of everything, made the heavens, the earth and every living thing, and He
+created the first man, Adam, and the first woman, Eve (Hawwa in Arabic, Chavah in Hebrew),
+as the father and mother of every human being on earth. In this teaching humans are not a
+further step in the line of animals. They are a special creation of a higher order, made
+by God's own design and given a soul, reason, speech and moral responsibility, and they
+are honoured above the rest of creation.
+
+Islam. The Qur'an teaches that God told the angels He would place a successor (khalifa) on
+earth (2:30). He created Adam from clay, shaped him and breathed into him of His spirit
+(15:26–29; 38:71–72), taught him the names of all things (2:31), and commanded the angels
+to bow before him in honour (2:34; 7:11). Adam and his wife lived in Paradise (al-Janna)
+until, after eating from the forbidden tree, they were sent down to earth (2:35–38;
+7:19–25). They repented, and God forgave them (2:37; 7:23). All people descend from this
+one pair: God "created you from a single soul, and from it created its mate" (4:1; 7:189),
+and "We have honoured the children of Adam" (17:70). The many nations of humankind come
+from one father and one mother so that they may know one another (49:13).
+
+Judaism. The Torah teaches that God created humankind in His own image (Genesis 1:26–27),
+formed Adam from the dust of the ground and breathed into his nostrils the breath of life
+(2:7), placed him in the Garden of Eden, and built Eve from his side to be his partner
+(2:18–23). Adam named her Chavah, "because she was the mother of all living" (3:20). After
+they ate from the tree of knowledge, they were sent out of the garden to live and work on
+the earth (3:23–24). Jewish teaching draws a moral lesson from this: God created a single
+person first so that no one could say to another, "my father is greater than your father"
+(Mishnah Sanhedrin 4:5). Every human being shares the same honoured ancestry.
+
+Christianity. Christianity accepts the account of Genesis and teaches that God "made from
+one man every nation of mankind to live on all the face of the earth" (Acts 17:26). The
+Gospel of Luke traces the family line of Jesus back to "Adam, the son of God" (Luke 3:38),
+and Paul calls Adam "the first man" (1 Corinthians 15:45). Because every person is made in
+the image of God, every person has dignity and an eternal soul.
+
+A shared view. In all three faiths Adam and Eve are high-level humans with a heavenly
+origin: in Islam they came down from Paradise, and in Judaism and Christianity they came
+from the Garden of Eden, the garden of God (Ezekiel 28:13). God placed them on earth as
+the father and mother of all humankind. They did not descend from monkeys, gorillas or any
+other animal; these faiths regard animals as lower creatures, without the soul, reason and
+moral responsibility that God gave to humans, and they teach that humans were given care
+over them (Genesis 1:28). On this view, the science of the first cells described in
+Sections 4 to 8 tells how God prepared the earth and its living world, while humankind
+itself began with Adam and Eve. These are teachings of faith, held by billions of
+believers, and they are presented here as faith, not as results of science.
+
+10.3 Spirit, the giver of life
 ------------------------------
 
 In the faith of the author, as in many traditions, the sixteenth factor of life is Spirit:
@@ -583,7 +631,7 @@ matter should become alive at all, or why life has meaning. For the believer, th
 chemistry and the Spirit are not rivals: the chemistry is the material through which the
 Spirit gives life.
 
-10.3 Science and faith together
+10.4 Science and faith together
 -------------------------------
 
 Thoughtful believers take two lessons from the history of this question. First, faith
@@ -617,7 +665,9 @@ allow.
 For the believer, the deepest answer lies beyond chemistry: life is a gift, and Spirit is
 its giver. Science traces the steps by which matter became alive; faith sees in those
 steps the work of the Creator. The two can stand side by side, each answering its own
-question.
+question. In the faith of Islam, Judaism and Christianity, every human being on earth is a
+child of Adam and Eve, the first parents, whom God created and honoured above the rest of
+creation.
 
 
 ==========================================================================================
@@ -681,9 +731,12 @@ REFERENCES
      Science, 351, aad6253.
  30. Ozturk, S. F., et al. (2023). Origins of biological homochirality through chiral-
      induced spin selectivity. Science Advances, 9, eadg8274.
- 31. The Holy Qur'an: 15:29; 21:30; 23:12; 24:45.
- 32. The Holy Bible: Genesis 1:20–24; 2:7.
+ 31. The Holy Qur'an: 2:30–38; 4:1; 7:11–25; 7:189; 15:26–29; 17:70; 21:30; 23:12; 24:45;
+     38:71–72; 49:13.
+ 32. The Holy Bible: Genesis 1:20–28; 2:7–23; 3:20–24; Ezekiel 28:13; Luke 3:38; Acts
+     17:26; 1 Corinthians 15:45.
  33. Rig Veda 10.121 (Hiranyagarbha Sūkta).
+ 34. The Mishnah, Sanhedrin 4:5.
 
 Note: references were compiled from established literature without live lookup; please
 check page numbers and editions before formal submission.
