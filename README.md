@@ -21,6 +21,25 @@ python evolve_nature.py --seeds 5 --steps 2000
 python validate_nature.py
 ```
 
+## Research papers
+
+Review papers in English, each as Word (`.docx`), PDF (`.pdf`) and text (`.txt`), dated 4 December 2026.
+
+| Paper | Files | What it covers |
+|---|---|---|
+| The Origin of the Universe: A Review | `Origin_of_the_Universe_Research_Paper.*` | The Big Bang 13.8 billion years ago: Einstein, Friedmann, Lemaitre and Hubble, the defeat of the steady-state theory, the three pillars of evidence, the history of the universe, open questions, and faith. |
+| The Origin of Life on Earth: A Review | `Origin_of_Life_Research_Paper.*` | From spontaneous generation and Pasteur to the primordial soup, Miller–Urey, the RNA world, vents versus land pools, and protocells to LUCA; open questions; and the origin of life and faith, including Adam and Eve in Islam, Judaism and Christianity. |
+| Sixteen Factors of Life on Earth: A Review | `Sixteen_Factors_of_Life_Research_Paper.*` | Fifteen measurable factors (the Sun, Earth, water, air, energy, protection, gravity, DNA/RNA, cells, bacteria, plants, food and soil, time, fire, semen) and Spirit, held by faith: whether each helped life begin and whether it is needed today. |
+| The Universe Created by God and Governed by Natural Laws | `Universe_Created_by_God_Natural_Laws_Research_Paper.*` | How observation overturned the stationary Earth (Copernicus to Foucault), and the scientific, moral and social laws that govern the universe and human life. |
+
+Other documents:
+
+| File | What it is |
+|---|---|
+| `Factors_of_Life.*`, `Factors_of_Life_Diagram.png` | A shorter explainer of the sixteen factors of life, with a diagram. |
+| `Evolution_of_Life_Discussion_2026-12-04.*` | The full discussion the papers above grew from: evolution, the origin of life, the RNA world, LUCA, the Cambrian explosion, mass extinctions and human evolution. |
+| `paper/` | Journal manuscript about the evolution models in this repository, prepared for *Developmental Biology Advances*. See [paper/README.md](paper/README.md). |
+
 ## Papers: Muslim scholars and evolution
 
 Two short papers, each in Urdu and English, as Word (`.docx`), PDF (`.pdf`) and text (`.txt`).
