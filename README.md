@@ -26,16 +26,16 @@ python validate_nature.py
 
 ## Research papers
 
-Review papers in English, each as Word (`.docx`), PDF (`.pdf`) and text (`.txt`), dated 4 December 2026.
+Review papers in English, each as Word (`.docx`), PDF (`.pdf`) and text (`.txt`), dated 4 December 2026. The three papers on the evolution programs also have Urdu versions (`_Urdu`).
 
 | Paper | Files | What it covers |
 |---|---|---|
 | The Origin of the Universe: A Review | `Origin_of_the_Universe_Research_Paper.*` | The Big Bang 13.8 billion years ago: Einstein, Friedmann, Lemaitre and Hubble, the defeat of the steady-state theory, the three pillars of evidence, the history of the universe, open questions, and faith. |
 | The Origin of Life on Earth: A Review | `Origin_of_Life_Research_Paper.*` | From spontaneous generation and Pasteur to the primordial soup, Miller–Urey, the RNA world, vents versus land pools, and protocells to LUCA; open questions; and the origin of life and faith, including Adam and Eve in Islam, Judaism and Christianity. |
 | Sixteen Factors of Life on Earth: A Review | `Sixteen_Factors_of_Life_Research_Paper.*` | Fifteen measurable factors (the Sun, Earth, water, air, energy, protection, gravity, DNA/RNA, cells, bacteria, plants, food and soil, time, fire, semen) and Spirit, held by faith: whether each helped life begin and whether it is needed today. |
-| A Formula for Evolution: Testing It with the Name Program | `Formula_for_Evolution_Name_Program.*` | Formulas for pure chance (26^L), cumulative selection (G ≈ (ln k + 0.5772) / p) and the error threshold, tested against a real run of `evolve_name_formula.py`, and linked to the Price equation. |
-| Evolving Names Without a Target: Selection by the Environment | `Evolving_Names_Without_a_Target.*` | How `evolve_free_name.py` evolves new names with no answer set in advance: the letter-pattern fitness formula, real runs, three problems found while building it, and its limits. |
-| Evolving Formulas from Data: Genetic Programming | `Evolving_Formulas_from_Data.*` | How `evolve_formula.py` evolves formulas: it rediscovered the pendulum law (T = 2.013 × √L against the true 2.006 × √L) and found G ≈ 2.29 × L − 4.25 for the name program, more accurate than the hand-made formula; with limits and real-world examples. |
+| A Formula for Evolution: Testing It with the Name Program | `Formula_for_Evolution_Name_Program.*`, `Formula_for_Evolution_Name_Program_Urdu.*` | Formulas for pure chance (26^L), cumulative selection (G ≈ (ln k + 0.5772) / p) and the error threshold, tested against a real run of `evolve_name_formula.py`, and linked to the Price equation. |
+| Evolving Names Without a Target: Selection by the Environment | `Evolving_Names_Without_a_Target.*`, `Evolving_Names_Without_a_Target_Urdu.*` | How `evolve_free_name.py` evolves new names with no answer set in advance: the letter-pattern fitness formula, real runs, three problems found while building it, and its limits. |
+| Evolving Formulas from Data: Genetic Programming | `Evolving_Formulas_from_Data.*`, `Evolving_Formulas_from_Data_Urdu.*` | How `evolve_formula.py` evolves formulas: it rediscovered the pendulum law (T = 2.013 × √L against the true 2.006 × √L) and found G ≈ 2.29 × L − 4.25 for the name program, more accurate than the hand-made formula; with limits and real-world examples. |
 | The Universe Created by God and Governed by Natural Laws | `Universe_Created_by_God_Natural_Laws_Research_Paper.*` | How observation overturned the stationary Earth (Copernicus to Foucault), and the scientific, moral and social laws that govern the universe and human life. |
 
 Other documents:
