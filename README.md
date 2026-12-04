@@ -7,6 +7,7 @@ Teaching models of evolution, written in plain Python (3.10+, no extra packages)
 | File | What it is |
 |---|---|
 | `evolve_name.py` | Version 1: evolves a name from random letters (has a target). |
+| `evolve_name_formula.py` | Version 1 with `--predict`: prints a formula's estimate of the generations needed and compares it with the actual run. See `Formula_for_Evolution_Name_Program.*`. |
 | `evolve_world.py` | Version 2: creatures on a 40-cell strip with an ice age, no target. Options for genome size, sex, males, parasites, competition. |
 | `evolve_nature.py` | Version 3: built to follow real biology - diploid genes on chromosomes with crossing over, traits from many genes, realistic harmful mutations, a 20 x 30 map with seasons and an ice age, parasites, and evolving predators (`--predators`). |
 | `validate_nature.py` | Checks version 3's genetics against 8 laws of population genetics (Hardy-Weinberg, Haldane's map law, drift, fixation, mutation load, breeder's equation, molecular clock). |
@@ -30,6 +31,7 @@ Review papers in English, each as Word (`.docx`), PDF (`.pdf`) and text (`.txt`)
 | The Origin of the Universe: A Review | `Origin_of_the_Universe_Research_Paper.*` | The Big Bang 13.8 billion years ago: Einstein, Friedmann, Lemaitre and Hubble, the defeat of the steady-state theory, the three pillars of evidence, the history of the universe, open questions, and faith. |
 | The Origin of Life on Earth: A Review | `Origin_of_Life_Research_Paper.*` | From spontaneous generation and Pasteur to the primordial soup, Miller–Urey, the RNA world, vents versus land pools, and protocells to LUCA; open questions; and the origin of life and faith, including Adam and Eve in Islam, Judaism and Christianity. |
 | Sixteen Factors of Life on Earth: A Review | `Sixteen_Factors_of_Life_Research_Paper.*` | Fifteen measurable factors (the Sun, Earth, water, air, energy, protection, gravity, DNA/RNA, cells, bacteria, plants, food and soil, time, fire, semen) and Spirit, held by faith: whether each helped life begin and whether it is needed today. |
+| A Formula for Evolution: Testing It with the Name Program | `Formula_for_Evolution_Name_Program.*` | Formulas for pure chance (26^L), cumulative selection (G ≈ (ln k + 0.5772) / p) and the error threshold, tested against a real run of `evolve_name_formula.py`, and linked to the Price equation. |
 | The Universe Created by God and Governed by Natural Laws | `Universe_Created_by_God_Natural_Laws_Research_Paper.*` | How observation overturned the stationary Earth (Copernicus to Foucault), and the scientific, moral and social laws that govern the universe and human life. |
 
 Other documents:

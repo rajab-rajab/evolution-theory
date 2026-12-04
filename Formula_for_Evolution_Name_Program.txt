@@ -1,0 +1,68 @@
+﻿A Formula for Evolution: Testing It with the Name Program
+Can evolution be written as a formula? This paper uses the program evolve_name_formula.py, which evolves a name from random letters, to build simple formulas for how fast selection works, test one of them against a real run, and connect them to the general equation biologists use for all evolution.
+1. Pure chance, without evolution
+A random string of L letters is right with probability:
+P = (1/26)^L,  so on average 26^L tries are needed
+For "Rajab" (5 letters) that is 26^5 ≈ 11.9 million tries. For "Rajab Ali Baig" (12 letters) it is about 95,000 trillion. Pure chance grows so fast that even short names are effectively impossible to find this way.
+2. Cumulative selection: a formula for the program
+The program does not guess the whole name at once. It keeps the letters that are already right and fixes the others one at a time. The settings are:
+• μ (mutation): the chance each letter changes when copied; default 0.05
+• N (population): the number of children per generation; default 100
+• L: the number of letters in the name
+In one child, a wrong letter turns right with chance μ/26. With N children per generation, the chance that at least one child fixes that letter is:
+p = 1 − (1 − μ/26)^N
+With the defaults, p = 1 − (1 − 0.05/26)^100 ≈ 0.175: each wrong letter has about a 1-in-6 chance of being fixed each generation. Every wrong letter has to be fixed, so with k wrong letters the expected number of generations is roughly:
+G ≈ (ln k + 0.5772) / p
+The constant 0.5772 (Euler's constant) comes from a classic probability result about waiting until every item in a set has turned up.
+Name	Letters	Pure chance	Formula estimate
+Rajab	5	11.9 million tries	about 11 generations (≈1,100 births)
+Rajab Ali Baig	12	9.5 × 10^16 tries	about 17 generations (≈1,700 births)
+
+This is a best case. Real runs take longer, because mutations also break letters that were already right, and tournament selection does not always keep the best individual. The key result still holds: pure chance grows like 26^L, but cumulative selection grows only like ln L. That gap is the whole power of selection.
+3. Testing the formula against a real run
+The program evolve_name_formula.py has a --predict option. Before the run it counts the wrong letters in the best starting name and prints the formula's estimate; afterwards it prints the estimate next to the actual result. The original program, evolve_name.py, is kept unchanged.
+python evolve_name_formula.py Rajab Ali Baig --seed 7 --predict
+
+Output of that run:
+Target: Rajab Ali Baig   population: 100   mutation rate: 5%
+ 
+Prediction: best start has 10 wrong letters, so the formula expects about 16 generations (best case).
+ 
+Generation    0  Rejne Rds Jrvf   [##..........] 2/12 letters correct
+Generation    1  Pvjyb Ivm Gazj   [###.........] 3/12 letters correct
+Generation    2  Lxaab Aqs Gmih   [####........] 4/12 letters correct
+Generation    3  Cajyb Cry Bacn   [#####.......] 5/12 letters correct
+Generation    4  Rayqb Ade Baze   [######......] 6/12 letters correct
+Generation    6  Rxaab Ipi Baig   [########....] 8/12 letters correct
+Generation    7  Rojib Azi Baig   [#########...] 9/12 letters correct
+Generation    8  Rajib Azi Baig   [##########..] 10/12 letters correct
+Generation   13  Rajab Adi Baig   [###########.] 11/12 letters correct
+Generation   23  Rajab Ali Baig   [############] 12/12 letters correct
+ 
+Evolved 'Rajab Ali Baig' in 23 generations (2,400 individuals).
+Pure random guessing would need about 95,428,956,661,682,176 tries on average,
+so selection was roughly 39,762,065,275,700 times faster.
+The formula predicted about 16 generations (best case); the actual run took 23,
+1.4 times the prediction.
+
+The run took 1.4 times the best-case prediction. That is what the formula expects: slower than the best case, because mutations sometimes break correct letters (for example, "Rajab" turned into "Rajib" for a while). This is one run with one seed; more runs would give an average to compare.
+4. A limit: the error threshold
+Manfred Eigen, a Nobel-prize-winning chemist, found that high mutation destroys information. A child copies all L letters without error with chance (1 − μ)^L. The best individual keeps its name only if:
+σ × (1 − μ)^L > 1,   which gives roughly   L_max ≈ ln σ / μ
+Here σ is how many more offspring the best individual gets than average; in this program, tournament selection of 3 makes that roughly 3 to 6. Prediction: at 5% mutation, names longer than about 20–35 letters will get stuck and never finish; at 1% mutation the limit rises about five times. The --predict option warns when a name is above about 22 letters at 5% mutation. This prediction has not yet been tested with a very long name.
+5. The general formula of evolution: the Price equation
+For one formula that covers all evolution, biologists use George Price's equation (1970):
+Δz̄ = Cov(w, z) / w̄  +  E(w·Δz) / w̄
+In plain words: how much a trait changes = (selection) + (changes during copying).
+• First term (selection): individuals with more of the trait have more children. In the program, that is pick_parent choosing names with more correct letters.
+• Second term (transmission): the trait changes while it is being copied. In the program, that is mutate and crossover.
+It works for genes, animals, languages and names alike, because it uses only variation, inheritance and selection.
+6. An honest limit of the name program
+The name program has a target: it knows the answer, "Rajab", in advance. Real evolution has no target; fitness just means whoever survives and reproduces in the current environment. That is why critics call this kind of program the "weasel" demonstration, after Richard Dawkins's 1986 example. The later programs in this repository, evolve_world.py and evolve_nature.py, remove the target, which is the more realistic step. So the formula in section 2 measures how fast selection finds a solution that already exists, not how new things arise.
+Summary
+Formula	What it tells you
+26^L	How hopeless pure chance is
+G ≈ (ln k + 0.5772) / (1 − (1 − μ/26)^N)	How fast the program should finish (best case)
+L_max ≈ ln σ / μ	The longest name it can hold at a given mutation rate
+Price equation	The general law: selection + transmission
+
