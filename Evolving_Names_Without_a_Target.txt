@@ -1,0 +1,82 @@
+﻿Evolving Names Without a Target: Selection by the Environment
+The first name program, evolve_name.py, is told the answer in advance ("Rajab") and counts matching letters. Real evolution has no answer set in advance. This paper describes evolve_free_name.py, which uses the same evolution rules but no target: names are shaped only by an "environment" of real names. It sets out the formula, shows real runs, explains three problems found while building it, and states its limits.
+1. The idea
+Fitness changes from "how many letters match the target" to "how much does this look like a real name?". The program is given a list of real names (177 common Muslim and Pakistani names are built in). From that list it learns which letters tend to follow which. That knowledge is the environment: a random string like "Nxikban" fits it badly, a string like "Salama" fits it well. Nature works the same way: it has no target, only an environment that some forms fit better than others.
+2. The formula
+The program learns how often each letter follows one letter, and how often it follows two letters:
+P2(c | b) = (count of "bc" + 1) / (count of "b" + 27)
+P3(c | a, b) = (count of "abc" + 1) / (count of "ab" + 27)
+P(c) = 0.6 × P3 + 0.4 × P2
+The "+1" stops patterns that never appear in the list from scoring zero, and 27 counts the 26 letters plus the end of a name. The fitness of a candidate name is then:
+Fitness = average of log P(next letter) over the name, including its start and end
+with these adjustments:
+Rule	Change in fitness	Why
+Each run of 3 consonants	− 0.5	Real names rarely have 3 consonants in a row
+Each 2-letter chunk that repeats	− 0.5	Stops loops like "anana" and "sasa"
+Each letter below 4 or above 9	− 0.5	Keeps names a natural length
+Contains a root with a known meaning (with --meaning)	+ 0.4	Rewards roots such as noor (light), salam (peace), sami (exalted)
+Already in the list (with --new-only)	− 10	Asks for new names only
+Taken: found by an earlier population, or one letter away from one	− 10	Each population must find a different name, like species filling different niches
+
+Higher fitness means more like real names. A typical real name from the list scores −2.17. The evolution loop itself is the same as in the first program: random start, tournament selection of 3, crossover and mutation. Mutation here can also add or remove a letter, so names can change length.
+3. Real runs
+Run 1: five populations, new names only, with the meaning bonus.
+python evolve_free_name.py --seed 3 --new-only --meaning
+
+Environment: 177 real names. A typical real name scores -2.17.
+5 populations of 200, 150 generations each, mutation 8%, meaning bonus on, new names only.
+ 
+Population 1, step by step:
+  Generation    0  Nxikban      fitness  -2.72
+  Generation    1  Sir          fitness  -2.50
+  Generation    2  Tasir        fitness  -2.18
+  Generation    4  Fair         fitness  -2.02
+  Generation    5  Shara        fitness  -1.57
+  Generation   20  Hasan        fitness  -1.53
+  Generation   27  Shasan       fitness  -1.35
+ 
+Evolved names:
+   1. Shasan       fitness  -1.35  new  contains 'hasan' (good)
+   2. Samira       fitness  -1.41  new  contains 'sami' (exalted)
+   3. Salama       fitness  -1.41  new  contains 'salam' (peace)
+   4. Samisha      fitness  -1.40  new  contains 'sami' (exalted)
+   5. Shasanar     fitness  -1.41  new  contains 'hasan' (good)
+
+The step-by-step part shows selection at work: from the random "Nxikban" to "Shasan" in 27 generations, with no answer given. All five names are new (not in the list) and each contains a root with a meaning.
+Run 2: eight populations, default settings.
+python evolve_free_name.py --seed 5 --count 8
+
+Evolved names:
+   1. Shara        fitness  -1.57  new
+   2. Shan         fitness  -1.59  new
+   3. Sana         fitness  -1.61  already in the list
+   4. Shanama      fitness  -1.72  new
+   5. Shaman       fitness  -1.65  new
+   6. Shid         fitness  -1.73  new
+   7. Samana       fitness  -1.72  new
+   8. Shairan      fitness  -1.73  new
+
+Without --new-only, a population can arrive at a real name: "Sana" is in the list. The evolved names score about −1.3 to −1.7, so the formula rates them at least as name-like as typical real names.
+4. Three problems found while building it
+1. Repeating patterns: Looking only at letter pairs produced loops like "Shahasasa" and "Hasanana". The fix was to look at the two letters before each letter and to penalise repeated chunks.
+2. The best name was lost: Without keeping the best, a good name could disappear in the next generation. Each population now keeps the best name it ever found.
+3. Every population gave the same name: All eight populations climbed to "Shara", the single highest peak. The fix was the "taken" rule: each population must find a name not already found, which works like species filling different niches.
+5. Honest limits
+• Sound, not meaning: The formula makes names that sound right, but a computer does not know what a name means. "Shid" fits the patterns but means nothing. Meaning comes only from the 25 roots used by --meaning.
+• The list shapes the style: Most results start with "S" or "Sh" because those patterns are very common in the built-in list. A bigger or more varied list, given with --names, gives more variety. Train on Arabic names and the results sound Arabic; train on English names and they sound English.
+• Fixed environment: The list of names never changes during a run. Real environments change, which is what the later programs evolve_world.py and evolve_nature.py add.
+6. How it fits the repository
+Program	Target?	Fitness
+evolve_name.py	Yes, one fixed name	Letters matching the target
+evolve_free_name.py	No	Similarity to real names (letter-pattern formula)
+evolve_world.py / evolve_nature.py	No	Survival and reproduction in a changing world
+
+Options
+Option	What it does
+--count N	How many names (populations) to evolve; default 5
+--new-only	Skip names already in the list
+--meaning	Reward names containing a root with a known meaning
+--names file.txt	Use your own list of names, one per line
+--population, --generations, --mutation	Population size (200), generations (150), mutation rate (8%)
+--seed	Make a run repeatable
+
