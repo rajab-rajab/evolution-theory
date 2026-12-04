@@ -1,0 +1,325 @@
+"""
+Evolve a formula from data: genetic programming (symbolic regression).
+
+The same rules as the name programs - random start, selection, crossover and
+mutation - but each individual is a formula such as  2.01 * sqrt(L), and the
+"environment" is a table of measurements. A formula is fitter the closer its
+answers are to the data, and the shorter it is (Occam's razor):
+
+    Fitness (lower is better) = error + 0.003 * size
+    error = root-mean-square error / spread (standard deviation) of the data
+    size  = number of parts (numbers, variables, operators) in the formula
+
+A quarter of the data is held back and never used for selection. At the end
+the formula is tested on it, to check that it explains the data rather than
+memorising it.
+
+Usage:
+    python evolve_formula.py                      # pendulum: rediscover T = 2*pi*sqrt(L/g)
+    python evolve_formula.py --problem names      # a formula for evolve_name.py itself
+    python evolve_formula.py --data my.csv        # your own data (header row,
+                                                  # last column is the answer)
+    python evolve_formula.py --data my.csv --target marks
+    python evolve_formula.py --seed 3 --generations 80
+"""
+import argparse
+import csv
+import math
+import random
+import time
+
+import evolve_name
+
+BINARY = ["+", "-", "*", "/"]
+UNARY = ["sqrt", "log"]
+SIZE_PENALTY = 0.003
+MAX_SIZE = 40
+
+
+# ---------- formulas as trees ----------------------------------------------
+# A formula is a tuple:  ("const", 2.0)  ("var", "L")  ("sqrt", child)
+#                        ("+", left, right)
+
+def random_formula(variables, depth):
+    if depth == 0 or random.random() < 0.3:
+        if random.random() < 0.7:
+            return ("var", random.choice(variables))
+        return ("const", round(random.uniform(-5, 5), 2))
+    if random.random() < 0.2:
+        return (random.choice(UNARY), random_formula(variables, depth - 1))
+    return (random.choice(BINARY), random_formula(variables, depth - 1),
+            random_formula(variables, depth - 1))
+
+
+def calculate(f, row):
+    kind = f[0]
+    if kind == "const":
+        return f[1]
+    if kind == "var":
+        return row[f[1]]
+    if kind == "sqrt":
+        return math.sqrt(calculate(f[1], row))    # negative: invalid formula
+    if kind == "log":
+        return math.log(calculate(f[1], row))     # zero or negative: invalid
+    a, b = calculate(f[1], row), calculate(f[2], row)
+    if kind == "+":
+        return a + b
+    if kind == "-":
+        return a - b
+    if kind == "*":
+        return a * b
+    return a / b if abs(b) > 1e-9 else 1.0      # protected division
+
+
+def size(f):
+    return 1 if f[0] in ("const", "var") else 1 + sum(size(c) for c in f[1:])
+
+
+def paths(f, path=()):
+    """Every position in the formula, so a random part can be picked."""
+    yield path
+    if f[0] not in ("const", "var"):
+        for i, child in enumerate(f[1:], 1):
+            yield from paths(child, path + (i,))
+
+
+def get(f, path):
+    for i in path:
+        f = f[i]
+    return f
+
+
+def put(f, path, new):
+    if not path:
+        return new
+    i = path[0]
+    return f[:i] + (put(f[i], path[1:], new),) + f[i + 1:]
+
+
+def fold(f):
+    """Work out parts that contain only numbers, e.g. (2 * 3) becomes 6."""
+    if f[0] in ("const", "var"):
+        return f
+    children = tuple(fold(c) for c in f[1:])
+    f = (f[0],) + children
+    if all(c[0] == "const" for c in children):
+        try:
+            value = calculate(f, {})
+            if math.isfinite(value):
+                return ("const", value)
+        except (OverflowError, ValueError):
+            pass
+    return f
+
+
+def show(f, top=True):
+    kind = f[0]
+    if kind == "const":
+        return f"{f[1]:.4g}"
+    if kind == "var":
+        return f[1]
+    if kind in UNARY:
+        return f"{kind}({show(f[1], True)})"
+    text = f"{show(f[1], False)} {kind} {show(f[2], False)}"
+    return text if top else f"({text})"
+
+
+# ---------- evolution --------------------------------------------------------
+
+def error(f, rows, target, spread):
+    try:
+        total = 0.0
+        for row in rows:
+            total += (calculate(f, row) - row[target]) ** 2
+        rmse = math.sqrt(total / len(rows))
+    except (OverflowError, ValueError, ZeroDivisionError):
+        return math.inf
+    return rmse / spread if math.isfinite(rmse) else math.inf
+
+
+def score(f, rows, target, spread):
+    s = size(f)
+    return error(f, rows, target, spread) + SIZE_PENALTY * s + \
+        (10 if s > MAX_SIZE else 0)
+
+
+def mutate(f, variables):
+    """Copying errors: change a number, swap an operator, or regrow a part."""
+    path = random.choice(list(paths(f)))
+    part = get(f, path)
+    roll = random.random()
+    if part[0] == "const" and roll < 0.6:
+        v = part[1]
+        return put(f, path, ("const", v + random.gauss(0, 0.1 * abs(v) + 0.1)))
+    if part[0] in BINARY and roll < 0.3:
+        return put(f, path, (random.choice(BINARY),) + part[1:])
+    return put(f, path, random_formula(variables, 2))
+
+
+def crossover(mother, father):
+    """The child is the mother with one part replaced by a part of the father."""
+    donor = get(father, random.choice(list(paths(father))))
+    return put(mother, random.choice(list(paths(mother))), donor)
+
+
+def tune_numbers(f, rows, target, spread, tries=20):
+    """Small hill-climb on the numbers of the best formula."""
+    best, best_score = f, score(f, rows, target, spread)
+    for _ in range(tries):
+        consts = [p for p in paths(best) if get(best, p)[0] == "const"]
+        if not consts:
+            break
+        p = random.choice(consts)
+        v = get(best, p)[1]
+        trial = put(best, p, ("const", v + random.gauss(0, 0.05 * abs(v) + 0.01)))
+        s = score(trial, rows, target, spread)
+        if s < best_score:
+            best, best_score = trial, s
+    return best
+
+
+def evolve(rows, variables, target, args):
+    spread = statistics_spread([r[target] for r in rows])
+    population = [fold(random_formula(variables, random.randint(1, 4)))
+                  for _ in range(args.population)]
+    best, best_score = None, math.inf
+    for generation in range(args.generations + 1):
+        scored = sorted(((score(f, rows, target, spread), i, f)
+                         for i, f in enumerate(population)))
+        if scored[0][0] < best_score:
+            best_score, best = scored[0][0], scored[0][2]
+            print(f"Generation {generation:3d}  error {error(best, rows, target, spread):.4f}"
+                  f"  size {size(best):2d}  {target} = {show(best)}")
+        if generation == args.generations:
+            break
+        best = tune_numbers(best, rows, target, spread)
+        best_score = score(best, rows, target, spread)
+
+        def parent():
+            return min(random.sample(scored, 5))[2]
+        children = [best]                                   # keep the best
+        while len(children) < args.population:
+            r = random.random()
+            if r < 0.6:
+                child = crossover(parent(), parent())
+            else:
+                child = parent()
+            if r >= 0.6 or random.random() < 0.3:
+                child = mutate(child, variables)
+            children.append(fold(child))
+        population = children
+    return best
+
+
+def statistics_spread(values):
+    mean = sum(values) / len(values)
+    sd = math.sqrt(sum((v - mean) ** 2 for v in values) / len(values))
+    return sd if sd > 0 else 1.0
+
+
+# ---------- data -------------------------------------------------------------
+
+def pendulum_data():
+    """Swing time T of pendulums of length L (metres), with 1% measuring error."""
+    rows = []
+    for i in range(1, 31):
+        length = i * 0.1
+        t = 2 * math.pi * math.sqrt(length / 9.81)
+        rows.append({"L": round(length, 2), "T": t * (1 + random.gauss(0, 0.01))})
+    return rows, ["L"], "T", "T = 2 * pi * sqrt(L / 9.81) = 2.006 * sqrt(L)"
+
+
+def quiet_name_run(letters):
+    """One silent run of evolve_name.py's evolution; returns generations."""
+    target = "".join(random.choice(evolve_name.ALPHABET) for _ in range(letters))
+    population = [evolve_name.random_dna(target) for _ in range(100)]
+    for generation in range(2000):
+        if max(evolve_name.fitness(d, target) for d in population) == letters:
+            return generation
+        population = [evolve_name.mutate(evolve_name.crossover(
+            evolve_name.pick_parent(population, target),
+            evolve_name.pick_parent(population, target)), 0.05)
+            for _ in range(100)]
+    return 2000
+
+
+def names_data(runs):
+    """Average generations evolve_name.py needs for names of 2 to 16 letters."""
+    print(f"Running evolve_name.py {runs} times for each name length 2 to 16 "
+          f"(population 100, mutation 5%)...")
+    rows = []
+    for letters in range(2, 17):
+        gens = [quiet_name_run(letters) for _ in range(runs)]
+        rows.append({"L": letters, "G": sum(gens) / runs})
+    print("  " + "  ".join(f"L={r['L']}: {r['G']:.1f}" for r in rows) + "\n")
+    p = 1 - (1 - 0.05 / 26) ** 100
+    hand = f"G = (ln L + 0.5772) / {p:.3f}   (hand-made best-case formula, k = L)"
+    return rows, ["L"], "G", hand
+
+
+def csv_data(path, target):
+    with open(path, newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        columns = reader.fieldnames
+        rows = [{k: float(v) for k, v in row.items()} for row in reader]
+    target = target or columns[-1]
+    variables = [c for c in columns if c != target]
+    return rows, variables, target, None
+
+
+# ---------- main -------------------------------------------------------------
+
+def main():
+    parser = argparse.ArgumentParser(description="Evolve a formula from data.")
+    parser.add_argument("--problem", choices=["pendulum", "names"],
+                        default="pendulum")
+    parser.add_argument("--data", help="CSV file with a header row")
+    parser.add_argument("--target", help="column to predict (default: last)")
+    parser.add_argument("--population", type=int, default=300)
+    parser.add_argument("--generations", type=int, default=60)
+    parser.add_argument("--runs", type=int, default=30,
+                        help="runs per name length for --problem names")
+    parser.add_argument("--seed", type=int)
+    args = parser.parse_args()
+    if args.seed is not None:
+        random.seed(args.seed)
+
+    if args.data:
+        rows, variables, target, known = csv_data(args.data, args.target)
+    elif args.problem == "names":
+        rows, variables, target, known = names_data(args.runs)
+    else:
+        rows, variables, target, known = pendulum_data()
+
+    random.shuffle(rows)
+    cut = max(1, len(rows) * 3 // 4)
+    train, test = rows[:cut], rows[cut:] or rows[:1]
+    print(f"Data: {len(rows)} rows, variables {', '.join(variables)}, "
+          f"predicting {target}. {len(train)} rows used for evolution, "
+          f"{len(test)} held back for testing.")
+    print(f"Population {args.population}, {args.generations} generations.\n")
+
+    start = time.time()
+    best = evolve(train, variables, target, args)
+    spread = statistics_spread([r[target] for r in rows])
+
+    print(f"\nEvolved formula:  {target} = {show(best)}")
+    print(f"Error on the {len(train)} rows used: "
+          f"{error(best, train, target, spread):.4f}   "
+          f"error on the {len(test)} held-back rows: "
+          f"{error(best, test, target, spread):.4f}")
+    print("(error is the typical miss divided by the spread of the data; "
+          "0 is perfect)")
+    if known:
+        print(f"For comparison:   {known}")
+        if args.problem == "names" and not args.data:
+            p = 1 - (1 - 0.05 / 26) ** 100
+            hand = ("/", ("+", ("log", ("var", "L")), ("const", 0.5772)),
+                    ("const", p))
+            print(f"Hand-made formula's error on all rows: "
+                  f"{error(hand, rows, target, spread):.4f}")
+    print(f"Time: {time.time() - start:.1f} s")
+
+
+if __name__ == "__main__":
+    main()
