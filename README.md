@@ -20,3 +20,12 @@ python evolve_nature.py --seed 7 --predators --climate stable
 python evolve_nature.py --seeds 5 --steps 2000
 python validate_nature.py
 ```
+
+## Papers: Muslim scholars and evolution
+
+Two short papers, each in Urdu and English, as Word (`.docx`), PDF (`.pdf`) and text (`.txt`).
+
+| Paper | Files | What it covers |
+|---|---|---|
+| Evolution Theory and the Work of Muslim Scholars | `Muslim_Scholars_Evolution_Theory_English.*`, `Muslim_Scholars_Evolution_Theory_Urdu.*` | Classical thinkers (al-Jahiz, Ikhwan al-Safa, Ibn Miskawayh, al-Tusi, Rumi, Ibn Khaldun), the response to Darwin (Sir Sayyid, al-Afghani, al-Jisr, Iqbal, Maududi), contemporary scholars, the Quranic verses most discussed, and the four main positions today. |
+| Al-Farabi, Ibn Sina, Ikhwan al-Safa, Ibn Miskawayh and Ibn Khaldun | `Farabi_Ibn_Sina_Ikhwan_Miskawayh_Ibn_Khaldun_English.*`, `Farabi_Ibn_Sina_Ikhwan_Miskawayh_Ibn_Khaldun_Urdu.*` | Al-Farabi's ladder of beings and how the four later thinkers built on it: Ibn Sina on fossils and deep time, the Ikhwan's linking beings, Ibn Miskawayh's detailed steps, and Ibn Khaldun's "preparedness" and environment. Each section notes where these ideas differ from modern evolution. |
