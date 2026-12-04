@@ -1,0 +1,90 @@
+﻿Evolving Formulas from Data: Genetic Programming
+The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered the law of the pendulum, and it found a formula for the name program that was more accurate than the one worked out by hand. It also explains what such a formula can and cannot prove.
+1. From letters to formulas
+The method is called genetic programming, or symbolic regression. It works exactly like the name programs, with formulas in place of letters:
+Name program	Formula evolution
+Genome = a string of letters	Genome = a formula, e.g. 2.01 * sqrt(L)
+Mutation = change a letter	Mutation = change a number, swap an operator (+, −, ×, ÷), or regrow a part
+Crossover = join two halves of names	Crossover = replace a part of one formula with a part of another
+Environment = the target name, or real names	Environment = real data (measurements)
+Fitness = matching or name-like letters	Fitness = how close the answers are to the data, minus a penalty for long formulas
+
+Formulas are built from numbers, the variables in the data, the four operators, square root and logarithm.
+2. The fitness formula
+Fitness (lower is better) = error + 0.003 × size
+error = root-mean-square error ÷ spread (standard deviation) of the data
+• error: The typical miss, divided by how much the data varies. 0 is perfect; 1 is no better than always guessing the average.
+• size: The number of parts (numbers, variables and operators) in the formula. The penalty is Occam's razor: of two formulas that fit equally well, the simpler one wins. Without it, evolution builds huge formulas that memorise the data instead of explaining it.
+• Held-back data: A quarter of the data is never used for selection. At the end the formula is tested on it. If it does well there too, it explains the data rather than memorising it.
+Each generation the best formula is kept, and its numbers are fine-tuned by small trial changes. Square roots and logarithms of negative numbers make a formula invalid, so results read honestly.
+3. Test 1: rediscovering the pendulum law
+The program was given 30 measurements of pendulum swing time T for lengths L from 0.1 to 3 metres, each with 1% measuring error. It was given no physics.
+python evolve_formula.py --seed 1
+
+Data: 30 rows, variables L, predicting T. 22 rows used for evolution, 8 held back for testing.
+Population 300, 60 generations.
+ 
+Generation   0  error 0.2905  size 10  T = sqrt((L - -1.439) + ((L + L) - 0.2838))
+Generation   1  error 0.2749  size  5  T = (L / L) + L
+Generation   3  error 0.1312  size  6  T = (L / sqrt(L)) * 2.101
+Generation  16  error 0.0249  size  4  T = sqrt(L) * 2.013
+ 
+Evolved formula:  T = sqrt(L) * 2.013
+Error on the 22 rows used: 0.0258   error on the 8 held-back rows: 0.0278
+For comparison:   T = 2 * pi * sqrt(L / 9.81) = 2.006 * sqrt(L)
+Time: 1.4 s
+
+Evolution found T = 2.013 × √L in 16 generations. The true law is T = 2π√(L/g) = 2.006 × √L. The small difference comes from the 1% measuring error. The error on the held-back rows (0.028) is almost the same as on the rows used (0.026), so the formula works on data it never saw.
+4. Test 2: a formula for the name program
+The program ran evolve_name.py 30 times for each name length from 2 to 16 letters (population 100, mutation 5%), recorded the average number of generations, and evolved a formula for it.
+python evolve_formula.py --problem names --seed 1
+
+Running evolve_name.py 30 times for each name length 2 to 16 (population 100, mutation 5%)...
+  L=2: 1.3  L=3: 3.2  L=4: 5.5  L=5: 7.3  L=6: 8.1  L=7: 10.4  L=8: 12.5  L=9: 14.5
+  L=10: 18.9  L=11: 21.9  L=12: 22.9  L=13: 26.5  L=14: 26.9  L=15: 31.8  L=16: 32.7
+ 
+Data: 15 rows, variables L, predicting G. 11 rows used for evolution, 4 held back for testing.
+Population 300, 60 generations.
+ 
+Generation   0  error 0.2169  size  6  G = (-2.3 + L) * log(L)
+Generation   1  error 0.1830  size  7  G = (-3.73 / L) + (L + L)
+Generation  27  error 0.1364  size  8  G = ((-3.995 + sqrt(L)) + L) + L
+Generation  56  error 0.1099  size 11  G = ((-4.525 + ((-2.4 - L) / -3.51)) + L) + L
+ 
+Evolved formula:  G = ((-4.604 + ((-1.221 - L) / -3.437)) + L) + L
+Error on the 11 rows used: 0.1110   error on the 4 held-back rows: 0.0934
+For comparison:   G = (ln L + 0.5772) / 0.175   (hand-made best-case formula, k = L)
+Hand-made formula's error on all rows: 0.7017
+
+Simplified by hand, the evolved formula is:
+G ≈ 2.29 × L − 4.25
+about 2.3 extra generations for every extra letter. Its error on the held-back rows was 0.09. The hand-made best-case formula from the earlier paper, A Formula for Evolution, had an error of 0.70.
+What this means: the hand-made formula assumed that letters already correct stay correct. In real runs, 5% mutation keeps breaking correct letters, so the number of generations grows roughly in a straight line with the length of the name, not slowly like ln L. Evolution found a fact about the program that our own formula missed. It is still a fit to this data, not a proof.
+5. Two fixes made during testing
+1. Square roots of negative numbers: At first, square root quietly ignored minus signs, so the pendulum result read √(−4.05 × L). Square roots and logarithms of negative numbers now make a formula invalid.
+2. Noisy data: With only 5 runs per name length the averages were noisy and the held-back error was 0.70. With 30 runs per length (now the default, about 13 seconds) it fell to 0.09.
+6. Using your own data
+python evolve_formula.py --data my_data.csv --target marks
+
+The file needs a header row and numbers only; by default the last column is the one to predict. For example, columns of study hours, attendance and marks would let evolution look for the formula that links them.
+7. Honest limits
+• It needs data: No data means no environment, so nothing to select on.
+• A fit is not a proof: A formula can fit one set of data and fail on new data. The held-back test helps, but it is not a mathematical proof. Evolution can find formulas; it cannot prove theorems.
+• It does not explain why: It finds what relationship holds. Understanding why still needs human reasoning.
+• Formulas are not simplified: Results can look messier than they are, like the names formula above, which simplifies to 2.29 × L − 4.25.
+8. Real-world examples of the same method
+• John Koza (1992): Founded genetic programming; evolved programs later produced circuit designs that matched human patents.
+• Schmidt and Lipson (2009, Science): Their program Eureqa rediscovered laws of physics, such as conservation of energy, from motion data of swinging pendulums.
+• NASA (2006): An evolved antenna design flew on the ST5 satellites.
+• AI Feynman (2020) and PySR: Rediscovered about 100 equations from the Feynman Lectures on Physics from data alone.
+Options
+Option	What it does
+--problem pendulum	Rediscover the pendulum law (default)
+--problem names	Find a formula for the generations evolve_name.py needs
+--runs N	Runs per name length for --problem names (default 30)
+--data file.csv	Use your own data
+--target column	Column to predict (default: the last column)
+--population, --generations	Population size (300) and generations (60)
+--seed	Make a run repeatable
+
+evolve_formula.py uses parts of evolve_name.py, so keep the two files in the same folder.
