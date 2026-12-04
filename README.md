@@ -8,6 +8,7 @@ Teaching models of evolution, written in plain Python (3.10+, no extra packages)
 |---|---|
 | `evolve_name.py` | Version 1: evolves a name from random letters (has a target). |
 | `evolve_name_formula.py` | Version 1 with `--predict`: prints a formula's estimate of the generations needed and compares it with the actual run. See `Formula_for_Evolution_Name_Program.*`. |
+| `evolve_free_name.py` | Evolves new, name-like names with no target. Fitness comes from letter patterns learned from 177 real names (or your own list with `--names`). Options: `--count`, `--new-only`, `--meaning` (rewards roots such as *noor*, light, and *salam*, peace). |
 | `evolve_world.py` | Version 2: creatures on a 40-cell strip with an ice age, no target. Options for genome size, sex, males, parasites, competition. |
 | `evolve_nature.py` | Version 3: built to follow real biology - diploid genes on chromosomes with crossing over, traits from many genes, realistic harmful mutations, a 20 x 30 map with seasons and an ice age, parasites, and evolving predators (`--predators`). |
 | `validate_nature.py` | Checks version 3's genetics against 8 laws of population genetics (Hardy-Weinberg, Haldane's map law, drift, fixation, mutation load, breeder's equation, molecular clock). |
