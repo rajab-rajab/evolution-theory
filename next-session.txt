@@ -17,7 +17,21 @@ Evolving Formulas paper (English + Urdu) includes all of it.
 evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
 paper has a section 7 pointing to the new results. evolve_formula.py also
 prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
-  - Journal paper (most urgent): READY TO SUBMIT. Author Rajab Ali Baig,
+  - JOSE paper (no fees) - DRAFTED 2026-12-07 (commit 287af7c, pushed):
+    paper/jose/paper.md (~1066 words: summary, statement of need, learning
+    objectives + exact command for all 8 lessons, design, story, AI-use
+    statement, Figshare DOI) and paper/jose/paper.bib (10 refs; DOIs for
+    Gregory 2009 and Smith 2016 checked). BEFORE SUBMITTING the user must:
+      1. Fill the marked gap in "Experience of use" after using some lessons
+         with a class (which lessons, students, level, time, what was hard).
+         Do not invent this.
+      2. Decide on CC-BY for the lesson text (TEACHING_GUIDE.md); the repo
+         is MIT only. A README line would cover it.
+      3. Submit at https://jose.theoj.org with the GitHub account
+         (rajab-rajab); review is public on GitHub.
+  - bioRxiv: the user submitted the full paper 2026-12-07; add its DOI
+    here and to README when the posting email arrives.
+  - Journal paper (full): READY TO SUBMIT. Author Rajab Ali Baig,
     school affiliation, archive on Figshare (Zenodo is not available in
     Pakistan; OSF no longer stores files): DOI 10.6084/m9.figshare.35241208,
     version 2 = ZIP of tag v1.2 + Git bundle with history; DOI filled into
