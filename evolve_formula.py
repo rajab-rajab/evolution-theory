@@ -17,6 +17,7 @@ memorising it.
 Usage:
     python evolve_formula.py                      # pendulum: rediscover T = 2*pi*sqrt(L/g)
     python evolve_formula.py --problem fall       # free fall, with an unused variable
+    python evolve_formula.py --problem kepler     # real planets: Kepler's third law
     python evolve_formula.py --problem ohm        # Ohm's law in mA, with an unused variable
     python evolve_formula.py --problem names      # a formula for evolve_name.py itself
     python evolve_formula.py --data my.csv        # your own data (header row,
@@ -244,6 +245,26 @@ def fall_data():
     return rows, ["t", "m"], "d",         "d = 0.5 * 9.81 * t^2 = 4.905 * t * t   (m has no effect)"
 
 
+# name, a = average distance from the Sun (AU), T = orbit time (years),
+# M = mass (Earth masses). Standard published values, rounded.
+SOLAR_SYSTEM = [
+    ("Mercury", 0.3871, 0.2408, 0.0553), ("Venus", 0.7233, 0.6152, 0.815),
+    ("Earth", 1.0000, 1.0000, 1.0), ("Mars", 1.5237, 1.8809, 0.107),
+    ("Ceres", 2.7675, 4.60, 0.000157), ("Jupiter", 5.2034, 11.862, 317.8),
+    ("Saturn", 9.5371, 29.457, 95.2), ("Halley's comet", 17.834, 75.32, 3.7e-11),
+    ("Uranus", 19.191, 84.011, 14.5), ("Neptune", 30.069, 164.79, 17.1),
+    ("Pluto", 39.482, 247.94, 0.0022), ("Haumea", 43.218, 284.12, 0.00067),
+    ("Makemake", 45.430, 306.21, 0.0005), ("Eris", 67.864, 559.07, 0.0028),
+]
+
+
+def kepler_data():
+    """Real orbits of 14 bodies around the Sun. Their own mass M has almost
+    no effect on the orbit time: evolution must learn to leave it out."""
+    rows = [{"a": a, "M": m, "T": t} for _, a, t, m in SOLAR_SYSTEM]
+    return rows, ["a", "M"], "T",         "T = a * sqrt(a) = a^1.5   (Kepler's third law, T^2 = a^3; M no effect)"
+
+
 def ohm_data():
     """Current I in milliamps through resistors R (ohms) at voltages V (volts):
     40 random circuits, with 1% measuring error. Room temperature C (15-35)
@@ -300,7 +321,7 @@ def csv_data(path, target):
 
 def main():
     parser = argparse.ArgumentParser(description="Evolve a formula from data.")
-    parser.add_argument("--problem", choices=["pendulum", "fall", "ohm", "names"],
+    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "names"],
                         default="pendulum")
     parser.add_argument("--data", help="CSV file with a header row")
     parser.add_argument("--target", help="column to predict (default: last)")
@@ -319,6 +340,8 @@ def main():
         rows, variables, target, known = names_data(args.runs)
     elif args.problem == "fall":
         rows, variables, target, known = fall_data()
+    elif args.problem == "kepler":
+        rows, variables, target, known = kepler_data()
     elif args.problem == "ohm":
         rows, variables, target, known = ohm_data()
     else:

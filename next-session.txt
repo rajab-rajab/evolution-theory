@@ -38,7 +38,17 @@ A. SCIENCE - find the law behind measurements
           Seed 3 stuck in a local optimum: (2t + sqrt(t)) * 2t - t (no
           constant), held-back error 0.033; 200 generations did not help
           (0.040). Easier than Ohm's law (one variable, one constant).
-   Next:  - Kepler's third law from real planet data: T^2 proportional to a^3
+   Done:  Kepler's third law from REAL data (session 4). python
+          evolve_formula.py --problem kepler --seed N. 14 bodies (8 planets,
+          Ceres, Pluto, Haumea, Makemake, Eris, Halley's comet): a in AU,
+          T in years, mass M in Earth masses (almost no effect). Values typed
+          from memory (standard published figures, not checked against a
+          source); all agree with T = a^1.5 within 0.1%. Default 60
+          generations: seeds 1-5 ALL found T = a * sqrt(a) exactly (found at
+          generation 1-29), held-back error 0.0000-0.0003, mass dropped.
+          Limit: error is dominated by far bodies (Eris 559 years vs Mercury
+          0.24); with messier data, fit log T against log a instead.
+   Next:  - science line A is done for now (pendulum, free fall, Ohm, Kepler)
           - maybe make 200 generations the default for 2+ variables
 
 B. TEACHING - study hours and marks
@@ -81,7 +91,8 @@ SESSION 4 (2026-12-07)
 ----------------------
 evolve_formula.py: added --problem ohm (Ohm's law, see plan A). Pendulum
 --seed 1 still reproduces exactly. Committed and pushed (3bc1ce8).
-Then added --problem fall (free fall, see plan A).
+Then added --problem fall (free fall) and --problem kepler (real planet
+data), see plan A. Next: plan B (needs student data) or plan C.
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
