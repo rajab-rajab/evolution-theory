@@ -15,12 +15,14 @@ hand formula H4 matches the evolved formulas on fresh data (0.23), H5 adds
 the error threshold (right about STUCK in 39/42 fresh settings), and the
 Evolving Formulas paper (English + Urdu) includes all of it.
 evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
-paper has a section 7 pointing to the new results. Choose one:
+paper has a section 7 pointing to the new results. evolve_formula.py also
+prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
   - Journal paper (most urgent): affiliation + Zenodo DOI; collection
     deadline 20 January 2027 (see section 0).
   - Plan B: needs an anonymous CSV of student data from the user first.
   - The user should read the Urdu text Claude added this session: the
-    Evolving Formulas paper (three updates) and section 7 of the Formula
+    Evolving Formulas paper (three updates, plus the reworded limit
+    "Simplifying is basic" in section 11) and section 7 of the Formula
     for Evolution paper (Claude's translation).
 
 
@@ -44,7 +46,8 @@ A. SCIENCE - find the law behind measurements
           seeds 2, 4, 5 failed (error ~0.15), using C to fit the noise.
           First version (amps, no C) was too easy: I = V / R appeared in the
           random generation 0 in 4 of 5 seeds - so it was made harder.
-          Evolution writes 1000 as e.g. 53.48 * 18.89 (needs simplifying).
+          Evolution writes 1000 as e.g. 53.48 * 18.89; the program now
+          also prints it simplified: I = 1010 * V / R.
    Done:  free fall + an unused variable (session 4). python evolve_formula.py
           --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
           ball mass m 0.1-10 kg (no effect - Galileo). True law
@@ -270,9 +273,10 @@ evolve_formula.py: after "Evolved formula" it prints "Simplified": the formula
    (53.47 / R) * (V * 18.9) -> 1010 * V / R; sqrt(a) * a -> a^1.5; names
    -> 2.291 * L - 4.248; stuck free-fall seed 3 -> 4 t^2 + 2 t^1.5 - 0.4674 t
    - 0.7337 sqrt(t). A bug (division by a sum as power +1) was caught by
-   that same-answers check during testing and fixed.
+   that same-answers check during testing and fixed. (2b0d52e)
    The Evolving Formulas paper's limit "Formulas are not simplified" was
-   reworded to "Simplifying is basic" (English + Urdu, docx/pdf/txt).
+   reworded to "Simplifying is basic" (English + Urdu, docx/pdf/txt);
+   copies refreshed in 9tg-10th-2026-2027. (f7d4466)
 All work committed and pushed to main.
 
 
