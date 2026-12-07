@@ -13,15 +13,17 @@ START HERE NEXT TIME (2026-12-07)
 Plans A (science laws) and C (formulas for the name program) are DONE:
 hand formula H4 matches the evolved formulas on fresh data (0.23), H5 adds
 the error threshold (right about STUCK in 39/42 fresh settings), and the
-Evolving Formulas paper (English + Urdu) includes all of it. Choose one:
+Evolving Formulas paper (English + Urdu) includes all of it.
+evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
+paper has a section 7 pointing to the new results. Choose one:
   - Journal paper (most urgent): affiliation + Zenodo DOI; collection
     deadline 20 January 2027 (see section 0).
   - Plan B: needs an anonymous CSV of student data from the user first.
-  - The user should read the Urdu text added to the Evolving Formulas
-    paper this session (Claude's translation, three updates).
+  - The user should read the Urdu text Claude added this session: the
+    Evolving Formulas paper (three updates) and section 7 of the Formula
+    for Evolution paper (Claude's translation).
   - Possible small extra (only if wanted): simplify formulas before
     printing in evolve_formula.py.
-
 
 
 NEXT SESSION PLAN (written 2026-12-05, updated 2026-12-07) - EVOLVING FORMULAS
@@ -256,12 +258,14 @@ evolve_name_formula.py --predict now uses H5 (imported from name_run_data.py):
    typical-run prediction, threshold m / mutation letters, STUCK warning,
    old formula shown for comparison, note outside populations 50-200 /
    mutation 1-10%. Seed 7 "Rajab Ali Baig": H5 23, actual 23 (old 16).
-   Runs without --predict unchanged (same random numbers).
+   Runs without --predict unchanged (same random numbers). (c13beb2)
 Paper Formula_for_Evolution_Name_Program (English + Urdu): new section 7
    "Update: what later tests showed" (best-case formula error 0.70 vs H4
    0.23; real threshold load ~2, ~41 letters not 22; --predict now uses
-   H5). Copies refreshed in 9tg-10th-2026-2027.
-All work committed and pushed to main.
+   H5). Copies refreshed in 9tg-10th-2026-2027. (8fba813)
+   The rest of that paper is unchanged, including the old --predict output
+   in section 3, so readers see what the original formula said.
+All work committed and pushed to main (last commit before this note 8fba813).
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
