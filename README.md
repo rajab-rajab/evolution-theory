@@ -2,7 +2,7 @@
 
 Teaching models of evolution, written in plain Python (3.10+, no extra packages).
 
-**Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.2`. Licensed under the MIT License (see `LICENSE`).
+**Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.2`. The code is licensed under the MIT License (see `LICENSE`); the lesson text in `TEACHING_GUIDE.md` is licensed under CC BY 4.0 (see `LICENSE-lessons.md`).
 
 | File | What it is |
 |---|---|

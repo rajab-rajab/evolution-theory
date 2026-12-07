@@ -1,5 +1,7 @@
 # Teaching Guide - Evolution Models v1.2
 
+*This guide is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see `LICENSE-lessons.md`); the code is under the MIT License.*
+
 Eight lessons. Each one gives the exact command, what it measured when tested, the assumptions built into the model, and what it **cannot** show. v1.1 replaces v1.0 after Codex's review: it fixes a mating bug in version 2 and tightens the wording.
 
 ## Setup

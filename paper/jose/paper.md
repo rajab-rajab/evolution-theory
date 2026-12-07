@@ -151,8 +151,9 @@ two systems, approved every release, and am responsible for the content.
 
 # Availability
 
-The software is released under the MIT License at
-<https://github.com/rajab-rajab/evolution-theory> (tag v1.2). Version 1.2,
+The code is released under the MIT License and the lesson text in
+`TEACHING_GUIDE.md` under CC BY 4.0, at
+<https://github.com/rajab-rajab/evolution-theory> (code: tag v1.2). Version 1.2,
 with its full Git history, is archived on Figshare [@baig2026].
 
 # References
