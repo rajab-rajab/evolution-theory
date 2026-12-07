@@ -1,6 +1,6 @@
 NEXT SESSION - EVOLUTION THEORY
 ===============================
-Started 2026-11-30; last updated 2026-12-07 (end of session 4). Point Claude
+Started 2026-11-30; last updated 2026-12-08 (session 4). Point Claude
 at this file ("read next session txt") to carry on from here.
 
 Folder: C:\Users\RAJAB BAIG\Documents\GitHub\BAIG\Evolution Theory
@@ -8,7 +8,7 @@ GitHub: https://github.com/rajab-rajab/evolution-theory (public; code MIT, TEACH
         This folder is its own git repo (separate from the BAIG repo).
 
 
-START HERE NEXT TIME (2026-12-07)
+START HERE NEXT TIME (2026-12-08)
 ---------------------------------
 Plans A (science laws) and C (formulas for the name program) are DONE:
 hand formula H4 matches the evolved formulas on fresh data (0.23), H5 adds
