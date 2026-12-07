@@ -144,6 +144,21 @@ A. SCIENCE - find the law behind measurements
           seed 2 stayed stuck on M*m^1.5/r^2 + 4.64*M*sqrt(m)/r^2 (0.027).
           So 4/5 seeds found Newton's law, with the right powers
           (M^1, m^1, r^-2) every time it succeeded.
+   Done:  Einstein's gravity (2026-12-08): gravitational time dilation,
+          rate = sqrt(1 - 2GM/(rc^2)) = sqrt(1 - 2.954 * M / r), M in solar
+          masses (1-10), r in km, 1.5-30 Schwarzschild radii, 0.1% error.
+          python evolve_formula.py --problem einstein --seed N.
+          NOT FOUND: no seed found the square root, at 60 or 200
+          generations (population 300) or 300 generations with population
+          1000. Held-back error of the true formula 0.009-0.017.
+          Best with population 1000: seeds 1 and 5 found
+          rate = (r - 2.44 M) / (r - M) (error 0.013 and 0.025), which
+          for small M/r is 1 - 1.44 M/r, close to the true start
+          1 - 1.477 M/r; seed 4 found the weak-field (Newton-like) form
+          rate = 1 - 1.556 M/r (error 0.22). Pop 300 runs: errors
+          0.04-0.50. So evolution finds good approximations that depend on
+          M/r, but not Einstein's exact form. Ideas not yet tried: give r/M
+          as a variable, or more rows near the black hole.
    Done:  free fall + an unused variable (session 4). python evolve_formula.py
           --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
           ball mass m 0.1-10 kg (no effect - Galileo). True law
