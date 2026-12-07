@@ -17,12 +17,20 @@ Evolving Formulas paper (English + Urdu) includes all of it.
 evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
 paper has a section 7 pointing to the new results. evolve_formula.py also
 prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
-  - Journal paper (most urgent): author now Rajab Ali Baig and school
-    affiliation filled in, and archived on Figshare (Zenodo is not available
-    in Pakistan; OSF no longer stores files): DOI 10.6084/m9.figshare.35241208
-    (public, MIT, ZIP of tag v1.2), filled into the manuscript (2026-12-07);
-    collection
-    deadline 20 January 2027 (see section 0).
+  - Journal paper (most urgent): READY TO SUBMIT. Author Rajab Ali Baig,
+    school affiliation, archive on Figshare (Zenodo is not available in
+    Pakistan; OSF no longer stores files): DOI 10.6084/m9.figshare.35241208,
+    version 2 = ZIP of tag v1.2 + Git bundle with history; DOI filled into
+    the manuscript, .docx/.pdf rebuilt (all 2026-12-07).
+    NOT SUBMITTED - the user cannot pay the fee. Developmental Biology
+    Advances charges an APC of GBP 1,990 / USD 2,690 if accepted (submitting
+    means agreeing to pay unless a full waiver is granted). A draft was
+    filled in on submission.springernature.com (files, cover letter, authors)
+    but NOT submitted; it can be deleted or left. paper/cover_letter.md/.docx
+    were written for it. Next: choose a journal with no author fee (e.g.
+    Journal of Open Source Education, JOSE - check its current policy), or a
+    free preprint (bioRxiv), or ask Springer about a full waiver BEFORE
+    submitting.
   - Plan B: needs an anonymous CSV of student data from the user first.
   - The user should read the Urdu text Claude added this session: the
     Evolving Formulas paper (three updates, plus the reworded limit
@@ -206,13 +214,12 @@ C. OWN REPOSITORY - a formula about evolution
           H4 vs H5 table, findings. English PDF now 7 pages, Urdu 8.
    Next:  - plan C is complete for now
 
-Possible improvements to evolve_formula.py (only if a task needs them):
-   simplify formulas before printing (e.g. ((-4.604 + ((-1.221 - L) / -3.437))
-   + L) + L is really 2.29*L - 4.25; (53.48 / R) * (V * 18.89) is really
-   1010 * V / R); allow pi as a constant.
+Possible improvement to evolve_formula.py (only if a task needs it):
+   allow pi as a constant. (Simplifying formulas before printing: DONE,
+   commit 2b0d52e.)
 
-Still waiting (unchanged from session 2): the journal paper in paper/ needs
-the affiliation and a Zenodo DOI before submission; collection deadline
+Journal paper in paper/: affiliation and Figshare DOI added 2026-12-07 (see
+section 0); only the upload to the journal is left; collection deadline
 20 January 2027 (see section 0).
 
 
@@ -317,7 +324,7 @@ THE MODEL IS FINISHED (teaching release). Latest tag: v1.2
     Start with TEACHING_GUIDE.md: 8 tested lessons (command, seed, measured
     result, assumptions, what it cannot show).
 
-THE RESEARCH PAPER IS READY BUT NOT SUBMITTED (author paused, 2026-12-02).
+THE RESEARCH PAPER IS READY TO SUBMIT (finished 2026-12-07; not yet uploaded).
     Target: Developmental Biology Advances (Springer), Evolution, Education,
     and Outreach section; collection "Advances in Evolution Education:
     Teaching, Learning, and Assessment"; article type Research.
@@ -337,9 +344,14 @@ THE RESEARCH PAPER IS READY BUT NOT SUBMITTED (author paused, 2026-12-02).
          (Original plan: a public archive with a DOI, e.g. Zenodo from the GitHub
          release, plus a Git bundle: git bundle create evolution-theory.bundle --all)
          and fill the [repository name] / [version] / [DOI] placeholders.
-      3. Rebuild: node paper/build_docx.js ; re-export the PDF; final look.
-      4. Upload manuscript_DBA.docx + additional_file_1.txt.
-    Codex's last verdict: ready once the affiliation and DOI are added.
+      3. DONE 2026-12-07: rebuilt with node paper/build_docx.js (initials
+         RAB, reference 5 "Baig RA"); PDF re-exported with LibreOffice
+         (20 pages; shows a stray line number in the footer, so export
+         the PDF from Word if one is needed).
+      4. Upload: STOPPED 2026-12-07 - the APC (GBP 1,990 if accepted) cannot
+         be paid. Pick a no-fee journal instead (see START HERE).
+    Codex's last verdict: ready once the affiliation and DOI are added
+    (both now added).
 
 HOW WE WORK (see section 6): Claude builds and runs; ChatGPT/Codex reviews
 (design once, results once per round); the user relays between them.
@@ -962,6 +974,7 @@ RESEARCH PAPER (2026-12-02) - submission paused by the author
     Teaching" (tab 1 working draft, tab 2 submission version).
     Reviewed by Codex through three rounds; last verdict: ready after
     the affiliation and a public archive DOI are added.
+    UPDATE 2026-12-07: items 1-3 below are DONE (see section 0); only 4 is left.
     TO DO BEFORE SUBMITTING:
       1. Affiliation placeholder on the title page.
       2. Public archive with DOI (e.g. Zenodo from the GitHub release,
