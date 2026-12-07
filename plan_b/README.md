@@ -109,3 +109,54 @@ the evolved formulas against it for all five seeds, ask for more students
 (several classes) if possible, and do not read cause and effect into it.
 Previous marks should be in the file, or the effect of hours will be
 overstated.
+
+## Real public data: UCI Student Performance (8 December 2026)
+
+Data: the UCI Student Performance dataset, Cortez, P. & Silva, A. (2008),
+"Using data mining to predict secondary school student performance",
+<https://archive.ics.uci.edu/dataset/320/student+performance>, CC BY 4.0.
+1044 records (395 maths + 649 Portuguese) from two Portuguese secondary
+schools; some students appear in both courses. These are real students,
+but not the author's own class. The converted file is kept locally in
+`plan_b/real/` and is not committed.
+
+The conversion to the Plan B columns: hours = weekly study-time band
+(1.5 / 3.5 / 7.5 / 11), attendance = from the number of absences,
+**homework = first-period grade G1 × 5, previous = second-period grade
+G2 × 5**, marks = final grade G3 × 5. So this mostly tests predicting the
+final grade from the two earlier grades of the same year. 53 students
+have a final mark of 0 (did not sit the final); the analysis was run with
+and without them.
+
+Held-back error, 200 generations (261 or 248 held-back students):
+
+| Seed | All 1044: evolved | All 1044: line | Without zeros (991): evolved | Without zeros: line |
+|---|---|---|---|---|
+| 1 | 0.451 | 0.441 | 0.279 | 0.273 |
+| 2 | 0.430 | 0.421 | 0.298 | 0.280 |
+| 3 | 0.423 | 0.418 | 0.301 | 0.291 |
+| 4 | 0.390 | 0.385 | 0.326 | 0.316 |
+| 5 | 0.395 | 0.390 | 0.302 | 0.294 |
+
+Evolved formula: **marks = previous** in all five seeds with the zeros,
+and **marks = previous + 1.6 to 1.8** in all five without them. Straight
+line without zeros (seed 1): marks = −4.31 + 0.053·hours +
+0.0768·attendance + 0.166·homework + 0.809·previous.
+
+What it shows:
+
+- Unlike the made-up class, all ten runs agree: the final grade is about
+  the second-period grade (plus about 1.7 marks out of 100 for students
+  who sat the final). With real data and 1000 students, the search gives
+  a stable, simple answer.
+- The straight line was a little better in every seed (by 0.005 to
+  0.018), because it also uses the first-period grade and attendance.
+  The evolved formula is simpler and almost as good.
+- Study hours add almost nothing once the earlier grades are known
+  (line coefficients −0.18 to +0.05). This does not mean study does not
+  matter: its effect is already inside the earlier grades.
+- With the zeros, attendance gets a negative coefficient: the students
+  who did not sit the final have no absences recorded. Zero marks should
+  be checked, not fitted.
+- Students in both courses appear twice, so held-back rows are not fully
+  independent of the rows used; the errors may be slightly optimistic.

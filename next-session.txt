@@ -94,6 +94,15 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     plan_b/README.md (same file, same seeds, deterministic). Straight line
     best; evolved beat it only in seed 1, by 0.015. Nothing new to commit
     from it. Next: the same run on the real class file.
+    REAL PUBLIC DATA 2026-12-08: the user supplied the UCI Student
+    Performance dataset (Cortez & Silva 2008, CC BY 4.0; 1044 records,
+    Portuguese schools, NOT the user's own students), converted to the
+    Plan B columns: homework = first-period grade G1, previous = G2,
+    marks = G3 (x5). Now plan_b/real/marks.csv (+ marks_no_zero.csv,
+    991 rows; ABOUT_marks.csv.txt explains). All 10 runs: marks = previous
+    (+1.6-1.8 without zeros); the straight line was slightly better every
+    seed (0.005-0.018). Study hours add ~nothing. Results in
+    plan_b/README.md. Still open: the user's own class data, if wanted.
   - Paper submission: the user said to leave it (2026-12-07). bioRxiv DOI
     not found in rajab.baig@gmail.com; add it only if the user gives it.
   - The user should read the Urdu text Claude added this session: the
