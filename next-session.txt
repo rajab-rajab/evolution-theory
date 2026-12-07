@@ -329,8 +329,11 @@ THE RESEARCH PAPER IS READY BUT NOT SUBMITTED (author paused, 2026-12-02).
          Boys Higher Secondary School Ghourghushti (Tech), Hazro, District
          Attock, Punjab, Pakistan.
       2. DONE 2026-12-07 on Figshare (DOI 10.6084/m9.figshare.35241208).
-         The ZIP has no Git history, which the historical-control check
-         needs: consider adding a Git bundle as a new Figshare version.
+         Version 2 (same DOI) adds evolution-theory-v1.2.bundle: tag v1.2
+         with full Git history (18 commits, incl. 19f5aa7 for the
+         historical-control check). Files kept in Documents\osf-upload.
+         LEFT TO DO: the user uploads manuscript_DBA.docx and
+         additional_file_1.txt to the journal (export the PDF from Word).
          (Original plan: a public archive with a DOI, e.g. Zenodo from the GitHub
          release, plus a Git bundle: git bundle create evolution-theory.bundle --all)
          and fill the [repository name] / [version] / [DOI] placeholders.
