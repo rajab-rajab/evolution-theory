@@ -89,6 +89,11 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     steps ran on it from that path: check OK, seed 1 gave the same result
     as the stand-in table (0.296 vs line 0.311). Replace it with the real
     class file and delete the note before any real analysis.
+    Full run on the test file done 2026-12-07 at the user's request (check +
+    seeds 1-5, 200 generations): identical to the stand-in table in
+    plan_b/README.md (same file, same seeds, deterministic). Straight line
+    best; evolved beat it only in seed 1, by 0.015. Nothing new to commit
+    from it. Next: the same run on the real class file.
   - Paper submission: the user said to leave it (2026-12-07). bioRxiv DOI
     not found in rajab.baig@gmail.com; add it only if the user gives it.
   - The user should read the Urdu text Claude added this session: the
