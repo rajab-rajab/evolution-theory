@@ -4,7 +4,7 @@ Started 2026-11-30; last updated 2026-12-07 (end of session 4). Point Claude
 at this file ("read next session txt") to carry on from here.
 
 Folder: C:\Users\RAJAB BAIG\Documents\GitHub\BAIG\Evolution Theory
-GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
+GitHub: https://github.com/rajab-rajab/evolution-theory (public; code MIT, TEACHING_GUIDE.md CC BY 4.0)
         This folder is its own git repo (separate from the BAIG repo).
 
 
@@ -17,18 +17,24 @@ Evolving Formulas paper (English + Urdu) includes all of it.
 evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
 paper has a section 7 pointing to the new results. evolve_formula.py also
 prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
-  - JOSE paper (no fees) - DRAFTED 2026-12-07 (commit 287af7c, pushed):
+  - JOSE paper (no fees) - SKIPPED 2026-12-07: the user decided not to
+    submit to JOSE. Do not suggest it again unless the user brings it up.
+    The draft stays in the repo in case of a later change of mind.
+    DRAFTED 2026-12-07 (commit 287af7c, pushed):
     paper/jose/paper.md (~1066 words: summary, statement of need, learning
     objectives + exact command for all 8 lessons, design, story, AI-use
     statement, Figshare DOI) and paper/jose/paper.bib (10 refs; DOIs for
-    Gregory 2009 and Smith 2016 checked). BEFORE SUBMITTING the user must:
+    Gregory 2009 and Smith 2016 checked). Steps that were left before submitting:
       1. Fill the marked gap in "Experience of use" after using some lessons
          with a class (which lessons, students, level, time, what was hard).
          Do not invent this.
       2. DONE 2026-12-07: TEACHING_GUIDE.md is now CC BY 4.0
          (LICENSE-lessons.md; notes in README, the guide and paper.md).
          Code stays MIT. Archived v1.2 on Figshare is MIT only.
-      3. Submit at https://jose.theoj.org with the GitHub account
+         Commit c93d9eb, pushed. Still MIT only, if the user wants them
+         CC BY too: paper/additional_file_1.txt and the Evolving Formulas
+         handouts.
+      3. (skipped) Submit at https://jose.theoj.org with the GitHub account
          (rajab-rajab); review is public on GitHub.
   - bioRxiv: the user submitted the full paper 2026-12-07; add its DOI
     here and to README when the posting email arrives.
