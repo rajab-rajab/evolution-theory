@@ -61,7 +61,14 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     non-open-access route), Science Education International (no APC,
     possibly a EUR 50 layout fee), Revista de Educacion en Biologia (no
     fees). Send the full paper to only one journal at a time.
-  - Plan B: needs an anonymous CSV of student data from the user first.
+  - Plan B: STARTED 2026-12-07, see plan_b/README.md. Tools are ready and
+    tested on MADE-UP data (no real students): marks_template.csv,
+    make_practice_data.py, check_marks.py (data check + straight-line
+    baseline on the same held-back rows). Result: evolution found the right
+    shape in 2/5 seeds but never beat the straight line. Still needs the
+    user's real anonymous CSV in plan_b/real/marks.csv (git-ignored).
+  - Paper submission: the user said to leave it (2026-12-07). bioRxiv DOI
+    not found in rajab.baig@gmail.com; add it only if the user gives it.
   - The user should read the Urdu text Claude added this session: the
     Evolving Formulas paper (three updates, plus the reworded limit
     "Simplifying is basic" in section 11) and section 7 of the Formula
@@ -113,7 +120,8 @@ A. SCIENCE - find the law behind measurements
           - maybe make 200 generations the default for 2+ variables
 
 B. TEACHING - study hours and marks
-   Not started. Needs real data from the user's students:
+   Started 2026-12-07: tools in plan_b/ (see plan_b/README.md), tested on
+          made-up data only. Still needs real data from the user's students:
           a CSV with a header row and numbers only, e.g.
           hours,attendance,marks
           Keep it anonymous: no names or roll numbers in the file, and do not

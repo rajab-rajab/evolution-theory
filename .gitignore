@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# Plan B: real student data stays on this computer only
+plan_b/real/
+marks.csv
