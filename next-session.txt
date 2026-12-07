@@ -81,6 +81,14 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     students; never report it as one. Real data still to come from the
     user; when it comes, also include last term's marks (previous) and, if
     possible, several classes.
+    TEST FILE 2026-12-07: plan_b/real/marks.csv (git-ignored, local only)
+    is now a MADE-UP copy of standin_class_MADE_UP.csv, with a warning
+    note THIS_marks.csv_IS_MADE_UP.txt beside it. (It replaced the user's
+    own earlier test file there, which Claude overwrote without checking
+    first; the user confirmed it was only a test file.) The real-data
+    steps ran on it from that path: check OK, seed 1 gave the same result
+    as the stand-in table (0.296 vs line 0.311). Replace it with the real
+    class file and delete the note before any real analysis.
   - Paper submission: the user said to leave it (2026-12-07). bioRxiv DOI
     not found in rajab.baig@gmail.com; add it only if the user gives it.
   - The user should read the Urdu text Claude added this session: the
