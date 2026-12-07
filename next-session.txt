@@ -190,6 +190,27 @@ A. SCIENCE - find the law behind measurements
           Newton (rest energy + 1/2 m v^2): error 0.28-1.12; Einstein's
           formula 0.001-0.004. Same lesson as the clocks: sqrt(1 - ...) is
           hard to build.
+   Done:  PREDICTING THE NEXT GENERATION - the breeder's equation
+          (2026-12-08). breeder_data.py runs 60 one-generation experiments
+          with evolve_nature.py's own Genetics (12 genes, 4 chromosomes,
+          crossing over): N 200-1000 animals, trait = genes + luck, top or
+          bottom 10-80% breed, children measured. Columns h2, S (selection
+          difference), N, zbar (should not matter), R (response). Theory
+          R = h2 * S predicts R (range -4 to +3) with typical miss 0.24.
+          python evolve_formula.py --data breeder_runs.csv --target R:
+          all 5 seeds found R = h2 * S exactly (error 0.11-0.14, same as
+          the true law) and dropped N and zbar. But TOO EASY: h2 * S was
+          already in random generation 0 in 3 of 5 seeds.
+          Harder: python breeder_data.py --raw hides h2 behind Vg (genetic
+          variance) and Ve (luck variance); breeder_runs_raw.csv. Then:
+          seed 4 R = S * Vg / (Vg + Ve) EXACT (0.118); seed 3
+          R = S / (Ve/Vg + 1.014), the same law with 1.014 for 1 (0.139);
+          seeds 1, 2, 5 used only Ve (0.14-0.24), because Vg hardly varies
+          in this data (5.0-7.0) while Ve does (0.7-41). Straight line 0.62.
+          So 2 of 5 seeds found h2 = Vg/(Vg+Ve) and the breeder's equation.
+          Data needed to predict the next generation's average: trait
+          values, who bred (gives S), and heritability (Vg and Ve, or
+          parent-offspring data).
    Done:  free fall + an unused variable (session 4). python evolve_formula.py
           --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
           ball mass m 0.1-10 kg (no effect - Galileo). True law
