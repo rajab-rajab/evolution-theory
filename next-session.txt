@@ -10,12 +10,17 @@ GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
 
 START HERE NEXT TIME (2026-12-07)
 ---------------------------------
-Plan A (science laws) is DONE. Choose one:
-  - Plan C: H4 done (0.23 on fresh seed-3 data, matches evolved
-    formulas), and the paper now includes H0-H4. Option: a threshold term
-    (details in plan C below), or plan B / the journal paper.
+Plan A (science laws) is DONE. Plan C is in good shape: hand formula H4
+matches the evolved formulas on fresh data (0.23), and the Evolving
+Formulas paper (English + Urdu) includes all of session 4. Choose one:
+  - Journal paper (most urgent): affiliation + Zenodo DOI; collection
+    deadline 20 January 2027 (see section 0).
   - Plan B: needs an anonymous CSV of student data from the user first.
-  - Journal paper: affiliation + Zenodo DOI; deadline 20 January 2027.
+  - Plan C, optional: a threshold term for the sharp slowdown as mu * L
+    grows past ~1 (H4 fails there: up to 3.7x too fast). Write it first,
+    test on a new seed (4).
+  - The user should read the Urdu text added to the Evolving Formulas
+    paper this session (Claude's translation).
 
 
 NEXT SESSION PLAN (written 2026-12-05, updated 2026-12-07) - EVOLVING FORMULAS
@@ -137,7 +142,15 @@ C. OWN REPOSITORY - a formula about evolution
           many generations at N 200, too few at N 50-100 with low mu
           (likely drift losing letters in small populations). Above the
           threshold H3 fails (e.g. L20 mu10% N100: 6x longer than H3).
-          (Evolved formulas were scored with a scratchpad script, not kept.)
+          Evolved formulas (log G, from name_runs30.csv mu*L <= 1, seeds 1-3
+          of evolve_formula.py --generations 200), to re-score them later:
+            1: sqrt((L - sqrt(L - ((-1.074 / mu) / 3.786)))
+                    - ((-6.596 / mu) / (N - L)))
+            2: (sqrt(L) - 0.6898) - ((1.495 / (mu * ((1.221 /
+                    (-0.08311 + mu)) + N))) / -2.185)
+            3: sqrt((((L + (-17.39 + sqrt(N))) / (L - 23.61)) + (L + log(mu)))
+                    + (4.678 / ((N - 24.2) * mu)))
+          (scored with a scratchpad script, not kept)
    Done (session 4, H4): H4 = (1.19 k + ln(1 + k0 + 9.1 L / N) / p)
           * e^(0.62 mu L). k = L - correct letters in the BEST of the N
           random starting names (best_start() in name_run_data.py; ~2-4 at
@@ -197,12 +210,20 @@ Paper Evolving_Formulas_from_Data, English + Urdu, docx/pdf/txt (3f4b2ac):
    --convert-to pdf. The helper scripts were in the session scratchpad and
    are NOT kept. The Urdu text of the new sections is Claude's translation:
    the user should read it through.
-Later: 30-run grid name_runs30.csv; name_run_data.py prints standard errors
-and has --compare / --max-load (hand formulas H0-H3). H3 fitted on seed 1,
-tested on a fresh seed-2 grid name_runs30_s2.csv: error 0.36 (H0 0.68).
-H4 (+ best starting name, + drift) fitted on seeds 1-2, tested on fresh
-seed-3 grid name_runs30_s3.csv: error 0.23, as good as evolved formulas.
-All work committed and pushed to main.
+Plan C, hand-made formula improved step by step (details in plan C):
+   name_run_data.py now prints standard errors, has best_start(),
+   hand_formulas() with H0-H4, and --compare CSV --max-load 1.
+   name_runs30.csv (seed 1, 637d12e): 30 runs per setting; H1, H2.
+   name_runs30_s2.csv (seed 2, 69fae64): fresh test of H3 -> 0.36.
+   name_runs30_s3.csv (seed 3, dd442b7): fresh test of H4 -> 0.23
+   (H0 0.70; evolved 0.21-0.30; noise limit 0.13).
+   Rule followed: constants fitted on earlier seeds, formula written into
+   the program, THEN a new seed's grid made to judge it.
+Paper updated again with the H0-H4 story, English + Urdu (e9d3f08); copies
+refreshed in 9tg-10th-2026-2027.
+Scratchpad-only (not kept): the docx edit helpers and the script that scored
+the three evolved formulas on new data (formulas are listed in plan C).
+All work committed and pushed to main (last commit before this note e9d3f08).
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
