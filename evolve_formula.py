@@ -16,6 +16,7 @@ memorising it.
 
 Usage:
     python evolve_formula.py                      # pendulum: rediscover T = 2*pi*sqrt(L/g)
+    python evolve_formula.py --problem fall       # free fall, with an unused variable
     python evolve_formula.py --problem ohm        # Ohm's law in mA, with an unused variable
     python evolve_formula.py --problem names      # a formula for evolve_name.py itself
     python evolve_formula.py --data my.csv        # your own data (header row,
@@ -230,6 +231,19 @@ def pendulum_data():
     return rows, ["L"], "T", "T = 2 * pi * sqrt(L / 9.81) = 2.006 * sqrt(L)"
 
 
+def fall_data():
+    """Distance d (metres) a ball falls from rest in time t (seconds), with
+    1% measuring error: 40 drops. The ball's mass m (0.1-10 kg) is also
+    recorded but has no effect (Galileo): evolution must learn to leave it out."""
+    rows = []
+    for _ in range(40):
+        t = round(random.uniform(0.2, 3.0), 2)
+        m = round(random.uniform(0.1, 10), 1)
+        rows.append({"t": t, "m": m,
+                     "d": 0.5 * 9.81 * t * t * (1 + random.gauss(0, 0.01))})
+    return rows, ["t", "m"], "d",         "d = 0.5 * 9.81 * t^2 = 4.905 * t * t   (m has no effect)"
+
+
 def ohm_data():
     """Current I in milliamps through resistors R (ohms) at voltages V (volts):
     40 random circuits, with 1% measuring error. Room temperature C (15-35)
@@ -286,7 +300,7 @@ def csv_data(path, target):
 
 def main():
     parser = argparse.ArgumentParser(description="Evolve a formula from data.")
-    parser.add_argument("--problem", choices=["pendulum", "ohm", "names"],
+    parser.add_argument("--problem", choices=["pendulum", "fall", "ohm", "names"],
                         default="pendulum")
     parser.add_argument("--data", help="CSV file with a header row")
     parser.add_argument("--target", help="column to predict (default: last)")
@@ -303,6 +317,8 @@ def main():
         rows, variables, target, known = csv_data(args.data, args.target)
     elif args.problem == "names":
         rows, variables, target, known = names_data(args.runs)
+    elif args.problem == "fall":
+        rows, variables, target, known = fall_data()
     elif args.problem == "ohm":
         rows, variables, target, known = ohm_data()
     else:

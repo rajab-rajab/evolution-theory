@@ -29,8 +29,16 @@ A. SCIENCE - find the law behind measurements
           First version (amps, no C) was too easy: I = V / R appeared in the
           random generation 0 in 4 of 5 seeds - so it was made harder.
           Evolution writes 1000 as e.g. 53.48 * 18.89 (needs simplifying).
-   Next:  - free fall: distance d = 0.5 * g * t^2
-          - Kepler's third law from real planet data: T^2 proportional to a^3
+   Done:  free fall + an unused variable (session 4). python evolve_formula.py
+          --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
+          ball mass m 0.1-10 kg (no effect - Galileo). True law
+          d = 0.5 * 9.81 * t^2 = 4.905 * t^2. Default 60 generations:
+          seeds 1, 2, 4, 5 found d = k * t * t, k = 4.889 / 4.876 / 4.92 /
+          4.894 (g = 9.75-9.84), held-back error 0.006-0.019, mass dropped.
+          Seed 3 stuck in a local optimum: (2t + sqrt(t)) * 2t - t (no
+          constant), held-back error 0.033; 200 generations did not help
+          (0.040). Easier than Ohm's law (one variable, one constant).
+   Next:  - Kepler's third law from real planet data: T^2 proportional to a^3
           - maybe make 200 generations the default for 2+ variables
 
 B. TEACHING - study hours and marks
@@ -73,6 +81,7 @@ SESSION 4 (2026-12-07)
 ----------------------
 evolve_formula.py: added --problem ohm (Ohm's law, see plan A). Pendulum
 --seed 1 still reproduces exactly. Committed and pushed (3bc1ce8).
+Then added --problem fall (free fall, see plan A).
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
