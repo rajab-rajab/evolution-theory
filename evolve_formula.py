@@ -19,6 +19,7 @@ Usage:
     python evolve_formula.py --problem fall       # free fall, with an unused variable
     python evolve_formula.py --problem kepler     # real planets: Kepler's third law
     python evolve_formula.py --problem ohm        # Ohm's law in mA, with an unused variable
+    python evolve_formula.py --problem gravity    # Newton's law of gravity, three variables
     python evolve_formula.py --problem names      # a formula for evolve_name.py itself
     python evolve_formula.py --data my.csv        # your own data (header row,
                                                   # last column is the answer)
@@ -431,6 +432,24 @@ def ohm_data():
     return rows, ["V", "R", "C"], "I",         "I = 1000 * V / R   (Ohm's law in milliamps; C has no effect)"
 
 
+def gravity_data():
+    """Newton's law of gravity, F = G * M * m / d^2, measured in friendly
+    units: the pull F (newtons) of a planet of mass M (Earth masses, 0.1-10)
+    on an object of mass m (kg, 1-100) at distance r from the planet's
+    centre (Earth radii, 1-10). 40 random cases, with 1% measuring error.
+    In these units G * (Earth mass) / (Earth radius)^2 = 9.82, so
+    F = 9.82 * M * m / r^2 (at the Earth's surface, M = r = 1: weight = 9.82 m)."""
+    k = 6.674e-11 * 5.972e24 / 6.371e6 ** 2          # = 9.82
+    rows = []
+    for _ in range(40):
+        big = round(random.uniform(0.1, 10), 2)
+        small = round(random.uniform(1, 100), 1)
+        r = round(random.uniform(1, 10), 2)
+        rows.append({"M": big, "m": small, "r": r,
+                     "F": k * big * small / r ** 2 * (1 + random.gauss(0, 0.01))})
+    return rows, ["M", "m", "r"], "F",         f"F = {k:.2f} * M * m / r^2   (Newton: F = G * M * m / d^2)"
+
+
 def quiet_name_run(letters):
     """One silent run of evolve_name.py's evolution; returns generations."""
     target = "".join(random.choice(evolve_name.ALPHABET) for _ in range(letters))
@@ -473,7 +492,7 @@ def csv_data(path, target):
 
 def main():
     parser = argparse.ArgumentParser(description="Evolve a formula from data.")
-    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "names"],
+    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "gravity", "names"],
                         default="pendulum")
     parser.add_argument("--data", help="CSV file with a header row")
     parser.add_argument("--target", help="column to predict (default: last)")
@@ -496,6 +515,8 @@ def main():
         rows, variables, target, known = kepler_data()
     elif args.problem == "ohm":
         rows, variables, target, known = ohm_data()
+    elif args.problem == "gravity":
+        rows, variables, target, known = gravity_data()
     else:
         rows, variables, target, known = pendulum_data()
 
