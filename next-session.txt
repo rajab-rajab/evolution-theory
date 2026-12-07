@@ -16,8 +16,8 @@ Formulas paper (English + Urdu) includes all of session 4. Choose one:
   - Journal paper (most urgent): affiliation + Zenodo DOI; collection
     deadline 20 January 2027 (see section 0).
   - Plan B: needs an anonymous CSV of student data from the user first.
-  - Plan C: complete for now. H5 adds the error threshold (right about
-    STUCK in 39/42 fresh settings). Optional: add H5 to the paper.
+  - Plan C: complete. H5 adds the error threshold (right about STUCK in
+    39/42 fresh settings); the paper includes H0-H5.
   - The user should read the Urdu text added to the Evolving Formulas
     paper this session (Claude's translation).
 
@@ -192,7 +192,10 @@ C. OWN REPOSITORY - a formula about evolution
           at 2000 was chosen AFTER seeing that (0.299 without the 3 misses).
           Finding: real threshold load ~2 (not ln 3 = 1.1) and rises with N;
           same load gives the same result at 5% and 10%.
-   Next:  - plan C is complete for now; optionally add H5 to the paper
+   Done: H5 added to the Evolving Formulas paper (English + Urdu), after
+          the error-threshold table in Test 6: method, commands, formula,
+          H4 vs H5 table, findings. English PDF now 7 pages, Urdu 8.
+   Next:  - plan C is complete for now
 
 Possible improvements to evolve_formula.py (only if a task needs them):
    simplify formulas before printing (e.g. ((-4.604 + ((-1.221 - L) / -3.437))
@@ -240,7 +243,7 @@ Plan C, hand-made formula improved step by step (details in plan C):
    the program, THEN a new seed's grid made to judge it.
 H5 (threshold wall) fitted on near-threshold grid name_near_s4*.csv (seed 4),
 tested on name_near_s5*.csv (seed 5): STUCK right 39/42, error 0.37.
-Paper updated again with the H0-H4 story, English + Urdu (e9d3f08); copies
+Paper updated with the H0-H4 story (e9d3f08) and then H5, English + Urdu; copies
 refreshed in 9tg-10th-2026-2027.
 Scratchpad-only (not kept): the docx edit helpers and the script that scored
 the three evolved formulas on new data (formulas are listed in plan C).

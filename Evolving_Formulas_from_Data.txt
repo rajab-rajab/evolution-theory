@@ -130,13 +130,24 @@ G = (1.19 × k + ln(1 + k0 + 9.1 × L ÷ N) ÷ p) × e^(0.62 × mu × L)
 • k: the letters still wrong in the best of the N random starting names. With 200 random names the best one already has 2 to 4 letters right. Each wrong letter takes about 1.2 generations to assemble.
 • k0 and drift: k0 = L × (25/26)^N letters are missing from every starting name, and 9.1 × L ÷ N more are lost by chance while assembling (about 18% of the letters at population 50, 5% at 200). Only mutation can bring them back; p = 1 − (1 − mu/26)^N is the chance it does so in one generation.
 • e^(0.62 × mu × L): the slowdown as mutation breaks letters that were already correct.
-H4 cut the hand-made formula's error from 0.70 to 0.23 and matched the evolved formulas (better than two of the three), while every part has a meaning. This is how evolution and human reasoning can work together: the evolved formulas showed how good a formula could be, and the hand-made formula explained why. H4 still misses by up to about 20% in some settings, and near the error threshold real runs take up to 3.7 times its prediction.
+H4 cut the hand-made formula's error from 0.70 to 0.23 and matched the evolved formulas (better than two of the three), while every part has a meaning. This is how evolution and human reasoning can work together: the evolved formulas showed how good a formula could be, and the hand-made formula explained why. H4 still misses by up to about 20% in some settings, and near the error threshold real runs take up to 3.7 times its prediction; H5 below deals with that.
 The error threshold. The paper A Formula for Evolution predicted that names longer than about 20 to 35 letters would get stuck at 5% mutation (the --predict option warns above 22). This was tested with python name_run_data.py --threshold and with longer names (population 100, 10 runs each):
 Letters	16	22	26	32	40	50 to 100
 Reached	10/10	10/10	10/10	10/10	9/10	0/10
 Mean generations	36	56	90	124	974	stuck
 
 The real limit is between 40 and 50 letters, above even the top of the predicted range. Eigen's threshold is about keeping a perfect sequence in the population; the program only has to reach the name once, and crossover rebuilds broken letters. Testing a prediction against the program showed it was wrong, which is how science is meant to work.
+H5: adding the error threshold. A fifth version adds the threshold to H4. New grids placed names near it by their load, mu × L (the average number of mutations per copied name), at 5% and 10% mutation and populations 50, 100 and 200, with 10 runs per setting. A setting counts as stuck when half or more of its runs had not reached the name after 2000 generations, and a stuck prediction counts as 2000 generations. The constants were fitted on one grid (seed 4, loads 1.2 to 2.4), and H5 was judged on a fresh grid (seed 5, loads 1.3 to 2.5, between the fitted ones).
+python name_run_data.py --mutations 0.05,0.1 --loads 1.3,1.5,1.7,1.9,2.1,2.3,2.5 --runs 10 --seed 5 --out name_near_s5.csv
+python name_run_data.py --compare name_near_s5_all.csv
+
+G = H4 ÷ (1 − (mu × L ÷ m)^10),   m = 2.04 + 0.28 × ln(N ÷ 100)
+m is the threshold load: 1.85 at population 50, 2.04 at 100 and 2.23 at 200. As the load comes close to m the predicted time shoots up, and at m or above H5 predicts that the run gets stuck. Below a load of 1 it changes H4 by less than 0.1%. A first, gentler version, H4 ÷ (1 − mu × L ÷ m), had the wrong shape: real runs stay calm and then hit a sharp wall.
+Formula	Error on log G (settings that finished)	Right about stuck
+H4	0.71	27 of 42 settings
+H5	0.37	39 of 42 settings
+
+H5's three mistakes were all at the very edge: it said stuck, but the runs finished just in time (after 599, 663 and 1189 generations). The real threshold load is about 2, not ln 3 ≈ 1.1, and it rises with the population, while the same load gives the same result at 5% and 10% mutation. At population 100, m = 2.04 gives 41 letters at 5% mutation, matching the 40 to 50 letters found above. The earlier prediction of 22 letters was about half the real limit because it used too small a load and had no term for the population.
 9. Three fixes made during testing
 1. Square roots of negative numbers: At first, square root quietly ignored minus signs, so the pendulum result read √(−4.05 × L). Square roots and logarithms of negative numbers now make a formula invalid.
 2. Noisy data: With only 5 runs per name length the averages were noisy and the held-back error was 0.70. With 30 runs per length (now the default, about 13 seconds) it fell to 0.09.
