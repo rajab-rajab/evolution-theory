@@ -15,6 +15,7 @@ committed or pushed.
 | `marks_template.csv` | Empty template: `hours,attendance,marks` |
 | `make_practice_data.py` | Makes 60 MADE-UP rows: marks = 20 + 5·hours + 0.3·attendance + noise (sd 6), capped 0–100 |
 | `practice_marks_MADE_UP.csv` | Its output (seed 1). Not real students. |
+| `standin_class_MADE_UP.csv` | `make_practice_data.py --kind class`: a MADE-UP stand-in class of 45, used until real data arrives. Not real students. |
 | `check_marks.py` | Checks a CSV (numbers only, no name/roll columns, 20+ rows) and prints two baselines on the same held-back rows that `evolve_formula.py` uses |
 | `real/` | Put the real, anonymous file here (ignored by git) |
 
@@ -61,3 +62,50 @@ So with real data, report the straight line alongside any evolved formula,
 and trust an evolved formula only if it beats the line on held-back rows
 for most seeds. Correlation in such data is not proof that study hours
 *cause* higher marks.
+
+## Stand-in class until real data arrives (7 December 2026)
+
+Everything in this section is **MADE UP**. It is a dress rehearsal of the
+real analysis, not a finding about students.
+
+`python plan_b/make_practice_data.py --kind class` makes 45 students with
+five columns. Students with higher previous marks also tend to study,
+attend and do homework more, as in a real class. Hidden rule:
+
+    marks = 0.5·previous + 8·√hours + 0.15·attendance + 0.1·homework + noise (sd 5)
+
+Held-back error (12 held-back students), 200 generations:
+
+| Seed | Evolved formula (simplified) | Evolved | Straight line | True rule |
+|---|---|---|---|---|
+| 1 | attendance·hours/previous + 0.811·previous + 8.964 | 0.296 | 0.311 | 0.310 |
+| 2 | previous + (attendance − previous)/√(hours^0.125·previous/hours) | 0.378 | 0.307 | 0.201 |
+| 3 | previous + √hours | 0.598 | 0.393 | 0.263 |
+| 4 | previous + (attendance − previous)·hours²/(attendance + previous) | 0.337 | 0.328 | 0.215 |
+| 5 | hours + 0.7796·previous + 11.95 | 0.294 | 0.250 | 0.245 |
+
+Straight line (seed 1): marks = −5.63 + 1.85·hours + 0.241·attendance +
+0.0576·homework + 0.622·previous.
+
+What this rehearsal shows:
+
+- The evolved formula beat the straight line in 1 of 5 seeds (seed 1, by
+  0.015, on 12 students: within noise). The straight line was as good or
+  better in the other four.
+- **Previous marks dominate.** Every evolved formula is built around
+  `previous`; homework was never used. When the columns move together,
+  the search cannot tell which one matters, and neither can the straight
+  line (it gave attendance 0.24 against a true 0.15).
+- The curve in study hours (√hours) appeared only in seed 3, in a formula
+  that dropped everything else and was the worst of all (0.598).
+- Seed 1's formula, attendance·hours/previous, looks like an insight but
+  is not in the rule. Odd-looking formulas from 45 students are most
+  likely fitting the noise.
+- Even the true rule scores 0.20–0.31, because of the noise. With one
+  class, no method can do much better than about 0.25.
+
+Lesson for the real data: use a straight line as the main result, check
+the evolved formulas against it for all five seeds, ask for more students
+(several classes) if possible, and do not read cause and effect into it.
+Previous marks should be in the file, or the effect of hours will be
+overstated.

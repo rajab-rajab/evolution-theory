@@ -72,6 +72,13 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     python evolve_formula.py --data plan_b/real/marks.csv --target marks
     --seed N --generations 200 for N = 1-5; compare with the straight line.
     Do not commit the real file or quote individual students' rows.
+    STAND-IN 2026-12-07 (user asked Claude to fill the data for now):
+    plan_b/standin_class_MADE_UP.csv, 45 MADE-UP students, columns
+    hours, attendance, homework, previous, marks (hidden rule with
+    sqrt(hours)). Evolution beat the straight line in 1/5 seeds (by 0.015);
+    every formula leaned on previous marks; homework never used. Results in
+    plan_b/README.md. NOT a finding about students; never report it as one.
+    Real data still to come from the user.
   - Paper submission: the user said to leave it (2026-12-07). bioRxiv DOI
     not found in rajab.baig@gmail.com; add it only if the user gives it.
   - The user should read the Urdu text Claude added this session: the
