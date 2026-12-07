@@ -157,8 +157,23 @@ A. SCIENCE - find the law behind measurements
           1 - 1.477 M/r; seed 4 found the weak-field (Newton-like) form
           rate = 1 - 1.556 M/r (error 0.22). Pop 300 runs: errors
           0.04-0.50. So evolution finds good approximations that depend on
-          M/r, but not Einstein's exact form. Ideas not yet tried: give r/M
-          as a variable, or more rows near the black hole.
+          M/r, but not Einstein's exact form.
+          BOTH IDEAS TRIED (2026-12-08): --ratio gives x = M/r as a
+          variable; --close puts every second clock at 1.05-3 radii.
+          Seeds 1-5, 200 generations, population 300 unless stated:
+            --ratio:  seed 1 FOUND IT: rate = sqrt(0.9992 - 2.946 * x)
+                      (true sqrt(1 - 2.954 x); held-back error 0.010).
+                      Others: weak-field lines 1.00 - 1.6 x (0.05-0.19)
+                      or longer stand-ins (0.016-0.065).
+            --ratio, population 1000, 300 generations: NOT found; seed 1
+                      went back to (r - 2.44 M)/(r - M) (0.013).
+            --close:  NOT found; errors 0.06-6.7 (near the black hole the
+                      stand-ins break down).
+            --ratio --close: NOT found; best seed 4
+                      sqrt(sqrt(0.996 - x) - 2.407 x) (error 0.006, close
+                      to the truth for small x but not Einstein's form).
+          So 1 run in 25 found Einstein's formula, and only when M/r was
+          given ready-made. The ratio is the key idea, not more data.
    Done:  free fall + an unused variable (session 4). python evolve_formula.py
           --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
           ball mass m 0.1-10 kg (no effect - Galileo). True law

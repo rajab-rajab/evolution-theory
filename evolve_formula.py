@@ -21,6 +21,8 @@ Usage:
     python evolve_formula.py --problem ohm        # Ohm's law in mA, with an unused variable
     python evolve_formula.py --problem gravity    # Newton's law of gravity, three variables
     python evolve_formula.py --problem einstein   # Einstein: clocks run slow near a mass
+        (add --ratio to give x = M / r as a variable, --close to put half
+         the clocks very near the black hole)
     python evolve_formula.py --problem names      # a formula for evolve_name.py itself
     python evolve_formula.py --data my.csv        # your own data (header row,
                                                   # last column is the answer)
@@ -451,7 +453,7 @@ def gravity_data():
     return rows, ["M", "m", "r"], "F",         f"F = {k:.2f} * M * m / r^2   (Newton: F = G * M * m / d^2)"
 
 
-def einstein_data():
+def einstein_data(ratio=False, close=False):
     """Einstein's gravitational time dilation (general relativity): a clock
     at distance r from the centre of a mass M runs slow, compared with a
     clock far away, by  rate = sqrt(1 - 2 G M / (r c^2)).
@@ -459,16 +461,27 @@ def einstein_data():
     2 G M_sun / c^2 = 2.954 km (the Schwarzschild radius of the Sun), so
     rate = sqrt(1 - 2.954 * M / r). 40 random clocks between 1.5 and 30
     Schwarzschild radii, with 0.1% measuring error. Newton's gravity gives
-    no slowing at all; its weak-field version is rate = 1 - 1.477 * M / r."""
+    no slowing at all; its weak-field version is rate = 1 - 1.477 * M / r.
+    ratio: also record x = M / r, so the formula can be sqrt(1 - 2.954 * x).
+    close: put every second clock at 1.05-3 Schwarzschild radii, where the
+    square root bends most."""
     rs = 2 * 6.674e-11 * 1.989e30 / 2.998e8 ** 2 / 1000   # km per solar mass
     rows = []
-    for _ in range(40):
+    for i in range(40):
         big = round(random.uniform(1, 10), 2)
-        r = round(rs * big * random.uniform(1.5, 30), 1)
+        if close and i % 2 == 0:
+            far = random.uniform(1.05, 3)
+        else:
+            far = random.uniform(1.5, 30)
+        r = round(rs * big * far, 1)
         rate = math.sqrt(1 - rs * big / r)
-        rows.append({"M": big, "r": r,
-                     "rate": rate * (1 + random.gauss(0, 0.001))})
-    return rows, ["M", "r"], "rate",         f"rate = sqrt(1 - {rs:.3f} * M / r)   (Einstein; weak-field: 1 - {rs / 2:.3f} * M / r)"
+        row = {"M": big, "r": r}
+        if ratio:
+            row["x"] = big / r
+        row["rate"] = rate * (1 + random.gauss(0, 0.001))
+        rows.append(row)
+    variables = ["M", "r", "x"] if ratio else ["M", "r"]
+    return rows, variables, "rate", f"rate = sqrt(1 - {rs:.3f} * M / r)   (Einstein; weak-field: 1 - {rs / 2:.3f} * M / r)"
 
 
 def quiet_name_run(letters):
@@ -522,6 +535,10 @@ def main():
     parser.add_argument("--runs", type=int, default=30,
                         help="runs per name length for --problem names")
     parser.add_argument("--seed", type=int)
+    parser.add_argument("--ratio", action="store_true",
+                        help="einstein: also give x = M / r as a variable")
+    parser.add_argument("--close", action="store_true",
+                        help="einstein: half the clocks very near the black hole")
     args = parser.parse_args()
     if args.seed is not None:
         random.seed(args.seed)
@@ -539,7 +556,7 @@ def main():
     elif args.problem == "gravity":
         rows, variables, target, known = gravity_data()
     elif args.problem == "einstein":
-        rows, variables, target, known = einstein_data()
+        rows, variables, target, known = einstein_data(args.ratio, args.close)
     else:
         rows, variables, target, known = pendulum_data()
 
