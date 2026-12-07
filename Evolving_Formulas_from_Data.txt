@@ -160,7 +160,7 @@ The file needs a header row and numbers only; by default the last column is the 
 • It needs data: No data means no environment, so nothing to select on.
 • A fit is not a proof: A formula can fit one set of data and fail on new data. The held-back test helps, but it is not a mathematical proof. Evolution can find formulas; it cannot prove theorems.
 • It does not explain why: It finds what relationship holds. Understanding why still needs human reasoning.
-• Formulas are not simplified: Results can look messier than they are, like the names formula in Test 2, which simplifies to 2.29 × L − 4.25, or (53.47 ÷ R) × (V × 18.9) in Test 4, which is 1011 × V ÷ R.
+• Simplifying is basic: Since 7 December 2026, evolve_formula.py also prints the best formula simplified. It multiplies the formula out and merges numbers and powers, so (53.47 ÷ R) × (V × 18.9) in Test 4 is printed as 1010 × V ÷ R, and the names formula in Test 2 as 2.29 × L − 4.25. The simpler form is printed only if it gives the same answers on the data. It cannot simplify inside log or the square root of a sum, it does no algebra such as cancelling (it does not turn (x² − 1) ÷ (x − 1) into x + 1), and multiplying out sometimes makes a formula longer.
 • It can get stuck: Like free fall run 3, a run can settle on a wrong formula that fits well enough. Run several seeds and compare their held-back errors.
 • Big values count most: The error is measured in the data's own units, so in the Kepler data Eris (559 years) counts far more than Mercury (0.24 years). For data like this, fitting log T against log a would be fairer.
 • Noisy data hides the pattern: Averages from too few runs (Test 6 with 10 runs) can stop evolution finding any clear formula; 30 runs per setting fixed this.

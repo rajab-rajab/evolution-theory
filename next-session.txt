@@ -22,9 +22,6 @@ paper has a section 7 pointing to the new results. Choose one:
   - The user should read the Urdu text Claude added this session: the
     Evolving Formulas paper (three updates) and section 7 of the Formula
     for Evolution paper (Claude's translation).
-  - evolve_formula.py now prints a simplified formula; the Evolving
-    Formulas paper's limit "Formulas are not simplified" is now out of
-    date and could be reworded (English + Urdu).
 
 
 NEXT SESSION PLAN (written 2026-12-05, updated 2026-12-07) - EVOLVING FORMULAS
@@ -274,6 +271,8 @@ evolve_formula.py: after "Evolved formula" it prints "Simplified": the formula
    -> 2.291 * L - 4.248; stuck free-fall seed 3 -> 4 t^2 + 2 t^1.5 - 0.4674 t
    - 0.7337 sqrt(t). A bug (division by a sum as power +1) was caught by
    that same-answers check during testing and fixed.
+   The Evolving Formulas paper's limit "Formulas are not simplified" was
+   reworded to "Simplifying is basic" (English + Urdu, docx/pdf/txt).
 All work committed and pushed to main.
 
 
