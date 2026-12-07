@@ -16,9 +16,8 @@ Formulas paper (English + Urdu) includes all of session 4. Choose one:
   - Journal paper (most urgent): affiliation + Zenodo DOI; collection
     deadline 20 January 2027 (see section 0).
   - Plan B: needs an anonymous CSV of student data from the user first.
-  - Plan C, optional: a threshold term for the sharp slowdown as mu * L
-    grows past ~1 (H4 fails there: up to 3.7x too fast). Write it first,
-    test on a new seed (4).
+  - Plan C: complete for now. H5 adds the error threshold (right about
+    STUCK in 39/42 fresh settings). Optional: add H5 to the paper.
   - The user should read the Urdu text added to the Evolving Formulas
     paper this session (Claude's translation).
 
@@ -172,8 +171,28 @@ C. OWN REPOSITORY - a formula about evolution
           table, the H4 formula with its parts explained, and the lesson
           (evolved formulas show how good a formula can be; the hand-made
           one explains why). Urdu PDF is now 7 pages.
-   Next:  - a threshold term (sharp slowdown as mu * L grows past ~1)
-          - plan C is otherwise in good shape
+   Done (session 4, H5 threshold term): H5 = H4 / (1 - (mu L / m)^10),
+          m = 2.04 + 0.28 ln(N / 100) = threshold load (1.85 at N 50, 2.04
+          at N 100, 2.23 at N 200); at or past it H5 predicts STUCK. Below
+          mu L = 1 it changes H4 by < 0.1%.
+          New grid options: --mutations, --populations, --lengths, --loads
+          (L = load / mu); every grid also writes <out>_all.csv with stuck
+          counts. --compare on an _all file scores log G (finished settings)
+          and STUCK (half or more runs) agreement; a STUCK prediction counts
+          as --max (2000) generations.
+          Fit grid: --mutations 0.05,0.1 --loads 1.2,...,2.4 --runs 10
+          --seed 4 --out name_near_s4.csv. First form 1/(1 - mu L / m) had
+          the wrong shape (fit pushed m to 3.2); the sharper wall (q = 10)
+          fitted: error 0.278, STUCK right 41/42.
+          Fresh test: loads 1.3,...,2.5, --seed 5 --out name_near_s5.csv
+          (1348 s): H5 error 0.374 (H4 0.705), STUCK right 39/42 (H4 27/42).
+          The 3 misses are at the edge (H5 said STUCK; runs finished at
+          599, 663, 1189 with 0, 2, 4 of 10 stuck). Note: the first score
+          printed 3.01 because STUCK was counted as 1e9 generations; the cap
+          at 2000 was chosen AFTER seeing that (0.299 without the 3 misses).
+          Finding: real threshold load ~2 (not ln 3 = 1.1) and rises with N;
+          same load gives the same result at 5% and 10%.
+   Next:  - plan C is complete for now; optionally add H5 to the paper
 
 Possible improvements to evolve_formula.py (only if a task needs them):
    simplify formulas before printing (e.g. ((-4.604 + ((-1.221 - L) / -3.437))
@@ -219,6 +238,8 @@ Plan C, hand-made formula improved step by step (details in plan C):
    (H0 0.70; evolved 0.21-0.30; noise limit 0.13).
    Rule followed: constants fitted on earlier seeds, formula written into
    the program, THEN a new seed's grid made to judge it.
+H5 (threshold wall) fitted on near-threshold grid name_near_s4*.csv (seed 4),
+tested on name_near_s5*.csv (seed 5): STUCK right 39/42, error 0.37.
 Paper updated again with the H0-H4 story, English + Urdu (e9d3f08); copies
 refreshed in 9tg-10th-2026-2027.
 Scratchpad-only (not kept): the docx edit helpers and the script that scored
