@@ -1,5 +1,5 @@
 ﻿Evolving Formulas from Data: Genetic Programming
-The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered the law of the pendulum, and it found a formula for the name program that was more accurate than the one worked out by hand. It also explains what such a formula can and cannot prove.
+The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Three times it learned to leave out a variable that has no effect. It found a formula for the name program that was more accurate than the one worked out by hand, and its tests showed that an earlier prediction about the name program was wrong. It also explains what such formulas can and cannot prove.
 1. From letters to formulas
 The method is called genetic programming, or symbolic regression. It works exactly like the name programs, with formulas in place of letters:
 Name program	Formula evolution
@@ -60,19 +60,81 @@ Simplified by hand, the evolved formula is:
 G ≈ 2.29 × L − 4.25
 about 2.3 extra generations for every extra letter. Its error on the held-back rows was 0.09. The hand-made best-case formula from the earlier paper, A Formula for Evolution, had an error of 0.70.
 What this means: the hand-made formula assumed that letters already correct stay correct. In real runs, 5% mutation keeps breaking correct letters, so the number of generations grows roughly in a straight line with the length of the name, not slowly like ln L. Evolution found a fact about the program that our own formula missed. It is still a fit to this data, not a proof.
-5. Two fixes made during testing
+5. Test 3: free fall, and a variable that does not matter
+The program was given 40 drops of a ball: fall time t from 0.2 to 3 seconds and distance d in metres, with 1% measuring error. It was also given the ball's mass m, from 0.1 to 10 kg. Mass has no effect on how fast a ball falls (Galileo), so evolution had to learn to leave it out. The true law is d = ½ × g × t² = 4.905 × t².
+python evolve_formula.py --problem fall --seed 1
+
+Seed	Evolved formula	g = 2 × the number	Held-back error
+1	d = (4.889 × t) × t	9.78	0.019
+2	d = 4.876 × (t × t)	9.75	0.016
+3	d = (2t + √t) × 2t − t	stuck	0.033
+4	d = (t × 4.92) × t	9.84	0.014
+5	d = t × (t × 4.894)	9.79	0.006
+
+Four of five runs found the law, giving g = 9.75 to 9.84 m/s² against the true 9.81, and none kept the mass. Run 5 briefly carried a useless (m − m) and then cut it away. Run 3 got stuck on a formula with the wrong shape that still fits closely between 0.2 and 3 seconds; 200 generations did not free it (held-back error 0.040). This is a local optimum: no small change makes it better. Its higher held-back error is the warning sign.
+6. Test 4: Ohm's law with two variables
+All earlier tests had one variable. Here the program was given 40 random circuits: voltage V (1 to 12 volts), resistance R (10 to 200 ohms), current I in milliamps with 1% measuring error, and room temperature C (15 to 35 °C), which has no effect. The true law is I = 1000 × V ÷ R.
+python evolve_formula.py --problem ohm --seed 1 --generations 200
+
+Seed	Evolved formula (200 generations)	Number found	Held-back error
+1	I = (53.47 ÷ R) × (V × 18.9)	1011	0.011
+2	I = (217.8 × V × 4.591) ÷ R	1000	0.009
+3	I = 120.2 × (8.365 × V) ÷ R	1005	0.012
+4	I = (V × 18.8) × (53.25 ÷ R)	1001	0.013
+5	I = V × (1002 ÷ R)	1002	0.004
+
+With 200 generations all five runs found I = k × V ÷ R, with k between 1000 and 1011, and none kept the temperature. With the default 60 generations only two runs found it; three used the temperature to fit the noise (error about 0.15). Two variables need more generations. Evolution often writes 1000 as a product of two numbers, such as 53.47 × 18.9.
+7. Test 5: Kepler's third law from real data
+This test uses real data instead of made-up measurements: 14 bodies that orbit the Sun (the 8 planets, the dwarf planets Ceres, Pluto, Haumea, Makemake and Eris, and Halley's comet). For each, the data gives the average distance a from the Sun in AU (Earth = 1), the orbit time T in years, and the body's mass M in Earth masses, which has almost no effect on the orbit. The values are standard published figures, rounded.
+python evolve_formula.py --problem kepler --seed 1
+ 
+Data: 14 rows, variables a, M, predicting T. 10 rows used for evolution, 4 held back for testing.
+ 
+Generation   0  error 0.1529  size  6  T = (a + a) * log(a)
+Generation   9  error 0.0571  size 10  T = ((a + 3.34) * sqrt(a)) + (a / -4.66)
+Generation  14  error 0.0003  size  4  T = sqrt(a) * a
+ 
+Evolved formula:  T = sqrt(a) * a
+Error on the 10 rows used: 0.0003   error on the 4 held-back rows: 0.0003
+
+All five seeds found T = a × √a, which is T² = a³: Kepler's third law (1619). They found it between generation 1 and 29, with a held-back error of 0.0003 or less. Jupiter (318 Earth masses) and Halley's comet (almost no mass) follow the same law, so the mass was left out every time; Newton later explained that the Sun's mass sets the orbit time. With distances in AU and times in years, the law has no number to estimate.
+8. Test 6: the name program with three variables
+A new program, name_run_data.py, ran the rules of evolve_name.py for every mix of name length L (4 to 20 letters), mutation rate mu (1% to 10%) and population N (50 to 200), 10 runs each, and saved the average number of generations G to name_runs.csv. One setting (20 letters, 10% mutation, population 50) was left out because 6 of its 10 runs got stuck.
+python name_run_data.py
+python evolve_formula.py --data name_runs.csv --target G --generations 200
+
+This is the first test that evolution did not pass. Three seeds gave three different formulas, with held-back errors of 0.24, 0.65 and 1.18; fitting log G instead gave 0.36 to 0.53. Two likely reasons: 10 runs per setting is noisy (at 1% mutation and population 100, 16 letters averaged 92 generations but 20 letters only 87), and the data mixes normal growth with a sharp slowdown near the error threshold. One formula contained the term L ÷ (mu × N), the same shape as the hand-made formula.
+The hand-made formula G = (ln L + 0.5772) ÷ (1 − (1 − mu/26)^N) did worse: an error of 0.94, barely better than always guessing the average. Real generations divided by its prediction:
+Mutation	N = 50	N = 100	N = 200
+1%	0.7	0.6	0.5
+2%	0.8	0.8	0.8
+5%	1.5	1.3	1.7
+10%	3.1	9.1	6.4
+
+At low mutation, evolution is faster than the formula, because crossover joins correct letters from different parents and the formula has no term for this. At high mutation it is slower, because mutation keeps breaking letters that were already correct.
+The error threshold. The paper A Formula for Evolution predicted that names longer than about 20 to 35 letters would get stuck at 5% mutation (the --predict option warns above 22). This was tested with python name_run_data.py --threshold and with longer names (population 100, 10 runs each):
+Letters	16	22	26	32	40	50 to 100
+Reached	10/10	10/10	10/10	10/10	9/10	0/10
+Mean generations	36	56	90	124	974	stuck
+
+The real limit is between 40 and 50 letters, above even the top of the predicted range. Eigen's threshold is about keeping a perfect sequence in the population; the program only has to reach the name once, and crossover rebuilds broken letters. Testing a prediction against the program showed it was wrong, which is how science is meant to work.
+9. Three fixes made during testing
 1. Square roots of negative numbers: At first, square root quietly ignored minus signs, so the pendulum result read √(−4.05 × L). Square roots and logarithms of negative numbers now make a formula invalid.
 2. Noisy data: With only 5 runs per name length the averages were noisy and the held-back error was 0.70. With 30 runs per length (now the default, about 13 seconds) it fell to 0.09.
-6. Using your own data
+3. A test that was too easy: In the first version of the Ohm's law test (current in amps, no extra variable), I = V ÷ R appeared by chance among the random formulas of generation 0 in four of five runs, before any evolution. The test was made harder: milliamps (a number to find) and a variable that has no effect.
+10. Using your own data
 python evolve_formula.py --data my_data.csv --target marks
 
 The file needs a header row and numbers only; by default the last column is the one to predict. For example, columns of study hours, attendance and marks would let evolution look for the formula that links them.
-7. Honest limits
+11. Honest limits
 • It needs data: No data means no environment, so nothing to select on.
 • A fit is not a proof: A formula can fit one set of data and fail on new data. The held-back test helps, but it is not a mathematical proof. Evolution can find formulas; it cannot prove theorems.
 • It does not explain why: It finds what relationship holds. Understanding why still needs human reasoning.
-• Formulas are not simplified: Results can look messier than they are, like the names formula above, which simplifies to 2.29 × L − 4.25.
-8. Real-world examples of the same method
+• Formulas are not simplified: Results can look messier than they are, like the names formula in Test 2, which simplifies to 2.29 × L − 4.25, or (53.47 ÷ R) × (V × 18.9) in Test 4, which is 1011 × V ÷ R.
+• It can get stuck: Like free fall run 3, a run can settle on a wrong formula that fits well enough. Run several seeds and compare their held-back errors.
+• Big values count most: The error is measured in the data's own units, so in the Kepler data Eris (559 years) counts far more than Mercury (0.24 years). For data like this, fitting log T against log a would be fairer.
+• Noisy data hides the pattern: Averages from too few runs (Test 6) can stop evolution finding any clear formula.
+12. Real-world examples of the same method
 • John Koza (1992): Founded genetic programming; evolved programs later produced circuit designs that matched human patents.
 • Schmidt and Lipson (2009, Science): Their program Eureqa rediscovered laws of physics, such as conservation of energy, from motion data of swinging pendulums.
 • NASA (2006): An evolved antenna design flew on the ST5 satellites.
@@ -80,6 +142,9 @@ The file needs a header row and numbers only; by default the last column is the 
 Options
 Option	What it does
 --problem pendulum	Rediscover the pendulum law (default)
+--problem fall	Rediscover free fall, d = 4.905 × t² (ignores the mass)
+--problem ohm	Rediscover Ohm's law, I = 1000 × V ÷ R (ignores the temperature; use --generations 200)
+--problem kepler	Rediscover Kepler's third law from real Solar System data
 --problem names	Find a formula for the generations evolve_name.py needs
 --runs N	Runs per name length for --problem names (default 30)
 --data file.csv	Use your own data
@@ -87,4 +152,4 @@ Option	What it does
 --population, --generations	Population size (300) and generations (60)
 --seed	Make a run repeatable
 
-evolve_formula.py uses parts of evolve_name.py, so keep the two files in the same folder.
+evolve_formula.py and name_run_data.py use parts of evolve_name.py, so keep these files in the same folder.
