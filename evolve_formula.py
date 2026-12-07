@@ -23,6 +23,8 @@ Usage:
     python evolve_formula.py --problem einstein   # Einstein: clocks run slow near a mass
         (add --ratio to give x = M / r as a variable, --close to put half
          the clocks very near the black hole)
+    python evolve_formula.py --problem emc2       # Einstein: E = m c^2 / sqrt(1 - v^2/c^2)
+        (add --rest for bodies at rest: E = m c^2)
     python evolve_formula.py --problem names      # a formula for evolve_name.py itself
     python evolve_formula.py --data my.csv        # your own data (header row,
                                                   # last column is the answer)
@@ -484,6 +486,33 @@ def einstein_data(ratio=False, close=False):
     return rows, variables, "rate", f"rate = sqrt(1 - {rs:.3f} * M / r)   (Einstein; weak-field: 1 - {rs / 2:.3f} * M / r)"
 
 
+def emc2_data(rest=False):
+    """Einstein's E = m c^2 (special relativity). The total energy E of a
+    body of mass m moving at speed v is  E = m c^2 / sqrt(1 - v^2 / c^2);
+    at rest (v = 0) this is E = m c^2. Friendly units: m in grams (0.1-10),
+    b = v / c (the speed as a fraction of light, 0-0.95), E in terajoules.
+    c^2 = 8.988e16 J/kg = 89.88 TJ per gram, so
+    E = 89.88 * m / sqrt(1 - b^2). 40 random bodies, 0.1% measuring error.
+    Newton's physics gives no rest energy and E = (1/2) m v^2 for motion;
+    even adding the rest energy, Newton gives E = 89.88 * m * (1 + b^2 / 2),
+    which is wrong at high speed.
+    rest: every body at rest (b = 0, not recorded), so the law is just
+    E = 89.88 * m: can evolution find the size of c^2?"""
+    c2 = 2.998e8 ** 2 * 1e-3 / 1e12                    # TJ per gram = 89.88
+    rows = []
+    for _ in range(40):
+        m = round(random.uniform(0.1, 10), 2)
+        b = 0.0 if rest else round(random.uniform(0, 0.95), 3)
+        e = c2 * m / math.sqrt(1 - b * b)
+        row = {"m": m} if rest else {"m": m, "b": b}
+        row["E"] = e * (1 + random.gauss(0, 0.001))
+        rows.append(row)
+    if rest:
+        return rows, ["m"], "E", f"E = {c2:.2f} * m   (E = m c^2, c = 2.998e8 m/s)"
+    return rows, ["m", "b"], "E", \
+        f"E = {c2:.2f} * m / sqrt(1 - b^2)   (Einstein; Newton: {c2:.2f} * m * (1 + b^2 / 2))"
+
+
 def quiet_name_run(letters):
     """One silent run of evolve_name.py's evolution; returns generations."""
     target = "".join(random.choice(evolve_name.ALPHABET) for _ in range(letters))
@@ -526,7 +555,7 @@ def csv_data(path, target):
 
 def main():
     parser = argparse.ArgumentParser(description="Evolve a formula from data.")
-    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "gravity", "einstein", "names"],
+    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "gravity", "einstein", "emc2", "names"],
                         default="pendulum")
     parser.add_argument("--data", help="CSV file with a header row")
     parser.add_argument("--target", help="column to predict (default: last)")
@@ -539,6 +568,8 @@ def main():
                         help="einstein: also give x = M / r as a variable")
     parser.add_argument("--close", action="store_true",
                         help="einstein: half the clocks very near the black hole")
+    parser.add_argument("--rest", action="store_true",
+                        help="emc2: every body at rest, so E = m c^2 only")
     args = parser.parse_args()
     if args.seed is not None:
         random.seed(args.seed)
@@ -557,6 +588,8 @@ def main():
         rows, variables, target, known = gravity_data()
     elif args.problem == "einstein":
         rows, variables, target, known = einstein_data(args.ratio, args.close)
+    elif args.problem == "emc2":
+        rows, variables, target, known = emc2_data(args.rest)
     else:
         rows, variables, target, known = pendulum_data()
 

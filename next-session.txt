@@ -174,6 +174,22 @@ A. SCIENCE - find the law behind measurements
                       to the truth for small x but not Einstein's form).
           So 1 run in 25 found Einstein's formula, and only when M/r was
           given ready-made. The ratio is the key idea, not more data.
+   Done:  E = m c^2 (2026-12-08). python evolve_formula.py --problem emc2
+          [--rest] --seed N. m in grams (0.1-10), b = v/c (0-0.95), E in
+          terajoules, 0.1% error; c^2 = 89.88 TJ per gram.
+          --rest (all at rest, E = 89.88 m): seeds 1-3 all found it
+          (k = 89.87 / 89.87 / 89.93, error 0.001-0.003) - easy.
+          Moving, E = 89.88 m / sqrt(1 - b^2): NOT found in 10 runs
+          (seeds 1-5 at pop 300/200 gen and pop 1000/300 gen). But every
+          run found E = (about 90) * m + a term that grows with speed, and
+          with pop 1000: seed 1  E = 90.19 m (1 + b^2/(2.236 - 2 b^2))
+          (error 0.015; for small b, 1 + 0.45 b^2 vs the true 1 + 0.5 b^2,
+          i.e. rest energy + nearly 1/2 m v^2); seeds 4 and 5 put a pole near
+          b = 1 (14.85 m/(1.013 - b); -15.61 b^2 m/(b - 1.028)): energy
+          blowing up as the speed nears light. Errors 0.012-0.087.
+          Newton (rest energy + 1/2 m v^2): error 0.28-1.12; Einstein's
+          formula 0.001-0.004. Same lesson as the clocks: sqrt(1 - ...) is
+          hard to build.
    Done:  free fall + an unused variable (session 4). python evolve_formula.py
           --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
           ball mass m 0.1-10 kg (no effect - Galileo). True law
