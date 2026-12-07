@@ -11,8 +11,8 @@ GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
 START HERE NEXT TIME (2026-12-07)
 ---------------------------------
 Plan A (science laws) is DONE. Choose one:
-  - Plan C, continue: write hand formula H3 first, then test it on a new
-    30-run grid with seed 2 (details in plan C below).
+  - Plan C, continue: H3 done (0.36 on fresh data); next H4 with a drift
+    term, written first, tested on seed 3 (details in plan C below).
   - Plan B: needs an anonymous CSV of student data from the user first.
   - Journal paper: affiliation + Zenodo DOI; deadline 20 January 2027.
 
@@ -119,11 +119,28 @@ C. OWN REPOSITORY - a formula about evolution
           limit roughly 0.1). H2 misses: actual/H2 by L 0.5 (4), 0.88, 1.24,
           1.46, 1.6 (20) -> assembly grows ~linearly with L, not sqrt(L);
           at mu 10% H2 predicts ~1.6x too many (mutation loss overshoots).
-   Next:  - H3: assembly term proportional to L + milder mutation loss.
-            Write it into name_run_data.py FIRST, then test on a NEW grid
-            with another seed (e.g. --seed 2 --out name_runs30_s2.csv), so
-            it is not judged on the data that suggested it.
+   Done (session 4, H3): H3 = (1.40 L + ln(1 + k0) / p) * e^(0.45 mu L)
+          (straight-line assembly; mutation waiting only for letters missing
+          from everyone - the old +0.5772 added ~8 generations even when none
+          were missing; milder mutation loss). 1.40 and 0.45 fitted on
+          name_runs30.csv (seed 1), written into name_run_data.py, THEN a
+          fresh grid: python name_run_data.py --runs 30 --seed 2
+          --out name_runs30_s2.csv (303 s; L20/mu10%/N50 18/30 stuck).
+          Error on log G, mu*L <= 1, seed 1 / seed 2 (fresh):
+            H0 0.691 / 0.680   H1 0.717 / 0.705   H2 0.466 / 0.449
+            H3 0.377 / 0.362   evolved 1-3 (from seed 1 data):
+            0.293 / 0.293, 0.295 / 0.311, 0.251 / 0.213
+            noise limit (seed-1 averages predicting seed 2): 0.142
+          No formula overfitted. H3 best hand formula (2x better than H0),
+          evolved still better but unreadable. H3 misses depend on N: too
+          many generations at N 200, too few at N 50-100 with low mu
+          (likely drift losing letters in small populations). Above the
+          threshold H3 fails (e.g. L20 mu10% N100: 6x longer than H3).
+          (Evolved formulas were scored with a scratchpad script, not kept.)
+   Next:  - H4: add a drift term for small populations (letters lost by
+            chance during assembly), fixed first, tested on seed 3 data
           - use k (wrong letters at the start) instead of L
+          - optionally: add the H0-H3 story to the Evolving Formulas paper
 
 Possible improvements to evolve_formula.py (only if a task needs them):
    simplify formulas before printing (e.g. ((-4.604 + ((-1.221 - L) / -3.437))
@@ -161,7 +178,8 @@ Paper Evolving_Formulas_from_Data, English + Urdu, docx/pdf/txt (3f4b2ac):
    are NOT kept. The Urdu text of the new sections is Claude's translation:
    the user should read it through.
 Later: 30-run grid name_runs30.csv; name_run_data.py prints standard errors
-and has --compare / --max-load (hand formulas H0, H1, H2; best H2 0.47).
+and has --compare / --max-load (hand formulas H0-H3). H3 fitted on seed 1,
+tested on a fresh seed-2 grid name_runs30_s2.csv: error 0.36 (H0 0.68).
 All work committed and pushed to main.
 
 

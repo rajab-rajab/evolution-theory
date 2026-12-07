@@ -24,6 +24,12 @@ Hand-made formulas compared by --compare (fixed before the 30-run data was seen)
                                    of a tournament of 3)
          k0  = L * (25/26)^N       letters missing from the whole starting
                                    population, which only mutation can supply
+    H3 = (1.40 * L + ln(1 + k0) / p) * e^(0.45 * mu * L)
+         assembly grows in a straight line with L; waiting for mutation only
+         when letters are missing (ln(1 + k0) -> 0 when none are); milder
+         mutation loss. The two numbers 1.40 and 0.45 were fitted on
+         name_runs30.csv (seed 1, mu * L <= 1), so H3 must be judged on
+         other data (e.g. --seed 2).
 
 Usage:
     python name_run_data.py                       # the full grid -> name_runs.csv
@@ -113,7 +119,8 @@ def hand_formulas(L, mu, n):
     t_a = math.pi * math.sqrt(L) / (2 * 0.85)
     k0 = L * (25 / 26) ** n
     return {"H0": h0, "H1": h0 * loss,
-            "H2": (t_a + (math.log(1 + k0) + 0.5772) / p) * loss}
+            "H2": (t_a + (math.log(1 + k0) + 0.5772) / p) * loss,
+            "H3": (1.40 * L + math.log(1 + k0) / p) * math.exp(0.45 * mu * L)}
 
 
 def compare(args):
@@ -130,7 +137,7 @@ def compare(args):
           + (f" with mu * L <= {args.max_load}" if args.max_load else "") + ".")
     print("Error on log G = root-mean-square of ln(predicted / actual) / spread "
           "of ln G (0 perfect, 1 = no better than the average).\n")
-    for name in ("H0", "H1", "H2"):
+    for name in ("H0", "H1", "H2", "H3"):
         misses = [math.log(hand_formulas(r["L"], r["mu"], r["N"])[name] / r["G"])
                   for r in rows]
         rmse = math.sqrt(sum(m * m for m in misses) / len(misses))
