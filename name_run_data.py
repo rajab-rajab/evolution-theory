@@ -11,8 +11,23 @@ Settings with any stuck run are left out of the CSV (their average would be
 cut short) and listed separately: they test Eigen's error threshold
 L_max = ln(3) / mu from evolve_name_formula.py.
 
+Hand-made formulas compared by --compare (fixed before the 30-run data was seen):
+    p  = 1 - (1 - mu/26)^N         chance a missing letter appears by mutation
+                                   somewhere in one generation
+    H0 = (ln L + 0.5772) / p       the original best-case formula
+    H1 = H0 * e^(mu*L)             + mutation loss: a child copies all L letters
+                                   unchanged with chance about e^(-mu*L)
+    H2 = (t_a + (ln(1 + k0) + 0.5772) / p) * e^(mu*L)
+         t_a = pi * sqrt(L) / (2 * 0.85)   + assembly: selection and crossover
+                                   gather letters already in the population
+                                   (OneMax result; 0.85 = selection intensity
+                                   of a tournament of 3)
+         k0  = L * (25/26)^N       letters missing from the whole starting
+                                   population, which only mutation can supply
+
 Usage:
     python name_run_data.py                       # the full grid -> name_runs.csv
+    python name_run_data.py --compare name_runs30.csv --max-load 1
     python name_run_data.py --threshold           # error-threshold test only
     python name_run_data.py --runs 10 --seed 1 --out name_runs.csv
 """
@@ -51,14 +66,16 @@ def measure(letters, mu, pop, runs, max_gen):
 
 def grid(args):
     rows, stuck_rows = [], []
-    print(f"{'L':>3} {'mu':>5} {'N':>4}  {'mean G':>7}  stuck  (L_max = ln3/mu)")
+    print(f"{'L':>3} {'mu':>5} {'N':>4}  {'mean G':>7}  {'+/- SE':>6}  stuck  (L_max = ln3/mu)")
     for mu in MUTATIONS:
         for pop in POPULATIONS:
             for letters in LENGTHS:
                 done, stuck = measure(letters, mu, pop, args.runs, args.max)
                 limit = math.log(3) / mu
                 mean = sum(done) / len(done) if done else float("nan")
-                print(f"{letters:3d} {mu:5.2f} {pop:4d}  {mean:7.1f}  "
+                se = (math.sqrt(sum((g - mean) ** 2 for g in done) / (len(done) - 1))
+                      / math.sqrt(len(done))) if len(done) > 1 else float("nan")
+                print(f"{letters:3d} {mu:5.2f} {pop:4d}  {mean:7.1f}  {se:6.1f}  "
                       f"{stuck:2d}/{args.runs}  ({limit:.0f})", flush=True)
                 if stuck:
                     stuck_rows.append((letters, mu, pop, stuck, limit))
@@ -89,6 +106,40 @@ def threshold(args):
         print(f"{letters:3d}  {len(done):3d}/{args.runs:<3d}  {mean:>17}", flush=True)
 
 
+def hand_formulas(L, mu, n):
+    p = 1 - (1 - mu / 26) ** n
+    h0 = (math.log(L) + 0.5772) / p
+    loss = math.exp(mu * L)
+    t_a = math.pi * math.sqrt(L) / (2 * 0.85)
+    k0 = L * (25 / 26) ** n
+    return {"H0": h0, "H1": h0 * loss,
+            "H2": (t_a + (math.log(1 + k0) + 0.5772) / p) * loss}
+
+
+def compare(args):
+    """Error of each hand formula on log G (so a miss by 2x counts the same
+    at 5 or at 500 generations)."""
+    with open(args.compare, newline="", encoding="utf-8") as f:
+        rows = [{k: float(v) for k, v in r.items()} for r in csv.DictReader(f)]
+    if args.max_load:
+        rows = [r for r in rows if r["mu"] * r["L"] <= args.max_load + 1e-9]
+    logs = [math.log(r["G"]) for r in rows]
+    mean = sum(logs) / len(logs)
+    spread = math.sqrt(sum((v - mean) ** 2 for v in logs) / len(logs))
+    print(f"{len(rows)} settings from {args.compare}"
+          + (f" with mu * L <= {args.max_load}" if args.max_load else "") + ".")
+    print("Error on log G = root-mean-square of ln(predicted / actual) / spread "
+          "of ln G (0 perfect, 1 = no better than the average).\n")
+    for name in ("H0", "H1", "H2"):
+        misses = [math.log(hand_formulas(r["L"], r["mu"], r["N"])[name] / r["G"])
+                  for r in rows]
+        rmse = math.sqrt(sum(m * m for m in misses) / len(misses))
+        ratios = sorted(math.exp(-m) for m in misses)
+        print(f"  {name}: error {rmse / spread:.3f}   actual / predicted from "
+              f"{ratios[0]:.2f} to {ratios[-1]:.2f}, median "
+              f"{ratios[len(ratios) // 2]:.2f}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     parser.add_argument("--runs", type=int, default=10)
@@ -97,10 +148,20 @@ def main():
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--out", default="name_runs.csv")
     parser.add_argument("--threshold", action="store_true")
+    parser.add_argument("--compare", metavar="CSV",
+                        help="compare the hand-made formulas with saved data")
+    parser.add_argument("--max-load", type=float,
+                        help="with --compare: keep only settings with mu * L "
+                             "at most this (below the error threshold)")
     args = parser.parse_args()
     random.seed(args.seed)
     start = time.time()
-    threshold(args) if args.threshold else grid(args)
+    if args.compare:
+        compare(args)
+    elif args.threshold:
+        threshold(args)
+    else:
+        grid(args)
     print(f"Time: {time.time() - start:.0f} s")
 
 

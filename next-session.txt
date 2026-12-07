@@ -11,9 +11,8 @@ GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
 START HERE NEXT TIME (2026-12-07)
 ---------------------------------
 Plan A (science laws) is DONE. Choose one:
-  - Plan C, continue: 30+ runs per setting in name_run_data.py, fit only
-    settings well below the threshold, add crossover + mutation-loss terms
-    to the hand formula (details in plan C below).
+  - Plan C, continue: write hand formula H3 first, then test it on a new
+    30-run grid with seed 2 (details in plan C below).
   - Plan B: needs an anonymous CSV of student data from the user first.
   - Journal paper: affiliation + Zenodo DOI; deadline 20 January 2027.
 
@@ -102,9 +101,28 @@ C. OWN REPOSITORY - a formula about evolution
           Causes: 10 runs per setting is noisy (e.g. mu 1% N 100: L 16 = 92,
           L 20 = 87); data mixes normal growth with the blow-up near the
           threshold.
-   Next:  - 30+ runs per setting; fit only settings well below the threshold
-          - add a crossover speed-up and a mutation-loss term to the hand
-            formula, compare again
+   Done (session 4, later): 30-run grid -> name_runs30.csv (seed 1, 281 s;
+          only the first setting shares runs with the 10-run grid). SEs now
+          mostly 2-10%. L 20 / mu 10% / N 50: 21/30 stuck, left out.
+          Below threshold = mu * L <= 1 (51 settings).
+          Evolved log G formulas (200 gens): held-back 0.39 / 0.28 / 0.38
+          (was 0.41 / 0.36 / 0.53) - better, still 3 different formulas.
+          HAND FORMULAS, fixed in name_run_data.py BEFORE the 30-run data:
+            H0 = (ln L + 0.5772) / p
+            H1 = H0 * e^(mu L)                         (mutation loss)
+            H2 = (pi sqrt(L) / (2*0.85) + (ln(1 + k0) + 0.5772) / p) * e^(mu L)
+                 k0 = L (25/26)^N = letters missing from the whole start
+                 (assembly: crossover gathers letters already present)
+          python name_run_data.py --compare name_runs30.csv --max-load 1
+          Error on log G, below threshold / all: H0 0.691 / 0.930,
+          H1 0.717 / 0.685, H2 0.466 / 0.470 (spread of ln G 1.06; noise
+          limit roughly 0.1). H2 misses: actual/H2 by L 0.5 (4), 0.88, 1.24,
+          1.46, 1.6 (20) -> assembly grows ~linearly with L, not sqrt(L);
+          at mu 10% H2 predicts ~1.6x too many (mutation loss overshoots).
+   Next:  - H3: assembly term proportional to L + milder mutation loss.
+            Write it into name_run_data.py FIRST, then test on a NEW grid
+            with another seed (e.g. --seed 2 --out name_runs30_s2.csv), so
+            it is not judged on the data that suggested it.
           - use k (wrong letters at the start) instead of L
 
 Possible improvements to evolve_formula.py (only if a task needs them):
@@ -142,6 +160,8 @@ Paper Evolving_Formulas_from_Data, English + Urdu, docx/pdf/txt (3f4b2ac):
    --convert-to pdf. The helper scripts were in the session scratchpad and
    are NOT kept. The Urdu text of the new sections is Claude's translation:
    the user should read it through.
+Later: 30-run grid name_runs30.csv; name_run_data.py prints standard errors
+and has --compare / --max-load (hand formulas H0, H1, H2; best H2 0.47).
 All work committed and pushed to main.
 
 
