@@ -11,8 +11,9 @@ GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
 START HERE NEXT TIME (2026-12-07)
 ---------------------------------
 Plan A (science laws) is DONE. Choose one:
-  - Plan C, continue: H3 done (0.36 on fresh data); next H4 with a drift
-    term, written first, tested on seed 3 (details in plan C below).
+  - Plan C: H4 done (0.23 on fresh seed-3 data, matches evolved
+    formulas). Options: add H0-H4 to the Evolving Formulas paper, or a
+    threshold term (details in plan C below).
   - Plan B: needs an anonymous CSV of student data from the user first.
   - Journal paper: affiliation + Zenodo DOI; deadline 20 January 2027.
 
@@ -137,10 +138,25 @@ C. OWN REPOSITORY - a formula about evolution
           (likely drift losing letters in small populations). Above the
           threshold H3 fails (e.g. L20 mu10% N100: 6x longer than H3).
           (Evolved formulas were scored with a scratchpad script, not kept.)
-   Next:  - H4: add a drift term for small populations (letters lost by
-            chance during assembly), fixed first, tested on seed 3 data
-          - use k (wrong letters at the start) instead of L
-          - optionally: add the H0-H3 story to the Evolving Formulas paper
+   Done (session 4, H4): H4 = (1.19 k + ln(1 + k0 + 9.1 L / N) / p)
+          * e^(0.62 mu L). k = L - correct letters in the BEST of the N
+          random starting names (best_start() in name_run_data.py; ~2-4 at
+          N 200); 9.1 L / N = letters lost by drift while assembling (~18%
+          at N 50, 5% at N 200), which must wait for mutation.
+          1.19, 0.62, 9.1 fitted on seeds 1 + 2 (fit error 0.24 / 0.21),
+          written in, THEN fresh grid: python name_run_data.py --runs 30
+          --seed 3 --out name_runs30_s3.csv (268 s; L20/mu10%/N50 20/30 stuck).
+          Seed 3 (fresh), error on log G, mu*L <= 1:
+            H0 0.700  H1 0.733  H2 0.462  H3 0.358  H4 0.229
+            evolved 1-3: 0.266 / 0.301 / 0.213   noise limit 0.127
+          H4 beats 2 of 3 evolved formulas, within 0.02 of the best, and
+          every term has a meaning. Hand formula error cut 0.70 -> 0.23 in
+          four steps. Largest misses ~20% (mu 1%, N 50-100: real 17-22%
+          slower; mu 10%, N 50: 23% faster). All settings: 0.28; near the
+          threshold real runs up to 3.7x H4.
+   Next:  - optionally: add the H0-H4 story to the Evolving Formulas paper
+          - a threshold term (sharp slowdown as mu * L grows past ~1)
+          - plan C is otherwise in good shape
 
 Possible improvements to evolve_formula.py (only if a task needs them):
    simplify formulas before printing (e.g. ((-4.604 + ((-1.221 - L) / -3.437))
@@ -180,6 +196,8 @@ Paper Evolving_Formulas_from_Data, English + Urdu, docx/pdf/txt (3f4b2ac):
 Later: 30-run grid name_runs30.csv; name_run_data.py prints standard errors
 and has --compare / --max-load (hand formulas H0-H3). H3 fitted on seed 1,
 tested on a fresh seed-2 grid name_runs30_s2.csv: error 0.36 (H0 0.68).
+H4 (+ best starting name, + drift) fitted on seeds 1-2, tested on fresh
+seed-3 grid name_runs30_s3.csv: error 0.23, as good as evolved formulas.
 All work committed and pushed to main.
 
 

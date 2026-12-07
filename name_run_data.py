@@ -30,6 +30,13 @@ Hand-made formulas compared by --compare (fixed before the 30-run data was seen)
          mutation loss. The two numbers 1.40 and 0.45 were fitted on
          name_runs30.csv (seed 1, mu * L <= 1), so H3 must be judged on
          other data (e.g. --seed 2).
+    H4 = (1.19 * k + ln(1 + k0 + 9.1 * L / N) / p) * e^(0.62 * mu * L)
+         k = L - (correct letters in the best of the N random starting names),
+         so only the letters still wrong need assembling;
+         9.1 * L / N = letters lost by chance (drift) while assembling, which
+         small populations must wait for mutation to bring back.
+         1.19, 0.62 and 9.1 were fitted on name_runs30.csv + name_runs30_s2.csv
+         (seeds 1 and 2), so H4 must be judged on other data (e.g. --seed 3).
 
 Usage:
     python name_run_data.py                       # the full grid -> name_runs.csv
@@ -112,6 +119,15 @@ def threshold(args):
         print(f"{letters:3d}  {len(done):3d}/{args.runs:<3d}  {mean:>17}", flush=True)
 
 
+def best_start(L, n):
+    """Expected correct letters in the best of n random names of L letters."""
+    q, cdf, total = 1 / 26, 0.0, 0.0
+    for j in range(1, int(L) + 1):
+        cdf += math.comb(int(L), j - 1) * q ** (j - 1) * (1 - q) ** (L - j + 1)
+        total += 1 - cdf ** n
+    return total
+
+
 def hand_formulas(L, mu, n):
     p = 1 - (1 - mu / 26) ** n
     h0 = (math.log(L) + 0.5772) / p
@@ -120,7 +136,9 @@ def hand_formulas(L, mu, n):
     k0 = L * (25 / 26) ** n
     return {"H0": h0, "H1": h0 * loss,
             "H2": (t_a + (math.log(1 + k0) + 0.5772) / p) * loss,
-            "H3": (1.40 * L + math.log(1 + k0) / p) * math.exp(0.45 * mu * L)}
+            "H3": (1.40 * L + math.log(1 + k0) / p) * math.exp(0.45 * mu * L),
+            "H4": (1.19 * (L - best_start(L, int(n)))
+                   + math.log(1 + k0 + 9.1 * L / n) / p) * math.exp(0.62 * mu * L)}
 
 
 def compare(args):
@@ -137,7 +155,7 @@ def compare(args):
           + (f" with mu * L <= {args.max_load}" if args.max_load else "") + ".")
     print("Error on log G = root-mean-square of ln(predicted / actual) / spread "
           "of ln G (0 perfect, 1 = no better than the average).\n")
-    for name in ("H0", "H1", "H2", "H3"):
+    for name in ("H0", "H1", "H2", "H3", "H4"):
         misses = [math.log(hand_formulas(r["L"], r["mu"], r["N"])[name] / r["G"])
                   for r in rows]
         rmse = math.sqrt(sum(m * m for m in misses) / len(misses))
