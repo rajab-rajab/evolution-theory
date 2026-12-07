@@ -114,6 +114,9 @@ evolve_formula.py: added --problem ohm (Ohm's law, see plan A). Pendulum
 Then added --problem fall (free fall) and --problem kepler (real planet
 data), see plan A. Started plan C: name_run_data.py + name_runs.csv
 (error threshold ~2x the prediction; hand and evolved formulas poor).
+Updated the paper Evolving_Formulas_from_Data (English + Urdu, docx/pdf/txt)
+with these tests (commit 3f4b2ac); copies refreshed in 9tg-10th-2026-2027.
+The docx files were edited in place (no build script); PDFs via LibreOffice.
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
