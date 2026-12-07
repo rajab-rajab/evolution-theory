@@ -26,6 +26,9 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
   - Predicting the next generation: breeder_data.py + evolve_formula.py
     found R = h2 * S (5/5) and, with h2 hidden, R = S * Vg/(Vg + Ve)
     (2/5). 295359d
+  - Fibonacci (--problem fibonacci --fib ...): F = a + b and the golden
+    ratio 1.618 found 5/5; from n alone not found (no power/exp block),
+    but with ln F 5/5 found slope ln(1.618).
   Pattern: products and powers are easy; sqrt(1 - something) is hard.
   ADDED to the Evolving Formulas paper (English + Urdu, docx/pdf/txt)
   on 2026-12-08: new sections 9 (Test 7, Newton's gravity), 10 (Test 8,
@@ -228,6 +231,21 @@ A. SCIENCE - find the law behind measurements
           Data needed to predict the next generation's average: trait
           values, who bred (gives S), and heritability (Vg and Ve, or
           parent-offspring data).
+   Done:  Fibonacci 1, 1, 2, 3, 5, 8, ... (2026-12-08). python
+          evolve_formula.py --problem fibonacci --fib MODE --seed N
+          --generations 200; n = 3 to 30, exact numbers (no noise).
+          --fib recurrence (a = F(n-1), b = F(n-2), n): F = a + b in 5/5,
+          error 0 - TOO EASY, already in generation 0 in 3/5.
+          --fib ratio (only F(n-1) and n): 5/5 found F = 1.618 * a, the
+          golden ratio (seed 4 wrote it as a / 0.618), error 0.0000.
+          --fib closed (only n, F = phi^n / sqrt 5): NOT found in 5/5 -
+          the building blocks have no power or exp; it built polynomials
+          up to n^5.5 (held-back error 0.10-0.55).
+          --fib log (only n, predict ln F): 5/5 found a straight line,
+          slope 0.4801-0.4811 (true ln phi = 0.4812), so phi = e^slope =
+          1.616-1.618; intercept -0.78 to -0.80 (true -0.8047); error
+          0.0004-0.0027. Lesson: evolution can only build from the parts
+          it is given; taking the log turns the power into a line.
    Done:  free fall + an unused variable (session 4). python evolve_formula.py
           --problem fall --seed N. 40 drops: t 0.2-3 s, d in metres (1% error),
           ball mass m 0.1-10 kg (no effect - Galileo). True law

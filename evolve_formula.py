@@ -25,6 +25,8 @@ Usage:
          the clocks very near the black hole)
     python evolve_formula.py --problem emc2       # Einstein: E = m c^2 / sqrt(1 - v^2/c^2)
         (add --rest for bodies at rest: E = m c^2)
+    python evolve_formula.py --problem fibonacci  # Fibonacci: F(n) = F(n-1) + F(n-2)
+        (--fib ratio: from F(n-1) only; --fib closed: from n only; --fib log)
     python evolve_formula.py --problem names      # a formula for evolve_name.py itself
     python evolve_formula.py --data my.csv        # your own data (header row,
                                                   # last column is the answer)
@@ -513,6 +515,37 @@ def emc2_data(rest=False):
         f"E = {c2:.2f} * m / sqrt(1 - b^2)   (Einstein; Newton: {c2:.2f} * m * (1 + b^2 / 2))"
 
 
+def fibonacci_data(mode="recurrence"):
+    """The Fibonacci sequence 1, 1, 2, 3, 5, 8, 13, ... (each number is the
+    sum of the two before it), for n = 3 to 30. Four versions:
+      recurrence  a = F(n-1), b = F(n-2), and n (no effect): F = a + b
+      ratio       only a = F(n-1) and n: F is about 1.618 * a, the golden
+                  ratio phi = (1 + sqrt 5) / 2 = 1.618
+      closed      only n: F = phi^n / sqrt 5 (Binet's formula). The building
+                  blocks have no power or exp, so this should be impossible.
+      log         only n, predicting L = ln F: L = 0.4812 * n - 0.8047,
+                  a straight line whose slope is ln(phi)."""
+    f = [0, 1, 1]
+    while len(f) < 31:
+        f.append(f[-1] + f[-2])
+    rows = []
+    for n in range(3, 31):
+        if mode == "recurrence":
+            rows.append({"a": f[n - 1], "b": f[n - 2], "n": n, "F": f[n]})
+        elif mode == "ratio":
+            rows.append({"a": f[n - 1], "n": n, "F": f[n]})
+        elif mode == "closed":
+            rows.append({"n": n, "F": f[n]})
+        else:
+            rows.append({"n": n, "L": math.log(f[n])})
+    phi = (1 + math.sqrt(5)) / 2
+    return {"recurrence": (rows, ["a", "b", "n"], "F", "F = a + b   (n has no effect)"),
+            "ratio": (rows, ["a", "n"], "F", f"F = {phi:.4f} * a   (golden ratio; rounded to whole numbers)"),
+            "closed": (rows, ["n"], "F", "F = 1.618^n / sqrt(5)   (Binet; needs a power the program does not have)"),
+            "log": (rows, ["n"], "L", f"L = {math.log(phi):.4f} * n - {math.log(math.sqrt(5)):.4f}   (slope = ln of the golden ratio)"),
+            }[mode]
+
+
 def quiet_name_run(letters):
     """One silent run of evolve_name.py's evolution; returns generations."""
     target = "".join(random.choice(evolve_name.ALPHABET) for _ in range(letters))
@@ -555,7 +588,7 @@ def csv_data(path, target):
 
 def main():
     parser = argparse.ArgumentParser(description="Evolve a formula from data.")
-    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "gravity", "einstein", "emc2", "names"],
+    parser.add_argument("--problem", choices=["pendulum", "fall", "kepler", "ohm", "gravity", "einstein", "emc2", "fibonacci", "names"],
                         default="pendulum")
     parser.add_argument("--data", help="CSV file with a header row")
     parser.add_argument("--target", help="column to predict (default: last)")
@@ -570,6 +603,8 @@ def main():
                         help="einstein: half the clocks very near the black hole")
     parser.add_argument("--rest", action="store_true",
                         help="emc2: every body at rest, so E = m c^2 only")
+    parser.add_argument("--fib", choices=["recurrence", "ratio", "closed", "log"],
+                        default="recurrence", help="fibonacci: which version")
     args = parser.parse_args()
     if args.seed is not None:
         random.seed(args.seed)
@@ -590,6 +625,8 @@ def main():
         rows, variables, target, known = einstein_data(args.ratio, args.close)
     elif args.problem == "emc2":
         rows, variables, target, known = emc2_data(args.rest)
+    elif args.problem == "fibonacci":
+        rows, variables, target, known = fibonacci_data(args.fib)
     else:
         rows, variables, target, known = pendulum_data()
 
