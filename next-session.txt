@@ -17,7 +17,11 @@ Evolving Formulas paper (English + Urdu) includes all of it.
 evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
 paper has a section 7 pointing to the new results. evolve_formula.py also
 prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
-  - Journal paper (most urgent): affiliation + Zenodo DOI; collection
+  - Journal paper (most urgent): author now Rajab Ali Baig and school
+    affiliation filled in, and archived on Figshare (Zenodo is not available
+    in Pakistan; OSF no longer stores files): DOI 10.6084/m9.figshare.35241208
+    (public, MIT, ZIP of tag v1.2), filled into the manuscript (2026-12-07);
+    collection
     deadline 20 January 2027 (see section 0).
   - Plan B: needs an anonymous CSV of student data from the user first.
   - The user should read the Urdu text Claude added this session: the
@@ -321,8 +325,13 @@ THE RESEARCH PAPER IS READY BUT NOT SUBMITTED (author paused, 2026-12-02).
     Files: paper/manuscript_DBA.docx (submission file), .pdf (copy),
     .md (source), additional_file_1.txt. Details: section 7 below.
     STILL TO DO before submitting:
-      1. Fill in the affiliation (title page).
-      2. Make a public archive with a DOI (e.g. Zenodo from the GitHub
+      1. DONE 2026-12-07: author Rajab Ali Baig; affiliation Government
+         Boys Higher Secondary School Ghourghushti (Tech), Hazro, District
+         Attock, Punjab, Pakistan.
+      2. DONE 2026-12-07 on Figshare (DOI 10.6084/m9.figshare.35241208).
+         The ZIP has no Git history, which the historical-control check
+         needs: consider adding a Git bundle as a new Figshare version.
+         (Original plan: a public archive with a DOI, e.g. Zenodo from the GitHub
          release, plus a Git bundle: git bundle create evolution-theory.bundle --all)
          and fill the [repository name] / [version] / [DOI] placeholders.
       3. Rebuild: node paper/build_docx.js ; re-export the PDF; final look.

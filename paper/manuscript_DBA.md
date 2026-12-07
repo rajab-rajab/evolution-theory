@@ -2,11 +2,11 @@
 
 **Article type:** Research
 
-**Author:** Rajab Baig
+**Author:** Rajab Ali Baig
 
-**Affiliation:** [Institutional address, or "Independent researcher" with city and country]
+**Affiliation:** Government Boys Higher Secondary School Ghourghushti (Tech), Hazro, District Attock, Punjab, Pakistan
 
-**Corresponding author:** Rajab Baig, rajab.baig@gmail.com
+**Corresponding author:** Rajab Ali Baig, rajab.baig@gmail.com
 
 ## Abstract
 
@@ -319,7 +319,7 @@ We offer the model, its lessons and its documented development record as a resou
 
 - **Project name:** Evolution teaching models
 - **Project home page:** https://github.com/rajab-rajab/evolution-theory [5]
-- **Archived version:** v1.2 (commit ef484aefb1e4a9db60d0077dbe7bca2d176d0208); [archive DOI to be added]
+- **Archived version:** v1.2 (commit ef484aefb1e4a9db60d0077dbe7bca2d176d0208); Figshare, https://doi.org/10.6084/m9.figshare.35241208
 - **Operating system(s):** Platform independent; tested on Windows 11
 - **Programming language:** Python (3.10 or later; reported numbers obtained with CPython 3.12.11)
 - **Other requirements:** None for the models. A full Git clone with history is needed for the historical-control check
@@ -348,7 +348,7 @@ Not applicable.
 
 ### Availability of data and materials
 
-The source code, analysis scripts and supporting datasets (CSV and JSON results, saved genome snapshots, experiment scripts, design documents and the teaching guide) are publicly available in [repository name], version [version], at [DOI reference]. The software corresponds to v1.2, commit ef484aefb1e4a9db60d0077dbe7bca2d176d0208, also available on GitHub [5]. The lesson commands are given in Additional file 1.
+The source code, analysis scripts and supporting datasets (CSV and JSON results, saved genome snapshots, experiment scripts, design documents and the teaching guide) are publicly available in Figshare, version 1.2, at https://doi.org/10.6084/m9.figshare.35241208. The software corresponds to v1.2, commit ef484aefb1e4a9db60d0077dbe7bca2d176d0208, also available on GitHub [5]. The lesson commands are given in Additional file 1.
 
 ### Competing interests
 
@@ -360,7 +360,7 @@ This work received no specific funding.
 
 ### Authors' contributions
 
-RB conceived the project, set its goals, chose each experiment, relayed reviews between the large language models, approved every software release, and takes responsibility for the content. The use of large language models in coding, analysis, drafting and review is described in Methods. The author read and approved the final manuscript.
+RAB conceived the project, set its goals, chose each experiment, relayed reviews between the large language models, approved every software release, and takes responsibility for the content. The use of large language models in coding, analysis, drafting and review is described in Methods. The author read and approved the final manuscript.
 
 ### Acknowledgements
 
@@ -372,7 +372,7 @@ Not applicable. The use of large language models is documented in Methods.
 2. Dawkins R. The blind watchmaker. Harlow: Longman; 1986.
 3. Wilensky U. NetLogo. Evanston, IL: Center for Connected Learning and Computer-Based Modeling, Northwestern University; 1999. http://ccl.northwestern.edu/netlogo/. Accessed 2 Dec 2026.
 4. Smith JJ, Johnson WR, Lark AM, Mead LS, Wiser MJ, Pennock RT. An Avida-ED digital evolution curriculum for undergraduate biology. Evol Educ Outreach. 2016;9:9.
-5. Baig R. Evolution teaching models, version 1.2. GitHub. 2026. https://github.com/rajab-rajab/evolution-theory/tree/v1.2. Accessed 2 Dec 2026.
+5. Baig RA. Evolution teaching models, version 1.2. GitHub. 2026. https://github.com/rajab-rajab/evolution-theory/tree/v1.2. Accessed 2 Dec 2026.
 6. Eyre-Walker A, Keightley PD. The distribution of fitness effects of new mutations. Nat Rev Genet. 2007;8:610-8.
 7. Agrawal AF, Whitlock MC. Inferences about the distribution of dominance drawn from yeast gene knockout data. Genetics. 2011;187:553-66.
 8. Kleiber M. Body size and metabolism. Hilgardia. 1932;6:315-53.

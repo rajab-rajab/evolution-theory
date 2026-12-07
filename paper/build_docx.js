@@ -106,7 +106,7 @@ while (i < lines.length) {
 }
 
 const doc = new Document({
-  creator: "Rajab Baig",
+  creator: "Rajab Ali Baig",
   title: "An individual-based evolution model for teaching",
   styles: {
     default: { document: { run: { font: FONT, size: BODY } } },

@@ -9,4 +9,4 @@
 | `additional_file_1.txt` | Additional file 1: lesson commands for tag v1.2 |
 | `paper.txt` | Earlier working draft (pre-journal format), kept for the record |
 
-Before submission: fill in the affiliation and the archive repository/DOI placeholders, then rebuild the .docx.
+Author name, school affiliation and the archive DOI (Figshare, https://doi.org/10.6084/m9.figshare.35241208, a ZIP of tag v1.2) were filled in on 7 December 2026 and the .docx rebuilt.
