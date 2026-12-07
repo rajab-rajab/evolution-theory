@@ -1,6 +1,6 @@
 NEXT SESSION - EVOLUTION THEORY
 ===============================
-Started 2026-11-30; last updated 2026-12-08 (session 4). Point Claude
+Started 2026-11-30; last updated 2026-12-08 (end of session 4). Point Claude
 at this file ("read next session txt") to carry on from here.
 
 Folder: C:\Users\RAJAB BAIG\Documents\GitHub\BAIG\Evolution Theory
@@ -28,7 +28,13 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
     (2/5). 295359d
   - Fibonacci (--problem fibonacci --fib ...): F = a + b and the golden
     ratio 1.618 found 5/5; from n alone not found (no power/exp block),
-    but with ln F 5/5 found slope ln(1.618).
+    but with ln F 5/5 found slope ln(1.618). (890f82b)
+    NOT yet in the Evolving Formulas paper - possible next step: add it
+    as Test 10 (English + Urdu), like Tests 7-9.
+  - The user asked why the golden ratio is everywhere (chat only, not in
+    any file): real in plant growth (golden angle 137.5 deg, Fibonacci
+    spirals in sunflowers and pine cones) and in "add the last two"
+    growth; myths: nautilus (~1.33), Parthenon, Mona Lisa, human body.
   Pattern: products and powers are easy; sqrt(1 - something) is hard.
   ADDED to the Evolving Formulas paper (English + Urdu, docx/pdf/txt)
   on 2026-12-08: new sections 9 (Test 7, Newton's gravity), 10 (Test 8,
