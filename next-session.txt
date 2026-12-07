@@ -1,11 +1,21 @@
 NEXT SESSION - EVOLUTION THEORY
 ===============================
-Started 2026-11-30; last updated 2026-12-07 (session 4). Point Claude
+Started 2026-11-30; last updated 2026-12-07 (end of session 4). Point Claude
 at this file ("read next session txt") to carry on from here.
 
 Folder: C:\Users\RAJAB BAIG\Documents\GitHub\BAIG\Evolution Theory
 GitHub: https://github.com/rajab-rajab/evolution-theory (public, MIT license)
         This folder is its own git repo (separate from the BAIG repo).
+
+
+START HERE NEXT TIME (2026-12-07)
+---------------------------------
+Plan A (science laws) is DONE. Choose one:
+  - Plan C, continue: 30+ runs per setting in name_run_data.py, fit only
+    settings well below the threshold, add crossover + mutation-loss terms
+    to the hand formula (details in plan C below).
+  - Plan B: needs an anonymous CSV of student data from the user first.
+  - Journal paper: affiliation + Zenodo DOI; deadline 20 January 2027.
 
 
 NEXT SESSION PLAN (written 2026-12-05, updated 2026-12-07) - EVOLVING FORMULAS
@@ -107,16 +117,32 @@ the affiliation and a Zenodo DOI before submission; collection deadline
 20 January 2027 (see section 0).
 
 
-SESSION 4 (2026-12-07)
-----------------------
-evolve_formula.py: added --problem ohm (Ohm's law, see plan A). Pendulum
---seed 1 still reproduces exactly. Committed and pushed (3bc1ce8).
-Then added --problem fall (free fall) and --problem kepler (real planet
-data), see plan A. Started plan C: name_run_data.py + name_runs.csv
-(error threshold ~2x the prediction; hand and evolved formulas poor).
-Updated the paper Evolving_Formulas_from_Data (English + Urdu, docx/pdf/txt)
-with these tests (commit 3f4b2ac); copies refreshed in 9tg-10th-2026-2027.
-The docx files were edited in place (no build script); PDFs via LibreOffice.
+SESSION 4 SUMMARY (2026-12-07)
+------------------------------
+evolve_formula.py: new built-in problems (details and results in plan A):
+   --problem ohm      Ohm's law in mA + unused room temperature (3bc1ce8);
+                      needs --generations 200 for all 5 seeds to succeed
+   --problem fall     free fall + unused ball mass (6246ad0); 4/5 seeds
+   --problem kepler   real Solar System data, 14 bodies + unused mass
+                      (34df97e); 5/5 seeds exact
+   Pendulum --seed 1 still reproduces exactly.
+New program name_run_data.py + data name_runs.csv (da368f7), plan C:
+   error threshold about 2x the prediction (stuck only at 40-50 letters at
+   5% mutation); hand formula error 0.94; evolved 3-variable formulas poor.
+README.md: new problems and name_run_data.py listed (110ea20, 3f4b2ac).
+Paper Evolving_Formulas_from_Data, English + Urdu, docx/pdf/txt (3f4b2ac):
+   new sections 5-8 (free fall, Ohm, Kepler, name program with 3
+   variables), third testing fix, 3 new limits, new options; sections
+   renumbered 9-12. Copies refreshed in 9tg-10th-2026-2027.
+   HOW IT WAS EDITED (no build script exists): Python copied the docx's own
+   paragraph/table XML as templates and replaced the text; the .txt is the
+   paragraph texts one per line (table cells tab-separated, UTF-8 with BOM,
+   CRLF) - this reproduces the old .txt files exactly. PDFs exported with
+   "C:\Program Files\LibreOffice\program\soffice.exe" --headless
+   --convert-to pdf. The helper scripts were in the session scratchpad and
+   are NOT kept. The Urdu text of the new sections is Claude's translation:
+   the user should read it through.
+All work committed and pushed to main.
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
