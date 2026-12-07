@@ -127,6 +127,158 @@ def show(f, top=True):
     return text if top else f"({text})"
 
 
+# ---------- simplifying a formula for printing -------------------------------
+# A formula is turned into a sum of terms, each a number times a product of
+# variables (or other parts) raised to powers: e.g. (53.48 / R) * (V * 18.89)
+# becomes 1010 * V / R. Parts that cannot be expanded, such as log(...) or
+# division by a sum, are kept whole (and simplified inside). The simplified
+# formula is only used if it gives the same answers on the data.
+
+MAX_TERMS = 12
+
+
+def _add(p, q, sign=1.0):
+    out = dict(p)
+    for m, c in q.items():
+        out[m] = out.get(m, 0.0) + sign * c
+    return {m: c for m, c in out.items() if abs(c) > 1e-12}
+
+
+def _monomial(*factors):
+    powers = {}
+    for atom, n in factors:
+        powers[atom] = powers.get(atom, 0.0) + n
+    return tuple(sorted((a, round(n, 9)) for a, n in powers.items() if abs(n) > 1e-12))
+
+
+def _mul(p, q):
+    out = {}
+    for m1, c1 in p.items():
+        for m2, c2 in q.items():
+            m = _monomial(*m1, *m2)
+            out[m] = out.get(m, 0.0) + c1 * c2
+    out = {m: c for m, c in out.items() if abs(c) > 1e-12}
+    if len(out) > MAX_TERMS:
+        raise ValueError("too many terms")
+    return out
+
+
+def _single(p):
+    """The one term of p as (monomial, coefficient), or None."""
+    return next(iter(p.items())) if len(p) == 1 else None
+
+
+def _atom(text, poly, kind, power=1.0):
+    """A part kept whole, e.g. log(...): stored with what it contains."""
+    _ATOMS[text] = (kind, poly)
+    return {((text, power),): 1.0}
+
+
+_ATOMS = {}
+
+
+def to_poly(f):
+    kind = f[0]
+    if kind == "const":
+        return {(): f[1]} if f[1] != 0 else {}
+    if kind == "var":
+        return {((f[1], 1.0),): 1.0}
+    if kind == "sqrt":
+        inner = to_poly(f[1])
+        term = _single(inner)
+        if term and term[1] > 0:
+            m, c = term
+            return {tuple((a, round(n / 2, 9)) for a, n in m): math.sqrt(c)}
+        return _atom(f"sqrt({poly_text(inner)})", inner, "sqrt")
+    if kind == "log":
+        inner = to_poly(f[1])
+        return _atom(f"log({poly_text(inner)})", inner, "log")
+    a, b = to_poly(f[1]), to_poly(f[2])
+    if kind == "+":
+        return _add(a, b)
+    if kind == "-":
+        return _add(a, b, -1.0)
+    if kind == "*":
+        return _mul(a, b)
+    term = _single(b)                       # division
+    if term:
+        m, c = term
+        return _mul(a, {tuple((x, -n) for x, n in m): 1.0 / c})
+    if not b:
+        raise ValueError("division by zero")
+    return _mul(a, _atom(f"({poly_text(b)})", b, "group", -1.0))
+
+
+def _number(c):
+    return f"{c:.4g}"
+
+
+def _factor(atom, n):
+    if n == 1:
+        return atom
+    if n == 0.5:
+        return f"sqrt({atom})"
+    return f"{atom}^{n:g}"
+
+
+def poly_text(p):
+    if not p:
+        return "0"
+    def degree(item):
+        return -sum(abs(n) for _, n in item[0])
+    parts = []
+    for m, c in sorted(p.items(), key=degree):
+        top = [_factor(a, n) for a, n in m if n > 0]
+        bottom = [_factor(a, -n) for a, n in m if n < 0]
+        body = " * ".join(top)
+        size = abs(c)
+        if body and abs(size - 1) < 1e-9:
+            text = body
+        else:
+            text = _number(size) + (f" * {body}" if body else "")
+        if bottom:
+            text += " / " + (bottom[0] if len(bottom) == 1 else "(" + " * ".join(bottom) + ")")
+        parts.append(("-" if c < 0 else "+", text))
+    sign, first = parts[0]
+    out = ("-" if sign == "-" else "") + first
+    for sign, text in parts[1:]:
+        out += f" {sign} {text}"
+    return out
+
+
+def poly_value(p, row):
+    total = 0.0
+    for m, c in p.items():
+        term = c
+        for atom, n in m:
+            if atom in row:
+                value = row[atom]
+            else:
+                kind, inner = _ATOMS[atom]
+                x = poly_value(inner, row)
+                value = math.sqrt(x) if kind == "sqrt" else \
+                    math.log(x) if kind == "log" else x
+            term *= value ** n
+        total += term
+    return total
+
+
+def simplify(f, rows):
+    """Simplified text of formula f, or None if it is no simpler or does not
+    give the same answers on the data rows."""
+    try:
+        _ATOMS.clear()
+        p = to_poly(f)
+        text = poly_text(p)
+        for row in rows:
+            a, b = calculate(f, row), poly_value(p, row)
+            if abs(a - b) > 1e-6 * max(1.0, abs(a)):
+                return None
+    except (ValueError, OverflowError, ZeroDivisionError, TypeError):
+        return None
+    return text if text != show(f) else None
+
+
 # ---------- evolution --------------------------------------------------------
 
 def error(f, rows, target, spread):
@@ -360,6 +512,9 @@ def main():
     spread = statistics_spread([r[target] for r in rows])
 
     print(f"\nEvolved formula:  {target} = {show(best)}")
+    simpler = simplify(best, rows)
+    if simpler:
+        print(f"Simplified:       {target} = {simpler}")
     print(f"Error on the {len(train)} rows used: "
           f"{error(best, train, target, spread):.4f}   "
           f"error on the {len(test)} held-back rows: "

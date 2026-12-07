@@ -22,8 +22,9 @@ paper has a section 7 pointing to the new results. Choose one:
   - The user should read the Urdu text Claude added this session: the
     Evolving Formulas paper (three updates) and section 7 of the Formula
     for Evolution paper (Claude's translation).
-  - Possible small extra (only if wanted): simplify formulas before
-    printing in evolve_formula.py.
+  - evolve_formula.py now prints a simplified formula; the Evolving
+    Formulas paper's limit "Formulas are not simplified" is now out of
+    date and could be reworded (English + Urdu).
 
 
 NEXT SESSION PLAN (written 2026-12-05, updated 2026-12-07) - EVOLVING FORMULAS
@@ -265,7 +266,15 @@ Paper Formula_for_Evolution_Name_Program (English + Urdu): new section 7
    H5). Copies refreshed in 9tg-10th-2026-2027. (8fba813)
    The rest of that paper is unchanged, including the old --predict output
    in section 3, so readers see what the original formula said.
-All work committed and pushed to main (last commit before this note 8fba813).
+evolve_formula.py: after "Evolved formula" it prints "Simplified": the formula
+   expanded into a sum of terms (number x powers of variables; log(...),
+   sqrt of a sum and division by a sum kept whole), used only if it gives
+   the same answers on all data rows (else nothing printed). Examples:
+   (53.47 / R) * (V * 18.9) -> 1010 * V / R; sqrt(a) * a -> a^1.5; names
+   -> 2.291 * L - 4.248; stuck free-fall seed 3 -> 4 t^2 + 2 t^1.5 - 0.4674 t
+   - 0.7337 sqrt(t). A bug (division by a sum as power +1) was caught by
+   that same-answers check during testing and fixed.
+All work committed and pushed to main.
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
