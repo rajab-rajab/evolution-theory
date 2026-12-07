@@ -31,6 +31,15 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     Journal of Open Source Education, JOSE - check its current policy), or a
     free preprint (bioRxiv), or ask Springer about a full waiver BEFORE
     submitting.
+    2026-12-07: the user submitted the paper to bioRxiv themself (free
+    preprint), keeping the statement that AI was used. bioRxiv screens
+    before posting (no peer review); record its DOI here when it appears.
+    Free journal options checked the same day: JOSE (no fees; needs a new
+    ~1000-word paper.md + paper.bib, CC-BY for lesson text, and some
+    classroom use), Journal of Biological Education (free on the
+    non-open-access route), Science Education International (no APC,
+    possibly a EUR 50 layout fee), Revista de Educacion en Biologia (no
+    fees). Send the full paper to only one journal at a time.
   - Plan B: needs an anonymous CSV of student data from the user first.
   - The user should read the Urdu text Claude added this session: the
     Evolving Formulas paper (three updates, plus the reworded limit
