@@ -1,5 +1,5 @@
 ﻿Evolving Formulas from Data: Genetic Programming
-The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Three times it learned to leave out a variable that has no effect. It found a formula for the name program that was more accurate than the one worked out by hand, and its tests showed that an earlier prediction about the name program was wrong. It also explains what such formulas can and cannot prove.
+The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Three times it learned to leave out a variable that has no effect. For the name program, the evolved formulas beat the one worked out by hand; that led to a hand-made formula improved step by step until it was as accurate as the evolved ones, while every part of it has a meaning. Its tests also showed that an earlier prediction about the name program was wrong. The paper explains what such formulas can and cannot prove.
 1. From letters to formulas
 The method is called genetic programming, or symbolic regression. It works exactly like the name programs, with formulas in place of letters:
 Name program	Formula evolution
@@ -103,7 +103,7 @@ A new program, name_run_data.py, ran the rules of evolve_name.py for every mix o
 python name_run_data.py
 python evolve_formula.py --data name_runs.csv --target G --generations 200
 
-This is the first test that evolution did not pass. Three seeds gave three different formulas, with held-back errors of 0.24, 0.65 and 1.18; fitting log G instead gave 0.36 to 0.53. Two likely reasons: 10 runs per setting is noisy (at 1% mutation and population 100, 16 letters averaged 92 generations but 20 letters only 87), and the data mixes normal growth with a sharp slowdown near the error threshold. One formula contained the term L ÷ (mu × N), the same shape as the hand-made formula.
+With 10 runs per setting, this was the first test that evolution did not pass: three seeds gave three different formulas, with held-back errors of 0.24, 0.65 and 1.18. Two reasons: 10 runs per setting is noisy (at 1% mutation and population 100, 16 letters averaged 92 generations but 20 letters only 87), and the data mixes normal growth with a sharp slowdown near the error threshold. So the grid was run again with 30 runs per setting, and only the 51 settings below the threshold were used (mu × L at most 1: on average at most one mutation per copied name). Fitting log G, the evolved formulas then had errors of 0.21 to 0.30 on fresh data, but they were still three different formulas that cannot be read as an explanation.
 The hand-made formula G = (ln L + 0.5772) ÷ (1 − (1 − mu/26)^N) did worse: an error of 0.94, barely better than always guessing the average. Real generations divided by its prediction:
 Mutation	N = 50	N = 100	N = 200
 1%	0.7	0.6	0.5
@@ -112,6 +112,25 @@ Mutation	N = 50	N = 100	N = 200
 10%	3.1	9.1	6.4
 
 At low mutation, evolution is faster than the formula, because crossover joins correct letters from different parents and the formula has no term for this. At high mutation it is slower, because mutation keeps breaking letters that were already correct.
+Improving the hand-made formula step by step. Each version added one idea about how the program really works. To keep the test fair, any numbers in a new version were set using earlier data, the version was written into name_run_data.py, and only then was a new grid run with a new seed (30 runs per setting) to judge it. No version was judged on the data that suggested it.
+python name_run_data.py --runs 30 --seed 3 --out name_runs30_s3.csv
+python name_run_data.py --compare name_runs30_s3.csv --max-load 1
+
+Version	Idea added	Error on fresh data (seed 3)
+H0	Original: (ln L + 0.5772) ÷ p, waiting for mutation to fix each wrong letter	0.70
+H1	× e^(mu × L): mutation breaks letters that were already correct	0.73
+H2	+ assembly: crossover gathers letters already in the population	0.46
+H3	Assembly grows in a straight line with length; wait for mutation only for missing letters	0.36
+H4	Count only letters still wrong in the best starting name; add letters lost by chance (drift)	0.23
+Evolved	The three formulas found by evolve_formula.py, for comparison	0.21 to 0.30
+Noise limit	The averages themselves differ this much between seeds	0.13
+
+The final hand-made formula is:
+G = (1.19 × k + ln(1 + k0 + 9.1 × L ÷ N) ÷ p) × e^(0.62 × mu × L)
+• k: the letters still wrong in the best of the N random starting names. With 200 random names the best one already has 2 to 4 letters right. Each wrong letter takes about 1.2 generations to assemble.
+• k0 and drift: k0 = L × (25/26)^N letters are missing from every starting name, and 9.1 × L ÷ N more are lost by chance while assembling (about 18% of the letters at population 50, 5% at 200). Only mutation can bring them back; p = 1 − (1 − mu/26)^N is the chance it does so in one generation.
+• e^(0.62 × mu × L): the slowdown as mutation breaks letters that were already correct.
+H4 cut the hand-made formula's error from 0.70 to 0.23 and matched the evolved formulas (better than two of the three), while every part has a meaning. This is how evolution and human reasoning can work together: the evolved formulas showed how good a formula could be, and the hand-made formula explained why. H4 still misses by up to about 20% in some settings, and near the error threshold real runs take up to 3.7 times its prediction.
 The error threshold. The paper A Formula for Evolution predicted that names longer than about 20 to 35 letters would get stuck at 5% mutation (the --predict option warns above 22). This was tested with python name_run_data.py --threshold and with longer names (population 100, 10 runs each):
 Letters	16	22	26	32	40	50 to 100
 Reached	10/10	10/10	10/10	10/10	9/10	0/10
@@ -133,7 +152,7 @@ The file needs a header row and numbers only; by default the last column is the 
 • Formulas are not simplified: Results can look messier than they are, like the names formula in Test 2, which simplifies to 2.29 × L − 4.25, or (53.47 ÷ R) × (V × 18.9) in Test 4, which is 1011 × V ÷ R.
 • It can get stuck: Like free fall run 3, a run can settle on a wrong formula that fits well enough. Run several seeds and compare their held-back errors.
 • Big values count most: The error is measured in the data's own units, so in the Kepler data Eris (559 years) counts far more than Mercury (0.24 years). For data like this, fitting log T against log a would be fairer.
-• Noisy data hides the pattern: Averages from too few runs (Test 6) can stop evolution finding any clear formula.
+• Noisy data hides the pattern: Averages from too few runs (Test 6 with 10 runs) can stop evolution finding any clear formula; 30 runs per setting fixed this.
 12. Real-world examples of the same method
 • John Koza (1992): Founded genetic programming; evolved programs later produced circuit designs that matched human patents.
 • Schmidt and Lipson (2009, Science): Their program Eureqa rediscovered laws of physics, such as conservation of energy, from motion data of swinging pendulums.

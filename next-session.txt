@@ -12,8 +12,8 @@ START HERE NEXT TIME (2026-12-07)
 ---------------------------------
 Plan A (science laws) is DONE. Choose one:
   - Plan C: H4 done (0.23 on fresh seed-3 data, matches evolved
-    formulas). Options: add H0-H4 to the Evolving Formulas paper, or a
-    threshold term (details in plan C below).
+    formulas), and the paper now includes H0-H4. Option: a threshold term
+    (details in plan C below), or plan B / the journal paper.
   - Plan B: needs an anonymous CSV of student data from the user first.
   - Journal paper: affiliation + Zenodo DOI; deadline 20 January 2027.
 
@@ -154,8 +154,12 @@ C. OWN REPOSITORY - a formula about evolution
           four steps. Largest misses ~20% (mu 1%, N 50-100: real 17-22%
           slower; mu 10%, N 50: 23% faster). All settings: 0.28; near the
           threshold real runs up to 3.7x H4.
-   Next:  - optionally: add the H0-H4 story to the Evolving Formulas paper
-          - a threshold term (sharp slowdown as mu * L grows past ~1)
+   Done: H0-H4 story added to the Evolving Formulas paper (English + Urdu):
+          Test 6 now covers the 30-run rerun, a fair-test note, an H0-H4
+          table, the H4 formula with its parts explained, and the lesson
+          (evolved formulas show how good a formula can be; the hand-made
+          one explains why). Urdu PDF is now 7 pages.
+   Next:  - a threshold term (sharp slowdown as mu * L grows past ~1)
           - plan C is otherwise in good shape
 
 Possible improvements to evolve_formula.py (only if a task needs them):
