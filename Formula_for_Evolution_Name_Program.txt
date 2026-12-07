@@ -59,6 +59,11 @@ In plain words: how much a trait changes = (selection) + (changes during copying
 It works for genes, animals, languages and names alike, because it uses only variation, inheritance and selection.
 6. An honest limit of the name program
 The name program has a target: it knows the answer, "Rajab", in advance. Real evolution has no target; fitness just means whoever survives and reproduces in the current environment. That is why critics call this kind of program the "weasel" demonstration, after Richard Dawkins's 1986 example. The later programs in this repository, evolve_world.py and evolve_nature.py, remove the target, which is the more realistic step. So the formula in section 2 measures how fast selection finds a solution that already exists, not how new things arise.
+7. Update: what later tests showed
+Note added on 7 December 2026: the formulas in this paper were later tested on many more runs, in the paper Evolving Formulas from Data (Test 6). Two findings change what is written above:
+• The best-case formula: across 51 settings of name length, mutation and population, its error was 0.70 on a scale where 1 is no better than always guessing the average. At low mutation real runs were up to about 7 times faster than it, because crossover joins correct letters from different parents; at high mutation they were much slower. A formula built step by step (H4), with terms for crossover, the best starting name, letters lost by chance and mutation damage, cut the error to 0.23.
+• The error threshold: names get stuck at a load μ × L of about 2 (1.85 at population 50, 2.04 at 100 and 2.23 at 200), not ln 3 ≈ 1.1. At 5% mutation and population 100 that is about 41 letters, not 22: real runs reached 40 letters and got stuck by 50. The formula ln σ / μ fits only with σ ≈ 7.7, and the limit also needs a term for the population.
+evolve_name_formula.py --predict now prints the newer formula, H5 (H4 plus the error threshold), and shows this paper's best-case formula next to it for comparison, so its output no longer matches section 3 exactly. For the seed 7 run in section 3, H5 predicts 23 generations, and the run took 23.
 Summary
 Formula	What it tells you
 26^L	How hopeless pure chance is

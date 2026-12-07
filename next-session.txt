@@ -21,10 +21,7 @@ Evolving Formulas paper (English + Urdu) includes all of it. Choose one:
     paper this session (Claude's translation, three updates).
   - Possible small extra (only if wanted): simplify formulas before
     printing in evolve_formula.py.
-  - The paper Formula_for_Evolution_Name_Program (English + Urdu) still
-    describes the OLD --predict (best-case formula, 22-letter warning);
-    it could get a short note pointing to H5 and the Evolving Formulas
-    paper.
+
 
 
 NEXT SESSION PLAN (written 2026-12-05, updated 2026-12-07) - EVOLVING FORMULAS
@@ -260,6 +257,10 @@ evolve_name_formula.py --predict now uses H5 (imported from name_run_data.py):
    old formula shown for comparison, note outside populations 50-200 /
    mutation 1-10%. Seed 7 "Rajab Ali Baig": H5 23, actual 23 (old 16).
    Runs without --predict unchanged (same random numbers).
+Paper Formula_for_Evolution_Name_Program (English + Urdu): new section 7
+   "Update: what later tests showed" (best-case formula error 0.70 vs H4
+   0.23; real threshold load ~2, ~41 letters not 22; --predict now uses
+   H5). Copies refreshed in 9tg-10th-2026-2027.
 All work committed and pushed to main.
 
 
