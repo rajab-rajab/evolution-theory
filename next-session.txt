@@ -77,8 +77,10 @@ prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
     hours, attendance, homework, previous, marks (hidden rule with
     sqrt(hours)). Evolution beat the straight line in 1/5 seeds (by 0.015);
     every formula leaned on previous marks; homework never used. Results in
-    plan_b/README.md. NOT a finding about students; never report it as one.
-    Real data still to come from the user.
+    plan_b/README.md (commit 381ac3d, pushed). NOT a finding about
+    students; never report it as one. Real data still to come from the
+    user; when it comes, also include last term's marks (previous) and, if
+    possible, several classes.
   - Paper submission: the user said to leave it (2026-12-07). bioRxiv DOI
     not found in rajab.baig@gmail.com; add it only if the user gives it.
   - The user should read the Urdu text Claude added this session: the
