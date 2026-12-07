@@ -16,7 +16,20 @@ the error threshold (right about STUCK in 39/42 fresh settings), and the
 Evolving Formulas paper (English + Urdu) includes all of it.
 evolve_name_formula.py --predict now uses H5, and the Formula for Evolution
 paper has a section 7 pointing to the new results. evolve_formula.py also
-prints each evolved formula simplified (e.g. 1010 * V / R). Choose one:
+prints each evolved formula simplified (e.g. 1010 * V / R).
+NEW 2026-12-08 (details under Plan A below), all pushed:
+  - Newton's gravity (--problem gravity): found in 4/5 seeds. da0cae6
+  - Einstein time dilation (--problem einstein): found only with --ratio
+    (x = M/r given), 1 run in 25. 0aaf320, e41da54
+  - E = m c^2 (--problem emc2): at rest (--rest) found by every seed;
+    moving bodies (1/sqrt(1 - v^2/c^2)) not found. aecfcfe
+  - Predicting the next generation: breeder_data.py + evolve_formula.py
+    found R = h2 * S (5/5) and, with h2 hidden, R = S * Vg/(Vg + Ve)
+    (2/5). 295359d
+  Pattern: products and powers are easy; sqrt(1 - something) is hard.
+  Not yet in the Evolving Formulas paper (English + Urdu) - a possible
+  next step if the user wants it.
+Choose one:
   - JOSE paper (no fees) - SKIPPED 2026-12-07: the user decided not to
     submit to JOSE. Do not suggest it again unless the user brings it up.
     The draft stays in the repo in case of a later change of mind.
