@@ -68,14 +68,34 @@ C. OWN REPOSITORY - a formula about evolution
           the hand-made best case G = (ln L + 0.5772) / 0.175 (error 0.70).
           Reason: 5% mutation keeps breaking letters already correct, so
           generations grow roughly in a straight line with length, not like ln L.
-   Next:  - use k (wrong letters at the start) instead of L, as in the hand formula
-          - add mutation rate and population size as variables (two
-            variables now shown to work, see Ohm's law in A)
-          - improve the hand-made formula with a term for letters lost to
-            mutation, and compare again
-          - test the error-threshold prediction: names longer than ~22 letters
-            at 5% mutation should get stuck (evolve_name_formula.py --predict
-            warns, but this was never tested)
+   Done (session 4): name_run_data.py measures G for a grid and saves
+          name_runs.csv: L 4/8/12/16/20 x mu 1/2/5/10% x N 50/100/200,
+          10 runs each, seed 1, stuck = not reached in 2000 generations
+          (107 s). 59 settings saved; 1 left out (L 20, mu 10%, N 50:
+          6/10 stuck).
+          ERROR THRESHOLD (python name_run_data.py --threshold, + longer names
+          by hand): prediction L_max = ln(3)/mu = 22 at 5% is WRONG.
+          5%, N 100: 16-32 letters 10/10 reached (36-124 generations),
+          40 letters 9/10 (mean 974), 50-100 letters 0/10. Real limit
+          40-50, about twice the prediction. At 10% (predicted 11) 20 letters
+          still finished (130-712 generations). Likely reason: Eigen's
+          threshold is about KEEPING the perfect name; the program only has
+          to REACH it once, and crossover rebuilds broken letters.
+          HAND FORMULA G = (ln L + 0.5772) / (1 - (1 - mu/26)^N): error 0.94
+          (barely better than the mean). Actual / hand: mu 1% 0.5-0.7,
+          2% 0.8, 5% 1.3-1.7, 10% 3.1-9.1. Too slow at low mu (no crossover
+          term), too fast at high mu (no letters-lost-to-mutation term).
+          EVOLVED FORMULAS: poor and inconsistent. On G: held-back error
+          0.24 / 0.65 / 1.18 (seeds 1-3, 200 generations). On log G (CSV
+          made in the scratchpad, not saved): 0.41 / 0.36 / 0.53. Hint:
+          seed 1 had an L / (mu * N) term, the shape of 1/p.
+          Causes: 10 runs per setting is noisy (e.g. mu 1% N 100: L 16 = 92,
+          L 20 = 87); data mixes normal growth with the blow-up near the
+          threshold.
+   Next:  - 30+ runs per setting; fit only settings well below the threshold
+          - add a crossover speed-up and a mutation-loss term to the hand
+            formula, compare again
+          - use k (wrong letters at the start) instead of L
 
 Possible improvements to evolve_formula.py (only if a task needs them):
    simplify formulas before printing (e.g. ((-4.604 + ((-1.221 - L) / -3.437))
@@ -92,7 +112,8 @@ SESSION 4 (2026-12-07)
 evolve_formula.py: added --problem ohm (Ohm's law, see plan A). Pendulum
 --seed 1 still reproduces exactly. Committed and pushed (3bc1ce8).
 Then added --problem fall (free fall) and --problem kepler (real planet
-data), see plan A. Next: plan B (needs student data) or plan C.
+data), see plan A. Started plan C: name_run_data.py + name_runs.csv
+(error threshold ~2x the prediction; hand and evolved formulas poor).
 
 
 SESSION 3 SUMMARY (2026-12-04 to 2026-12-05)
