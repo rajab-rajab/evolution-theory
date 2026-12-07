@@ -27,8 +27,12 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
     found R = h2 * S (5/5) and, with h2 hidden, R = S * Vg/(Vg + Ve)
     (2/5). 295359d
   Pattern: products and powers are easy; sqrt(1 - something) is hard.
-  Not yet in the Evolving Formulas paper (English + Urdu) - a possible
-  next step if the user wants it.
+  ADDED to the Evolving Formulas paper (English + Urdu, docx/pdf/txt)
+  on 2026-12-08: new sections 9 (Test 7, Newton's gravity), 10 (Test 8,
+  Einstein's time dilation and E = mc^2) and 11 (Test 9, predicting the
+  next generation); old 9-12 renumbered 12-15; abstract, a new limit
+  "Some shapes are hard" and three Options rows added. Copies refreshed
+  in 9tg-10th-2026-2027. The user should read the new Urdu text.
 Choose one:
   - JOSE paper (no fees) - SKIPPED 2026-12-07: the user decided not to
     submit to JOSE. Do not suggest it again unless the user brings it up.

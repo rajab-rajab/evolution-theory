@@ -1,5 +1,5 @@
 ﻿Evolving Formulas from Data: Genetic Programming
-The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Three times it learned to leave out a variable that has no effect. For the name program, the evolved formulas beat the one worked out by hand; that led to a hand-made formula improved step by step until it was as accurate as the evolved ones, while every part of it has a meaning. Its tests also showed that an earlier prediction about the name program was wrong. The paper explains what such formulas can and cannot prove.
+The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Later tests added Newton's law of gravity, E = mc² for bodies at rest, and the breeder's equation, which predicts the next generation; Einstein's time dilation was found only once, with help. Three times it learned to leave out a variable that has no effect. For the name program, the evolved formulas beat the one worked out by hand; that led to a hand-made formula improved step by step until it was as accurate as the evolved ones, while every part of it has a meaning. Its tests also showed that an earlier prediction about the name program was wrong. The paper explains what such formulas can and cannot prove.
 1. From letters to formulas
 The method is called genetic programming, or symbolic regression. It works exactly like the name programs, with formulas in place of letters:
 Name program	Formula evolution
@@ -148,23 +148,69 @@ H4	0.71	27 of 42 settings
 H5	0.37	39 of 42 settings
 
 H5's three mistakes were all at the very edge: it said stuck, but the runs finished just in time (after 599, 663 and 1189 generations). The real threshold load is about 2, not ln 3 ≈ 1.1, and it rises with the population, while the same load gives the same result at 5% and 10% mutation. At population 100, m = 2.04 gives 41 letters at 5% mutation, matching the 40 to 50 letters found above. The earlier prediction of 22 letters was about half the real limit because it used too small a load and had no term for the population.
-9. Three fixes made during testing
+9. Test 7: Newton's law of gravity
+Newton's law, F = G × M × m ÷ d², has three variables: two multiplied together and one squared underneath. The program was given 40 random cases with 1% measuring error: a planet's mass M (0.1 to 10 Earth masses), an object's mass m (1 to 100 kg), the distance r from the planet's centre (1 to 10 Earth radii) and the pull F in newtons. In these units the law is F = 9.82 × M × m ÷ r²; at the Earth's surface (M = r = 1) it is just weight = 9.82 × mass.
+python evolve_formula.py --problem gravity --seed 3 --generations 200
+
+Seed	Evolved formula (200 generations, simplified)	Number found	Error on held-back data
+1	F = 9.748 × M × m ÷ r²	9.748	0.006
+2	F = M × m^1.5 ÷ r² + 4.64 × M × √m ÷ r²	stuck	0.027
+3	F = 9.798 × M × m ÷ r²	9.798	0.004
+4	F = 9.867 × M × m ÷ r²	9.867	0.002
+5	F = 9.989 × M × m ÷ r²	9.989	0.026
+
+Four of five seeds found Newton's law, with the right powers every time: M and m to the power 1, and r squared underneath. At the default 60 generations three did; seed 4 needed 200. Seed 2 stayed stuck on a formula with the wrong powers that still fits fairly well, like free fall run 3.
+10. Test 8: Einstein's gravity and E = mc²
+Einstein's equations of general relativity cannot be fitted to a table of numbers, but their testable results can. Two were tried. Both contain the shape √(1 − something), which Newton's physics does not have.
+Time dilation. A clock near a heavy mass runs slow compared with a clock far away: rate = √(1 − 2GM ÷ (rc²)) = √(1 − 2.954 × M ÷ r), with M in Sun masses and r in km. The program was given 40 clocks near neutron stars and small black holes (M from 1 to 10, at 1.5 to 30 times the black-hole radius), with 0.1% measuring error. The true formula's error on held-back data is about 0.01.
+python evolve_formula.py --problem einstein --ratio --seed 1 --generations 200
+
+Setting (5 seeds each)	Result	Error on held-back data
+Plain, population 300 or 1000	Not found. Best: (r − 2.44 × M) ÷ (r − M)	0.013
+--close (half the clocks at 1.05 to 3 radii)	Not found	0.06 to 6.7
+--ratio (x = M ÷ r given)	Found by seed 1: √(0.9992 − 2.946 × x)	0.010
+--ratio --close	Not found. Best: √(√(0.996 − x) − 2.407 × x)	0.006
+
+Only 1 run in 25 found Einstein's formula, and only when the ratio M ÷ r was given ready-made. The best stand-in, (r − 2.44 × M) ÷ (r − M), behaves like 1 − 1.44 × M ÷ r for distant clocks, close to the true 1 − 1.477 × M ÷ r, and one seed found the weak-field form 1 − 1.556 × M ÷ r. Clocks very near the black hole made the search harder, not easier. This mirrors history: the key step was seeing that only M ÷ r matters; given that idea, evolution could find the rest.
+E = mc². In friendly units (m in grams, E in terajoules) c² = 89.88 TJ per gram, and a body moving at a fraction b of the speed of light has E = 89.88 × m ÷ √(1 − b²). For bodies at rest (--rest) all three seeds tried found E = 89.87 × m, 89.87 × m and 89.93 × m: the size of c², and so the speed of light, 2.998 × 10⁸ m/s, from data alone.
+python evolve_formula.py --problem emc2 --rest --seed 1
+python evolve_formula.py --problem emc2 --seed 5 --population 1000 --generations 300
+
+For 40 moving bodies (0 to 95% of the speed of light, 0.1% error) no run found the square root, in five seeds at population 300 and five at population 1000. But every run found the rest energy, about 90 × m. With population 1000, seed 1 found E = 90.19 × m × (1 + b² ÷ (2.236 − 2 × b²)) (error 0.015), which at low speed is the rest energy plus almost exactly ½mv², and seeds 4 and 5 found energy that shoots up as b nears 1 (errors 0.054 and 0.012): nothing with mass can reach the speed of light. Newton's version, rest energy + ½mv², has an error of 0.28 to 1.12; Einstein's formula 0.001 to 0.004.
+11. Test 9: predicting the next generation
+Can evolution find the law that predicts evolution itself? The breeder's equation says that the change R in a trait's average from one generation to the next is R = h² × S. S is the selection difference (the breeders' average minus everyone's average) and h² the heritability (the share of the trait's variation caused by genes). A new program, breeder_data.py, ran 60 one-generation experiments with the genetics of evolve_nature.py (12 genes on 4 chromosomes, crossing over): 200 to 1000 animals, a trait made of genes plus luck with h² from 0.1 to 0.9, only the top or bottom 10% to 80% breeding, and the children's average measured. The table also has the population size N and the generation's average, which should not matter. R = h² × S predicts R, which ranged from −4 to +3, with a typical miss of 0.24.
+python breeder_data.py
+python evolve_formula.py --data breeder_runs.csv --target R --generations 200
+
+All five seeds found R = h² × S and dropped N and the average (error 0.11 to 0.14, the same as the true law). But like the first Ohm's law test it was too easy: h² × S was among the random formulas of generation 0 in three of five seeds. So h² was hidden: python breeder_data.py --raw gives only its parts, the genetic variance Vg and the luck variance Ve, so evolution also had to find h² = Vg ÷ (Vg + Ve).
+python breeder_data.py --raw
+python evolve_formula.py --data breeder_runs_raw.csv --target R --seed 4 --generations 200
+
+Seed	Evolved formula (h² hidden)	Error on held-back data
+4	R = S × Vg ÷ (Vg + Ve)	0.118
+3	R = S ÷ (Ve ÷ Vg + 1.014)	0.139
+1, 2, 5	Formulas using only Ve	0.14 to 0.24
+Straight line	For comparison	0.62
+
+Seed 4 found the breeder's equation exactly, and seed 3 the same law with 1.014 in place of 1. The other seeds left out Vg because it hardly varies in this data (5.0 to 7.0) while Ve does (0.7 to 41). So the data needed to predict the next generation's average is: each animal's trait value, which animals bred (giving S), and how heritable the trait is (Vg and Ve, or parents and their offspring measured together). Single children, new mutations and the long-term future cannot be predicted this way.
+12. Three fixes made during testing
 1. Square roots of negative numbers: At first, square root quietly ignored minus signs, so the pendulum result read √(−4.05 × L). Square roots and logarithms of negative numbers now make a formula invalid.
 2. Noisy data: With only 5 runs per name length the averages were noisy and the held-back error was 0.70. With 30 runs per length (now the default, about 13 seconds) it fell to 0.09.
 3. A test that was too easy: In the first version of the Ohm's law test (current in amps, no extra variable), I = V ÷ R appeared by chance among the random formulas of generation 0 in four of five runs, before any evolution. The test was made harder: milliamps (a number to find) and a variable that has no effect.
-10. Using your own data
+13. Using your own data
 python evolve_formula.py --data my_data.csv --target marks
 
 The file needs a header row and numbers only; by default the last column is the one to predict. For example, columns of study hours, attendance and marks would let evolution look for the formula that links them.
-11. Honest limits
+14. Honest limits
 • It needs data: No data means no environment, so nothing to select on.
 • A fit is not a proof: A formula can fit one set of data and fail on new data. The held-back test helps, but it is not a mathematical proof. Evolution can find formulas; it cannot prove theorems.
 • It does not explain why: It finds what relationship holds. Understanding why still needs human reasoning.
 • Simplifying is basic: Since 7 December 2026, evolve_formula.py also prints the best formula simplified. It multiplies the formula out and merges numbers and powers, so (53.47 ÷ R) × (V × 18.9) in Test 4 is printed as 1010 × V ÷ R, and the names formula in Test 2 as 2.29 × L − 4.25. The simpler form is printed only if it gives the same answers on the data. It cannot simplify inside log or the square root of a sum, it does no algebra such as cancelling (it does not turn (x² − 1) ÷ (x − 1) into x + 1), and multiplying out sometimes makes a formula longer.
+• Some shapes are hard: Products and powers are found easily (Newton's gravity, the breeder's equation), but √(1 − something), the shape of Einstein's formulas, was found only once in 35 runs, and only with M ÷ r given ready-made. Evolution then finds stand-in formulas that fit almost as well.
 • It can get stuck: Like free fall run 3, a run can settle on a wrong formula that fits well enough. Run several seeds and compare their held-back errors.
 • Big values count most: The error is measured in the data's own units, so in the Kepler data Eris (559 years) counts far more than Mercury (0.24 years). For data like this, fitting log T against log a would be fairer.
 • Noisy data hides the pattern: Averages from too few runs (Test 6 with 10 runs) can stop evolution finding any clear formula; 30 runs per setting fixed this.
-12. Real-world examples of the same method
+15. Real-world examples of the same method
 • John Koza (1992): Founded genetic programming; evolved programs later produced circuit designs that matched human patents.
 • Schmidt and Lipson (2009, Science): Their program Eureqa rediscovered laws of physics, such as conservation of energy, from motion data of swinging pendulums.
 • NASA (2006): An evolved antenna design flew on the ST5 satellites.
@@ -175,6 +221,9 @@ Option	What it does
 --problem fall	Rediscover free fall, d = 4.905 × t² (ignores the mass)
 --problem ohm	Rediscover Ohm's law, I = 1000 × V ÷ R (ignores the temperature; use --generations 200)
 --problem kepler	Rediscover Kepler's third law from real Solar System data
+--problem gravity	Rediscover Newton's law of gravity, F = 9.82 × M × m ÷ r² (use --generations 200)
+--problem einstein	Einstein's time dilation, rate = √(1 − 2.954 × M ÷ r); add --ratio to give x = M ÷ r, --close to put half the clocks near the black hole
+--problem emc2	Einstein's energy, E = 89.88 × m ÷ √(1 − b²); add --rest for bodies at rest, E = mc²
 --problem names	Find a formula for the generations evolve_name.py needs
 --runs N	Runs per name length for --problem names (default 30)
 --data file.csv	Use your own data
@@ -182,4 +231,4 @@ Option	What it does
 --population, --generations	Population size (300) and generations (60)
 --seed	Make a run repeatable
 
-evolve_formula.py and name_run_data.py use parts of evolve_name.py, so keep these files in the same folder.
+evolve_formula.py and name_run_data.py use parts of evolve_name.py, and breeder_data.py uses evolve_nature.py, so keep these files in the same folder.
