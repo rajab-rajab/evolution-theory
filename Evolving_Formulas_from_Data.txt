@@ -1,5 +1,5 @@
 ﻿Evolving Formulas from Data: Genetic Programming
-The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Later tests added Newton's law of gravity, E = mc² for bodies at rest, and the breeder's equation, which predicts the next generation; Einstein's time dilation was found only once, with help. Three times it learned to leave out a variable that has no effect. For the name program, the evolved formulas beat the one worked out by hand; that led to a hand-made formula improved step by step until it was as accurate as the evolved ones, while every part of it has a meaning. Its tests also showed that an earlier prediction about the name program was wrong. The paper explains what such formulas can and cannot prove.
+The name programs evolve strings of letters. This paper describes evolve_formula.py, which uses the same evolution rules to evolve formulas. Given only measurements, it rediscovered four laws of physics: the pendulum, free fall, Ohm's law (two variables) and Kepler's third law (from real Solar System data). Later tests added Newton's law of gravity, E = mc² for bodies at rest, the breeder's equation, which predicts the next generation, and the golden ratio hidden in the Fibonacci numbers; Einstein's time dilation was found only once, with help. Three times it learned to leave out a variable that has no effect. For the name program, the evolved formulas beat the one worked out by hand; that led to a hand-made formula improved step by step until it was as accurate as the evolved ones, while every part of it has a meaning. Its tests also showed that an earlier prediction about the name program was wrong. The paper explains what such formulas can and cannot prove.
 1. From letters to formulas
 The method is called genetic programming, or symbolic regression. It works exactly like the name programs, with formulas in place of letters:
 Name program	Formula evolution
@@ -193,24 +193,39 @@ Seed	Evolved formula (h² hidden)	Error on held-back data
 Straight line	For comparison	0.62
 
 Seed 4 found the breeder's equation exactly, and seed 3 the same law with 1.014 in place of 1. The other seeds left out Vg because it hardly varies in this data (5.0 to 7.0) while Ve does (0.7 to 41). So the data needed to predict the next generation's average is: each animal's trait value, which animals bred (giving S), and how heritable the trait is (Vg and Ve, or parents and their offspring measured together). Single children, new mutations and the long-term future cannot be predicted this way.
-12. Three fixes made during testing
+12. Test 10: Fibonacci numbers and the golden ratio
+The Fibonacci numbers 1, 1, 2, 3, 5, 8, 13, 21, ... follow one rule: each number is the sum of the two before it. Leonardo of Pisa, called Fibonacci, used them in 1202 in his book Liber Abaci for a puzzle about breeding rabbits; Indian scholars of poetry, such as Virahanka and Hemachandra, had described the same numbers earlier by counting rhythms of long and short syllables. Divide each number by the one before and the answers 2, 1.5, 1.667, 1.6, 1.625, 1.615, ... close in on the golden ratio φ = (1 + √5) ÷ 2 = 1.618..., the number for which φ² = φ + 1. The program was given the exact numbers F(n) for n = 3 to 30 (2 to 832,040, no measuring error) in four versions, each giving evolution different information.
+python evolve_formula.py --problem fibonacci --fib ratio --seed 4 --generations 200
+python evolve_formula.py --problem fibonacci --fib log --seed 1 --generations 200
+
+Version (5 seeds each)	Result	Error on held-back data
+--fib recurrence: F(n−1), F(n−2) and n given	F = a + b in 5 of 5; n dropped	0.0000
+--fib ratio: only F(n−1) and n	F = 1.618 × a in 5 of 5 (the golden ratio)	0.0000
+--fib closed: only n	Not found; long formulas with powers of n up to n^5.5	0.10 to 0.55
+--fib log: only n, predicting ln F	A straight line in 5 of 5: slope 0.4801 to 0.4811, start −0.78 to −0.80	0.0004 to 0.0027
+
+The rule F = a + b was too easy: it was among the random formulas of generation 0 in three of five seeds. Given only the number before, all five seeds found F = 1.618 × a: the golden ratio, found from the sequence alone. Seed 4 wrote it as a ÷ 0.618 and seed 2 as 2 × a − a ÷ 2.618, two other faces of the same number, since 1 ÷ φ = φ − 1 = 0.618 and φ² = φ + 1 = 2.618. Given only n, no seed found the true formula, Binet's F = φ^n ÷ √5 (rounded to whole numbers). It needs n as a power, and the building blocks (the four operators, square root and logarithm) cannot make one. Evolution built long formulas with powers of n up to n^5.5 instead; they fit the rows used but missed the held-back rows (error 0.10 to 0.55). Taking the logarithm turns the power into a straight line, ln F = ln φ × n − ln √5, and then every seed found it: a slope of 0.4801 to 0.4811 against the true ln φ = 0.4812, which gives φ = e^slope = 1.616 to 1.618, and a starting value of −0.78 to −0.80 against the true −0.805. Evolution can only build from the parts it is given; changing how the data is written can turn an impossible search into an easy one.
+Where the golden ratio really appears. Many plants place each new leaf, petal or seed about 137.5° round from the one before. This golden angle divides a full turn in the golden ratio (360° ÷ φ² = 137.5°). With it, seeds never line up in rows and fill the flower head evenly, and the spirals the eye sees come in neighbouring Fibonacci numbers: often 34 and 55 in a sunflower head, 8 and 13 in a pine cone. The rule is common, not universal: in a large citizen-science count of sunflowers (Swinton and Ochu, 2016), 565 of 768 spiral counts were Fibonacci numbers, and some heads had no Fibonacci pattern at all. How plants set the angle is still being studied. The golden ratio also appears whenever something grows by adding its last two amounts, like Fibonacci's rabbits, because the ratio of each step to the one before then settles at φ.
+Where it does not. Many famous claims fail when things are measured. The nautilus shell is a real growth spiral, but measured shells grow by a ratio close to 4 to 3 (about 1.33), not 1.618. Claims about the Parthenon, the Mona Lisa and the human body depend on choosing which points to measure: with enough lengths to choose from, some ratio will always come out close to 1.6. Even the name is newer than the stories suggest: Euclid (about 300 BC) called it the extreme and mean ratio, and the name golden ratio came into use only in the 1800s. The lesson is the one this program follows: a pattern counts only if it is checked against measurements chosen in advance, not if the numbers that fit are picked afterwards.
+13. Three fixes made during testing
 1. Square roots of negative numbers: At first, square root quietly ignored minus signs, so the pendulum result read √(−4.05 × L). Square roots and logarithms of negative numbers now make a formula invalid.
 2. Noisy data: With only 5 runs per name length the averages were noisy and the held-back error was 0.70. With 30 runs per length (now the default, about 13 seconds) it fell to 0.09.
 3. A test that was too easy: In the first version of the Ohm's law test (current in amps, no extra variable), I = V ÷ R appeared by chance among the random formulas of generation 0 in four of five runs, before any evolution. The test was made harder: milliamps (a number to find) and a variable that has no effect.
-13. Using your own data
+14. Using your own data
 python evolve_formula.py --data my_data.csv --target marks
 
 The file needs a header row and numbers only; by default the last column is the one to predict. For example, columns of study hours, attendance and marks would let evolution look for the formula that links them.
-14. Honest limits
+15. Honest limits
 • It needs data: No data means no environment, so nothing to select on.
 • A fit is not a proof: A formula can fit one set of data and fail on new data. The held-back test helps, but it is not a mathematical proof. Evolution can find formulas; it cannot prove theorems.
 • It does not explain why: It finds what relationship holds. Understanding why still needs human reasoning.
 • Simplifying is basic: Since 7 December 2026, evolve_formula.py also prints the best formula simplified. It multiplies the formula out and merges numbers and powers, so (53.47 ÷ R) × (V × 18.9) in Test 4 is printed as 1010 × V ÷ R, and the names formula in Test 2 as 2.29 × L − 4.25. The simpler form is printed only if it gives the same answers on the data. It cannot simplify inside log or the square root of a sum, it does no algebra such as cancelling (it does not turn (x² − 1) ÷ (x − 1) into x + 1), and multiplying out sometimes makes a formula longer.
 • Some shapes are hard: Products and powers are found easily (Newton's gravity, the breeder's equation), but √(1 − something), the shape of Einstein's formulas, was found only once in 35 runs, and only with M ÷ r given ready-made. Evolution then finds stand-in formulas that fit almost as well.
+• It can only use the parts it is given: Fibonacci's formula F = φ^n ÷ √5 needs a power that the building blocks cannot make, so no seed found it; taking the logarithm of the data turned it into a straight line that every seed found. A pattern outside the building blocks stays invisible, however clear it is.
 • It can get stuck: Like free fall run 3, a run can settle on a wrong formula that fits well enough. Run several seeds and compare their held-back errors.
 • Big values count most: The error is measured in the data's own units, so in the Kepler data Eris (559 years) counts far more than Mercury (0.24 years). For data like this, fitting log T against log a would be fairer.
 • Noisy data hides the pattern: Averages from too few runs (Test 6 with 10 runs) can stop evolution finding any clear formula; 30 runs per setting fixed this.
-15. Real-world examples of the same method
+16. Real-world examples of the same method
 • John Koza (1992): Founded genetic programming; evolved programs later produced circuit designs that matched human patents.
 • Schmidt and Lipson (2009, Science): Their program Eureqa rediscovered laws of physics, such as conservation of energy, from motion data of swinging pendulums.
 • NASA (2006): An evolved antenna design flew on the ST5 satellites.
@@ -224,6 +239,7 @@ Option	What it does
 --problem gravity	Rediscover Newton's law of gravity, F = 9.82 × M × m ÷ r² (use --generations 200)
 --problem einstein	Einstein's time dilation, rate = √(1 − 2.954 × M ÷ r); add --ratio to give x = M ÷ r, --close to put half the clocks near the black hole
 --problem emc2	Einstein's energy, E = 89.88 × m ÷ √(1 − b²); add --rest for bodies at rest, E = mc²
+--problem fibonacci	Fibonacci numbers; --fib recurrence (F = a + b, default), ratio (the golden ratio), closed (from n only), log (ln F from n)
 --problem names	Find a formula for the generations evolve_name.py needs
 --runs N	Runs per name length for --problem names (default 30)
 --data file.csv	Use your own data

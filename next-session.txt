@@ -29,12 +29,23 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
   - Fibonacci (--problem fibonacci --fib ...): F = a + b and the golden
     ratio 1.618 found 5/5; from n alone not found (no power/exp block),
     but with ln F 5/5 found slope ln(1.618). (890f82b)
-    NOT yet in the Evolving Formulas paper - possible next step: add it
-    as Test 10 (English + Urdu), like Tests 7-9.
-  - The user asked why the golden ratio is everywhere (chat only, not in
-    any file): real in plant growth (golden angle 137.5 deg, Fibonacci
-    spirals in sunflowers and pine cones) and in "add the last two"
-    growth; myths: nautilus (~1.33), Parthenon, Mona Lisa, human body.
+    ADDED 2026-12-08 to the Evolving Formulas paper as section 12, Test 10
+    "Fibonacci numbers and the golden ratio" (English + Urdu, docx/pdf/txt):
+    history (Fibonacci 1202, Virahanka, Hemachandra), table of the four
+    --fib versions (results re-run: seeds 1-5, 200 generations), golden
+    ratio where real (golden angle 137.5 deg; sunflower 34/55, pine cone
+    8/13; Swinton & Ochu 2016: 565 of 768 sunflower spiral counts were
+    Fibonacci) and myths (nautilus ~4:3, Parthenon, Mona Lisa, body; name
+    "golden ratio" only from the 1800s, Euclid's "extreme and mean
+    ratio"). Old sections 12-15 renumbered 13-16; abstract, a new limit
+    "It can only use the parts it is given" and an Options row added.
+    English PDF 10 pages, Urdu 12. Copies refreshed in 9tg-10th-2026-2027.
+    The Urdu text is Claude's translation: the user should read it.
+    Urdu table cells starting with --fib have an invisible left-to-right
+    mark (U+200E) so the dashes show on the correct side.
+    Edited the same way as before (Python copying the docx's own XML as
+    templates; .txt regenerated, checked first that the method reproduces
+    the old .txt exactly); the helper script was in the scratchpad, not kept.
   Pattern: products and powers are easy; sqrt(1 - something) is hard.
   ADDED to the Evolving Formulas paper (English + Urdu, docx/pdf/txt)
   on 2026-12-08: new sections 9 (Test 7, Newton's gravity), 10 (Test 8,
