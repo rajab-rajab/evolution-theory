@@ -40,6 +40,17 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
     ratio"). Old sections 12-15 renumbered 13-16; abstract, a new limit
     "It can only use the parts it is given" and an Options row added.
     English PDF 10 pages, Urdu 12. Copies refreshed in 9tg-10th-2026-2027.
+    LATER THE SAME DAY (user asked: is the golden ratio in every creation?):
+    added to Test 10 an "Is it in everything?" paragraph + 10-row table
+    (claim / what measurements show / verdict) + closing paragraph.
+    Real: plants (golden angle), add-the-last-two growth, five-fold shapes
+    (pentagon diagonal/side), quasicrystals (Shechtman, Nobel 2011;
+    icosahedrite in the Khatyrka meteorite), cobalt niobate magnet (2010).
+    Not found: ordinary rocks/crystals (no five-fold order).
+    Myth: human face/body (2023 review), DNA 34x21 A (width ~20 A, 1.70),
+    nautilus (Bartlett, 80 shells, 1.31). Spiral yes, golden no: horns,
+    falcon dive (Tucker 2000), hurricanes, galaxies. English PDF now 11
+    pages, Urdu 13; copies refreshed in 9tg-10th-2026-2027.
     The Urdu text is Claude's translation: the user should read it.
     Urdu table cells starting with --fib have an invisible left-to-right
     mark (U+200E) so the dashes show on the correct side.
