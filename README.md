@@ -4,6 +4,8 @@ Teaching models of evolution, written in plain Python (3.10+, no extra packages)
 
 **Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.2`. The code is licensed under the MIT License (see `LICENSE`); the lesson text in `TEACHING_GUIDE.md` is licensed under CC BY 4.0 (see `LICENSE-lessons.md`).
 
+For a hands-on lesson in which students discover the pendulum law from their own measurements, see `Lesson_Discover_a_Law_from_Your_Measurements.pdf` (English) or `..._Urdu.pdf`.
+
 | File | What it is |
 |---|---|
 | `evolve_name.py` | Version 1: evolves a name from random letters (has a target). |
@@ -36,7 +38,7 @@ Review papers in English, each as Word (`.docx`), PDF (`.pdf`) and text (`.txt`)
 | Sixteen Factors of Life on Earth: A Review | `Sixteen_Factors_of_Life_Research_Paper.*` | Fifteen measurable factors (the Sun, Earth, water, air, energy, protection, gravity, DNA/RNA, cells, bacteria, plants, food and soil, time, fire, semen) and Spirit, held by faith: whether each helped life begin and whether it is needed today. |
 | A Formula for Evolution: Testing It with the Name Program | `Formula_for_Evolution_Name_Program.*`, `Formula_for_Evolution_Name_Program_Urdu.*` | Formulas for pure chance (26^L), cumulative selection (G ≈ (ln k + 0.5772) / p) and the error threshold, tested against a real run of `evolve_name_formula.py`, and linked to the Price equation. |
 | Evolving Names Without a Target: Selection by the Environment | `Evolving_Names_Without_a_Target.*`, `Evolving_Names_Without_a_Target_Urdu.*` | How `evolve_free_name.py` evolves new names with no answer set in advance: the letter-pattern fitness formula, real runs, three problems found while building it, and its limits. |
-| Evolving Formulas from Data: Genetic Programming | `Evolving_Formulas_from_Data.*`, `Evolving_Formulas_from_Data_Urdu.*` | How `evolve_formula.py` evolves formulas: it rediscovered the pendulum law (T = 2.013 × √L against the true 2.006 × √L), free fall, Ohm's law with two variables and Kepler's third law from real Solar System data, leaving out variables that have no effect; found G ≈ 2.29 × L − 4.25 for the name program, more accurate than the hand-made formula; and showed the error-threshold prediction was about half the real limit. With limits and real-world examples. |
+| Evolving Formulas from Data: Genetic Programming | `Evolving_Formulas_from_Data.*`, `Evolving_Formulas_from_Data_Urdu.*` | How `evolve_formula.py` evolves formulas: it rediscovered the pendulum law (T = 2.013 × √L against the true 2.006 × √L), free fall, Ohm's law with two variables and Kepler's third law from real Solar System data, leaving out variables that have no effect; found G ≈ 2.29 × L − 4.25 for the name program, more accurate than the hand-made formula; and showed the error-threshold prediction was about half the real limit. Later tests: Newton's gravity, Einstein's time dilation and E = mc², the breeder's equation, and the Fibonacci numbers with the golden ratio (where it is real and where it is a myth). With limits and real-world examples. |
 | The Universe Created by God and Governed by Natural Laws | `Universe_Created_by_God_Natural_Laws_Research_Paper.*` | How observation overturned the stationary Earth (Copernicus to Foucault), and the scientific, moral and social laws that govern the universe and human life. |
 
 Other documents:
@@ -45,6 +47,7 @@ Other documents:
 |---|---|
 | `Factors_of_Life.*`, `Factors_of_Life_Diagram.png` | A shorter explainer of the sixteen factors of life, with a diagram. |
 | `Evolution_of_Life_Discussion_2026-12-04.*` | The full discussion the papers above grew from: evolution, the origin of life, the RNA world, LUCA, the Cambrian explosion, mass extinctions and human evolution. |
+| `Lesson_Discover_a_Law_from_Your_Measurements.*`, `..._Urdu.*` | A classroom lesson for classes 9 and 10 (English and Urdu, `.docx`, `.pdf`, `.txt`): students time a pendulum, type their measurements into a CSV file, and `evolve_formula.py` finds T = k × √L and leaves out the mass. Includes a prediction step, discussion questions, honest-testing rules, projects, teacher notes and a one-page worksheet. Data files are in [lesson_discover/](lesson_discover/README.md). |
 | `paper/` | Journal manuscript about the evolution models in this repository, prepared for *Developmental Biology Advances*. See [paper/README.md](paper/README.md). |
 
 ## Papers: Muslim scholars and evolution

@@ -51,6 +51,26 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
     nautilus (Bartlett, 80 shells, 1.31). Spiral yes, golden no: horns,
     falcon dive (Tucker 2000), hurricanes, galaxies. English PDF now 11
     pages, Urdu 13; copies refreshed in 9tg-10th-2026-2027.
+  - NEW CLASSROOM LESSON 2026-12-08 (user asked how evolve_formula.py can
+    benefit humanity; answer in chat: teaching, local data such as farming
+    and water, testing claims, open sharing, with rules against harm; the
+    user chose a classroom lesson):
+    Lesson_Discover_a_Law_from_Your_Measurements(.docx/.pdf/.txt) + _Urdu
+    (English 4 pages, Urdu 5), copies in 9tg-10th-2026-2027. Classes 9-10,
+    two 40-min periods: predict, time a pendulum (6 lengths x 2 masses 50 g
+    / 200 g x 2 trials = 24 rows; 10 swings timed), type L,m,T into a CSV,
+    run evolve_formula.py --data ... --target T --seed N (each group its own
+    seed), discuss (mass dropped, g = 39.48 / k^2, wrong seed spotted by its
+    held-back error, 4x length = 2x time), honest-testing rules, projects
+    (bean plants, ramp, local question, anonymous), teacher notes, and a
+    one-page worksheet with L and m filled in. Data in lesson_discover/:
+    pendulum_template.csv (header only) and example_MADE_UP.csv (24 made-up
+    rows, generated with random.seed(2026)). Example results, seeds 1-5,
+    60 generations: 2.009 sqrt L (0.054), wrong shape L/(L+1.999)+L+0.6794
+    (0.142), 2 sqrt L (0.049), 2 sqrt L (0.053), 2.005 sqrt L (0.064); mass
+    never used. Built with a scratchpad script from the Evolving Formulas
+    docx files as style templates (not kept). The Urdu text is Claude's
+    translation: the user should read it. Not yet tried with a real class.
     The Urdu text is Claude's translation: the user should read it.
     Urdu table cells starting with --fib have an invisible left-to-right
     mark (U+200E) so the dashes show on the correct side.

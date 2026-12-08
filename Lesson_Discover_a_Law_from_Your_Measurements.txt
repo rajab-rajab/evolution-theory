@@ -1,0 +1,95 @@
+﻿Lesson: Discover a Law of Nature from Your Own Measurements
+A lesson for classes 9 and 10 (two periods of about 40 minutes). Students time a pendulum, type their measurements into a file, and let evolve_formula.py evolve the formula that links them. Then they check the formula the way scientists do. The lesson teaches the pendulum law, Galileo's discovery that the weight does not matter, and above all how to test a pattern honestly.
+1. What students will learn
+• The pendulum law: the swing time depends on the length, not on the weight.
+• Measuring well: timing many swings and repeating, to make the error smaller.
+• How a computer can find a law: evolution keeps the formulas that fit the data best, as in the name programs.
+• Honest thinking: a pattern must be checked on data it has not seen, and with more than one run.
+2. What you need
+• For each group of 3 or 4 students: about 1.5 m of thin string; two weights with very different masses, such as a 50 g nut or stone and a 200 g stone; a metre rule; a phone stopwatch; tape to fix the string to a table edge or a door frame.
+• For the class: one computer with Python 3.10 or later (free from python.org; no internet needed once it is installed), with evolve_formula.py, evolve_name.py and the folder lesson_discover in one folder.
+• Worksheet: the table on the last page, one copy per group.
+3. Before measuring: predict
+Before anyone touches the pendulum, each student writes down an answer: if the string is made longer, will one swing take more time, less time, or the same? And if the weight is made heavier? Keep the answers; at the end you will compare them with the result. Many students, like many people before Galileo, expect the heavy weight to swing faster.
+4. Step 1: measure (first period)
+1. Hang the pendulum: fix the string so that the weight swings freely. Measure the length L from the point where the string is held to the middle of the weight, in metres.
+2. Start small: pull the weight aside by about a hand's width (a small angle, less than about 15°) and let go without pushing.
+3. Time 10 swings: one full swing is there and back. Say 0 as you let go and stop the watch at 10. Then T = time ÷ 10. Timing 10 swings makes the stopwatch error ten times smaller.
+4. Repeat: use the lengths 0.20, 0.40, 0.60, 0.80, 1.00 and 1.20 m. At each length, time both weights, twice each. That gives 24 measurements; write them on the worksheet on the last page.
+5. Step 2: type the data (second period)
+Open lesson_discover/pendulum_template.csv in Notepad or Excel. Its first line is L,m,T. Add one line per measurement, numbers only, separated by commas, with L in metres, m in grams and T in seconds. Save it as a CSV file, for example class9a.csv:
+L,m,T
+0.20,50,0.93
+0.20,50,0.85
+0.20,200,0.92
+
+6. Step 3: let evolution find the formula
+Open a command window in the folder and run the program. Give each group a different seed (1, 2, 3, ...), so that each group's evolution has its own history:
+python evolve_formula.py --data class9a.csv --target T --seed 1
+
+It takes about 2 seconds. Three lines of the output matter most: Evolved formula (the formula as evolution wrote it), Simplified (the same formula tidied up) and the error on the held-back rows. A quarter of the measurements are hidden from evolution and used only at the end, to test the formula on data it never saw. An error near 0 is good; 1 means no better than always guessing the average.
+7. An example: what a class might get
+To try the lesson before class, use the example file lesson_discover/example_MADE_UP.csv. These are made-up measurements, made to look like a class's (lengths measured to about 1 cm, a stopwatch reaction time of about 0.15 s, swings of about 15°); they are not real student data. Results with the default settings:
+python evolve_formula.py --data lesson_discover/example_MADE_UP.csv --target T --seed 1
+
+Seed	Formula found (simplified)	Error on held-back rows
+1	T = 2.009 × √L	0.054
+2	T = L ÷ (L + 1.999) + L + 0.6794	0.142
+3	T = 2 × √L	0.049
+4	T = 2 × √L	0.053
+5	T = 2.005 × √L	0.064
+
+Four of five seeds found T = k × √L, and no seed used the mass m. Seed 2 got stuck on a formula with the wrong shape; its error on the held-back rows (0.14) is about three times the others', and that is the warning sign. This is why each group uses a different seed and the class compares results.
+8. Step 4: discuss
+1. Did the formula use the mass? No: the weight does not change the swing time. Galileo found this around 1600. Compare with the predictions from section 3.
+2. What is g? The textbook law is T = 2π × √(L ÷ g), so k = 2π ÷ √g and g = 4π² ÷ k² = 39.48 ÷ k². With k = 2.009, g = 9.78 m/s²; with k = 2, g = 9.87 m/s². The true value is about 9.8 m/s². How close did your class get?
+3. Which seed was wrong, and how do you know? Look at the errors on the held-back rows. A formula that only fits the rows it saw is not a law.
+4. Test the law yourself: the formula says that four times the length gives twice the time. Check it by comparing T at 0.20 m and at 0.80 m in your table.
+5. Where did the errors come from? Reaction time, measuring the length, and large swings. Which would you improve first?
+9. The big lesson: test a pattern honestly
+• Check on unseen data: trust a formula only if it also works on measurements it was not made from.
+• Repeat: one run can get stuck; several seeds that agree are much stronger evidence.
+• A fit is not a proof: the formula says what goes together. Why it is true needs reasoning: here, Newton's laws of motion.
+• Decide before measuring: choose what to measure in advance. Picking only the numbers that fit can make almost anything look like a pattern, as with the claims that the golden ratio is in everything (see Test 10 of the paper Evolving Formulas from Data).
+10. Projects for later
+• Plant growth: grow bean seeds in two places, one sunny and one shady, and measure each seedling's height every two days for three weeks. Columns: day, light (1 sunny, 0 shady) and height in cm. Expect a rough trend, not an exact law: living things vary much more than pendulums.
+• A ball rolling down a ramp: mark the distance d the ball has rolled after t seconds (a phone video helps). Evolution should find d = k × t², like free fall in Test 3 of the paper.
+• A question from your area: for example, rainfall and the water level in a well. Keep the data anonymous: no names of people in the file.
+11. Notes for the teacher
+• Time: the first period for measuring, the second for typing, running and discussing. With one computer, groups take turns, or the teacher types and runs each group's file on a projector.
+• Common mistakes: counting the first swing as 1 instead of 0; measuring the length to the top of the weight instead of its middle; mixing centimetres and metres (write 0.2, not 20); big swings, which make T slightly longer.
+• If evolution finds nothing sensible: check the file for typing mistakes, run more seeds, or add --generations 200.
+• Assessment: one point each for a neat data table, for the formula and its held-back error, for working out g, and for explaining why the mass was left out and how we know whether a formula can be trusted.
+• Files: lesson_discover/pendulum_template.csv (empty, with the header line) and lesson_discover/example_MADE_UP.csv (example data, not real). Everything runs offline, and the code is free (MIT licence).
+This lesson uses evolve_formula.py from the evolution-theory repository: https://github.com/rajab-rajab/evolution-theory
+
+Worksheet (one copy per group)
+Group: ____________________   Seed: ______   Date: ____________
+Length L (m)	Mass m (g)	Time for 10 swings (s)	T = time ÷ 10 (s)
+0.20	50		
+0.20	50		
+0.20	200		
+0.20	200		
+0.40	50		
+0.40	50		
+0.40	200		
+0.40	200		
+0.60	50		
+0.60	50		
+0.60	200		
+0.60	200		
+0.80	50		
+0.80	50		
+0.80	200		
+0.80	200		
+1.00	50		
+1.00	50		
+1.00	200		
+1.00	200		
+1.20	50		
+1.20	50		
+1.20	200		
+1.20	200		
+
+Formula found: ______________________________   Error on held-back rows: ________
+k = ________     g = 39.48 ÷ k² = ________ m/s²     Was the mass used?  Yes / No
