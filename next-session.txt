@@ -71,6 +71,22 @@ NEW 2026-12-08 (details under Plan A below), all pushed:
     never used. Built with a scratchpad script from the Evolving Formulas
     docx files as style templates (not kept). The Urdu text is Claude's
     translation: the user should read it. Not yet tried with a real class.
+  - SECOND LESSON 2026-12-08: Lesson_Plant_Growth_and_Sunlight(.docx/.pdf/
+    .txt) + _Urdu (English 4 pages, Urdu 5), copies in 9tg-10th-2026-2027.
+    Three weeks: 9 bean pots, 3 each at about 6, 3 and 1 hours of sun (fair
+    test: same soil, seed, water), height every two days, days 4-22; hand-
+    drawn S-shaped growth curves; evolve_formula.py vs a straight line from
+    plan_b/check_marks.py (same split); discussion (shaded plants taller but
+    thinner/paler = stretching to light; cm per day; why errors are bigger;
+    formula gives -4.4 cm at day 0 = only valid inside the data; was it
+    fair?); one-page worksheet. Light is recorded as HOURS of sun, never
+    0/1, because formulas can divide by it (a first test with 0/1 gave
+    day/light terms). Data: lesson_discover/plants_template.csv and
+    plants_example_MADE_UP.csv (90 made-up rows, random.seed(2027),
+    logistic growth). Results seeds 1-5, held-back evolved / line: 0.174 /
+    0.177, 0.209 / 0.186, 0.187 / 0.177, 0.239 / 0.199, 0.212 / 0.205;
+    all ~1.5 cm/day, less sun = taller. The pendulum lesson's plant
+    project now points to this lesson (it had used light 1/0).
     The Urdu text is Claude's translation: the user should read it.
     Urdu table cells starting with --fib have an invisible left-to-right
     mark (U+200E) so the dashes show on the correct side.

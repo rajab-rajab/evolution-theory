@@ -1,0 +1,82 @@
+﻿Lesson: How Does Sunlight Change Plant Growth?
+A lesson for classes 9 and 10, over three weeks: one period to set up, about five minutes every two days to measure, and one period to analyse. Students grow bean plants in three places with different amounts of sun, measure them, draw growth curves, and let evolve_formula.py look for a formula. Unlike a pendulum, living things do not follow an exact law, so this lesson teaches fair tests, variation, and the difference between a trend and a law. It works well after the pendulum lesson (Lesson_Discover_a_Law_from_Your_Measurements).
+1. What students will learn
+• A fair test: change only one thing (the sun) and keep everything else the same, so any difference can be blamed on the sun.
+• How plants grow: slowly at first, then fast, then slowing down: an S-shaped growth curve.
+• Variation: plants grown the same way still differ, so we use several plants and averages.
+• Trend or law: a formula for living things is a rough trend that holds only for the range measured; checking it against a simple straight line shows how much it is really worth.
+2. What you need
+• Pots: 9 small pots or plastic bottles cut in half, with holes in the bottom, all filled with the same soil.
+• Seeds: about 12 bean seeds of one kind (3 spare), soaked in water overnight. Chickpeas or mung beans also work.
+• Three places: A with about 6 hours of direct sun a day, B with about 3 hours, C with about 1 hour (in shade most of the day). Count the hours on a sunny day.
+• Also: a 30 cm ruler, one cup or spoon for watering, labels, the worksheet on the last page, and a computer with Python 3.10 or later and the files evolve_formula.py, evolve_name.py, plan_b/check_marks.py and the folder lesson_discover.
+3. Before starting: predict
+Each student writes down an answer: will the plants with less sun grow taller, shorter, or the same as the plants in full sun? What else might look different? Keep the answers for the end. Most people expect the shaded plants to be shorter.
+4. Step 1: set up a fair test (first period)
+1. Same start: fill the 9 pots with the same soil and plant one soaked seed in each, about 2 cm deep. If a seed has not come up by day 8, replace it with a spare and note it.
+2. Labels: A1, A2, A3 go in the sunny place, B1 to B3 in the half-sunny place, and C1 to C3 in the shady place.
+3. Same care: give every pot the same amount of water at the same time, for example one cup whenever the soil feels dry. Only the sun may differ.
+5. Step 2: measure every two days (days 4 to 22)
+Measure each plant from the soil to the top of the stem (where the newest leaves grow), in centimetres, and write it on the worksheet. Write 0 if the plant has not come up yet. If a measuring day is a holiday, measure on the next school day and write that day's number. Also write a few words about colour and stem thickness: these matter too.
+6. Step 3: draw the growth curves
+On graph paper, put the day across and the height up. For each place (A, B and C), plot the average height of its three plants on each day and join the points: three lines. Most plants grow slowly at first, then fast, then more slowly again: an S-shaped curve. Look at the lines before using the computer: which place grew tallest, and when did growth slow down?
+7. Step 4: type the data
+Open lesson_discover/plants_template.csv in Notepad or Excel. Its first line is day,sun,height. Add one line per plant per measuring day (90 lines for 9 plants and 10 days), with sun as that place's hours of sun (6, 3 or 1) and height in cm. Save it, for example as plants9a.csv:
+day,sun,height
+4,6,0
+6,6,0.6
+8,6,4.8
+
+Write sun as hours (not 0 and 1 for shade and sun): a formula may divide by it, and dividing by 0 is not allowed.
+8. Step 5: evolution and a straight line
+Run evolve_formula.py, and then plan_b/check_marks.py with the same seed. The second program fits a straight line, height = a + b × day + c × sun, on the same rows and tests it on the same held-back rows. It was written for a marks project but works for any such file.
+python evolve_formula.py --data plants9a.csv --target height --seed 1
+python plan_b/check_marks.py plants9a.csv --target height --seed 1
+
+9. An example: what a class might get
+The file lesson_discover/plants_example_MADE_UP.csv has made-up measurements for 9 plants over 10 measuring days, made to look like a class's (an S-shaped curve, plants differing by about 12%, measuring error about 3 mm, and shaded plants stretching taller, as real seedlings often do). It is not real data. Results with the default settings (ln is the natural logarithm, log in the program's output):
+Seed	Evolved formula for height (simplified)	Held-back error, evolved	Held-back error, straight line
+1	1.537 × day − 0.463 × sun − 4.38	0.174	0.177
+2	a long formula with ln(day)	0.209	0.186
+3	1.576 × day − ln(sun) − 5.55	0.187	0.177
+4	day × ln(ln(day + (day − 4.61) ÷ sun))	0.239	0.199
+5	1.519 × day + 0.679 ÷ (1.333 − sun) − 6.30	0.212	0.205
+
+Every seed agrees on the trend: about 1.5 cm of growth a day, and less sun gives taller plants. But no formula is a law. The held-back errors (about 0.2) are four times the pendulum's, only seed 1 beat the straight line, by 0.003, and its formula is itself a straight line. Seed 5 divides by (1.333 − sun), so it would give nonsense for a place with 1.3 hours of sun, a value that was not in the data.
+10. Step 6: discuss
+1. Did less sun mean shorter plants? In many classes the shaded plants grow taller but thinner and paler: a seedling in shade stretches its stem to reach light. Compare with your predictions and with the notes on colour and thickness. Is taller the same as healthier?
+2. How fast did they grow? Find the cm per day in your formula or straight line, and check it on your graph.
+3. Why are the errors bigger than for the pendulum? Plants differ from each other, and growth is S-shaped while most formulas found are nearly straight.
+4. Where does the formula fail? Put day = 0 into seed 1's formula: it gives −4.4 cm, which is impossible. A formula holds only for the range that was measured.
+5. Was it a fair test? Did anything except the sun differ between A, B and C, such as water, heat or wind? If so, you cannot be sure that the sun caused the difference.
+11. The big lesson: a trend is not a law
+• Living things vary: use several plants and averages, never one plant.
+• Compare with something simple: a formula is worth reporting only if it clearly beats a straight line on the held-back rows.
+• Stay inside the data: a formula from days 4 to 22 says nothing reliable about day 0 or day 60.
+• Fair tests show causes: a formula shows what goes together; only a fair test, where one thing is changed at a time, can show that the sun causes the difference.
+12. Notes for the teacher
+• Time: first period: predict and plant; days 4 to 22: five minutes every two days (a different pair of students can measure each time); last period: graphs, typing, running and discussion. With one computer, the teacher can type and run the class file on a projector.
+• Seeds: beans, chickpeas and mung beans come up in about 3 to 7 days. Plant a few extra pots in case some fail.
+• Common mistakes: measuring to the top of a leaf instead of the stem; different watering for different places; moving pots between places; writing the date instead of the day number.
+• Safety: wash hands after handling soil.
+• Assessment: one point each for the fair-test set-up, the completed worksheet, the graph with three lines, the formula compared with the straight line, and explaining why the formula fails at day 0.
+• Files: lesson_discover/plants_template.csv (empty, with the header line) and lesson_discover/plants_example_MADE_UP.csv (example data, not real). Everything runs offline, and the code is free (MIT licence).
+This lesson uses evolve_formula.py from the evolution-theory repository: https://github.com/rajab-rajab/evolution-theory
+
+Worksheet: plant height in cm (one copy per class or group)
+Hours of sun:  A = ______   B = ______   C = ______        Date of planting (day 0): ____________
+Day	A1	A2	A3	B1	B2	B3	C1	C2	C3
+4									
+6									
+8									
+10									
+12									
+14									
+16									
+18									
+20									
+22									
+
+Colour and stem thickness (A, B, C): ________________________________________________
+Evolved formula: ___________________________________   Held-back error: ________
+Straight line: ____________________________________   Held-back error: ________

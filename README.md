@@ -4,7 +4,7 @@ Teaching models of evolution, written in plain Python (3.10+, no extra packages)
 
 **Start here: [TEACHING_GUIDE.md](TEACHING_GUIDE.md).** It has 8 lessons, each with the exact command, the measured result, the model's assumptions and what it cannot show. Version: `v1.2`. The code is licensed under the MIT License (see `LICENSE`); the lesson text in `TEACHING_GUIDE.md` is licensed under CC BY 4.0 (see `LICENSE-lessons.md`).
 
-For a hands-on lesson in which students discover the pendulum law from their own measurements, see `Lesson_Discover_a_Law_from_Your_Measurements.pdf` (English) or `..._Urdu.pdf`.
+For a hands-on lesson in which students discover the pendulum law from their own measurements, see `Lesson_Discover_a_Law_from_Your_Measurements.pdf` (English) or `..._Urdu.pdf`. A follow-up lesson on plant growth, `Lesson_Plant_Growth_and_Sunlight.pdf` (and `..._Urdu.pdf`), shows how formulas for living things differ from laws.
 
 | File | What it is |
 |---|---|
@@ -48,6 +48,7 @@ Other documents:
 | `Factors_of_Life.*`, `Factors_of_Life_Diagram.png` | A shorter explainer of the sixteen factors of life, with a diagram. |
 | `Evolution_of_Life_Discussion_2026-12-04.*` | The full discussion the papers above grew from: evolution, the origin of life, the RNA world, LUCA, the Cambrian explosion, mass extinctions and human evolution. |
 | `Lesson_Discover_a_Law_from_Your_Measurements.*`, `..._Urdu.*` | A classroom lesson for classes 9 and 10 (English and Urdu, `.docx`, `.pdf`, `.txt`): students time a pendulum, type their measurements into a CSV file, and `evolve_formula.py` finds T = k × √L and leaves out the mass. Includes a prediction step, discussion questions, honest-testing rules, projects, teacher notes and a one-page worksheet. Data files are in [lesson_discover/](lesson_discover/README.md). |
+| `Lesson_Plant_Growth_and_Sunlight.*`, `..._Urdu.*` | A three-week classroom lesson (English and Urdu): bean plants in three places with about 6, 3 and 1 hours of sun, measured every two days, as a fair test. Students draw S-shaped growth curves, run `evolve_formula.py` and compare it with a straight line (`plan_b/check_marks.py`), and learn why a formula for living things is a rough trend, valid only inside the measured range, not a law. Data files in [lesson_discover/](lesson_discover/README.md). |
 | `paper/` | Journal manuscript about the evolution models in this repository, prepared for *Developmental Biology Advances*. See [paper/README.md](paper/README.md). |
 
 ## Papers: Muslim scholars and evolution

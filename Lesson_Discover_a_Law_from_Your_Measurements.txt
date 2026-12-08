@@ -52,7 +52,7 @@ Four of five seeds found T = k × √L, and no seed used the mass m. Seed 2 got 
 • A fit is not a proof: the formula says what goes together. Why it is true needs reasoning: here, Newton's laws of motion.
 • Decide before measuring: choose what to measure in advance. Picking only the numbers that fit can make almost anything look like a pattern, as with the claims that the golden ratio is in everything (see Test 10 of the paper Evolving Formulas from Data).
 10. Projects for later
-• Plant growth: grow bean seeds in two places, one sunny and one shady, and measure each seedling's height every two days for three weeks. Columns: day, light (1 sunny, 0 shady) and height in cm. Expect a rough trend, not an exact law: living things vary much more than pendulums.
+• Plant growth: a separate lesson, Lesson_Plant_Growth_and_Sunlight, has students grow bean plants in three places with different amounts of sun and measure them every two days for three weeks. Expect a rough trend, not an exact law: living things vary much more than pendulums.
 • A ball rolling down a ramp: mark the distance d the ball has rolled after t seconds (a phone video helps). Evolution should find d = k × t², like free fall in Test 3 of the paper.
 • A question from your area: for example, rainfall and the water level in a well. Keep the data anonymous: no names of people in the file.
 11. Notes for the teacher
