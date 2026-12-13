@@ -38,7 +38,7 @@ const lines = fs.readFileSync(SRC, "utf8").replace(/^\uFEFF/, "").replace(/\r/g,
 const AR_RUN = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿](?:[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿\s0-9:.!"'\-–]*[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿])?/g;
 // In right-to-left text an en dash splits a number range, so "32:8–9" would show as "9–32:8".
 // Wrap such ranges in a left-to-right isolate (LRI ... PDI) so they keep their order without affecting the text around them.
-const ltrRanges = (t) => (L.rtl ? t.replace(/\d[\d:.]*–\d[\d:.]*/g, (m) => "⁦" + m + "⁩") : t);
+const ltrRanges = (t) => (L.rtl ? t.replace(/\d[\d:.,]*–\d[\d:.,]*/g, (m) => "⁦" + m + "⁩") : t);
 function scriptParts(t) {
   // English paper: Arabic passages (Quran verses, hadith) are set right-to-left in Amiri.
   if (!L.rtl) {
@@ -75,7 +75,7 @@ function scriptParts(t) {
 function runs(text, opt = {}) {
   const size = opt.size || BODY;
   const out = [];
-  const re = /(\*\*[^*]+\*\*|\*[^*]+\*|10\^-?\d+)/g;
+  const re = /(\*\*\*[^*]+\*\*\*|\*\*(?:[^*]|\*[^*]+\*)+\*\*|\*[^*]+\*|10\^-?\d+)/g;
   let last = 0, m;
   const push = (t, o = {}) => {
     for (const p of scriptParts(ltrRanges(t))) {
@@ -83,13 +83,18 @@ function runs(text, opt = {}) {
       out.push(new TextRun({ text: p.t, font: { ascii: f, hAnsi: f, cs: f },
         size: p.rtl ? size : Math.round(size / L.scale), sizeComplexScript: L.rtl ? size : Math.round(size * 1.2),
         bold: o.bold || opt.bold, boldComplexScript: o.bold || opt.bold,
-        italics: (o.italics || opt.italics) && !p.rtl, superScript: o.sup, rightToLeft: p.rtl }));
+        italics: (o.italics !== undefined ? o.italics : opt.italics) && !p.rtl, superScript: o.sup, rightToLeft: p.rtl }));
     }
   };
   while ((m = re.exec(text))) {
     if (m.index > last) push(text.slice(last, m.index));
     const t = m[0];
-    if (t.startsWith("**")) push(t.slice(2, -2), { bold: true });
+    if (t.startsWith("***")) push(t.slice(3, -3), { bold: true, italics: !opt.italics });
+    else if (t.startsWith("**")) {
+      // Bold text may hold *italic* parts, e.g. a species name inside a bold label.
+      t.slice(2, -2).split(/(\*[^*]+\*)/).forEach((q) => q && (q.startsWith("*")
+        ? push(q.slice(1, -1), { bold: true, italics: !opt.italics }) : push(q, { bold: true })));
+    }
     else if (t.startsWith("*")) push(t.slice(1, -1), { italics: !opt.italics });
     else { push("10"); push(t.slice(3).replace("-", "\u2212"), { sup: true }); }
     last = m.index + t.length;
@@ -97,7 +102,7 @@ function runs(text, opt = {}) {
   if (last < text.length) push(text.slice(last));
   return out;
 }
-const plain = (t) => t.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1");
+const plain = (t) => t.replace(/\*\*\*([^*]+)\*\*\*/g, "$1").replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1");
 
 // ---- block parsing -----------------------------------------------------
 const blocks = [];
@@ -182,7 +187,7 @@ for (const b of blocks) {
           children: r.map((c, j) => new TableCell({ borders, width: { size: w[j], type: WidthType.DXA },
             margins: { top: 40, bottom: 40, left: 80, right: 80 },
             shading: ri === 0 ? { type: ShadingType.CLEAR, fill: "E3E8EF", color: "auto" } : undefined,
-            children: [new Paragraph({ bidirectional: isRtl(c), alignment: isRtl(c) ? AlignmentType.START : undefined,
+            children: [new Paragraph({ bidirectional: L.rtl || isRtl(c), alignment: L.rtl || isRtl(c) ? AlignmentType.START : undefined,
               spacing: { line: L.rtl ? 300 : 240 }, children: runs(c, { size: TABLE, bold: ri === 0 }) })] })) })),
       }));
       children.push(new Paragraph({ spacing: { after: 120 }, children: [] }));

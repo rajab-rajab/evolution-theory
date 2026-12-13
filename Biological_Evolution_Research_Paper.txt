@@ -813,15 +813,15 @@ for these, scientists use similarity in form or DNA.
 8.4 Speciation completed or under way in historical times
 ---------------------------------------------------------
 
-  - *Goatsbeards (Tragopogon), USA: three European species were introduced to the Palouse
+  - Goatsbeards (Tragopogon), USA: three European species were introduced to the Palouse
     region of Washington and Idaho in the early 1900s. In 1950 the botanist Marion Ownbey
-    described two new species, T. mirus and T. miscellus*, formed by hybridisation and
+    described two new species, T. mirus and T. miscellus, formed by hybridisation and
     chromosome doubling. They exist nowhere else and have since arisen independently many
     times.
-  - *Welsh groundsel (Senecio cambrensis): a new polyploid species formed from the native
-    common groundsel and the introduced Oxford ragwort, first recorded in Wales in 1948*.
-  - *Apple maggot fly (Rhagoletis pomonella): native to hawthorns; the first infestation
-    of apples was recorded in the Hudson Valley in 1864*. Apple and hawthorn "races" now
+  - Welsh groundsel (Senecio cambrensis): a new polyploid species formed from the native
+    common groundsel and the introduced Oxford ragwort, first recorded in Wales in 1948.
+  - Apple maggot fly (Rhagoletis pomonella): native to hawthorns; the first infestation of
+    apples was recorded in the Hudson Valley in 1864. Apple and hawthorn "races" now
     differ in timing and preference and exchange few genes (Feder et al., 1988).
   - Laboratory speciation: in 1989 Diane Dodd raised fruit flies on two different foods
     (starch and maltose) for about a year. When the groups were mixed, flies preferred to
