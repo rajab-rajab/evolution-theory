@@ -10,6 +10,13 @@ GitHub: https://github.com/rajab-rajab/evolution-theory (public; code MIT, TEACH
 
 START HERE NEXT TIME (2026-12-08)
 ---------------------------------
+NEW 2026-12-13: research paper "From the Creation of the Universe to Adam,
+  Eve and Their Children" (English only; docx/pdf/txt, 39 pages): Big Bang
+  to LUCA to hominins to Homo sapiens, with the Islamic view of God as
+  Creator, Adam and Eve and their generations, and five Muslim positions on
+  Adam and the evidence. Source creation_paper/paper.md; rebuild with
+  node creation_paper/build.js, then soffice --headless --convert-to pdf.
+  Not done: an Urdu version.
 Plans A (science laws) and C (formulas for the name program) are DONE:
 hand formula H4 matches the evolved formulas on fresh data (0.23), H5 adds
 the error threshold (right about STUCK in 39/42 fresh settings), and the
