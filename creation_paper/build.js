@@ -36,6 +36,9 @@ const lines = fs.readFileSync(SRC, "utf8").replace(/^\uFEFF/, "").replace(/\r/g,
 // ---- inline formatting -------------------------------------------------
 // Split a piece of right-to-left text into Latin (LTR) and other (RTL) parts.
 const AR_RUN = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿](?:[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿\s0-9:.!"'\-–]*[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿])?/g;
+// In right-to-left text an en dash splits a number range, so "32:8–9" would show as "9–32:8".
+// Wrap such ranges in a left-to-right isolate (LRI ... PDI) so they keep their order without affecting the text around them.
+const ltrRanges = (t) => (L.rtl ? t.replace(/\d[\d:.]*–\d[\d:.]*/g, (m) => "⁦" + m + "⁩") : t);
 function scriptParts(t) {
   // English paper: Arabic passages (Quran verses, hadith) are set right-to-left in Amiri.
   if (!L.rtl) {
@@ -75,7 +78,7 @@ function runs(text, opt = {}) {
   const re = /(\*\*[^*]+\*\*|\*[^*]+\*|10\^-?\d+)/g;
   let last = 0, m;
   const push = (t, o = {}) => {
-    for (const p of scriptParts(t)) {
+    for (const p of scriptParts(ltrRanges(t))) {
       const f = p.font || (p.rtl ? L.font : LATIN);
       out.push(new TextRun({ text: p.t, font: { ascii: f, hAnsi: f, cs: f },
         size: p.rtl ? size : Math.round(size / L.scale), sizeComplexScript: L.rtl ? size : Math.round(size * 1.2),
