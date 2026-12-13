@@ -50,11 +50,11 @@ function scriptParts(t) {
     return out;
   }
   const out = [];
-  // Quranic text between ornate brackets is set in a Naskh font (Amiri).
-  if (/[﴾﴿]/.test(t)) {
-    for (const piece of t.split(/(﴿[^﴾]*﴾)/)) {
+  // Quranic text between ornate brackets, and Arabic hadith text between «», is set in a Naskh font (Amiri).
+  if (/[﴾﴿«]/.test(t)) {
+    for (const piece of t.split(/(﴿[^﴾]*﴾|«[^»]*»)/)) {
       if (!piece) continue;
-      if (piece.startsWith("﴿")) out.push({ t: piece, rtl: true, font: "Amiri" });
+      if (piece.startsWith("﴿") || piece.startsWith("«")) out.push({ t: piece, rtl: true, font: "Amiri" });
       else out.push(...scriptParts(piece));
     }
     return out;
