@@ -10,7 +10,7 @@ This paper tells one continuous story, from the beginning of the universe to the
 
 The story is told in five stages. First, the universe began about 13.8 billion years ago in a hot, dense state that has been expanding and cooling ever since (the Big Bang). Hydrogen and helium formed in the first minutes; stars and galaxies formed from them; and stars made the heavier elements, such as carbon, oxygen and iron, which they scattered into space when they died. Second, about 4.57 billion years ago a cloud of this gas and dust collapsed to form the Sun, and the left-over disc of dust and gas built the planets, including the Earth (4.54 billion years ago). Third, on the young Earth, water, simple gases, minerals and energy produced the building blocks of life, and by at least 3.5 billion years ago, and probably more than 4 billion years ago, the first living cells had appeared. All life today descends from one population of early cells, the Last Universal Common Ancestor (LUCA). Fourth, over billions of years single cells gave rise to complex cells, many-celled life, plants and animals, and finally to the primates and to a series of upright, tool-making human-like species (hominins), such as *Australopithecus*, *Homo habilis*, *Homo erectus* and the Neanderthals. Fifth, *Homo sapiens* appeared in Africa about 300,000 years ago, and by about 100,000 to 50,000 years ago showed the full set of human behaviour: symbolic art, ornaments, complex language and care for the dead.
 
-At each stage the paper places the scientific account beside the Quran, the Sunnah and the work of Muslim scholars. It explains the Islamic doctrine of creation (God as al-Khaliq, the Creator; creation by His command "Be"; the laws of nature as *sunnat Allah*, God's unchanging way), the Quranic verses on the heavens and the earth, on water as the origin of living things and on the creation of humanity "in stages". It then sets out in detail the Quranic account of Adam and Eve: creation from earth and clay, the breathing of the spirit (*ruh*), the teaching of the names, the prostration of the angels, the garden, the slip, the repentance, the descent to the earth and the role of humanity as God's vicegerent (*khalifa*). It also follows their generations: Cain and Abel, Seth, Idris, Noah, and the spread of the children of Adam into "peoples and tribes".
+At each stage the paper places the scientific account beside the Quran, the Sunnah and the work of Muslim scholars. It explains the Islamic doctrine of creation (God as al-Khaliq, the Creator; creation by His command "Be"; the laws of nature as *sunnat Allah*, God's unchanging way), the Quranic verses on the heavens and the earth, on water as the origin of living things and on the creation of humanity "in stages". It then sets out in detail the Quranic account of Adam and Eve: creation from earth and clay, the breathing of the spirit (*ruh*), the teaching of the names, the prostration of the angels, the garden, the slip, the repentance, the descent to the earth and the role of humanity as God's vicegerent (*khalifa*). A separate section, "Creation of Adam in Paradise", gathers every verse of the Quran that links the creation of humans with the earth and its forms (earth, dust, clay, sticky clay, dark altered mud and ringing clay) and the authentic hadith on the shaping of Adam's body, the breathing of the spirit and the prostration of the angels. The paper also follows their generations: Cain and Abel, Seth, Idris, Noah, and the spread of the children of Adam into "peoples and tribes".
 
 The paper compares five ways in which Muslim scholars today relate Adam and Eve to the scientific evidence (special creation of all life; human exceptionalism; Adamic exceptionalism; Adam as the first fully human being chosen from an existing population; and the genealogical Adam), and it states clearly which parts of each are established science, which are revelation and which are interpretation. It concludes that science and Islamic belief answer different questions: science describes *how* the universe, life and the human body developed through time; revelation tells *who* created them, *why* they exist, and what makes a human being a moral and spiritual creature. On the Islamic view, every step of the long history, from the first moment to the birth of the last child of Adam, happens by the will, knowledge and power of the one Creator.
 
@@ -40,7 +40,7 @@ The request that led to this paper spoke of "low-level humans" before the "high-
 
 ### 1.4 Structure of the paper
 
-Section 2 explains the method and sources. Section 3 sets out the Islamic doctrine of God as Creator, which is the frame for everything that follows. Sections 4 to 10 follow the history in order: the beginning of the universe (4), stars and the elements (5), the Sun and the Earth from gas and dust (6), the origin of life (7), LUCA (8), from microbes to animals (9) and the hominins (10). Section 11 describes the appearance of modern humans. Section 12 presents the Islamic account of Adam and Eve in detail, and section 13 compares the ways Muslim scholars relate it to the science. Section 14 follows the generations of Adam. Section 15 discusses the main questions and section 16 concludes. Appendix A gives a single timeline, Appendix B a glossary of Arabic terms, and Appendix C an index of the Quranic verses cited.
+Section 2 explains the method and sources. Section 3 sets out the Islamic doctrine of God as Creator, which is the frame for everything that follows. Sections 4 to 10 follow the history in order: the beginning of the universe (4), stars and the elements (5), the Sun and the Earth from gas and dust (6), the origin of life (7), LUCA (8), from microbes to animals (9) and the hominins (10). Section 11 describes the appearance of modern humans. Section 12 presents the Islamic account of Adam and Eve in detail. Section 13, "Creation of Adam in Paradise: An Islamic Perspective", gathers every Quranic verse on the creation of humans from the earth and its different forms, and the authentic hadith on how Adam's body was formed, received the spirit and was honoured by the angels. Section 14 compares the ways Muslim scholars relate the account to the science. Section 15 follows the generations of Adam. Section 16 discusses the main questions and section 17 concludes. Appendix A gives a single timeline, Appendix B a glossary of Arabic terms, and Appendix C an index of the Quranic verses cited.
 
 ## 2. METHOD AND SOURCES
 
@@ -446,7 +446,7 @@ These species did not form a single ladder, each one turning into the next. The 
 
 The earlier hominins were intelligent and resourceful. *Homo erectus* crossed seas to reach islands, made the same carefully shaped hand-axe for over a million years, and probably cared for injured members of its group. Neanderthals survived Ice Age Europe, hunted large animals in groups, made glue from birch bark by heating it, and buried some of their dead.
 
-Yet for most of the hominin record, the signs of **symbolic thought** (art, ornaments, abstract markings, and burials with grave goods) are rare, debated or absent. The great change in the archaeological record towards rich symbolic culture is associated with *Homo sapiens*, especially after about 100,000 years ago (section 11). This difference does not prove anything theological on its own, but it is important in the discussion of what makes a being fully human (section 13).
+Yet for most of the hominin record, the signs of **symbolic thought** (art, ornaments, abstract markings, and burials with grave goods) are rare, debated or absent. The great change in the archaeological record towards rich symbolic culture is associated with *Homo sapiens*, especially after about 100,000 years ago (section 11). This difference does not prove anything theological on its own, but it is important in the discussion of what makes a being fully human (section 14).
 
 ## 11. THE APPEARANCE OF MODERN HUMANS
 
@@ -477,7 +477,7 @@ Three findings from human genetics are directly relevant to the story of Adam an
 
 1. **"Mitochondrial Eve" and "Y-chromosome Adam".** All living people inherited their mitochondrial DNA (passed only from mother to child) from one woman who lived roughly 150,000 to 200,000 years ago (Cann, Stoneking & Wilson, 1987), and their Y chromosome (passed only from father to son) from one man who lived roughly 120,000 to 300,000 years ago (Poznik et al., 2013; Mendez et al., 2013). These two individuals were **not** a couple and were **not** the only people alive in their time; they are simply the people at whom the two particular lines of inheritance happen to meet. They are not the Adam and Eve of scripture, and the nicknames are misleading.
 2. **Population size.** The amount of genetic variation in living humans suggests that the ancestral population of *Homo sapiens* did not, over at least the last several hundred thousand years, pass through a "bottleneck" of only two individuals; the effective population size was typically around ten thousand or more (Ayala, 1995; Li & Durbin, 2011). Some researchers argue that a single-couple bottleneck much further back in time, more than about 500,000 years ago, cannot yet be ruled out by the genetic data, but this is a minority technical discussion, and such a date is far older than modern humans.
-3. **Genealogical ancestors.** Genetic ancestry and genealogical ancestry (being someone's ancestor through any line of parents and grandparents) are different. Mathematical models show that, because family trees spread and overlap very quickly, any person living more than a few thousand years ago who has descendants alive today is probably a genealogical ancestor of *every* person now living (Rohde, Olson & Chang, 2004). This finding is the basis for the "genealogical Adam" proposal discussed in section 13.
+3. **Genealogical ancestors.** Genetic ancestry and genealogical ancestry (being someone's ancestor through any line of parents and grandparents) are different. Mathematical models show that, because family trees spread and overlap very quickly, any person living more than a few thousand years ago who has descendants alive today is probably a genealogical ancestor of *every* person now living (Rohde, Olson & Chang, 2004). This finding is the basis for the "genealogical Adam" proposal discussed in section 14.
 
 These findings do not decide the theological question, but any Muslim position on Adam and Eve that wishes to engage honestly with science has to take them into account.
 
@@ -510,7 +510,7 @@ Classical commentators usually read these as successive stages in the forming of
 
 > "The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was." (3:59)
 
-This verse compares the creation of Adam with the miraculous birth of Jesus without a father. Most scholars, classical and modern, see in it a clear statement that Adam, like Jesus, came into being in an extraordinary way, without ordinary parents. This verse is central to the debate in section 13.
+This verse compares the creation of Adam with the miraculous birth of Jesus without a father. Most scholars, classical and modern, see in it a clear statement that Adam, like Jesus, came into being in an extraordinary way, without ordinary parents. This verse is central to the debate in section 14.
 
 The Quran also stresses that God created Adam "with My two hands" (38:75), an expression of special honour and care that is not used for the rest of creation.
 
@@ -588,15 +588,268 @@ Some hadith give further details about Adam. Two examples show how Muslim schola
 
 Other well-known hadith fit easily with the science: "Allah created Adam from a handful (*qabda*) which He took from the whole of the earth, so the children of Adam came according to the earth: some red, some white, some black and some in between; some easy-going and some hard; some bad and some good" (Abu Dawud 4693; al-Tirmidhi 2955). This describes the diversity of human beings as part of their original creation, in harmony with the verse "And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colours" (30:22).
 
-## 13. RELATING ADAM AND EVE TO THE SCIENTIFIC EVIDENCE
+## 13. CREATION OF ADAM IN PARADISE: AN ISLAMIC PERSPECTIVE
 
-### 13.1 Where the tension lies
+### 13.1 Purpose of this section
+
+Section 12 summarised the Quranic account of Adam and Eve. This section looks closely at one part of it: how the body of Adam was formed from the earth, how God breathed into it the spirit He created, how Adam became alive, and how the angels bowed down to him as God had commanded. It brings together **every verse of the Quran** that links the creation of human beings with the earth and its different forms, and the **authentic hadith** of the Prophet Muhammad (peace be upon him) on the same events. Each verse is given in Arabic (Uthmani script) with an English rendering by the author.
+
+Only hadith from *Sahih al-Bukhari* and *Sahih Muslim*, or hadith that hadith scholars have graded *sahih* (authentic) or *hasan* (sound), are included. A well-known story that God sent the angels Jibril and Mika'il to collect earth, that the earth sought refuge from them, and that the Angel of Death finally took it, is **not** included. It is not a saying of the Prophet; it is a report from al-Suddi attributed to some Companions (al-Tabari, *Jami' al-Bayan*, no. 510). Ibn Kathir, quoting it in his *Tafsir* on 2:34, warned that this chain "contains many *Isra'iliyyat*" (reports taken from the People of the Book) and that parts of it may not be the Companions' words.
+
+The verses follow an order that the classical commentators recognised: **earth → dust → clay → extract of clay → sticky clay → dark altered mud → dry ringing clay like pottery → a proportioned body → the breathing of the spirit → a living human being → the prostration of the angels.**
+
+### 13.2 The announcement
+
+Before Adam was created, God told the angels what He was about to do:
+
+> وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌۭ فِى ٱلْأَرْضِ خَلِيفَةًۭ ۖ قَالُوٓا۟ أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ ٱلدِّمَآءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ ۖ قَالَ إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ
+
+> "And when your Lord said to the angels, 'I am placing on the earth a successor (*khalifa*).' They said, 'Will You place on it one who will cause corruption there and shed blood, while we glorify You with praise and hallow You?' He said, 'I know what you do not know.'" (al-Baqarah 2:30)
+
+> إِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى خَٰلِقٌۢ بَشَرًۭا مِّن طِينٍۢ
+
+> "When your Lord said to the angels: 'I am creating a human being from clay.'" (Sad 38:71)
+
+> وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى خَٰلِقٌۢ بَشَرًۭا مِّن صَلْصَٰلٍۢ مِّنْ حَمَإٍۢ مَّسْنُونٍۢ
+
+> "And when your Lord said to the angels: 'I am creating a human being from ringing clay, from dark altered mud.'" (al-Hijr 15:28)
+
+### 13.3 Stage 1: the earth (*al-ard*)
+
+Four verses say that human beings were produced, created or grown from the earth itself:
+
+> هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا
+
+> "He produced you from the earth and settled you in it." (Hud 11:61)
+
+> مِنْهَا خَلَقْنَٰكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ
+
+> "From it We created you, into it We will return you, and from it We will bring you out once again." (Ta-Ha 20:55)
+
+> هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ أَجِنَّةٌۭ فِى بُطُونِ أُمَّهَٰتِكُمْ
+
+> "He knows you best, from when He produced you from the earth and when you were embryos in your mothers' wombs." (an-Najm 53:32)
+
+> وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًۭا
+
+> "And Allah has caused you to grow from the earth like a plant." (Nuh 71:17)
+
+The Prophet explained that the earth used for Adam was gathered from **all parts** of the earth, which is why his children differ in colour and temperament:
+
+> إن الله خلق آدم من قبضة قبضها من جميع الأرض، فجاء بنو آدم على قدر الأرض، جاء منهم الأحمر والأبيض والأسود وبين ذلك، والسهل والحزن، والخبيث والطيب
+
+> "God created Adam from a handful (*qabda*) which He took from the whole of the earth. So the children of Adam came according to the earth: some red, some white, some black and some in between; some gentle and some harsh; some bad and some good." (Sunan Abi Dawud 4693; Jami' al-Tirmidhi 2955, graded *hasan sahih* by al-Tirmidhi; narrated by Abu Musa al-Ash'ari)
+
+### 13.4 Stage 2: dust (*turab*)
+
+Six verses name dust as the origin of the human being. In four of them the same word "then" (*thumma*) links the dust of Adam to the drop of fluid (*nutfa*) from which every later human being develops in the womb:
+
+> إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ
+
+> "The example of Jesus with Allah is like that of Adam: He created him from dust, then said to him 'Be', and he was." (Al 'Imran 3:59)
+
+> أَكَفَرْتَ بِٱلَّذِى خَلَقَكَ مِن تُرَابٍۢ ثُمَّ مِن نُّطْفَةٍۢ ثُمَّ سَوَّىٰكَ رَجُلًۭا
+
+> "Do you disbelieve in the One who created you from dust, then from a drop of fluid, then shaped you into a man?" (al-Kahf 18:37)
+
+> يَٰٓأَيُّهَا ٱلنَّاسُ إِن كُنتُمْ فِى رَيْبٍۢ مِّنَ ٱلْبَعْثِ فَإِنَّا خَلَقْنَٰكُم مِّن تُرَابٍۢ ثُمَّ مِن نُّطْفَةٍۢ ثُمَّ مِنْ عَلَقَةٍۢ ثُمَّ مِن مُّضْغَةٍۢ مُّخَلَّقَةٍۢ وَغَيْرِ مُخَلَّقَةٍۢ
+
+> "O people, if you are in doubt about the Resurrection: We created you from dust, then from a drop of fluid, then from a clinging clot, then from a lump of flesh, formed and unformed." (al-Hajj 22:5)
+
+> وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَكُم مِّن تُرَابٍۢ ثُمَّ إِذَآ أَنتُم بَشَرٌۭ تَنتَشِرُونَ
+
+> "Among His signs is that He created you from dust, and then you became human beings spreading out over the earth." (ar-Rum 30:20)
+
+> وَٱللَّهُ خَلَقَكُم مِّن تُرَابٍۢ ثُمَّ مِن نُّطْفَةٍۢ ثُمَّ جَعَلَكُمْ أَزْوَٰجًۭا
+
+> "Allah created you from dust, then from a drop of fluid, then made you into pairs." (Fatir 35:11)
+
+> هُوَ ٱلَّذِى خَلَقَكُم مِّن تُرَابٍۢ ثُمَّ مِن نُّطْفَةٍۢ ثُمَّ مِنْ عَلَقَةٍۢ ثُمَّ يُخْرِجُكُمْ طِفْلًۭا
+
+> "It is He who created you from dust, then from a drop of fluid, then from a clinging clot, then brings you out as a child." (Ghafir 40:67)
+
+### 13.5 Stage 3: clay (*tin*)
+
+Clay is dust mixed with water. Six verses use this word; in three of them it is Iblis who speaks, using the clay as his excuse for refusing to bow:
+
+> هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍۢ ثُمَّ قَضَىٰٓ أَجَلًۭا
+
+> "It is He who created you from clay, then decreed a term." (al-An'am 6:2)
+
+> ٱلَّذِىٓ أَحْسَنَ كُلَّ شَىْءٍ خَلَقَهُۥ ۖ وَبَدَأَ خَلْقَ ٱلْإِنسَٰنِ مِن طِينٍۢ
+
+> "He who perfected everything He created, and began the creation of man from clay." (as-Sajdah 32:7)
+
+> إِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى خَٰلِقٌۢ بَشَرًۭا مِّن طِينٍۢ
+
+> "When your Lord said to the angels: 'I am creating a human being from clay.'" (Sad 38:71)
+
+> قَالَ أَنَا۠ خَيْرٌۭ مِّنْهُ خَلَقْتَنِى مِن نَّارٍۢ وَخَلَقْتَهُۥ مِن طِينٍۢ
+
+> "He (Iblis) said: 'I am better than him. You created me from fire and created him from clay.'" (al-A'raf 7:12; the same words in Sad 38:76)
+
+> ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا
+
+> "(Iblis said:) 'Shall I bow down to one You created from clay?'" (al-Isra' 17:61)
+
+Water, the second ingredient of clay, is named in its own right:
+
+> وَهُوَ ٱلَّذِى خَلَقَ مِنَ ٱلْمَآءِ بَشَرًۭا فَجَعَلَهُۥ نَسَبًۭا وَصِهْرًۭا
+
+> "It is He who created a human being from water, and made for him relations by blood and by marriage." (al-Furqan 25:54)
+
+### 13.6 Stage 4: an extract of clay, and sticky clay
+
+> وَلَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ مِن سُلَٰلَةٍۢ مِّن طِينٍۢ
+
+> "We created man from an extract (*sulala*) of clay." (al-Mu'minun 23:12)
+
+> إِنَّا خَلَقْنَٰهُم مِّن طِينٍۢ لَّازِبٍۭ
+
+> "We created them from sticky clay (*tin lazib*)." (as-Saffat 37:11)
+
+The word *sulala* means something drawn out or extracted, the purest part of a thing. Commentators explained it as the essence of the clay taken from the whole earth, which links this verse with the hadith of the handful (section 13.3). *Lazib* is clay whose parts cling together.
+
+### 13.7 Stage 5: dark altered mud and dry ringing clay
+
+> وَلَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ مِن صَلْصَٰلٍۢ مِّنْ حَمَإٍۢ مَّسْنُونٍۢ
+
+> "We created man from ringing clay (*salsal*), from dark altered mud (*hama'in masnun*)." (al-Hijr 15:26; also 15:28)
+
+> قَالَ لَمْ أَكُن لِّأَسْجُدَ لِبَشَرٍ خَلَقْتَهُۥ مِن صَلْصَٰلٍۢ مِّنْ حَمَإٍۢ مَّسْنُونٍۢ
+
+> "He (Iblis) said: 'I am not one to bow down to a human being whom You created from ringing clay, from dark altered mud.'" (al-Hijr 15:33)
+
+> خَلَقَ ٱلْإِنسَٰنَ مِن صَلْصَٰلٍۢ كَٱلْفَخَّارِ
+
+> "He created man from ringing clay like pottery (*ka-l-fakhkhar*)." (ar-Rahman 55:14)
+
+*Hama'* is dark mud; *masnun* means altered (left until it changed) or moulded into shape. *Salsal* is clay that has dried and makes a ringing sound when struck, "like pottery". This is the last stage of the material before the body was given its final form.
+
+### 13.8 The body shaped by God's own hands, and left in the Garden
+
+The Quran stresses that God formed Adam with special care, "with My two hands", an honour given to no other creature:
+
+> قَالَ يَٰٓإِبْلِيسُ مَا مَنَعَكَ أَن تَسْجُدَ لِمَا خَلَقْتُ بِيَدَىَّ ۖ أَسْتَكْبَرْتَ أَمْ كُنتَ مِنَ ٱلْعَالِينَ
+
+> "He said: 'O Iblis, what prevented you from bowing down to what I created with My two hands? Were you too proud, or were you among the exalted?'" (Sad 38:75)
+
+> وَلَقَدْ خَلَقْنَٰكُمْ ثُمَّ صَوَّرْنَٰكُمْ ثُمَّ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِءَادَمَ
+
+> "We created you, then We gave you form, then We said to the angels: 'Bow down to Adam.'" (al-A'raf 7:11)
+
+An authentic hadith says that this shaping took place **in Paradise**, and that the finished form was left for a time before the spirit was breathed into it:
+
+> لما صوّر الله آدم في الجنة تركه ما شاء الله أن يتركه، فجعل إبليس يُطيف به ينظر ما هو، فلما رآه أجوف عرف أنه خُلق خلقًا لا يتمالك
+
+> "When God fashioned Adam in Paradise, He left him for as long as God willed to leave him. Iblis began to walk around him, looking at what he was. When he saw that he was hollow, he knew that he had been created as a being that cannot fully control itself." (Sahih Muslim 2611; narrated by Anas ibn Malik)
+
+The Prophet also described the size and form in which Adam was created:
+
+> خلق الله آدم وطوله ستون ذراعًا، ثم قال: اذهب فسلّم على أولئك من الملائكة، فاستمع ما يحيّونك، تحيتك وتحية ذريتك. فقال: السلام عليكم، فقالوا: السلام عليك ورحمة الله، فزادوه: ورحمة الله، فكل من يدخل الجنة على صورة آدم، فلم يزل الخلق ينقص حتى الآن
+
+> "God created Adam, and his height was sixty cubits. Then He said: 'Go and greet that group of angels, and listen to how they greet you, for that will be your greeting and the greeting of your descendants.' Adam said: '*As-salamu 'alaykum*' (peace be upon you). They replied: '*As-salamu 'alayka wa rahmatullah*' (peace be upon you and the mercy of God), adding 'and the mercy of God'. Everyone who enters Paradise will be in the form of Adam. People have continued to decrease in stature until now." (Sahih al-Bukhari 3326 and 6227; Sahih Muslim 2841; narrated by Abu Hurayrah)
+
+On the difficulty that classical scholars noted about the height of sixty cubits, see section 12.10.
+
+The day of Adam's creation is also given in an authentic hadith:
+
+> خير يوم طلعت عليه الشمس يوم الجمعة، فيه خُلق آدم، وفيه أُدخل الجنة، وفيه أُخرج منها، ولا تقوم الساعة إلا في يوم الجمعة
+
+> "The best day on which the sun has risen is Friday. On it Adam was created, on it he was admitted into Paradise, and on it he was sent out of it. And the Hour will not come except on a Friday." (Sahih Muslim 854; narrated by Abu Hurayrah)
+
+### 13.9 Proportioning the body and breathing in the spirit
+
+When the form was complete, God "proportioned" it (*sawwahu*): made it balanced and ready. Then He breathed into it of His spirit. Three passages describe this:
+
+> فَإِذَا سَوَّيْتُهُۥ وَنَفَخْتُ فِيهِ مِن رُّوحِى فَقَعُوا۟ لَهُۥ سَٰجِدِينَ
+
+> "So when I have proportioned him and breathed into him of My spirit, fall down to him in prostration." (al-Hijr 15:29; the same words in Sad 38:72)
+
+> ثُمَّ جَعَلَ نَسْلَهُۥ مِن سُلَٰلَةٍۢ مِّن مَّآءٍۢ مَّهِينٍۢ ثُمَّ سَوَّىٰهُ وَنَفَخَ فِيهِ مِن رُّوحِهِۦ ۖ وَجَعَلَ لَكُمُ ٱلسَّمْعَ وَٱلْأَبْصَٰرَ وَٱلْأَفْـِٔدَةَ ۚ قَلِيلًۭا مَّا تَشْكُرُونَ
+
+> "Then He made his descendants from an extract of a humble fluid. Then He proportioned him and breathed into him of His spirit, and gave you hearing, sight and hearts. Little are you grateful." (as-Sajdah 32:8–9)
+
+> وَيَسْـَٔلُونَكَ عَنِ ٱلرُّوحِ ۖ قُلِ ٱلرُّوحُ مِنْ أَمْرِ رَبِّى وَمَآ أُوتِيتُم مِّنَ ٱلْعِلْمِ إِلَّا قَلِيلًۭا
+
+> "They ask you about the spirit. Say: 'The spirit is of the command of my Lord, and you have been given only a little knowledge.'" (al-Isra' 17:85)
+
+**"My spirit" means a spirit that God created.** Sunni scholars agree that the human spirit (*ruh*) is a created thing, not a part of God. Ibn al-Qayyim, in his *Kitab al-Ruh*, explains that God adds the spirit to Himself ("My spirit") to honour it, in the same way that the Quran speaks of "the she-camel of Allah" (*naqat Allah*, 91:13) and "My House" (*bayti*, 2:125). These are created things, linked to God because He chose and honoured them. So when God "breathed into him of My spirit", He gave Adam a noble spirit that He had created, and with it life, hearing, sight and understanding (32:9).
+
+**Adam became alive.** An authentic hadith describes his first act after the spirit entered him:
+
+> لما خلق الله آدم ونفخ فيه الروح عطس، فقال: الحمد لله، فحمد الله بإذنه، فقال له ربه: يرحمك الله يا آدم
+
+> "When God created Adam and breathed the spirit into him, he sneezed and said: '*Al-hamdu lillah*' (praise be to God). He praised God by His permission, and his Lord said to him: '*Yarhamuka Allah*, O Adam' (may God have mercy on you)." (Jami' al-Tirmidhi 3368, graded *hasan* by al-Tirmidhi; also in *Sahih Ibn Hibban*; narrated by Abu Hurayrah)
+
+The first word spoken by the first human being was therefore praise of his Creator, and the first word spoken to him was mercy.
+
+### 13.10 The angels bow down to Adam
+
+God had told the angels beforehand: "when I have proportioned him and breathed into him of My spirit, fall down to him in prostration" (15:29; 38:72). When the spirit entered Adam, they obeyed. The Quran tells this event in seven places:
+
+> فَسَجَدَ ٱلْمَلَٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ إِلَّآ إِبْلِيسَ أَبَىٰٓ أَن يَكُونَ مَعَ ٱلسَّٰجِدِينَ
+
+> "So the angels bowed down, all of them together, except Iblis. He refused to be among those who bowed down." (al-Hijr 15:30–31)
+
+> فَسَجَدَ ٱلْمَلَٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ إِلَّآ إِبْلِيسَ ٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ
+
+> "So the angels bowed down, all of them together, except Iblis. He was arrogant and became one of the disbelievers." (Sad 38:73–74)
+
+> وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِءَادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ
+
+> "And when We said to the angels, 'Bow down to Adam', they bowed down, except Iblis. He refused, was arrogant, and became one of the disbelievers." (al-Baqarah 2:34)
+
+> وَلَقَدْ خَلَقْنَٰكُمْ ثُمَّ صَوَّرْنَٰكُمْ ثُمَّ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِءَادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ لَمْ يَكُن مِّنَ ٱلسَّٰجِدِينَ
+
+> "We created you, then We gave you form, then We said to the angels, 'Bow down to Adam', and they bowed down, except Iblis. He was not among those who bowed down." (al-A'raf 7:11)
+
+> وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِءَادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا
+
+> "And when We said to the angels, 'Bow down to Adam', they bowed down, except Iblis. He said: 'Shall I bow down to one You created from clay?'" (al-Isra' 17:61)
+
+> وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِءَادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ
+
+> "And when We said to the angels, 'Bow down to Adam', they bowed down, except Iblis. He was of the jinn, and he departed from the command of his Lord." (al-Kahf 18:50)
+
+> وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِءَادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ
+
+> "And when We said to the angels, 'Bow down to Adam', they bowed down, except Iblis. He refused." (Ta-Ha 20:116)
+
+Muslim scholars agree that this prostration was a prostration of **honour and greeting** (*sujud tahiyya wa takrim*), not of worship. The angels bowed in obedience to God's command; worship belongs to God alone. The honour was for what God had placed in Adam: the spirit He created, the knowledge of the names (2:31), and the role of *khalifa* on the earth (2:30). Iblis's refusal came from pride in his material ("You created me from fire and created him from clay", 7:12), while the angels looked at what God had honoured.
+
+### 13.11 The whole sequence in one table
+
+| Stage | What the Quran or hadith says | Verses and hadith |
+|---|---|---|
+| 1. Announcement | God tells the angels He will create a *khalifa*, a human being from clay | 2:30; 15:28; 38:71 |
+| 2. Earth | Humans produced, created and grown from the earth | 11:61; 20:55; 53:32; 71:17 |
+| 3. A handful from all the earth | Earth gathered from every part of the earth, hence the variety of Adam's children | Abu Dawud 4693; Tirmidhi 2955 |
+| 4. Dust | Created from dust (*turab*), "then" from a drop of fluid for his descendants | 3:59; 18:37; 22:5; 30:20; 35:11; 40:67 |
+| 5. Clay | Dust and water become clay (*tin*) | 6:2; 7:12; 17:61; 32:7; 38:71; 38:76; water: 25:54 |
+| 6. Extract of clay, sticky clay | The essence of the clay (*sulala*); clay that clings together (*lazib*) | 23:12; 37:11 |
+| 7. Dark altered mud | Mud left to change and moulded (*hama'in masnun*) | 15:26; 15:28; 15:33 |
+| 8. Ringing clay like pottery | Dry clay that rings when struck (*salsal ka-l-fakhkhar*) | 55:14 |
+| 9. Formed by God's hands, in Paradise | Shaped "with My two hands"; the form left in Paradise; Iblis sees it is hollow; sixty cubits tall; created on a Friday | 38:75; 7:11; Muslim 2611; Bukhari 3326, Muslim 2841; Muslim 854 |
+| 10. Proportioned | God makes the body balanced and complete (*sawwahu*) | 15:29; 32:9; 38:72 |
+| 11. The spirit breathed in | God breathes into him of the spirit He created; hearing, sight and hearts are given | 15:29; 32:9; 38:72; 17:85 |
+| 12. Adam alive | He sneezes and says "praise be to God"; God answers with mercy | Tirmidhi 3368 |
+| 13. The angels bow down | All the angels bow down to Adam; Iblis refuses out of pride | 2:34; 7:11; 15:30–31; 17:61; 18:50; 20:116; 38:73–74 |
+| 14. Greeting | Adam greets the angels with "peace be upon you"; this becomes the greeting of his descendants | Bukhari 3326; Muslim 2841 |
+
+### 13.12 Reflection
+
+These verses and hadith describe the creation of Adam as a careful, step-by-step act of God, moving from the plainest material, the dust of the earth, to the noblest of gifts, the spirit. Each stage of the material (earth, dust, clay, sticky clay, altered mud, ringing clay) is a stage in the preparation of a body, and only when the body was complete and proportioned was the spirit breathed into it. This order matches the theme of this whole paper: God creates in stages (71:14), through materials and processes He has made, and at the decisive moment He gives what no material can give by itself. The body of Adam came from the earth; his life, his knowledge and his honour came from God.
+
+## 14. RELATING ADAM AND EVE TO THE SCIENTIFIC EVIDENCE
+
+### 14.1 Where the tension lies
 
 There is no serious tension between Islam and the idea that the universe is 13.8 billion years old, that the Earth formed from gas and dust, or that the Earth was prepared for life over long ages: the Quran gives no dates and speaks of creation in stages. Many Muslim scholars also find no tension with the evolution of plants and animals, because the Quran says little about their particular origins.
 
 The real question concerns **human beings**: did Adam and Eve come into being by a special, miraculous act of God, or did their bodies come from earlier hominins? And do all human beings alive today descend from Adam and Eve, and from them alone?
 
-### 13.2 Five positions held by Muslims today
+### 14.2 Five positions held by Muslims today
 
 Shoaib Ahmed Malik (2021), building on Jalajel (2009) and others, describes a range of positions. They are summarised below, with the main arguments for and against each.
 
@@ -610,7 +863,7 @@ Shoaib Ahmed Malik (2021), building on Jalajel (2009) and others, describes a ra
 
 **Position 5: The genealogical Adam.** Based on the work of S. Joshua Swamidass (2019), a Christian scientist, whose argument has been discussed by Muslim writers. Adam and Eve could have been specially created relatively recently (for example within the last tens of thousands of years, or even more recently) and still be genealogical ancestors of *every human being alive today*, because of how family trees spread (section 11.4). Other people would have existed outside the garden at the same time, and Adam's descendants would have married among them. *Strength:* keeps the special creation of Adam and Eve and their position as parents of all people alive today, while accepting all the genetic evidence. *Weakness:* it requires that other human-like people lived alongside Adam's family, which raises theological questions about their status; it is relatively new and has not been widely examined by Muslim scholars.
 
-### 13.3 Comparison
+### 14.3 Comparison
 
 | Position | Common descent of animals | Adam created miraculously | All living humans descend from Adam and Eve | Other human-like beings before or beside Adam | Fit with genetic evidence |
 |---|---|---|---|---|---|
@@ -620,7 +873,7 @@ Shoaib Ahmed Malik (2021), building on Jalajel (2009) and others, describes a ra
 | 4. Adam chosen from a population | Yes | No (body evolved; spirit given) | Yes | Yes | Good |
 | 5. Genealogical Adam | Yes | Yes | Yes (genealogically) | Yes | Good |
 
-### 13.4 An integrated reading offered by this paper
+### 14.4 An integrated reading offered by this paper
 
 This paper does not claim to settle a question on which Muslim scholars still differ. But it is possible to set out a reading that is faithful to the main teachings of the Quran and that takes the evidence seriously. It is offered here for study and discussion, and readers should consult qualified scholars.
 
@@ -631,9 +884,9 @@ This paper does not claim to settle a question on which Muslim scholars still di
 5. **All living people are children of Adam.** All human beings today are "children of Adam" (17:70). Positions 3 and 5 show that this can be held together with the genetic evidence, because genealogical descent from one couple is compatible with a larger population of ancestors.
 6. **Science and revelation answer different questions.** Science traces the history of bodies, cells and atoms; it has no instrument that can detect the *ruh*, measure the moment when a being first knew its Lord, or explain why there is a universe at all. Revelation does not give a textbook of geology or genetics. Where the two speak to the same thing, as in the beginning of the universe and the role of water in life, they agree.
 
-## 14. THE GENERATIONS OF ADAM
+## 15. THE GENERATIONS OF ADAM
 
-### 14.1 Cain and Abel: the first moral test
+### 15.1 Cain and Abel: the first moral test
 
 The Quran tells the story of "the two sons of Adam" (5:27–31). Islamic tradition names them **Qabil** (Cain) and **Habil** (Abel). Both offered a sacrifice; Abel's was accepted and Cain's was not. Cain threatened to kill his brother. Abel replied, "If you stretch out your hand against me to kill me, I will not stretch out my hand against you to kill you. Indeed, I fear Allah, the Lord of the worlds" (5:28). Cain killed him, and then did not know what to do with the body until God sent a raven that scratched the ground to show him how to bury it (5:31). Cain became "among the regretful".
 
@@ -643,15 +896,15 @@ The Quran draws from this story one of its most famous moral laws:
 
 The Prophet said, "No soul is killed unjustly except that a share of its blood is upon the first son of Adam, because he was the first to establish the practice of killing" (*Sahih al-Bukhari* 3335). The first generation after Adam therefore shows the two sides of human nature that the angels had asked about (2:30): the capacity for corruption and bloodshed, and the capacity for righteousness, patience and fear of God.
 
-Classical sources also discuss how Adam's children married. A widespread report, recorded by al-Tabari and others, says that Eve bore twins, a boy and a girl, at each birth, and that a son of one birth married a daughter of another. The Quran itself does not describe this. (Supporters of positions 3–5 in section 13 note that it would not be needed if other people lived beside Adam's family, but this too is outside what scripture states.)
+Classical sources also discuss how Adam's children married. A widespread report, recorded by al-Tabari and others, says that Eve bore twins, a boy and a girl, at each birth, and that a son of one birth married a daughter of another. The Quran itself does not describe this. (Supporters of positions 3–5 in section 14 note that it would not be needed if other people lived beside Adam's family, but this too is outside what scripture states.)
 
-### 14.2 Seth, Idris and Noah
+### 15.2 Seth, Idris and Noah
 
 According to Islamic tradition, after the death of Abel, Adam and Eve had another son, **Shith** (Seth), who succeeded Adam as a prophet and through whom the line of the prophets continued; this is recorded by historians such as al-Tabari and Ibn Kathir, though Seth is not named in the Quran. The Quran mentions **Idris**, "a man of truth and a prophet. And We raised him to a high station" (19:56–57), whom many commentators identify with the biblical Enoch.
 
 The Quran then names **Noah** (Nuh), whom God chose with Adam above the worlds (3:33). A hadith reported by Ibn Hibban and al-Hakim says that between Adam and Noah there were "ten *qurun*". The word *qarn* can mean a generation or a century, or more generally an age or a people, so the hadith does not give an exact length of time. The Quran itself gives no chronology from Adam to Noah or to later prophets. Chronologies that put Adam about 6,000 to 7,000 years ago come from the genealogies of the Hebrew Bible and from later historians who used them, not from the Quran. Islamic belief, therefore, is not tied to any particular date for Adam.
 
-### 14.3 The spread of the children of Adam
+### 15.3 The spread of the children of Adam
 
 > "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you." (49:13)
 
@@ -661,7 +914,7 @@ The Quran presents the spread of humanity into many peoples, languages and colou
 
 Science describes the same spread: from Africa across the whole world over tens of thousands of years (section 11.3). Differences in skin colour developed largely as adaptations to the amount of sunlight: darker skin protects against strong ultraviolet light near the equator, and lighter skin allows the body to make enough vitamin D where sunlight is weaker (Jablonski & Chaplin, 2000). All human populations are very closely related: about 85 per cent of all human genetic variation is found *within* any single population, and only about 15 per cent *between* populations. There are about 7,000 languages spoken today, all of them fully complex, and all developed from the human capacity for language that the Quran links with the "teaching of the names".
 
-### 14.4 Guidance to every people
+### 15.4 Guidance to every people
 
 The Quran teaches that God did not leave any people without guidance:
 
@@ -671,9 +924,9 @@ The Quran teaches that God did not leave any people without guidance:
 
 On the Islamic view, the long history of human cultures, from the first hunter-gatherers to the first farmers (about 11,500 years ago in the Fertile Crescent; Zeder, 2011), the first cities and the first writing (about 5,200 years ago in Mesopotamia), is the history of the children of Adam carrying out, or failing to carry out, the trust given to their first father: to know God, to live justly, and to care for the earth as His vicegerents.
 
-## 15. DISCUSSION
+## 16. DISCUSSION
 
-### 15.1 Points of agreement
+### 16.1 Points of agreement
 
 Science and Islamic belief, as presented here, agree on several important points:
 
@@ -683,14 +936,14 @@ Science and Islamic belief, as presented here, agree on several important points
 4. **Life depends on water and comes from the materials of the earth.** The Quran says "We made from water every living thing" (21:30) and that the human being was made from earth and water; science agrees that living things are made from the elements of the earth and that life began in water.
 5. **All humanity is one family.** The Quran teaches that all people come from one soul and one pair; genetics shows that all living humans are very closely related and share recent common ancestors.
 
-### 15.2 Points of tension
+### 16.2 Points of tension
 
-1. **The origin of Adam's body.** The majority of Muslim scholars hold that Adam was created directly from clay without parents (3:59). The fossil and genetic evidence shows that the human body shares common ancestry with other primates. Positions 2, 3 and 5 in section 13 keep the miraculous creation of Adam and accept science for everything else; position 4 accepts evolution for the body and holds that the spirit was a direct gift.
+1. **The origin of Adam's body.** The majority of Muslim scholars hold that Adam was created directly from clay without parents (3:59). The fossil and genetic evidence shows that the human body shares common ancestry with other primates. Positions 2, 3 and 5 in section 14 keep the miraculous creation of Adam and accept science for everything else; position 4 accepts evolution for the body and holds that the spirit was a direct gift.
 2. **The single couple.** Genetics shows that the human population was never as small as two people in the last several hundred thousand years. Positions 3, 4 and 5 resolve this by distinguishing genealogical from genetic descent or by allowing other human-like beings; position 2 must appeal to God's direct action in a way that leaves no trace.
 3. **"Chance" in evolution.** This is a philosophical rather than a scientific problem. "Random" in biology describes our ability to predict, not God's knowledge (section 9.3).
 4. **Some details in hadith,** such as Adam's height. As section 12.10 showed, classical scholars themselves recognised such difficulties and discussed them openly.
 
-### 15.3 What science cannot answer
+### 16.3 What science cannot answer
 
 Science has been extremely successful at describing *how* the world works and *how* it came to be in its present form. But some questions are by their nature outside its methods:
 
@@ -701,15 +954,15 @@ Science has been extremely successful at describing *how* the world works and *h
 
 Islam answers each of these: the universe exists because God willed it; consciousness and the self are bound up with the *ruh*, which is "of the command of my Lord" (17:85); moral law comes from God, who has also placed an awareness of right and wrong in the human soul (91:7–8); and life continues after death, when every soul will be asked about what it did with the trust it was given.
 
-### 15.4 The danger of two mistakes
+### 16.4 The danger of two mistakes
 
 Two opposite mistakes should be avoided. The first is to reject well-established science because it seems to contradict a particular interpretation of scripture. Ibn Rushd and al-Ghazali both warned that this can make religion appear ignorant and drive educated people away from faith. The second is to force scientific theories into the Quran, claiming that each new discovery was "predicted" in a particular verse. This ties the Quran to theories that may later change, and it can distort the meaning of the Arabic. The approach of this paper has been to let each speak in its own field, and to recognise where they meet.
 
-### 15.5 Limits of this paper
+### 16.5 Limits of this paper
 
 This paper is a review and a synthesis, not a work of original scientific research or a religious ruling (*fatwa*). It summarises the scientific evidence as it stands in late 2026; new discoveries, especially about early life and about human origins, are made every year and may change some details. It summarises the views of Muslim scholars as accurately as possible, but readers who wish to rely on any religious point should consult the original sources and qualified scholars. Translations of Quranic verses are the author's renderings and cannot carry the full meaning of the Arabic.
 
-## 16. CONCLUSION
+## 17. CONCLUSION
 
 The story told in this paper is the longest story there is. It begins about 13.8 billion years ago, when space, time, matter and energy began. Within minutes, hydrogen and helium formed; within hundreds of millions of years, the first stars and galaxies lit up the darkness; and in the hearts of stars, generation after generation, the carbon, oxygen, nitrogen and iron of our bodies were made. About 4.57 billion years ago a cloud of this enriched gas and dust collapsed to form the Sun, and the left-over disc built the Earth. The Earth cooled, its water gathered into oceans, and in that water, from the materials of the earth, life appeared, more than 3.5 and probably more than 4 billion years ago. From LUCA, the common ancestor of all living things, came bacteria, archaea and complex cells; then plants and animals; then, over the last seven million years, the hominins; and, about 300,000 years ago, *Homo sapiens*, whose descendants learned to speak, to make art, to bury their dead with care and to ask where they came from.
 
@@ -787,21 +1040,21 @@ Science answers *how* and *when*. Revelation answers *who* and *why*. When each 
 
 ## APPENDIX C. INDEX OF QURANIC VERSES CITED
 
-2:2; 2:30–38; 2:61; 2:117; 3:33; 3:59; 3:190–191; 4:1; 5:27–32; 6:2; 6:6; 6:38; 6:59; 6:95; 7:11–12; 7:22–23; 7:26; 7:54; 7:172; 7:189; 10:3; 10:31; 11:7; 15:17; 15:26–29; 15:33; 16:12; 16:36; 17:70; 17:85; 18:37; 18:50; 19:56–57; 20:50; 20:115–123; 21:30–32; 21:104; 22:5; 22:47; 23:12–14; 24:45; 25:2; 25:54; 25:59; 29:20; 30:19–22; 30:30; 32:4; 32:7–9; 33:62; 33:72; 35:11; 35:24; 35:43; 36:40; 36:82; 37:11; 38:71–76; 39:6; 39:62; 40:67; 41:9–12; 41:53; 48:23; 49:13; 50:38; 51:47; 51:56; 54:49; 55:7; 55:14–15; 57:4; 57:25; 59:24; 64:3; 67:3; 70:4; 71:14; 71:17; 76:1; 79:30–33; 87:1–3; 91:7–8; 95:4; 96:4.
+2:2; 2:30–38; 2:125; 2:61; 2:117; 3:33; 3:59; 3:190–191; 4:1; 5:27–32; 6:2; 6:6; 6:38; 6:59; 6:95; 7:11–12; 7:22–23; 7:26; 7:54; 7:172; 7:189; 10:3; 10:31; 11:7; 11:61; 15:17; 15:26–33; 16:12; 16:36; 17:61; 17:70; 17:85; 18:37; 18:50; 19:56–57; 20:50; 20:55; 20:115–123; 21:30–32; 21:104; 22:5; 22:47; 23:12–14; 24:45; 25:2; 25:54; 25:59; 29:20; 30:19–22; 30:30; 32:4; 32:7–9; 33:62; 33:72; 35:11; 35:24; 35:43; 36:40; 36:82; 37:11; 38:71–76; 39:6; 39:62; 40:67; 41:9–12; 41:53; 48:23; 49:13; 50:38; 51:47; 51:56; 53:32; 54:49; 55:7; 55:14–15; 57:4; 57:25; 59:24; 64:3; 67:3; 70:4; 71:14; 71:17; 76:1; 79:30–33; 87:1–3; 91:7–8; 91:13; 95:4; 96:4.
 
 ## REFERENCES
 
 ### Islamic sources
 
 1. The Quran. English renderings by the author, compared with Sahih International (1997), *The Qur'an: English Meanings*, Jeddah: Abul-Qasim; and M. A. S. Abdel Haleem (2004), *The Qur'an: A New Translation*, Oxford University Press.
-2. al-Bukhari, Muhammad ibn Isma'il. *Sahih al-Bukhari*. Hadith 3326, 3331, 3335.
-3. Muslim ibn al-Hajjaj. *Sahih Muslim*. Hadith 1468, 2789, 2841.
-4. Abu Dawud. *Sunan Abi Dawud*. Hadith 4693. al-Tirmidhi. *Jami' al-Tirmidhi*. Hadith 2955.
+2. al-Bukhari, Muhammad ibn Isma'il. *Sahih al-Bukhari*. Hadith 3326, 3331, 3335, 6227.
+3. Muslim ibn al-Hajjaj. *Sahih Muslim*. Hadith 854, 1468, 2611, 2789, 2841.
+4. Abu Dawud. *Sunan Abi Dawud*. Hadith 4693. al-Tirmidhi. *Jami' al-Tirmidhi*. Hadith 2955, 3368.
 5. Ibn Hibban. *Sahih Ibn Hibban* (report on Adam as a prophet and the ten *qurun* to Noah).
 6. al-Tabari, Muhammad ibn Jarir. *Jami' al-Bayan* (Tafsir); and *Tarikh al-Rusul wa-l-Muluk*, vol. 1, trans. F. Rosenthal (1989), *The History of al-Tabari, Volume I: General Introduction and From the Creation to the Flood*. Albany: SUNY Press.
 7. Ibn Kathir. *Tafsir al-Qur'an al-'Azim* and *Qisas al-Anbiya'* (Stories of the Prophets).
 8. Ibn Hajar al-Asqalani. *Fath al-Bari bi-Sharh Sahih al-Bukhari*, commentary on hadith 3326.
-9. Ibn al-Qayyim al-Jawziyya. *Miftah Dar al-Sa'ada*.
+9. Ibn al-Qayyim al-Jawziyya. *Miftah Dar al-Sa'ada*; and *Kitab al-Ruh* (on the spirit being created).
 10. Ibn Hazm. *al-Fisal fi al-Milal wa-l-Ahwa' wa-l-Nihal*.
 11. al-Ghazali. *Tahafut al-Falasifa*, trans. M. E. Marmura (2000), *The Incoherence of the Philosophers*. Provo: Brigham Young University Press.
 12. Ibn Rushd (Averroes). *Fasl al-Maqal*, trans. C. E. Butterworth (2001), *The Book of the Decisive Treatise*. Provo: Brigham Young University Press.

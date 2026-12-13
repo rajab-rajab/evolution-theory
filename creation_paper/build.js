@@ -35,8 +35,20 @@ const lines = fs.readFileSync(SRC, "utf8").replace(/^\uFEFF/, "").replace(/\r/g,
 
 // ---- inline formatting -------------------------------------------------
 // Split a piece of right-to-left text into Latin (LTR) and other (RTL) parts.
+const AR_RUN = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿](?:[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿\s0-9:.!"'\-–]*[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿])?/g;
 function scriptParts(t) {
-  if (!L.rtl) return [{ t, rtl: false }];
+  // English paper: Arabic passages (Quran verses, hadith) are set right-to-left in Amiri.
+  if (!L.rtl) {
+    const out = []; let last = 0, m;
+    AR_RUN.lastIndex = 0;
+    while ((m = AR_RUN.exec(t))) {
+      if (m.index > last) out.push({ t: t.slice(last, m.index), rtl: false });
+      out.push({ t: m[0], rtl: true, font: "Amiri" });
+      last = m.index + m[0].length;
+    }
+    if (last < t.length) out.push({ t: t.slice(last), rtl: false });
+    return out;
+  }
   const out = [];
   // Quranic text between ornate brackets is set in a Naskh font (Amiri).
   if (/[﴾﴿]/.test(t)) {
@@ -66,7 +78,7 @@ function runs(text, opt = {}) {
     for (const p of scriptParts(t)) {
       const f = p.font || (p.rtl ? L.font : LATIN);
       out.push(new TextRun({ text: p.t, font: { ascii: f, hAnsi: f, cs: f },
-        size: p.rtl ? size : Math.round(size / L.scale), sizeComplexScript: size,
+        size: p.rtl ? size : Math.round(size / L.scale), sizeComplexScript: L.rtl ? size : Math.round(size * 1.2),
         bold: o.bold || opt.bold, boldComplexScript: o.bold || opt.bold,
         italics: (o.italics || opt.italics) && !p.rtl, superScript: o.sup, rightToLeft: p.rtl }));
     }
@@ -116,7 +128,7 @@ const border = { style: BorderStyle.SINGLE, size: 4, color: "999999" };
 const borders = { top: border, bottom: border, left: border, right: border };
 // A paragraph is right-to-left if the language is and the text has Arabic letters
 // (so an all-English reference stays left-to-right).
-const isRtl = (t) => L.rtl && ARABIC_RE.test(t);
+const isRtl = (t) => (L.rtl ? ARABIC_RE.test(t) : ARABIC_RE.test(t.trim().charAt(0)));
 const just = (t) => (isRtl(t) || !L.rtl ? AlignmentType.JUSTIFIED : AlignmentType.LEFT);
 const children = [];
 for (const b of blocks) {
