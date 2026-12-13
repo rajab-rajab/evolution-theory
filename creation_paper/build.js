@@ -1,10 +1,14 @@
-// Build the paper from creation_paper/paper.md into .docx and .txt.
-//   node creation_paper/build.js
+// Build the paper from Markdown into .docx and .txt.
+//   node creation_paper/build.js        English  (paper.md)
+//   node creation_paper/build.js ur     Urdu     (paper_ur.md)
+//   node creation_paper/build.js ar     Arabic   (paper_ar.md)
 // Then make the PDF with LibreOffice:
 //   "C:\Program Files\LibreOffice\program\soffice.exe" --headless --convert-to pdf <docx>
 // Markdown handled: "# " title, "%% " centred subtitle lines, "## " and "### "
 // headings, paragraphs, "- " bullets, "1. " numbered items, "> " quotations,
 // "|" tables, **bold**, *italic*, and 10^-36 style powers.
+// Urdu and Arabic are right-to-left; Latin words inside them (names, species,
+// references) are set as left-to-right runs in Times New Roman.
 const fs = require("fs");
 const path = require("path");
 const {
@@ -12,23 +16,61 @@ const {
   WidthType, BorderStyle, AlignmentType, Footer, PageNumber, ShadingType,
 } = require("docx");
 
-const NAME = "From_Creation_of_the_Universe_to_Adam_and_Eve_Research_Paper";
-const SRC = path.join(__dirname, "paper.md");
+const BASE = "From_Creation_of_the_Universe_to_Adam_and_Eve_Research_Paper";
+const LANGS = {
+  en: { src: "paper.md", name: BASE, rtl: false, font: "Times New Roman", body: 24, line: 288, numSep: ".", scale: 1 },
+  ur: { src: "paper_ur.md", name: BASE + "_Urdu", rtl: true, font: "Jameel Noori Nastaleeq", body: 28, line: 400, numSep: "\u06D4", scale: 1.15 },
+  ar: { src: "paper_ar.md", name: BASE + "_Arabic", rtl: true, font: "Amiri", body: 26, line: 336, numSep: "-", scale: 1.1 },
+};
+const L = LANGS[process.argv[2] || "en"];
+if (!L) throw new Error("language must be en, ur or ar");
+const SRC = path.join(__dirname, L.src);
 const ROOT = path.join(__dirname, "..");
-const FONT = "Times New Roman";
-const BODY = 24, TABLE = 19;
+const LATIN = "Times New Roman";
+const BODY = L.body, TABLE = Math.round(19 * L.scale);
 const PAGE_W = 11906, MARGIN = 1300, TEXT_W = PAGE_W - 2 * MARGIN;
+const ARABIC_RE = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
 
-const lines = fs.readFileSync(SRC, "utf8").replace(/\r/g, "").split("\n");
+const lines = fs.readFileSync(SRC, "utf8").replace(/^\uFEFF/, "").replace(/\r/g, "").split("\n");
 
 // ---- inline formatting -------------------------------------------------
+// Split a piece of right-to-left text into Latin (LTR) and other (RTL) parts.
+function scriptParts(t) {
+  if (!L.rtl) return [{ t, rtl: false }];
+  const out = [];
+  // Quranic text between ornate brackets is set in a Naskh font (Amiri).
+  if (/[﴾﴿]/.test(t)) {
+    for (const piece of t.split(/(﴿[^﴾]*﴾)/)) {
+      if (!piece) continue;
+      if (piece.startsWith("﴿")) out.push({ t: piece, rtl: true, font: "Amiri" });
+      else out.push(...scriptParts(piece));
+    }
+    return out;
+  }
+  const re = /[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F0-9 .,;:'’&\/\-–]*[A-Za-z\u00C0-\u024F0-9.]|[A-Za-z]/g;
+  let last = 0, m;
+  while ((m = re.exec(t))) {
+    if (m.index > last) out.push({ t: t.slice(last, m.index), rtl: true });
+    out.push({ t: m[0], rtl: false });
+    last = m.index + m[0].length;
+  }
+  if (last < t.length) out.push({ t: t.slice(last), rtl: true });
+  return out;
+}
 function runs(text, opt = {}) {
   const size = opt.size || BODY;
   const out = [];
   const re = /(\*\*[^*]+\*\*|\*[^*]+\*|10\^-?\d+)/g;
   let last = 0, m;
-  const push = (t, o = {}) => out.push(new TextRun({ text: t, font: FONT, size,
-    bold: o.bold || opt.bold, italics: o.italics || opt.italics, superScript: o.sup }));
+  const push = (t, o = {}) => {
+    for (const p of scriptParts(t)) {
+      const f = p.font || (p.rtl ? L.font : LATIN);
+      out.push(new TextRun({ text: p.t, font: { ascii: f, hAnsi: f, cs: f },
+        size: p.rtl ? size : Math.round(size / L.scale), sizeComplexScript: size,
+        bold: o.bold || opt.bold, boldComplexScript: o.bold || opt.bold,
+        italics: (o.italics || opt.italics) && !p.rtl, superScript: o.sup, rightToLeft: p.rtl }));
+    }
+  };
   while ((m = re.exec(text))) {
     if (m.index > last) push(text.slice(last, m.index));
     const t = m[0];
@@ -72,35 +114,42 @@ for (let i = 0; i < lines.length; ) {
 // ---- docx ----------------------------------------------------------------
 const border = { style: BorderStyle.SINGLE, size: 4, color: "999999" };
 const borders = { top: border, bottom: border, left: border, right: border };
+// A paragraph is right-to-left if the language is and the text has Arabic letters
+// (so an all-English reference stays left-to-right).
+const isRtl = (t) => L.rtl && ARABIC_RE.test(t);
+const just = (t) => (isRtl(t) || !L.rtl ? AlignmentType.JUSTIFIED : AlignmentType.LEFT);
 const children = [];
 for (const b of blocks) {
+  const rtl = b.t !== undefined && isRtl(b.t);
   switch (b.k) {
     case "title":
-      children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 600, after: 240 },
-        children: runs(b.t, { size: 34, bold: true }) })); break;
+      children.push(new Paragraph({ bidirectional: rtl, alignment: AlignmentType.CENTER, spacing: { before: 600, after: 240, line: L.line },
+        children: runs(b.t, { size: Math.round(34 * L.scale), bold: true }) })); break;
     case "sub":
-      children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 },
-        children: runs(b.t, { size: 24, italics: true }) })); break;
+      children.push(new Paragraph({ bidirectional: rtl, alignment: AlignmentType.CENTER, spacing: { after: 200, line: L.line },
+        children: runs(b.t, { size: BODY, italics: !L.rtl }) })); break;
     case "h2":
-      children.push(new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { before: 360, after: 160 },
-        keepNext: true, children: runs(b.t, { size: 28, bold: true }) })); break;
+      children.push(new Paragraph({ bidirectional: rtl, heading: HeadingLevel.HEADING_1, spacing: { before: 360, after: 160 },
+        keepNext: true, children: runs(b.t, { size: Math.round(28 * L.scale), bold: true }) })); break;
     case "h3":
-      children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, spacing: { before: 240, after: 120 },
-        keepNext: true, children: runs(b.t, { size: 25, bold: true }) })); break;
+      children.push(new Paragraph({ bidirectional: rtl, heading: HeadingLevel.HEADING_2, spacing: { before: 240, after: 120 },
+        keepNext: true, children: runs(b.t, { size: Math.round(25 * L.scale), bold: true }) })); break;
     case "p":
-      children.push(new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 140, line: 288 },
+      children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), spacing: { after: 140, line: L.line },
         children: runs(b.t) })); break;
     case "quote":
-      children.push(new Paragraph({ indent: { left: 720, right: 720 }, spacing: { after: 140, line: 276 },
-        children: runs(b.t, { italics: true }) })); break;
+      children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), indent: { left: 720, right: 720 },
+        spacing: { after: 140, line: L.line }, children: runs(b.t, { italics: !L.rtl }) })); break;
     case "bullet":
-      children.push(new Paragraph({ indent: { left: 567, hanging: 283 }, spacing: { after: 80, line: 276 },
-        children: [new TextRun({ text: "\u2022\t", font: FONT, size: BODY }), ...runs(b.t)],
-        tabStops: [{ type: "left", position: 567 }] })); break;
+      children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), indent: { start: 567, hanging: 283 },
+        spacing: { after: 80, line: L.line },
+        children: [new TextRun({ text: "\u2022\t", font: LATIN, size: BODY }), ...runs(b.t)],
+        tabStops: [{ type: rtl ? "right" : "left", position: 567 }] })); break;
     case "num":
-      children.push(new Paragraph({ indent: { left: 567, hanging: 425 }, spacing: { after: 80, line: 276 },
-        children: [new TextRun({ text: b.n + ".\t", font: FONT, size: BODY }), ...runs(b.t)],
-        tabStops: [{ type: "left", position: 567 }] })); break;
+      children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), indent: { start: 567, hanging: 425 },
+        spacing: { after: 80, line: L.line },
+        children: [...runs(b.n + (rtl ? L.numSep : ".")), new TextRun({ text: "\t", size: BODY }), ...runs(b.t)],
+        tabStops: [{ type: rtl ? "right" : "left", position: 567 }] })); break;
     case "table": {
       const ncol = b.rows[0].length;
       const lens = Array(ncol).fill(0);
@@ -109,13 +158,17 @@ for (const b of blocks) {
       const widths = lens.map((x) => Math.max(900, Math.round((TEXT_W * x) / tot)));
       const scale = TEXT_W / widths.reduce((a, x) => a + x, 0);
       const w = widths.map((x) => Math.floor(x * scale));
+      const tRtl = L.rtl && b.rows.some((r) => r.some((c) => ARABIC_RE.test(c)));
+      const rows = tRtl ? b.rows.map((r) => [...r].reverse()) : b.rows;
+      if (tRtl) w.reverse();
       children.push(new Table({
         width: { size: TEXT_W, type: WidthType.DXA }, columnWidths: w,
-        rows: b.rows.map((r, ri) => new TableRow({ tableHeader: ri === 0, cantSplit: true,
+        rows: rows.map((r, ri) => new TableRow({ tableHeader: ri === 0, cantSplit: true,
           children: r.map((c, j) => new TableCell({ borders, width: { size: w[j], type: WidthType.DXA },
             margins: { top: 40, bottom: 40, left: 80, right: 80 },
             shading: ri === 0 ? { type: ShadingType.CLEAR, fill: "E3E8EF", color: "auto" } : undefined,
-            children: [new Paragraph({ children: runs(c, { size: TABLE, bold: ri === 0 }) })] })) })),
+            children: [new Paragraph({ bidirectional: isRtl(c), alignment: isRtl(c) ? AlignmentType.START : undefined,
+              spacing: { line: L.rtl ? 300 : 240 }, children: runs(c, { size: TABLE, bold: ri === 0 }) })] })) })),
       }));
       children.push(new Paragraph({ spacing: { after: 120 }, children: [] }));
       break;
@@ -126,23 +179,27 @@ for (const b of blocks) {
 const doc = new Document({
   creator: "Rajab Baig",
   title: plain(blocks[0].t),
-  styles: { default: { document: { run: { font: FONT, size: BODY } } } },
+  styles: { default: { document: { run: { font: { ascii: L.font, hAnsi: L.font, cs: L.font }, size: BODY, sizeComplexScript: BODY } } } },
   sections: [{
     properties: { page: { size: { width: PAGE_W, height: 16838 },
       margin: { top: 1300, bottom: 1300, left: MARGIN, right: MARGIN } } },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER,
-      children: [new TextRun({ children: [PageNumber.CURRENT], font: FONT, size: 20 })] })] }) },
+      children: [new TextRun({ children: [PageNumber.CURRENT], font: LATIN, size: 20 })] })] }) },
     children,
   }],
 });
 Packer.toBuffer(doc).then((buf) => {
-  fs.writeFileSync(path.join(ROOT, NAME + ".docx"), buf);
-  console.log("wrote", NAME + ".docx");
+  fs.writeFileSync(path.join(ROOT, L.name + ".docx"), buf);
+  console.log("wrote", L.name + ".docx");
 });
 
-// ---- txt (same layout as the other papers' .txt files) -------------------
+// ---- txt -------------------------------------------------------------------
+// English: the same 90-column layout as the other papers' .txt files.
+// Urdu/Arabic: one line per paragraph (as in the other _Urdu.txt files), since
+// a fixed column width does not suit right-to-left text in plain-text editors.
 const W = 90, RULE = "=".repeat(W);
 function wrap(text, indent = "", first = indent) {
+  if (L.rtl) return [first.trim() ? first + text : text];
   const words = text.split(/\s+/); const out = []; let cur = first;
   for (const w of words) {
     if (cur.trim() && (cur + w).length > W) { out.push(cur.replace(/\s+$/, "")); cur = indent; }
@@ -151,32 +208,30 @@ function wrap(text, indent = "", first = indent) {
   if (cur.trim()) out.push(cur.replace(/\s+$/, ""));
   return out;
 }
-const center = (t) => " ".repeat(Math.max(0, Math.floor((W - t.length) / 2))) + t;
+const center = (t) => (L.rtl ? t : " ".repeat(Math.max(0, Math.floor((W - t.length) / 2))) + t);
 const txt = [];
-for (const b of blocks) {
-  const t = plain(b.t || "");
+for (let bi = 0; bi < blocks.length; bi++) {
+  const b = blocks[bi], nxt = blocks[bi + 1];
+  const t = plain(b.t || "").replace(/10\^(-?\d+)/g, "10^$1");
   switch (b.k) {
     case "title": txt.push(RULE, "", center(t), ""); break;
     case "sub": wrap(t).forEach((x) => txt.push(center(x))); txt.push(""); break;
     case "h2": if (txt[txt.length - 1] !== RULE) txt.push("", RULE); else txt.push(""); txt.push(t, RULE, ""); break;
-    case "h3": txt.push(t, "-".repeat(t.length), ""); break;
+    case "h3": txt.push(t, "-".repeat(L.rtl ? 30 : t.length), ""); break;
     case "p": txt.push(...wrap(t), ""); break;
     case "quote": txt.push(...wrap(t, "      "), ""); break;
     case "bullet": txt.push(...wrap(t, "    ", "  - ")); break;
-    case "num": txt.push(...wrap(t, "     ", ("  " + b.n + ". ").padStart(5))); break;
-    case "table": {
+    case "num": txt.push(...wrap(t, "     ", ("  " + b.n + (L.rtl ? L.numSep : ".") + " ").padStart(5))); break;
+    case "table":
       for (const r of b.rows) {
         const cells = r.map(plain);
-        txt.push(...wrap(cells.join("  |  "), "      ", "  * "));
+        if (L.rtl) txt.push(cells.join("\t"));
+        else txt.push(...wrap(cells.join("  |  "), "      ", "  * "));
       }
       txt.push(""); break;
-    }
   }
-  if ((b.k === "bullet" || b.k === "num")) {
-    const nxt = blocks[blocks.indexOf(b) + 1];
-    if (!nxt || (nxt.k !== b.k)) txt.push("");
-  }
-  if (b.k === "sub" && blocks[blocks.indexOf(b) + 1].k !== "sub") txt.push(RULE, "");
+  if ((b.k === "bullet" || b.k === "num") && (!nxt || nxt.k !== b.k)) txt.push("");
+  if (b.k === "sub" && nxt.k !== "sub") txt.push(RULE, "");
 }
-fs.writeFileSync(path.join(ROOT, NAME + ".txt"), txt.join("\r\n") + "\r\n", "utf8");
-console.log("wrote", NAME + ".txt");
+fs.writeFileSync(path.join(ROOT, L.name + ".txt"), (L.rtl ? "\uFEFF" : "") + txt.join("\r\n") + "\r\n", "utf8");
+console.log("wrote", L.name + ".txt");
