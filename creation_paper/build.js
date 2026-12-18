@@ -72,13 +72,21 @@ function scriptParts(t) {
   if (last < t.length) out.push({ t: t.slice(last), rtl: true });
   return out;
 }
+// In Urdu, a list of references such as "7:57؛ 15:22" is hard to read: Nastaleeq draws the Arabic
+// semicolon almost like a colon and its space is very narrow, so the references seem to run together.
+// Set each separator between two numbers in Amiri, whose semicolon and space are clear.
+function refSeps(p) {
+  if (!p.rtl || p.font) return [p];
+  return p.t.split(/(?<=\d\u2069?)(\u061b\s+)(?=\u2066?\d)/)
+    .map((t, i) => (i % 2 ? { t, rtl: true, font: "Amiri" } : { t, rtl: true })).filter((q) => q.t);
+}
 function runs(text, opt = {}) {
   const size = opt.size || BODY;
   const out = [];
   const re = /(\*\*[^*]+\*\*|\*[^*]+\*|10\^-?\d+)/g;
   let last = 0, m;
   const push = (t, o = {}) => {
-    for (const p of scriptParts(ltrRanges(t))) {
+    for (const p of scriptParts(ltrRanges(t)).flatMap(refSeps)) {
       const f = p.font || (p.rtl ? L.font : LATIN);
       out.push(new TextRun({ text: p.t, font: { ascii: f, hAnsi: f, cs: f },
         size: p.rtl ? size : Math.round(size / L.scale), sizeComplexScript: L.rtl ? size : Math.round(size * 1.2),
