@@ -14,7 +14,12 @@ for line in open(os.path.join(HERE, "..", "tools", "verse_check", "quran-simple.
     if line.startswith("#") or "|" not in line:
         continue
     s, a, t = line.rstrip("\n").split("|", 2)
-    V[(int(s), int(a))] = t.replace("\u06DE ", "").replace("\u06E9", "").strip()
+    t = t.replace("\u06DE ", "").replace("\u06E9", "").strip()
+    # Tanzil puts the basmala (its first four words) before verse 1 of every sura;
+    # it is part of the verse only in sura 1, so take it off the others.
+    if a == "1" and s != "1" and t.startswith("\u0628\u0650\u0633\u0652\u0645\u0650 "):
+        t = t.split(" ", 4)[4]
+    V[(int(s), int(a))] = t
 
 def letters(t):
     t = unicodedata.normalize("NFC", t)

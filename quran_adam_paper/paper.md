@@ -618,7 +618,7 @@ The parallels are striking:
 
 ### 16.2 The stages in the womb
 
-> ﴿بِسْمِ اللَّهِ الرَّحْمَـٰنِ الرَّحِيمِ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ﴾ (96:1–2)
+> ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ﴾ (96:1–2)
 
 "Read in the name of your Lord who created; created man from a clinging thing." (the first verses revealed)
 

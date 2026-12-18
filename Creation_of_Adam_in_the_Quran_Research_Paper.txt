@@ -860,10 +860,13 @@ you" (82:7).
 "Of My spirit". Sunni scholars agree that the human spirit (ruh) is created, not a part of
 God. Ibn al-Qayyim, in Kitab al-Ruh, explains that God adds the spirit to Himself to
 honour it, as the Quran speaks of "the she-camel of Allah" (91:13) and "My House" (2:125).
-The same expression is used for Jesus: of Mary the Quran says ﴿فَنَفَخْنَا فِيهِ مِن
-رُّوحِنَا﴾ (66:12), "and We breathed into it of Our spirit". This links the creation of
-Adam with the creation of Jesus, as 3:59 does: both came into being without a father by
-the direct command of God and the breathing of a spirit from Him.
+The same expression is used for Jesus: of Mary the Quran says
+
+      ﴿فَنَفَخْنَا فِيهِ مِن رُّوحِنَا﴾ (66:12)
+
+"and We breathed into it of Our spirit". This links the creation of Adam with the creation
+of Jesus, as 3:59 does: both came into being without a father by the direct command of God
+and the breathing of a spirit from Him.
 
 Adam alive. "When God created Adam and breathed the spirit into him, he sneezed and said
 'al-hamdu lillah' (praise be to God) ... and his Lord said to him: 'yarhamuka Allah' (may
@@ -948,11 +951,18 @@ group of angels called "jinn". Al-Tabari records both views.
 
 The respite and the threat. Iblis asked to be given time until the Day of Resurrection and
 was granted it (7:14–15; 15:36–38; 38:79–81). He swore to lead the children of Adam
-astray: ﴿ثُمَّ لَآتِيَنَّهُم مِّن بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ
-أَيْمَانِهِمْ وَعَن شَمَائِلِهِمْ﴾ (7:17), "Then I will come to them from before them and
-from behind them, from their right and from their left". But God answered: ﴿إِنَّ عِبَادِي
-لَيْسَ لَكَ عَلَيْهِمْ سُلْطَانٌ إِلَّا مَنِ اتَّبَعَكَ مِنَ الْغَاوِينَ﴾ (15:42), "Over
-My servants you have no authority, except those who follow you of the misguided".
+astray:
+
+      ﴿ثُمَّ لَآتِيَنَّهُم مِّن بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَانِهِمْ
+      وَعَن شَمَائِلِهِمْ﴾ (7:17)
+
+"Then I will come to them from before them and from behind them, from their right and from
+their left". But God answered:
+
+      ﴿إِنَّ عِبَادِي لَيْسَ لَكَ عَلَيْهِمْ سُلْطَانٌ إِلَّا مَنِ اتَّبَعَكَ مِنَ
+      الْغَاوِينَ﴾ (15:42)
+
+"Over My servants you have no authority, except those who follow you of the misguided".
 
 
 ==========================================================================================
@@ -1054,10 +1064,16 @@ forbidding one particular tree and not the kind, as al-Razi discusses. All agree
 forgave him completely.
 
 No original sin. Islam does not teach that Adam's sin passed to his children. The Quran
-says: ﴿وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ﴾ (6:164), "No bearer of burdens bears the
-burden of another". Every child is born in a natural state of purity, the fitra: ﴿فِطْرَتَ
-اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا﴾ (30:30), "the natural disposition of Allah, on
-which He made people".
+says:
+
+      ﴿وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ﴾ (6:164)
+
+"No bearer of burdens bears the burden of another". Every child is born in a natural state
+of purity, the fitra:
+
+      ﴿فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا﴾ (30:30)
+
+"the natural disposition of Allah, on which He made people".
 
 Adam and Moses. The Prophet said that Adam and Moses argued. Moses said: "You are Adam,
 whose mistake brought you out of the garden." Adam said: "You are Moses, whom God chose
@@ -1143,11 +1159,14 @@ origin.
 14. ADAM AFTER THE GARDEN
 ==========================================================================================
 
-A prophet. The Quran says: ﴿إِنَّ اللَّهَ اصْطَفَىٰ آدَمَ وَنُوحًا وَآلَ إِبْرَاهِيمَ
-وَآلَ عِمْرَانَ عَلَى الْعَالَمِينَ﴾ (3:33), "Allah chose Adam, Noah, the family of
-Abraham and the family of 'Imran over the worlds". A man asked the Prophet whether Adam
-was a prophet, and he said: "Yes, one who was spoken to (mukallam)" (Ibn Hibban in his
-Sahih and al-Hakim, from Abu Umama).
+A prophet. The Quran says:
+
+      ﴿إِنَّ اللَّهَ اصْطَفَىٰ آدَمَ وَنُوحًا وَآلَ إِبْرَاهِيمَ وَآلَ عِمْرَانَ عَلَى
+      الْعَالَمِينَ﴾ (3:33)
+
+"Allah chose Adam, Noah, the family of Abraham and the family of 'Imran over the worlds".
+A man asked the Prophet whether Adam was a prophet, and he said: "Yes, one who was spoken
+to (mukallam)" (Ibn Hibban in his Sahih and al-Hakim, from Abu Umama).
 
 The covenant. The Quran says that God took from the children of Adam, from their backs,
 their descendants, and made them witnesses over themselves: "Am I not your Lord?" They
@@ -1168,12 +1187,15 @@ Muslim 163).
 
 All people from Adam. The Prophet said: "You are all children of Adam, and Adam was
 created from dust" (Sunan Abi Dawud 5116, graded hasan; Jami' al-Tirmidhi 3955). The Quran
-says: ﴿يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ
-شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾
-(49:13), "O people, We created you from a male and a female, and made you peoples and
-tribes so that you may know one another. The noblest of you with Allah is the most mindful
-of Him." The common origin in the dust of Adam is the foundation of human equality in
-Islam.
+says:
+
+      ﴿يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ
+      شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾
+      (49:13)
+
+"O people, We created you from a male and a female, and made you peoples and tribes so
+that you may know one another. The noblest of you with Allah is the most mindful of Him."
+The common origin in the dust of Adam is the foundation of human equality in Islam.
 
 ==========================================================================================
 
@@ -1284,8 +1306,7 @@ opponent?" (similarly 16:4)
 16.2 The stages in the womb
 ---------------------------
 
-      ﴿بِسْمِ اللَّهِ الرَّحْمَـٰنِ الرَّحِيمِ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝
-      خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ﴾ (96:1–2)
+      ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ﴾ (96:1–2)
 
 "Read in the name of your Lord who created; created man from a clinging thing." (the first
 verses revealed)
