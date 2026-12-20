@@ -1,0 +1,1008 @@
+# ALL HUMAN BEINGS ARE THE CHILDREN OF ADAM AND EVE: THE EVIDENCE OF THE HOLY QURAN, THE BIBLE, THE HADITH, HUMAN HISTORY AND SCIENCE, AND THE THESIS THAT THE FIRST PAIR WAS PERFECTED IN PARADISE
+
+%% A study of the belief that every human being descends from Prophet Adam and Eve (peace be upon them): the verses of the Quran, the authentic hadith of al-Bukhari, Muslim and the other collections, the Torah, the Gospels and the Epistles, the Muslim historians, the archaeology and population history of humankind, the chemistry of the human body, biological and human evolution, genetics and genealogy; and the author's thesis that the formation and development (evolution) of Adam and Eve took place in Paradise, before their descent to the earth
+
+%% 20 December 2026
+
+## Abstract
+
+The Quran opens its chapter on women with the words: "O people, be mindful of your Lord, who created you from a single soul, and created from it its mate, and spread from the two of them many men and women" (4:1). The Bible says that Adam called his wife Eve "because she was the mother of all living" (Genesis 3:20), and that God "hath made of one blood all nations of men" (Acts 17:26). The Prophet Muhammad ﷺ said: "You are the children of Adam, and Adam was from dust" (Abu Dawud 5116; al-Tirmidhi 3955). The belief that all human beings, of every colour, language and land, are the children of one father and one mother is shared by Islam, Judaism and Christianity, and it is the root of the Quranic teaching that no people is superior to another except in righteousness (49:13).
+
+This paper gathers the evidence for this belief and sets it beside what is known of human history and science. **Part One** gives the evidence of the scriptures: every verse of the Quran that speaks of human beings as the offspring of Adam or of one soul, with the Arabic text and a translation; the authentic hadith in al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, Ahmad and Ibn Hibban, with their numbers and grades; the passages of the Torah, the Prophets, the Gospels and the Epistles, with the Jewish and Christian traditions on them; and a comparison of the three accounts. **Part Two** turns to history: the Muslim historians on the generations from Adam to Noah and after, the chronologies of the Bible, and what archaeology shows of the spread of human beings over the earth, the beginning of farming, cities and writing, and the growth of the human population from a few million to more than eight billion. **Part Three** turns to science: the chemistry of the human body and its link with the earth, chemical evolution and the origin of life, biological evolution and the fossil record of human-like beings, and the genetic evidence for the unity of humankind, including "mitochondrial Eve", "Y-chromosomal Adam", the decline of genetic diversity with distance from East Africa, and the mathematics of family trees, which shows that all living people share common ancestors who lived not very long ago. It explains honestly where the scientific account and the scriptural account appear to meet and where they appear to differ, and sets out the positions Muslim scholars have taken.
+
+**Part Four** presents the author's own thesis: that the formation and development of Adam and Eve, their "evolution" in the sense of growth through stages, took place in Paradise and not on the earth. Earth gathered from the whole of the earth was carried through the stages that the Quran names (dust, clay, sticky clay, altered mud, ringing clay), shaped and proportioned, left for a period of time in Paradise, given the spirit and knowledge, and paired with Eve, and only then did the complete human pair descend to the earth, where their children spread and diversified. The paper gives the textual basis of this thesis, sets it out as a series of stages, compares it with the scientific evidence and with the other Muslim positions, and states what it explains, what questions it must answer, and what science can and cannot test.
+
+**Keywords:** Adam, Eve, Hawwa', children of Adam (*bani Adam*), single soul (*nafs wahida*), unity of humankind, Paradise, the garden, descent (*hubut*), creation in stages (*atwar*), evolution, mitochondrial Eve, Y-chromosomal Adam, genealogical ancestry, human evolution, chemical evolution, human equality
+
+## 1. Introduction
+
+### 1.1 The question
+
+Every human society has asked where human beings come from. The answer of the Abrahamic scriptures is simple and far-reaching: all human beings come from one pair, Adam and Eve, whom God created. This paper asks:
+
+1. What exactly do the Quran, the authentic hadith and the Bible say about the descent of all human beings from Adam and Eve?
+2. What did the Muslim historians, and the Jewish and Christian traditions, add to this, and how reliable are their additions?
+3. What does the history of human beings on the earth, as archaeology and demography know it, show about the unity and spread of humankind?
+4. What do chemistry, biology and genetics say about the origin and unity of human beings, and where do they agree or seem to disagree with the scriptures?
+5. How can a believer who accepts both the scriptures and the findings of science understand the creation of the first pair? In particular, what follows if, as the author holds, the development of Adam and Eve took place in Paradise?
+
+### 1.2 The thesis of the paper
+
+The paper argues three things:
+
+1. **The scriptural evidence is clear and unanimous.** The Quran, the authentic Sunnah and the Bible all teach that every human being is a descendant of Adam and Eve. This is not one verse or one report, but a theme that runs through dozens of verses, many authentic hadith and the whole of the biblical story.
+2. **The scientific evidence strongly supports the unity of humankind.** All living people belong to one species, can have children together, share about 99.9% of their DNA sequence, and have common ancestors. Science cannot see who the first human pair were, but it does not contradict the belief that all living people are their descendants, especially when genealogical descent (descent through family trees) is distinguished from genetic descent (inheriting particular pieces of DNA).
+3. **The author's thesis: the first pair was perfected in Paradise.** The stages of Adam's creation that the Quran describes, and the creation of Eve from him, took place in Paradise, where Adam was "fashioned" (Sahih Muslim 2611). The human pair came down to the earth complete. On this thesis, the development (evolution) that produced the first human beings happened in Paradise, and the development that has happened on the earth since then is the spreading and diversifying of their children.
+
+### 1.3 Relation to the other papers in this collection
+
+The papers *The Creation of Adam in the Holy Quran*, *The Creation of Eve in the Holy Quran* and *From the Creation of the Universe to Adam, Eve and Their Children* study the creation of the first pair in detail, and the papers on chemical, biological and cultural evolution set out the scientific accounts. This paper asks a different question: not *how* Adam and Eve were created, but whether, and in what sense, *all human beings are their children*, and what the evidence of history and science says about this. Where a subject is treated at length in another paper, this paper gives a summary and a reference.
+
+### 1.4 Method and sources
+
+- **The Quranic text.** The Arabic of every verse is taken from the Tanzil Project's Simple text by a program, not typed by hand, and checked with the checker in `tools/verse_check/`. The English translations are the author's own, made with reference to Abdel Haleem, Asad and Saheeh International.
+- **Hadith.** Hadith are cited from *Sahih al-Bukhari* (numbered as in the edition of Muhammad Fu'ad 'Abd al-Baqi and on sunnah.com, which is also the numbering of the Darussalam English translation), *Sahih Muslim* (numbered as by 'Abd al-Baqi), *Sunan Abi Dawud*, *Jami' al-Tirmidhi*, the *Musnad* of Ahmad, the *Sahih* of Ibn Hibban and the *Mustadrak* of al-Hakim. The wording of the hadith of al-Bukhari and Muslim was checked against an open hadith database. Each report is given with its grade, and reports that are weak or come from the People of the Book (*isra'iliyyat*) are marked as such.
+- **The Bible.** Quoted from the King James Version (1611), which is in the public domain, with the books of the Hebrew Bible (the Torah, the Prophets and the Writings), the New Testament, and, where noted, the deuterocanonical books.
+- **Science.** Figures are taken from published research and standard reference works, named in the text and listed in the references. Where scientists disagree, or a figure is uncertain, the range of estimates is given.
+- **The author's thesis.** Part Four is the author's own view. It is marked as such, and kept apart from the established positions, so that the reader can see what is the agreed evidence and what is the author's interpretation of it.
+
+### 1.5 What "evolution" means in this paper
+
+The word *evolution* is used in two senses, which must be kept apart. In biology it means descent with modification: populations of living things changing over generations, and new species arising from earlier species. In its general sense, from the Latin *evolutio*, "unrolling", it means any development through stages from a simpler to a more complete state; this is close to the Arabic *tatawwur*, from *tawr*, "stage", the word the Quran uses when it says that God "created you in stages" (*atwaran*, 71:14). When the author speaks of the "evolution of Adam and Eve in Paradise", the word is used in this second sense: the development of the first human pair, by God's will and command, through the stages the Quran describes. It does not mean that Adam descended from an animal.
+
+### 1.6 Plan of the paper
+
+Part One (sections 2–6) gives the evidence of the Quran, the hadith, the Bible and the traditions, and compares them. Part Two (sections 7–8) gives the evidence of history. Part Three (sections 9–13) gives the evidence of science: the body and the earth, chemical evolution, biological and human evolution, genetics, and the positions of Muslim scholars. Part Four (sections 14–16) sets out the author's thesis, compares it with the evidence, and draws out the signs in nature. Part Five (sections 17–19) gives the moral consequences of the unity of humankind, corrects common misunderstandings and concludes. Appendices list the verses, hadith and biblical passages, give a timeline of figures, and a glossary.
+
+# PART ONE: THE EVIDENCE OF THE SCRIPTURES
+
+## 2. The Holy Quran: all human beings from one soul
+
+### 2.1 "Created you from a single soul"
+
+Four verses say in almost the same words that all human beings were created from "a single soul" (*nafs wahida*) and its mate.
+
+> ﴿يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً ۚ وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ ۚ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا﴾ (4:1)
+
+"O people, be mindful of your Lord, who created you from a single soul, and created from it its mate, and spread from the two of them many men and women. And be mindful of Allah, in whose name you ask one another, and of the ties of the womb. Indeed Allah is ever watchful over you."
+
+The verse addresses *al-nas*, "the people", all human beings, not only the believers. It names three steps: one soul; its mate created from it; and from the two, *bath*, "spreading out", of many men and women. The commentators are agreed that the single soul is Adam and its mate is Eve (al-Tabari, Ibn Kathir). The verse then joins two duties: duty to God and duty to "the wombs" (*al-arham*), the ties of kinship. Because all human beings share one womb in their ancestry, all are kin.
+
+> ﴿وَهُوَ الَّذِي أَنشَأَكُم مِّن نَّفْسٍ وَاحِدَةٍ فَمُسْتَقَرٌّ وَمُسْتَوْدَعٌ ۗ قَدْ فَصَّلْنَا الْآيَاتِ لِقَوْمٍ يَفْقَهُونَ﴾ (6:98)
+
+"And it is He who produced you from a single soul; then there is a place of settling and a place of keeping. We have made the signs clear for a people who understand."
+
+> ﴿هُوَ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَا ۖ فَلَمَّا تَغَشَّاهَا حَمَلَتْ حَمْلًا خَفِيفًا فَمَرَّتْ بِهِ ۖ فَلَمَّا أَثْقَلَت دَّعَوَا اللَّهَ رَبَّهُمَا لَئِنْ آتَيْتَنَا صَالِحًا لَّنَكُونَنَّ مِنَ الشَّاكِرِينَ﴾ (7:189)
+
+"It is He who created you from a single soul, and made from it its mate, that he might find rest in her ..."
+
+> ﴿خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ ثُمَّ جَعَلَ مِنْهَا زَوْجَهَا وَأَنزَلَ لَكُم مِّنَ الْأَنْعَامِ ثَمَانِيَةَ أَزْوَاجٍ ۚ يَخْلُقُكُمْ فِي بُطُونِ أُمَّهَاتِكُمْ خَلْقًا مِّن بَعْدِ خَلْقٍ فِي ظُلُمَاتٍ ثَلَاثٍ ۚ ذَٰلِكُمُ اللَّهُ رَبُّكُمْ لَهُ الْمُلْكُ ۖ لَا إِلَـٰهَ إِلَّا هُوَ ۖ فَأَنَّىٰ تُصْرَفُونَ﴾ (39:6)
+
+"He created you from a single soul, then made from it its mate, and He sent down for you of the cattle eight in pairs. He creates you in the wombs of your mothers, creation after creation, in three darknesses. That is Allah, your Lord; His is the kingdom. There is no god but He; so how are you turned away?"
+
+The last verse places the creation of the first pair beside the creation of each person in the womb "creation after creation" (*khalqan min ba'di khalqin*). The first pair was made by a special act of creation; their children are made through the stages of the womb. This difference is central to the thesis of Part Four.
+
+### 2.2 "From a male and a female"
+
+> ﴿يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ﴾ (49:13)
+
+"O people, We created you from a male and a female, and made you peoples and tribes that you may know one another. Indeed the most noble of you in the sight of Allah is the most righteous of you. Indeed Allah is all-knowing, all-aware."
+
+Most commentators explain "a male and a female" as Adam and Eve; some add that it also describes every person, who is born of a father and a mother (al-Qurtubi). On either reading, the verse makes all nations into one family, and makes their division into "peoples and tribes" a means of recognising one another, not of ranking one above another. The Prophet ﷺ recited this verse in his sermon on the day of the conquest of Makkah, after saying that all people are the children of Adam (section 3.3).
+
+### 2.3 The first creation and the progeny
+
+> ﴿الَّذِي أَحْسَنَ كُلَّ شَيْءٍ خَلَقَهُ ۖ وَبَدَأَ خَلْقَ الْإِنسَانِ مِن طِينٍ ۝ ثُمَّ جَعَلَ نَسْلَهُ مِن سُلَالَةٍ مِّن مَّاءٍ مَّهِينٍ ۝ ثُمَّ سَوَّاهُ وَنَفَخَ فِيهِ مِن رُّوحِهِ ۖ وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفْئِدَةَ ۚ قَلِيلًا مَّا تَشْكُرُونَ﴾ (32:7–9)
+
+"He who made beautiful everything that He created, and began the creation of man from clay; then made his progeny from an extract of a humble fluid; then proportioned him and breathed into him of His spirit, and made for you hearing and sight and hearts. Little are you grateful."
+
+This passage is perhaps the clearest statement in the Quran of the two modes of human creation. The first human being, "man" (*al-insan*, here Adam), was "begun" from clay. Then "his progeny" (*naslahu*) was made from "an extract of a humble fluid", that is, by reproduction. Every human being after Adam is "his progeny". The word *nasl* means offspring, descendants, the line that issues from a person.
+
+> ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَكُم مِّن تُرَابٍ ثُمَّ إِذَا أَنتُم بَشَرٌ تَنتَشِرُونَ﴾ (30:20)
+
+"And of His signs is that He created you from dust; then, behold, you are human beings spreading out."
+
+> ﴿إِنَّ مَثَلَ عِيسَىٰ عِندَ اللَّهِ كَمَثَلِ آدَمَ ۖ خَلَقَهُ مِن تُرَابٍ ثُمَّ قَالَ لَهُ كُن فَيَكُونُ﴾ (3:59)
+
+"Indeed the likeness of Jesus with Allah is as the likeness of Adam: He created him from dust, then said to him 'Be', and he was."
+
+The verse on Jesus shows that the Quran treats the creation of Adam as a creation without father or mother, a special act of God's command, comparable to the birth of Jesus without a father.
+
+### 2.4 "O children of Adam"
+
+The Quran addresses humanity five times as "O children of Adam" (*ya bani Adam*), four times in the chapter *al-A'raf* (7:26, 27, 31, 35) and once in *Ya Sin* (36:60), and twice speaks of "the children of Adam" (7:172; 17:70). These addresses are made to all human beings of all times, and so presuppose that all of them are Adam's children.
+
+> ﴿يَا بَنِي آدَمَ قَدْ أَنزَلْنَا عَلَيْكُمْ لِبَاسًا يُوَارِي سَوْآتِكُمْ وَرِيشًا ۖ وَلِبَاسُ التَّقْوَىٰ ذَٰلِكَ خَيْرٌ ۚ ذَٰلِكَ مِنْ آيَاتِ اللَّهِ لَعَلَّهُمْ يَذَّكَّرُونَ﴾ (7:26)
+
+"O children of Adam, We have sent down to you clothing to cover your nakedness and as adornment; but the clothing of righteousness, that is best. That is of the signs of Allah, that perhaps they will remember."
+
+> ﴿يَا بَنِي آدَمَ لَا يَفْتِنَنَّكُمُ الشَّيْطَانُ كَمَا أَخْرَجَ أَبَوَيْكُم مِّنَ الْجَنَّةِ يَنزِعُ عَنْهُمَا لِبَاسَهُمَا لِيُرِيَهُمَا سَوْآتِهِمَا ۗ إِنَّهُ يَرَاكُمْ هُوَ وَقَبِيلُهُ مِنْ حَيْثُ لَا تَرَوْنَهُمْ ۗ إِنَّا جَعَلْنَا الشَّيَاطِينَ أَوْلِيَاءَ لِلَّذِينَ لَا يُؤْمِنُونَ﴾ (7:27)
+
+"O children of Adam, let not Satan tempt you as he drove your two parents out of the Garden, stripping them of their clothing to show them their nakedness ..."
+
+Here the Quran calls Adam and Eve "your two parents" (*abawaykum*), addressing every human being. All human beings are told that their own father and mother were once in the Garden.
+
+> ﴿وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ وَحَمَلْنَاهُمْ فِي الْبَرِّ وَالْبَحْرِ وَرَزَقْنَاهُم مِّنَ الطَّيِّبَاتِ وَفَضَّلْنَاهُمْ عَلَىٰ كَثِيرٍ مِّمَّنْ خَلَقْنَا تَفْضِيلًا﴾ (17:70)
+
+"And We have honoured the children of Adam, and carried them on land and sea, and provided them with good things, and preferred them greatly over much of what We created."
+
+> ﴿أَلَمْ أَعْهَدْ إِلَيْكُمْ يَا بَنِي آدَمَ أَن لَّا تَعْبُدُوا الشَّيْطَانَ ۖ إِنَّهُ لَكُمْ عَدُوٌّ مُّبِينٌ﴾ (36:60)
+
+"Did I not enjoin upon you, O children of Adam, that you not worship Satan, for he is to you a clear enemy?"
+
+### 2.5 The covenant with the offspring of Adam
+
+> ﴿وَإِذْ أَخَذَ رَبُّكَ مِن بَنِي آدَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰ أَنفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا بَلَىٰ ۛ شَهِدْنَا ۛ أَن تَقُولُوا يَوْمَ الْقِيَامَةِ إِنَّا كُنَّا عَنْ هَـٰذَا غَافِلِينَ﴾ (7:172)
+
+"And when your Lord took from the children of Adam, from their backs, their offspring, and made them testify of themselves: 'Am I not your Lord?' They said: 'Yes, we testify.' Lest you should say on the Day of Resurrection: 'We were unaware of this.'"
+
+The verse speaks of all the offspring of Adam, generation after generation, drawn out "from their backs". The authentic hadith explain that God drew out from Adam's back all his descendants (section 3.4). The commentators understood this to mean that every human being who would ever live was known to God as a descendant of Adam before any of them was born.
+
+### 2.6 The children of Adam in history
+
+The Quran also speaks of the first children of Adam and of the generations after them.
+
+> ﴿وَاتْلُ عَلَيْهِمْ نَبَأَ ابْنَيْ آدَمَ بِالْحَقِّ إِذْ قَرَّبَا قُرْبَانًا فَتُقُبِّلَ مِنْ أَحَدِهِمَا وَلَمْ يُتَقَبَّلْ مِنَ الْآخَرِ قَالَ لَأَقْتُلَنَّكَ ۖ قَالَ إِنَّمَا يَتَقَبَّلُ اللَّهُ مِنَ الْمُتَّقِينَ﴾ (5:27)
+
+"And recite to them the story of the two sons of Adam in truth, when they each offered a sacrifice, and it was accepted from one of them and not accepted from the other. He said: 'I will surely kill you.' He said: 'Allah only accepts from the righteous.'"
+
+From this story the Quran draws a law for all humanity:
+
+> ﴿مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا﴾ (5:32)
+
+"Because of that, We decreed for the Children of Israel that whoever kills a soul, unless for a soul or for corruption in the land, it is as if he had killed all of humankind ..."
+
+Because all people are one family descended from one pair, the killing of one is like the killing of all.
+
+> ﴿أُولَـٰئِكَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِم مِّنَ النَّبِيِّينَ مِن ذُرِّيَّةِ آدَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوحٍ وَمِن ذُرِّيَّةِ إِبْرَاهِيمَ وَإِسْرَائِيلَ وَمِمَّنْ هَدَيْنَا وَاجْتَبَيْنَا ۚ إِذَا تُتْلَىٰ عَلَيْهِمْ آيَاتُ الرَّحْمَـٰنِ خَرُّوا سُجَّدًا وَبُكِيًّا﴾ (19:58)
+
+"Those are the ones whom Allah blessed among the prophets, of the descendants of Adam, and of those We carried with Noah, and of the descendants of Abraham and Israel, and of those whom We guided and chose ..."
+
+The verse traces the prophets through three levels of descent: from Adam, then from those carried in the Ark with Noah, then from Abraham and Israel (Jacob). And of Noah:
+
+> ﴿وَجَعَلْنَا ذُرِّيَّتَهُ هُمُ الْبَاقِينَ﴾ (37:77)
+
+"And We made his descendants those who remained."
+
+Many commentators understood this verse to mean that all people after the Flood are descended from Noah, through his three sons (al-Tabari, Ibn Kathir). Others, noting that 19:58 speaks also of "those We carried with Noah", and that the Quran does not say the Flood covered the whole earth, held that Noah's descendants were the survivors among *his people* (al-Qurtubi reports both views). On either view, Noah himself was a descendant of Adam.
+
+### 2.7 One community at the beginning
+
+> ﴿كَانَ النَّاسُ أُمَّةً وَاحِدَةً﴾ (2:213)
+
+"People were one community ..."
+
+> ﴿وَمَا كَانَ النَّاسُ إِلَّا أُمَّةً وَاحِدَةً فَاخْتَلَفُوا ۚ وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَقُضِيَ بَيْنَهُمْ فِيمَا فِيهِ يَخْتَلِفُونَ﴾ (10:19)
+
+"And people were not but one community, then they differed. And were it not for a word that preceded from your Lord, it would have been judged between them concerning that in which they differ."
+
+The commentators explain that the first human beings, from Adam until the time of Noah, were one community on one religion, and that division came later. Ibn 'Abbas said: "Between Adam and Noah were ten generations, all of them on the law of truth; then they differed" (al-Hakim, *al-Mustadrak*, who graded it authentic; al-Tabari on 2:213).
+
+### 2.8 The variety of the children of Adam
+
+> ﴿وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّلْعَالِمِينَ﴾ (30:22)
+
+"And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colours. Indeed in that are signs for those who know."
+
+The Quran presents the variety of human languages and colours not as evidence of different origins, but as a sign of God placed within one humankind.
+
+### 2.9 Summary of the Quranic evidence
+
+| Theme | Verses |
+|---|---|
+| Created from a single soul and its mate | 4:1; 6:98; 7:189; 39:6 |
+| From a male and a female | 49:13 |
+| Adam from clay, his progeny from a fluid | 32:7–9 |
+| Adam from dust, by the word "Be" | 3:59; 30:20 |
+| "O children of Adam" | 7:26, 27, 31, 35; 36:60 |
+| "The children of Adam" | 7:172; 17:70 |
+| "Your two parents" driven out of the Garden | 7:27 |
+| The two sons of Adam | 5:27–32 |
+| The descendants of Adam, Noah, Abraham and Israel | 19:58; 37:77; 17:3 |
+| One community at first | 2:213; 10:19 |
+| Variety of languages and colours as a sign | 30:22 |
+| Peoples and tribes to know one another | 49:13 |
+
+There is no verse in the Quran that speaks of any human being, after Adam and Eve, who is not their descendant. The Quran's address "O people" and "O children of Adam" is one address to one family.
+
+## 3. The hadith: "You are the children of Adam"
+
+### 3.1 Adam, the father of humankind
+
+In the long hadith of the intercession on the Day of Resurrection, the people gather and go first to Adam:
+
+> "On the Day of Resurrection the believers will gather and say: 'Why do we not ask someone to intercede for us with our Lord?' So they will come to Adam and say: 'You are the father of humankind (*abu al-nas*). Allah created you with His hand, made His angels prostrate to you, and taught you the names of all things ...'" (Sahih al-Bukhari 4476 and 7410; Sahih Muslim 193; narrated by Anas ibn Malik)
+
+The title "father of humankind" is given to Adam by all the people of all generations, gathered together, and the Prophet ﷺ reports it without correction.
+
+In another wording, Adam answers them: "Was anything other than the sin of your father Adam what drove you out of Paradise?" (Sahih Muslim 195; narrated by Hudhayfa and Abu Hurayra). Here, as in 7:27, all human beings are spoken of as having been, in their father, in Paradise.
+
+### 3.2 Moses and Adam
+
+> "Adam and Moses argued. Moses said to him: 'O Adam, you are our father. You disappointed us and brought us out of Paradise.' Adam said to him: 'O Moses, Allah chose you with His speech and wrote for you with His hand. Do you blame me for a matter that Allah decreed for me forty years before He created me?' ... So Adam got the better of Moses in the argument." (Sahih al-Bukhari 6614; Sahih Muslim 2652; narrated by Abu Hurayra)
+
+Moses, a prophet of a later age and another people, calls Adam "our father".
+
+### 3.3 "You are the children of Adam, and Adam was from dust"
+
+> "Allah has removed from you the arrogance of the Age of Ignorance and its boasting of ancestors. A person is either a God-fearing believer or a wretched sinner. You are the children of Adam, and Adam was from dust." (Sunan Abi Dawud 5116; Jami' al-Tirmidhi 3955 and 3956, graded *hasan*; narrated by Abu Hurayra)
+
+On the day of the conquest of Makkah the Prophet ﷺ said: "O people, Allah has removed from you the arrogance of the Age of Ignorance and its glorying in fathers. People are of two kinds: a righteous, God-fearing man, honoured by Allah, and a wretched sinner, contemptible to Allah. People are the children of Adam, and Allah created Adam from dust." Then he recited 49:13 (Jami' al-Tirmidhi 3270).
+
+In the sermon of the Farewell Pilgrimage he said: "O people, your Lord is one and your father is one. There is no superiority of an Arab over a non-Arab, nor of a non-Arab over an Arab, nor of a red person over a black, nor of a black over a red, except by righteousness" (*Musnad Ahmad* 23489, with a chain graded authentic by Shu'ayb al-Arna'ut; narrated by a Companion who heard the sermon).
+
+"Your father is one" (*inna abakum wahid*) is the Prophet's ﷺ own summary of the unity of humankind.
+
+### 3.4 The offspring drawn from Adam's back
+
+> "When Allah created Adam, He passed His hand over his back, and every soul that He would create from his offspring until the Day of Resurrection fell from his back. He placed between the eyes of each of them a gleam of light, then presented them to Adam. Adam said: 'O Lord, who are these?' He said: 'These are your offspring.'" (Jami' al-Tirmidhi 3076, graded *hasan sahih* by al-Tirmidhi; narrated by Abu Hurayra)
+
+The hadith continues that Adam saw a man whose light pleased him, David (Dawud), and asked how long his life would be; he was told sixty years, and asked God to give him forty years from his own life. When the angel of death came to Adam, he said: "Are there not forty years left of my life?" and was reminded of his gift. "Adam denied, so his offspring deny; Adam forgot, so his offspring forget; Adam erred, so his offspring err." The hadith thus ties the nature of every human being to the nature of the first father.
+
+'Umar ibn al-Khattab, asked about 7:172, reported that the Prophet ﷺ said: "Allah created Adam, then passed His right hand over his back and brought out from it offspring, and said: 'I created these for Paradise, and they will do the deeds of the people of Paradise'; then passed His hand over his back and brought out offspring, and said: 'I created these for the Fire ...'" (Sunan Abi Dawud 4703; *al-Muwatta'* of Malik; al-Tirmidhi 3075). Ibn 'Abbas reported that the covenant was taken at Na'man, near 'Arafa (*Musnad Ahmad* 2455).
+
+### 3.5 Created from a handful of all the earth
+
+> "Allah created Adam from a handful that He took from the whole of the earth. So the children of Adam came according to the earth: among them the red, the white and the black, and what is between that; the easy and the sad, the bad and the good." (Sunan Abi Dawud 4693; Jami' al-Tirmidhi 2955, graded *hasan sahih*; narrated by Abu Musa al-Ash'ari)
+
+This hadith is of great importance for this paper. It explains the variety of human beings in colour and temperament as coming from the variety of the earth from which their father was made. Every human colour was already present, in potential, in Adam. Human diversity is a diversity *within* one family, foreseen in the very material of its first father.
+
+### 3.6 Adam's height and the change in his children
+
+> "Allah created Adam, and his height was sixty cubits. When He had created him, He said: 'Go and greet that group of angels who are sitting, and listen to how they greet you, for it will be your greeting and the greeting of your offspring.' He said: 'Peace be upon you.' They said: 'Peace be upon you and the mercy of Allah', adding 'and the mercy of Allah'. Everyone who enters Paradise will be in the form of Adam. People have continued to decrease in stature until now." (Sahih al-Bukhari 3326 and 6227; Sahih Muslim 2841; narrated by Abu Hurayra)
+
+Two points matter here. First, the greeting of peace (*salam*) is called "the greeting of your offspring": all human beings are again Adam's offspring. Second, "people have continued to decrease (*yanqus*) until now" describes a *change* in the human form over the generations after Adam. The scholars noted a difficulty with this: the remains of ancient peoples do not show very tall people. Ibn Hajar al-'Asqalani wrote in *Fath al-Bari* that he had not found anything that removes this difficulty (see section 12.6 and Part Four).
+
+> "The first group to enter Paradise will be in the form of the moon on the night it is full ... their form will be the form of one man, in the image of their father Adam, sixty cubits tall in the sky." (Sahih al-Bukhari 3327; Sahih Muslim 2834)
+
+The form of sixty cubits is thus the form of Paradise: the form Adam had there, and the form his children will have when they return to it.
+
+### 3.7 Created and fashioned in Paradise
+
+> "When Allah fashioned Adam in Paradise, He left him for as long as Allah willed to leave him. Iblis began to go around him, looking at what he was. When he saw that he was hollow, he knew that he had been created as a creature that would not be able to control itself." (Sahih Muslim 2611; narrated by Anas ibn Malik)
+
+> "The best day on which the sun has risen is Friday. On it Adam was created, on it he was made to enter Paradise, and on it he was taken out of it." (Sahih Muslim 854; narrated by Abu Hurayra)
+
+The first hadith says that Adam's form was "fashioned" (*sawwara*) in Paradise and left there for a period before the spirit was breathed into it. The second places his creation, his entry into Paradise and his leaving it on a Friday. These two hadith are the main hadith evidence for the thesis of Part Four (section 14.2).
+
+A report in Sahih Muslim (2789) says that Allah created the soil on Saturday and the other things on the following days, and created Adam after the afternoon prayer on Friday, as the last of creation. Al-Bukhari, in his *al-Tarikh al-Kabir*, and later Ibn Taymiyya and Ibn Kathir said that this report is really the saying of Ka'b al-Ahbar, not of the Prophet ﷺ, because it conflicts with the Quran's six days. It is mentioned here for completeness.
+
+### 3.8 The first son and the first murder
+
+> "No soul is killed unjustly but a share of its blood is upon the first son of Adam, because he was the first to establish the practice of killing." (Sahih al-Bukhari 3335, 6867 and 7321; Sahih Muslim 1677; narrated by 'Abd Allah ibn Mas'ud)
+
+The hadith treats the son of Adam who killed his brother (called Qabil, Cain, in the commentaries) as the starting point of a practice that his descendants continued, again treating humanity as one line from Adam.
+
+### 3.9 Eve, the mother
+
+> "Treat women well, for woman was created from a rib, and the most crooked part of the rib is its top ..." (Sahih al-Bukhari 3331 and 5186; Sahih Muslim 1468; narrated by Abu Hurayra)
+
+> "Were it not for the Children of Israel, meat would not go bad; and were it not for Hawwa', no woman would ever betray her husband." (Sahih al-Bukhari 3330; Sahih Muslim 1470; narrated by Abu Hurayra)
+
+The second hadith names Eve (Hawwa') and links a trait of all women to her, as the hadith of the covenant links traits of all human beings to Adam: both treat the first pair as the parents of all. How the scholars read these hadith, and the reports about the manner of Eve's creation, are studied in *The Creation of Eve in the Holy Quran* (sections 5–8).
+
+### 3.10 The angels, the jinn and the children of Adam
+
+> "The angels were created from light, the jinn were created from smokeless fire, and Adam was created from what has been described to you." (Sahih Muslim 2996; narrated by 'A'isha)
+
+> "I am the master of the children of Adam on the Day of Resurrection, the first whose grave will be opened, the first to intercede and the first whose intercession will be accepted." (Sahih Muslim 2278; Abu Dawud 4673; narrated by Abu Hurayra)
+
+The first hadith distinguishes three kinds of rational creation by their origin. Human beings are one kind, defined by their descent from Adam, who was created "from what has been described to you", that is, from earth and clay as the Quran describes. The second shows that even the Prophet ﷺ described his rank among human beings as rank among "the children of Adam".
+
+### 3.11 The generations after Adam
+
+> "A man said: 'O Messenger of Allah, was Adam a prophet?' He said: 'Yes, one who was spoken to.' He said: 'How long was there between him and Noah?' He said: 'Ten centuries (*qurun*).'" (*Sahih Ibn Hibban* 6190; al-Hakim, *al-Mustadrak*, graded authentic by al-Hakim and al-Dhahabi and by al-Albani; narrated by Abu Umama)
+
+The word *qarn* can mean a century or a generation; the scholars differed which is meant here. On either meaning, the hadith presents Noah as Adam's descendant after a known number of generations or centuries.
+
+> "Sam is the father of the Arabs, Ham is the father of the Abyssinians, and Yafith is the father of the Romans." (Jami' al-Tirmidhi 3231; narrated by Samura ibn Jundub)
+
+Al-Tirmidhi graded this report *hasan*; other scholars considered its chain weak, because al-Hasan al-Basri's hearing from Samura is disputed. It agrees with the biblical genealogy of the sons of Noah (Genesis 10).
+
+### 3.12 Summary of the hadith evidence
+
+| Hadith | Source | Grade | What it shows |
+|---|---|---|---|
+| "You are the father of humankind" | Bukhari 4476, 7410; Muslim 193 | Sahih | Adam is the father of all people |
+| "The sin of your father Adam drove you out of Paradise" | Muslim 195 | Sahih | All people were, in Adam, in Paradise |
+| "O Adam, you are our father" | Bukhari 6614; Muslim 2652 | Sahih | Moses calls Adam father |
+| "You are the children of Adam, and Adam was from dust" | Abu Dawud 5116; Tirmidhi 3955, 3956, 3270 | Hasan | All people are the children of Adam |
+| "Your Lord is one and your father is one" | Ahmad 23489 | Sahih chain | The unity of humankind |
+| The offspring drawn from Adam's back | Tirmidhi 3076; Abu Dawud 4703 | Hasan sahih; sahih by others | Every future person came from Adam |
+| The handful from all the earth | Abu Dawud 4693; Tirmidhi 2955 | Hasan sahih | Variety of colours from one father |
+| Sixty cubits; "your offspring"; decrease | Bukhari 3326, 6227; Muslim 2841 | Sahih | Adam's form; change after him |
+| The people of Paradise in Adam's form | Bukhari 3327; Muslim 2834 | Sahih | The sixty-cubit form is the form of Paradise |
+| Fashioned in Paradise | Muslim 2611 | Sahih | Adam's form was made in Paradise |
+| Created, entered and left Paradise on Friday | Muslim 854 | Sahih | The order of events |
+| The first son of Adam and the first killing | Bukhari 3335; Muslim 1677 | Sahih | Humanity as one line |
+| Woman from a rib; "were it not for Hawwa'" | Bukhari 3331, 3330; Muslim 1468, 1470 | Sahih | Eve as the mother |
+| Angels, jinn and Adam | Muslim 2996 | Sahih | Human beings defined by descent from Adam |
+| Ten centuries between Adam and Noah | Ibn Hibban 6190; al-Hakim | Sahih (al-Hakim, al-Albani) | Noah a descendant of Adam |
+| Sam, Ham and Yafith | Tirmidhi 3231 | Hasan (Tirmidhi); weak (others) | Peoples from the sons of Noah |
+
+## 4. The Bible: "the mother of all living"
+
+### 4.1 The Torah
+
+The first chapter of Genesis describes the creation of humankind in general terms:
+
+> "So God created man in his own image, in the image of God created he him; male and female created he them. And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it ..." (Genesis 1:27–28)
+
+The second chapter describes the creation of the first man and woman:
+
+> "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. And the LORD God planted a garden eastward in Eden; and there he put the man whom he had formed." (Genesis 2:7–8)
+
+> "And the LORD God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and closed up the flesh instead thereof; and the rib, which the LORD God had taken from man, made he a woman, and brought her unto the man." (Genesis 2:21–22)
+
+After the disobedience and before the expulsion from the garden:
+
+> "And Adam called his wife's name Eve; because she was the mother of all living." (Genesis 3:20)
+
+The Hebrew name *Hawwah* is linked here with *hay*, "living": she is the mother of every living human being. The Arabic *Hawwa'* is the same name.
+
+> "Therefore the LORD God sent him forth from the garden of Eden, to till the ground from whence he was taken." (Genesis 3:23)
+
+Genesis then gives the line of descent:
+
+> "This is the book of the generations of Adam. In the day that God created man, in the likeness of God made he him; male and female created he them; and blessed them, and called their name Adam, in the day when they were created. And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth ... And all the days that Adam lived were nine hundred and thirty years: and he died." (Genesis 5:1–5)
+
+The genealogy runs from Adam through Seth to Noah (Genesis 5), and from Noah's three sons to the nations:
+
+> "These are the three sons of Noah: and of them was the whole earth overspread." (Genesis 9:19)
+
+> "These are the families of the sons of Noah, after their generations, in their nations: and by these were the nations divided in the earth after the flood." (Genesis 10:32)
+
+The Torah also says, in the Song of Moses: "When the most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people" (Deuteronomy 32:8).
+
+### 4.2 The Prophets and the Writings
+
+> "Have we not all one father? hath not one God created us? why do we deal treacherously every man against his brother ...?" (Malachi 2:10)
+
+The Books of Chronicles begin the history of Israel with the words "Adam, Sheth, Enosh" (1 Chronicles 1:1), tracing every people from Adam.
+
+The deuterocanonical Book of Tobit, read in Catholic and Orthodox Bibles, has the prayer: "Thou madest Adam, and gavest him Eve his wife for an helper and stay: of them came mankind" (Tobit 8:6).
+
+### 4.3 The Gospels and the Epistles
+
+The Gospel of Luke traces the ancestry of Jesus back to Adam:
+
+> "Which was the son of Enos, which was the son of Seth, which was the son of Adam, which was the son of God." (Luke 3:38)
+
+Jesus himself refers to the first pair: "Have ye not read, that he which made them at the beginning made them male and female?" (Matthew 19:4). Paul, preaching in Athens, says:
+
+> "God that made the world and all things therein ... hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation." (Acts 17:24, 26)
+
+Paul's theology of Adam (Romans 5:12–19; 1 Corinthians 15:22, 45) depends on the belief that all human beings descend from Adam: "For as in Adam all die, even so in Christ shall all be made alive" (1 Corinthians 15:22). The Epistle of Jude speaks of "Enoch also, the seventh from Adam" (Jude 1:14).
+
+### 4.4 Jewish tradition
+
+The Mishnah, the earliest work of rabbinic law (about 200 CE), explains why God began humanity with a single man: so that whoever destroys one life is counted as if he had destroyed a whole world, and whoever saves one life as if he had saved a whole world; and "for the sake of peace among people, so that no one could say to another, 'My father is greater than your father'" (Mishnah *Sanhedrin* 4:5). The first teaching is almost the same as the Quran's 5:32; the second is almost the same as the Prophet's ﷺ "your father is one". The Jewish calendar counts its years from the creation of Adam: December 2026 falls in the year 5787.
+
+### 4.5 Christian tradition
+
+From the Church Fathers to the Reformers, Christian theology held that all human beings descend from Adam and Eve. Augustine (d. 430), in *The City of God* (book 12), argued that God began the human race from one man so that human beings would be bound together by kinship as well as by nature. In 1950 Pope Pius XII, in the encyclical *Humani Generis* (§37), allowed Catholics to study the evolution of the human body but required them to hold that all people descend from one first pair (*monogenism*), because of the doctrine of original sin. Many Protestant and Orthodox theologians hold the same view; others today read the early chapters of Genesis in a less literal way. The question of the "historical Adam" is widely debated by Christian theologians and scientists (Collins, 2006; Swamidass, 2019; Craig, 2021).
+
+## 5. The three accounts compared
+
+| Question | Quran and hadith | Bible |
+|---|---|---|
+| Origin of all people | One soul and its mate (4:1); "your father is one" | "Of one blood all nations" (Acts 17:26); Eve "the mother of all living" (Genesis 3:20) |
+| Material of Adam | Earth, dust, clay, altered mud, ringing clay; a handful from all the earth | "Dust of the ground" (Genesis 2:7) |
+| The spirit | "I breathed into him of My spirit" (15:29) | "Breathed into his nostrils the breath of life" (2:7) |
+| Where Adam was made | Fashioned in Paradise (Muslim 2611); placed in the Garden | Formed outside, then put in the garden "eastward in Eden" (2:8) |
+| Creation of Eve | "From it its mate" (4:1); the hadith of the rib | From Adam's rib during sleep (2:21–22) |
+| The garden | Majority: the Paradise of eternity; minority: a high garden on the earth | A garden on the earth, with rivers named (2:10–14) |
+| The disobedience | Both deceived, both ate, both repented (7:20–23) | The serpent deceived the woman, who gave to the man (3:1–6) |
+| Consequence | Repentance accepted (2:37); no inherited sin (53:38) | In Christian theology, original sin passed to all |
+| Leaving the garden | "Descend" (2:36; 7:24); the human mission on earth (2:30) | "Sent him forth ... to till the ground" (3:23) |
+| Children | The two sons (5:27); a known line to Noah | Cain, Abel, Seth; 930 years of Adam's life |
+| After the Flood | Noah's descendants "remained" (37:77) | "Of them was the whole earth overspread" (9:19) |
+| Dates | None given; generations "none knows but Allah" (14:9) | Genealogies giving about 1,656 years from Adam to the Flood (Hebrew text) |
+
+The three accounts agree on the essential point: **all human beings are the descendants of one first pair, made by God.** They differ in details: where Adam was made, how Eve was made, who was to blame, whether sin is inherited, and whether a chronology is given. On the last point, the Quran's silence is significant, as section 7 shows.
+
+## 6. The traditions of the Muslim historians
+
+### 6.1 The children of Adam
+
+The Muslim historians, above all al-Tabari (d. 923) in his *History of the Prophets and Kings*, Ibn Kathir (d. 1373) in *al-Bidaya wa-l-Nihaya* and *Qisas al-Anbiya'*, and al-Mas'udi (d. 956) in *Muruj al-Dhahab*, collected reports about the generations after Adam. Most of these reports come from Companions and Successors such as Ibn 'Abbas, Ibn Mas'ud, Wahb ibn Munabbih and Ka'b al-Ahbar, many of them taken from the People of the Book. They are not sayings of the Prophet ﷺ, and the scholars treated them as history to be weighed, not as revelation.
+
+According to these reports:
+
+- Eve bore Adam twins, a boy and a girl, in each pregnancy, and a son of one pregnancy married the daughter of another. Al-Tabari reports this in his commentary on 5:27 as the cause of the quarrel between Qabil (Cain) and Habil (Abel). The Quran itself does not give the reason for the quarrel.
+- After Abel's death Eve bore Shith (Seth), whose name means "gift of God", and from whom the line of the prophets descended. Some reports make him a prophet to whom fifty scrolls were revealed; these reports rely on a long hadith of Abu Dharr in *Sahih Ibn Hibban*, whose chain the hadith scholars judged very weak.
+- The line ran from Shith through Anush, Qaynan, Mahla'il, Yarid and Akhnukh (identified with Idris, whom the Quran mentions in 19:56–57 and 21:85), to Matushalakh, Lamak and Nuh (Noah). These names are the same as those of Genesis 5, in Arabic form.
+- Adam is reported to have lived about a thousand years (in agreement with the hadith of the forty years he gave to David), against 930 in Genesis.
+- Reports from Ibn 'Abbas and others say that Adam descended in India (*al-Hind*), on a mountain called Nawdh in Sarandib (Sri Lanka), and Eve at Jedda, and that they met at 'Arafa. These reports are not authentic sayings of the Prophet ﷺ, and the scholars mentioned them without relying on them. The peak in Sri Lanka called Adam's Peak (Sri Pada) keeps the memory of this tradition.
+
+### 6.2 The spread of the nations
+
+The historians traced the nations of their day to the sons of Noah: the Arabs, Persians and some other peoples to Sam (Shem), the peoples of Africa and of India and Sind to Ham, and the Turks, Slavs, Gog and Magog and the peoples of the north to Yafith (Japheth). This scheme came largely from Genesis 10. Ibn Khaldun (d. 1406), in the *Muqaddima*, accepted the descent of all people from Adam, but sharply criticised the use of these genealogies to explain the differences between peoples. He argued that the colour of the peoples of Africa had nothing to do with a curse on Ham, as some claimed, but came from the climate in which they lived, and that peoples who moved to another climate changed in colour over generations (*Muqaddima*, chapter 1, third and fourth prefatory discussions). Ibn Khaldun's reasoning, that human variety comes from the environment acting on one human stock, is close to the modern scientific view (section 12.5).
+
+### 6.3 The age of the world
+
+Some historians, relying on reports from the People of the Book, gave figures of roughly five to seven thousand years from Adam to the Prophet ﷺ. Al-Tabari collected these reports with their differences. Other scholars warned against such figures, citing the verse:
+
+> ﴿وَالَّذِينَ مِن بَعْدِهِمْ ۛ لَا يَعْلَمُهُمْ إِلَّا اللَّهُ﴾ (14:9)
+
+"... and those after them; none knows them but Allah."
+
+And:
+
+> ﴿وَعَادًا وَثَمُودَ وَأَصْحَابَ الرَّسِّ وَقُرُونًا بَيْنَ ذَٰلِكَ كَثِيرًا﴾ (25:38)
+
+"And 'Ad and Thamud and the companions of the well, and many generations between that."
+
+Ibn 'Abbas and Ibn Mas'ud, on 14:9, said that genealogists who claim to know every generation are lying, because Allah says that none knows them but He (al-Tabari, al-Qurtubi). **The Quran gives no date for Adam and no total of the generations since him.** A Muslim is therefore not bound by any chronology of the world, as some Christians were by the date of 4004 BCE calculated by Archbishop James Ussher in 1650 from the Hebrew text of Genesis.
+
+# PART TWO: THE EVIDENCE OF HUMAN HISTORY
+
+## 7. Human beings on the earth: what archaeology shows
+
+### 7.1 The oldest remains of modern human beings
+
+The species to which all living people belong is *Homo sapiens*. Its oldest known remains, and the places of its spread, are given below. Dates come from radiometric and luminescence dating, and are given with their published estimates.
+
+| Site | Region | Approximate age | What was found |
+|---|---|---|---|
+| Jebel Irhoud | Morocco | about 300,000 years (315,000 ± 34,000) | Skulls and teeth with a modern face and an elongated braincase (Hublin et al., 2017; Richter et al., 2017) |
+| Omo Kibish (Omo I) | Ethiopia | at least 233,000 years | A skull of fully modern form (Vidal et al., 2022) |
+| Herto | Ethiopia | about 160,000 years | Skulls of near-modern form (White et al., 2003) |
+| Misliya Cave | Israel | 177,000–194,000 years | A jaw, the earliest outside Africa (Hershkovitz et al., 2018) |
+| Skhul and Qafzeh | Israel | 90,000–120,000 years | Burials, some with ochre and shells |
+| Blombos Cave | South Africa | 75,000–100,000 years | Engraved ochre, shell beads |
+| Madjedbebe | Australia | 50,000–65,000 years | Stone tools, grinding stones (Clarkson et al., 2017) |
+| Grotte Mandrin; Bacho Kiro | France; Bulgaria | about 54,000; about 45,000 years | The earliest modern humans in Europe |
+| White Sands | North America | 21,000–23,000 years | Human footprints (Bennett et al., 2021) |
+| Mehrgarh | Balochistan, Pakistan | from about 7000 BCE | One of the earliest farming villages in South Asia |
+
+The broad picture is that modern human beings are found first in Africa, and from there spread over the whole earth, reaching the Middle East, South Asia, East Asia and Australia, then Europe, then the Americas, and finally the remote islands of the Pacific within the last few thousand years. Archaeologists call this the "Out of Africa" model. Earlier human-like beings had also left Africa long before (section 11.2).
+
+### 7.2 Farming, cities and writing
+
+For most of their history human beings lived by hunting and gathering. Farming began independently in several regions after the end of the last Ice Age: in the Fertile Crescent of the Middle East about 11,500 years ago (wheat, barley, sheep, goats), in China (rice and millet), in New Guinea, in Mesoamerica (maize) and in the Andes. In South Asia, Mehrgarh at the foot of the Bolan Pass in Balochistan shows farming of wheat and barley and herding of cattle from about 7000 BCE, and it was one of the forerunners of the Indus civilisation, whose great cities, Harappa and Mohenjo-daro, flourished from about 2600 to 1900 BCE. The first writing appeared in Mesopotamia (the cuneiform script of Uruk) and in Egypt about 3200 BCE. Recorded history therefore covers only about five thousand years of a much longer human story.
+
+### 7.3 The growth of the human population
+
+| Date | Estimated world population |
+|---|---|
+| 10,000 BCE | about 4 million (estimates 1–10 million) |
+| 1 CE | about 230 million (170–300 million) |
+| 1000 CE | about 300 million |
+| 1500 | about 450–500 million |
+| 1804 | 1 billion |
+| 1927 | 2 billion |
+| 1960 | 3 billion |
+| 1974 | 4 billion |
+| 1987 | 5 billion |
+| 1999 | 6 billion |
+| 2011 | 7 billion |
+| 15 November 2022 | 8 billion (United Nations) |
+| 2026 | about 8.3 billion |
+
+Two simple calculations help to understand these figures:
+
+- **Doublings.** Starting from two people, the number of doublings needed to reach 8.3 billion is about 32, since 2^32 is about 4.3 billion and 2^33 about 8.6 billion. Thirty-two doublings could in principle happen in under a thousand years if every generation doubled. They took far longer, because for most of history births and deaths were nearly in balance. This shows that the size of the population today cannot be used to calculate the date of Adam; the rate of growth has changed too much.
+- **All who have ever lived.** Demographers of the Population Reference Bureau estimate that about 117 billion human beings have been born in all, of whom the 8.3 billion living today are about 7%.
+
+### 7.4 What history shows about the unity of humankind
+
+History does not reach back to the first human beings; writing is only about five thousand years old. But it shows three things that fit the scriptural teaching. First, every human population known to history, however isolated, has been fully human: with language, tools, family, law, art and religion, and able to marry and have children with any other population. Second, the peoples of the world have been mixing and separating continuously, so that no people is "pure" in descent. Third, peoples that thought themselves descended from different ancestors, as some nineteenth-century writers claimed for the different "races" (the theory of *polygenism*), were found to be of one stock; polygenism has been abandoned by science (section 12.1).
+
+## 8. The scriptural chronologies and the evidence of history
+
+The genealogies of Genesis, read as complete and added up, give about 1,656 years from Adam to the Flood in the Hebrew text and about 2,242 years in the Greek Septuagint, and put Adam roughly six to seven and a half thousand years ago. Archaeology shows continuous human settlement, farming and art far older than this: cave paintings in Sulawesi at least 51,000 years old, and the farming villages of the Fertile Crescent and Mehrgarh more than nine thousand years old. Christian scholars have answered in various ways: that the genealogies are selective, naming only notable ancestors, as is common in ancient genealogies; that the early chapters of Genesis are not meant as chronology; or that the evidence of science should be doubted.
+
+For a Muslim, the problem does not arise in the same form. The Quran gives no genealogy of the generations before Noah and no date, and says that the generations between are known only to God (14:9; 25:38). The hadith give "ten centuries" between Adam and Noah, where *qarn* may mean a generation of unknown length. The figures of the historians come from the People of the Book. **Nothing in the Quran or authentic hadith fixes the date of Adam's descent**, and so nothing in them conflicts with any date that the evidence may require.
+
+# PART THREE: THE EVIDENCE OF SCIENCE
+
+## 9. The human body and the earth
+
+### 9.1 The elements of the body
+
+The Quran says that the human being was created from earth, dust and clay (section 2.3; *The Creation of Adam in the Holy Quran*), and the Bible that Adam was formed "of the dust of the ground", and that to dust he will return (Genesis 3:19; compare Quran 20:55). The chemistry of the body shows how closely it is related to the earth.
+
+| Element | Share of body mass | Present in the earth's crust and soil? |
+|---|---|---|
+| Oxygen | about 65% | Yes; the most common element of the crust (about 46%) |
+| Carbon | about 18.5% | Yes; in soil organic matter, rocks and the air |
+| Hydrogen | about 9.5% | Yes; in water and minerals |
+| Nitrogen | about 3.2% | Yes; in soil and the air |
+| Calcium | about 1.5% | Yes; in limestone and clays (about 4% of the crust) |
+| Phosphorus | about 1.0% | Yes; in phosphate rocks and soil |
+| Potassium | about 0.4% | Yes; in clays and feldspars |
+| Sulphur | about 0.3% | Yes |
+| Sodium | about 0.2% | Yes |
+| Chlorine | about 0.2% | Yes |
+| Magnesium | about 0.1% | Yes |
+| Iron, zinc, copper, iodine, selenium and others | trace amounts | Yes |
+
+A human body of 70 kg contains about 7 × 10^27 atoms, about 60% of its weight is water, and it is made of about 30 to 37 trillion cells. **Every element of the body is found in the earth**, and the body is built, every day, from food that grows from the soil, water and air. The proportions are different: the crust is rich in silicon and aluminium, which the body uses little, and the body is rich in carbon, hydrogen and nitrogen, which living things gather from the air, water and soil. This difference is itself instructive: the Quran does not say that a human being is simply "earth", but that the earth was carried through stages, wetted with water, refined into an "extract" (*sulala*, 23:12), and changed until it became something else.
+
+### 9.2 Water
+
+The body is about 60% water, and the Quran says: ﴿وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ﴾ (21:30), "And We made from water every living thing." The stage of *tin*, clay, is earth with water.
+
+### 9.3 The variety of the earth and the variety of human beings
+
+The hadith of the handful (section 3.5) links the variety of human colour and character to the variety of the earth. Soils indeed vary in colour from black (rich in organic matter and some minerals) to red (iron oxides), yellow, white (lime and kaolin) and grey. Human skin colour comes from a few pigments, chiefly eumelanin (brown-black) and pheomelanin (red-yellow), whose amount and kind are controlled by many genes, among them *MC1R*, *SLC24A5*, *SLC45A2*, *TYR* and *OCA2*. The ability to produce every human shade is present in the human genome; the shade that a population has depends on its genes, shaped over generations by the strength of the sunlight where its ancestors lived (Jablonski and Chaplin, 2000). In the language of the hadith, every colour was present in Adam, and appeared in his children "according to the earth".
+
+## 10. Chemical evolution: from the earth to life
+
+### 10.1 The elements were made in the stars
+
+The hydrogen of the body was made in the first minutes after the beginning of the universe, about 13.8 billion years ago; the carbon, nitrogen, oxygen, calcium, phosphorus and iron were made inside stars and scattered by their deaths in explosions; and some heavy elements such as iodine were made in the collisions of neutron stars. The Sun and the Earth formed from a cloud of this material about 4.57 and 4.54 billion years ago. In this sense, the "dust" from which the human body is made is the dust of stars. The details are in *Cosmic Evolution* and *Chemical Evolution*.
+
+### 10.2 The molecules of life
+
+Scientists have shown that many of the building blocks of life form naturally:
+
+- In 1952–1953 Stanley Miller, working with Harold Urey, passed electric sparks through a mixture of gases and water and obtained amino acids, the building blocks of proteins (Miller, 1953).
+- Meteorites such as Murchison (1969) contain more than 80 amino acids and the bases of genetic material. Samples brought back from the asteroid Bennu by NASA's OSIRIS-REx mission contain 14 of the 20 amino acids used in proteins and all five bases of DNA and RNA (Glavin et al., 2025).
+- **Clay** has a special place. James Ferris and his colleagues showed that montmorillonite, a common clay mineral, causes activated nucleotides to join into chains of RNA up to about 50 units long (Ferris et al., 1996). Graham Cairns-Smith proposed that the first "genes" may have been crystals in clay (Cairns-Smith, 1982). Clay minerals also help to form membranes and protect molecules.
+
+It is a striking fact that modern origin-of-life research has given clay a central place, and that the Quran describes the creation of the first human being from clay. The two are not the same claim: science studies the origin of the simplest living cell billions of years ago, and the Quran speaks of the creation of Adam. But both teach that the material of life is the material of the earth, and both give clay and water a central role. How the stages of clay in the Quran correspond to the processes of soil science is studied in *The Creation of Adam in the Holy Quran* (Part One).
+
+### 10.3 The first cells
+
+The oldest signs of life on the earth are about 3.5 to 3.7 billion years old (stromatolites and chemical traces). Genetic studies place the last universal common ancestor of all living things (LUCA) about 4.2 billion years ago (Moody et al., 2024). How the first cell arose is not known; it remains one of the great open questions of science (see *Chemical Evolution*, section on open questions). For the believer, the laws by which atoms combine are themselves God's creation, "the way of Allah" (*sunnat Allah*), and the open questions are a reminder of the limits of human knowledge (17:85).
+
+## 11. Biological and human evolution: the scientific account
+
+### 11.1 Biological evolution
+
+Biologists hold that all living things descend from common ancestors, and that species change over generations through mutation, natural selection, genetic drift and the flow of genes between populations. The evidence comes from fossils dated by radiometric methods, comparative anatomy, embryology, the distribution of species on the earth, and above all the comparison of DNA. The details are in *Biological Evolution*.
+
+### 11.2 Human-like beings in the fossil record
+
+Biologists place human beings among the primates, and the fossil record contains many human-like beings (*hominins*) that are not modern human beings:
+
+| Name | Approximate age | Notes |
+|---|---|---|
+| *Sahelanthropus tchadensis* | about 7 million years | Chad; a skull; whether it walked upright is debated |
+| *Ardipithecus ramidus* | about 4.4 million years | Ethiopia; walked upright on the ground, climbed trees |
+| *Australopithecus afarensis* ("Lucy") | 3.9–2.9 million years | Ethiopia, Tanzania; upright walking, small brain (about 450 cc) |
+| Early *Homo* (*H. habilis*) | 2.8–1.5 million years | East Africa; stone tools |
+| *Homo erectus* | 1.9 million – about 110,000 years | Africa, Asia (Java, China), Georgia; spread beyond Africa |
+| *Homo heidelbergensis* | about 700,000–200,000 years | Africa and Europe |
+| Neanderthals (*H. neanderthalensis*) | about 400,000–40,000 years | Europe, West and Central Asia; large brains, burials, tools |
+| Denisovans | known from DNA, about 300,000–50,000 years | Asia; few bones |
+| *Homo floresiensis* | about 100,000–50,000 years | Indonesia; very small body |
+| *Homo naledi* | 335,000–236,000 years | South Africa; small brain |
+| *Homo sapiens* | about 300,000 years to the present | Africa, then the whole earth |
+
+Most biologists interpret these as branches of a family tree from which modern human beings emerged in Africa. The genetic evidence agrees: human beings and chimpanzees share a large part of their DNA (about 98.8% of the sequence that can be aligned, less when insertions, deletions and other differences are counted), share inactive genes such as the broken gene for making vitamin C (*GULO*), share the remains of ancient viruses inserted at the same places in the genome, and human chromosome 2 shows the marks of a fusion of two chromosomes that remain separate in other apes (IJdo et al., 1991). Biologists regard these shared features as strong evidence of common descent.
+
+### 11.3 Mixing with other human forms
+
+Since 2010 the sequencing of ancient genomes has shown that the ancestors of modern people mixed with other human forms. People outside Africa carry about 1–2% Neanderthal DNA (Green et al., 2010; Prüfer et al., 2014), and people of Papua New Guinea and Aboriginal Australians carry several per cent Denisovan DNA (Reich et al., 2010). The main mixing with Neanderthals took place roughly 45,000–50,000 years ago. Some genes received in this way help with immunity or with life at high altitude (the Tibetan *EPAS1* gene from Denisovans).
+
+### 11.4 The size of the ancestral population
+
+Population geneticists estimate from the amount of genetic variation in living people that the ancestral population of modern human beings was never as small as two people in the last several hundred thousand years. Their estimates of the "effective population size" are usually around ten thousand, with a narrowing among the ancestors of non-Africans when they left Africa (Li and Durbin, 2011). One study suggested a severe narrowing to about 1,300 breeding individuals between about 930,000 and 813,000 years ago (Hu et al., 2023), which is debated. Some researchers have argued that present genetic evidence cannot rule out a single-couple origin earlier than about 500,000 years ago (Hössjer and Gauger, 2019; discussed by Swamidass, 2019), while most population geneticists regard this as improbable. This is the main point at which the scientific account and the traditional reading of the scriptures appear to differ, and it is discussed in sections 13 and 15.
+
+## 12. Genetics and the unity of humankind
+
+Whatever view one takes of the deep past, modern genetics gives strong evidence that **all living human beings are one family.**
+
+### 12.1 One species
+
+All living people belong to one species, *Homo sapiens*. Any man and woman from any two populations on the earth can have children together, and those children are fertile. Every human being has 46 chromosomes in 23 pairs, the same set of about 20,000 protein-coding genes, and the same body plan, organs and blood groups (the ABO and Rh groups are found in every population, in differing proportions). The complete sequence of a human genome, finished in 2022, has about 3.05 billion base pairs (Nurk et al., 2022).
+
+### 12.2 99.9% the same
+
+Two unrelated people differ at roughly one in every thousand letters of their DNA, about 4 to 5 million positions in a genome of 3 billion (1000 Genomes Project, 2015). In other words, any two people are about **99.9%** identical in their DNA sequence (somewhat less, about 99.4–99.6%, when larger insertions and deletions are counted). Chimpanzees, by comparison, show more genetic variation between two groups in one forest of Africa than is found among all human beings on the earth.
+
+### 12.3 Variation lies within groups, not between them
+
+In 1972 Richard Lewontin showed that about 85% of human genetic variation is found *within* any population, and only about 15% *between* populations; later studies found that only 3–5% lies between the major regions of the world (Rosenberg et al., 2002). Two people from the same village may differ more than two people from different continents. There are no sharp genetic boundaries between "races"; variation changes gradually across the map. This is exactly what is expected if all human beings are one family that spread out from one origin: the families have separated too recently and mixed too much to become distinct.
+
+### 12.4 Diversity falls with distance from East Africa
+
+Genetic diversity is highest in Africa, and it falls steadily with the distance along land routes from East Africa: highest in Africa, lower in the Middle East, lower again in Europe and Asia, lower still in the Pacific and the Americas (Ramachandran et al., 2005). In one study, distance from East Africa explained about 85% of the differences in genetic diversity between populations (Prugnolle et al., 2005). The explanation is the "serial founder effect": each time a small group left a population to settle a new land, it carried only part of the diversity of the group it left. The diversity of human beings is therefore not the diversity of many separate origins, but the diversity of **one origin, spreading step by step over the earth**, each new people formed from a part of an earlier one. This is the pattern expressed in the Quran's words "and spread from the two of them many men and women" (4:1).
+
+### 12.5 Colour, height and adaptation
+
+The visible differences between peoples, such as skin colour, hair, the shape of the eyes and nose, height and the ability to digest milk as adults, are controlled by relatively few genes and have changed in response to climate, diet and disease over the last tens of thousands of years. For example, lighter skin spread among peoples of the far north and darker skin was kept near the equator, balancing protection from ultraviolet light against the making of vitamin D (Jablonski and Chaplin, 2000). Human height also changes with nutrition: average heights rose by about 10–15 cm in many countries in the twentieth century. These changes are changes *within* one human family. They confirm Ibn Khaldun's insight that one human stock changes in appearance with the climate (section 6.2), and the hadith that the children of Adam came "according to the earth".
+
+### 12.6 "Mitochondrial Eve" and "Y-chromosomal Adam"
+
+The mitochondrial DNA of every living person traces back, mother to mother, to one woman, who lived in Africa about 150,000–200,000 years ago, called "mitochondrial Eve" (Cann et al., 1987). The Y chromosome of every living man traces back, father to son, to one man, called "Y-chromosomal Adam", with estimates from about 120,000 to more than 300,000 years ago (Poznik et al., 2013; Mendez et al., 2013). These findings show that the maternal and paternal lines of all humanity converge on one woman and one man. But geneticists stress that they are **not** the scriptural Adam and Eve: each is the latest common ancestor along one line only, they need not have lived at the same time, and they lived among other people from whom we have inherited the rest of our DNA (see *The Creation of Eve in the Holy Quran*, section 12.5). They do not prove the scriptural pair, and they do not disprove it.
+
+### 12.7 Genealogy: everyone shares recent common ancestors
+
+Genetics follows the inheritance of pieces of DNA; **genealogy** follows the family tree of fathers and mothers. The two are different. Every person has 2 parents, 4 grandparents, 8 great-grandparents, and 2^n ancestors n generations back. Forty generations back (about a thousand years) this gives 2^40, more than a trillion ancestors, far more than all the people who have ever lived. The family trees must therefore fold over on themselves: the same ancestors appear many times, and all human family trees are joined.
+
+Using computer models of human populations and migrations, Douglas Rohde, Steve Olson and Joseph Chang concluded that the most recent common ancestor of **all living people** probably lived only a few thousand years ago (their estimates centred on about 3,000 years ago), and that a few thousand years before that lies the "identical ancestors point": a time at which **every person then alive was either an ancestor of every person living today, or of no one living today** (Rohde, Olson and Chang, 2004; Chang, 1999). A study of European genomes found that any two Europeans share many common ancestors within the last thousand years (Ralph and Coop, 2013).
+
+This has an important consequence. A man and a woman who lived more than several thousand years ago, and whose children did not die out, would be the **genealogical ancestors of every human being alive today**, even though only a small part of our DNA might come from them. The scientist and Christian writer S. Joshua Swamidass has shown that this is consistent with all the genetic evidence (Swamidass, 2019). For the question of this paper, it means that the belief that **every living human being is a child of Adam and Eve** does not conflict with genetics.
+
+### 12.8 Summary: what science says about the unity of humankind
+
+| Finding | What it shows |
+|---|---|
+| One interfertile species; 46 chromosomes; one set of genes | All people are one kind |
+| About 99.9% of DNA sequence shared | Very close kinship |
+| 85–95% of variation within groups | No separate "races" |
+| Diversity falls with distance from East Africa | One origin, spreading over the earth |
+| Visible differences from few genes, shaped by climate | Variety within one family |
+| Maternal and paternal lines converge on one woman and one man | Common ancestry (though not the scriptural pair) |
+| All family trees join; common ancestors of all within a few thousand years | All living people share common ancestors |
+
+## 13. The positions of Muslim scholars
+
+The meeting of the scriptural account with the scientific account has been studied by many Muslim scholars (Jalajel, 2009; Guessoum, 2011; Malik, 2021). Their positions are described in detail in *From the Creation of the Universe to Adam, Eve and Their Children* (section 14) and *The Creation of Adam in the Holy Quran*. In summary:
+
+1. **Creation without any evolution.** All living things, including human beings, were created as distinct kinds, and biological evolution is rejected. This is held by many traditional scholars and some modern Muslim writers.
+2. **Evolution of other species, but not of Adam (Adamic exceptionalism).** Biological evolution may be accepted for other living things, but Adam and Eve were created directly by God without parents, as the texts say. The texts are silent on whether other human-like beings existed before or beside Adam, so on that question one may suspend judgement (Jalajel, 2009; Malik, 2021).
+3. **The genealogical Adam.** Adam and Eve were created directly and placed in the garden; after their descent their descendants lived alongside, and married among, other human-like people, so that Adam and Eve became the genealogical ancestors of all living people (Swamidass, 2019; discussed by Muslim writers).
+4. **Adam's body from earlier beings, his spirit from God.** Some modern Muslim thinkers suggested that God prepared Adam's body through a long process from the earth, and made him human by breathing the spirit into it. Thinkers such as Muhammad Iqbal and, with caution, some modern scholars of South Asia have been associated with versions of this view; it is rejected by most scholars because the texts describe Adam as created without parents (3:59).
+5. **Adam as a symbol.** A few writers read Adam as a symbol of humanity. This is rejected by almost all scholars, because the Quran and the hadith speak of Adam as a person with a wife, children, a death and a place in the line of prophets.
+
+The author's thesis, set out in Part Four, belongs with positions 2 and 3 in holding that Adam and Eve were created without parents and are the parents of all human beings, but adds a specific claim about **where** the development of the first pair took place.
+
+# PART FOUR: THE AUTHOR'S THESIS: THE EVOLUTION OF ADAM AND EVE IN PARADISE
+
+## 14. The thesis
+
+### 14.1 Statement of the thesis
+
+This section sets out the author's own view. It is offered as an interpretation of the texts and the evidence, not as an established doctrine.
+
+**Adam and Eve came to the earth from Paradise, and their creation and development, their "evolution" in the sense of growth through stages (section 1.5), took place in Paradise.** Earth was gathered from the whole of the earth; in Paradise it was carried, by God's will and command, through the stages that the Quran names, from dust to clay, sticky clay, an extract of clay, altered mud and ringing clay like pottery; the form was shaped and proportioned with God's "two hands" and left for a period of time; the spirit was breathed into it; knowledge was given; Eve was made from Adam; and the pair lived, learned and were tested in Paradise. Only after this whole development was complete did the human pair descend to the earth, already fully human. Their children were then produced on the earth in the ordinary way, "from an extract of a humble fluid" (32:8), and spread out and diversified over the whole earth.
+
+In short: **the development that produced the first human beings happened in Paradise; the development that has happened on the earth since then is the spreading and diversifying of their children.**
+
+### 14.2 The textual basis
+
+The thesis rests on the following evidence:
+
+1. **Adam was fashioned in Paradise.** "When Allah fashioned Adam in Paradise, He left him for as long as Allah willed to leave him" (Sahih Muslim 2611). The verb *sawwara*, "to give form", refers to the shaping of the body before the spirit. The hadith places this shaping, and the period after it, in Paradise.
+2. **The material came from the earth.** "Allah created Adam from a handful that He took from the whole of the earth" (Abu Dawud 4693; al-Tirmidhi 2955). The Quran says: "From it We created you, and into it We return you" (20:55), and "He produced you from the earth" (11:61). The material is earthly; the place where it was formed into a human being was Paradise. The commentators also report that an angel was sent to take this handful from the earth (al-Tabari, from Ibn Mas'ud and Ibn 'Abbas), a report that, whatever its chain, assumes that the earth was taken from its place to where Adam was formed.
+3. **The stages took time.** The Quran names a series of states: dust (*turab*, 3:59; 30:20), clay (*tin*, 6:2; 32:7), sticky clay (*tin lazib*, 37:11), an extract of clay (*sulala min tin*, 23:12), altered black mud (*hama' masnun*, 15:26) and ringing clay like pottery (*salsal ka-l-fakhkhar*, 55:14). Each grows from the one before through water, time and drying (see *The Creation of Adam in the Holy Quran*). The Quran also says:
+
+> ﴿هَلْ أَتَىٰ عَلَى الْإِنسَانِ حِينٌ مِّنَ الدَّهْرِ لَمْ يَكُن شَيْئًا مَّذْكُورًا﴾ (76:1)
+
+"Has there come upon man a period of time when he was not a thing worth mentioning?"
+
+Many commentators explained "man" here as Adam and the "period of time" (*hin min al-dahr*) as the time his form lay, shaped but without the spirit; al-Qurtubi reports from Ibn 'Abbas that he remained forty years as clay, forty as altered mud and forty as ringing clay, so that his creation was complete after a hundred and twenty years. Whatever the chain of this report, it shows that the early commentators understood Adam's creation as a *process in stages over time*, not an instant.
+
+4. **The Quran describes Adam's creation as a sequence.**
+
+> ﴿وَلَقَدْ خَلَقْنَاكُمْ ثُمَّ صَوَّرْنَاكُمْ ثُمَّ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ لَمْ يَكُن مِّنَ السَّاجِدِينَ﴾ (7:11)
+
+"And We created you, then We shaped you, then We said to the angels: 'Prostrate to Adam' ..."
+
+> ﴿وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي خَالِقٌ بَشَرًا مِّن صَلْصَالٍ مِّنْ حَمَإٍ مَّسْنُونٍ ۝ فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي فَقَعُوا لَهُ سَاجِدِينَ﴾ (15:28–29)
+
+"And when your Lord said to the angels: 'I am creating a human being from ringing clay, from altered black mud. So when I have proportioned him and breathed into him of My spirit, fall down to him in prostration.'"
+
+Creating (*khalq*), shaping (*taswir*), proportioning (*taswiya*), breathing the spirit, and only then the prostration: these are stages, and the prostration of the angels and the refusal of Iblis took place in the heavenly realm, before the descent (2:34–36; 7:11–13, where Iblis is told "descend from it").
+
+5. **The human pair lived in the Garden and descended from it.**
+
+> ﴿وَقُلْنَا يَا آدَمُ اسْكُنْ أَنتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَـٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ﴾ (2:35)
+
+"And We said: 'O Adam, dwell, you and your mate, in the Garden, and eat from it freely wherever you wish, but do not approach this tree, lest you be among the wrongdoers.'"
+
+> ﴿فَأَزَلَّهُمَا الشَّيْطَانُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ ۖ وَقُلْنَا اهْبِطُوا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ﴾ (2:36)
+
+"But Satan caused them to slip from it and removed them from what they had been in. And We said: 'Descend, as enemies to one another, and for you on the earth is a place of settlement and provision for a time.'"
+
+> ﴿قَالَ اهْبِطُوا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ ۝ قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ﴾ (7:24–25)
+
+"He said: 'Descend, as enemies to one another, and for you on the earth is a place of settlement and provision for a time.' He said: 'In it you will live, and in it you will die, and from it you will be brought out.'"
+
+The words "for you *on the earth* is a place of settlement" and "*in it* you will live" show that before the descent they were not living on the earth. The majority of the scholars of the Sunnis held that the Garden was the Paradise of eternity (*jannat al-khuld*), relying on the definite article ("*the* Garden", the Garden known to the hearers), on the command to "descend", and on the hadith in which all people are said to have been driven out "of Paradise" (Muslim 195; Bukhari 6614). A minority, including Abu Muslim al-Isfahani, held that it was a high garden on the earth. Ibn al-Qayyim, in *Miftah Dar al-Sa'ada*, sets out the arguments of both sides at length. The author's thesis follows the majority.
+
+6. **Eve was made in Paradise from Adam.** The command "dwell, you and your mate, in the Garden" (2:35; 7:19) shows that Eve was with Adam in the Garden; the verse "and made from it its mate" (7:189; 39:6) and the hadith of the rib show that she was made from him. The commentators, following reports from Ibn 'Abbas and Ibn Mas'ud, said that she was created while Adam was in the Garden (al-Tabari on 2:35; see *The Creation of Eve in the Holy Quran*, section 6).
+7. **The bodily life of Paradise differed from that of the earth.**
+
+> ﴿إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعْرَىٰ ۝ وَأَنَّكَ لَا تَظْمَأُ فِيهَا وَلَا تَضْحَىٰ﴾ (20:118–119)
+
+"Indeed it is for you that you will not be hungry in it, nor be naked; and that you will not be thirsty in it, nor suffer from the heat of the sun."
+
+The body of the first pair in Paradise was not exposed to hunger, thirst, nakedness or the burning sun. After the descent, they and their children had to work, eat, drink, wear clothing (7:26) and shelter from heat and cold. The thesis holds that their bodies, made and perfected in Paradise, entered on the earth a new kind of life with new needs.
+
+8. **The form of Paradise and the change after the descent.** Adam was created sixty cubits tall; the people of Paradise will be in his form, sixty cubits tall; and "people have continued to decrease in stature until now" (Bukhari 3326, 3327; Muslim 2841). The thesis reads this as follows: the sixty-cubit form was the form of Paradise; after the descent, the bodies of Adam's children took the form suited to the earth, and changed over the generations; and in the hereafter the people of Paradise will return to the form of their father in Paradise. This reading also offers an answer to the difficulty noted by Ibn Hajar: the archaeological remains of human beings on the earth would not be expected to show sixty-cubit bodies, because that was the form of Paradise, not of the earth.
+9. **The children are made on the earth in another way.** "He began the creation of man from clay; then made his progeny from an extract of a humble fluid" (32:7–8). The first mode, from clay, belongs to the first pair, in Paradise; the second, from a fluid, in the womb, belongs to their children, on the earth. The Quran calls this second mode "creation after creation, in three darknesses" (39:6).
+
+### 14.3 The stages of the thesis
+
+| Stage | What happened | Where | Evidence |
+|---|---|---|---|
+| 1. The material | A handful taken from all of the earth: all its soils, colours and elements | On the earth | Abu Dawud 4693; Tirmidhi 2955; 11:61; 20:55 |
+| 2. Dust and water | Dust (*turab*) wetted into clay (*tin*) | Paradise | 3:59; 30:20; 6:2; 32:7 |
+| 3. Refinement | Sticky clay, an extract of clay, altered dark mud | Paradise | 37:11; 23:12; 15:26 |
+| 4. Hardening | Ringing clay like pottery | Paradise | 15:26; 55:14 |
+| 5. Shaping | Formed with God's two hands and proportioned | Paradise | 38:75; 15:29; 7:11; Muslim 2611 |
+| 6. The period of waiting | The form left "as long as Allah willed"; "a period of time" | Paradise | Muslim 2611; 76:1 |
+| 7. The spirit | "I breathed into him of My spirit"; hearing, sight and hearts | Paradise | 15:29; 38:72; 32:9 |
+| 8. Knowledge | The names taught; the prostration of the angels | Paradise | 2:31–34; 7:11 |
+| 9. The pair | Eve made from Adam; the two dwell in the Garden | Paradise | 4:1; 7:189; 2:35; Bukhari 3331 |
+| 10. The test | The tree, the slip, the repentance | Paradise | 2:35–37; 7:19–23; 20:115–122 |
+| 11. The descent | The complete human pair comes down to the earth | From Paradise to the earth | 2:36–38; 7:24–25; 20:123; Muslim 854 |
+| 12. The spreading | Children born from a fluid; they spread, change in size, colour and language | On the earth | 4:1; 32:8; 30:22; 49:13; Bukhari 3326 |
+
+### 14.4 The womb as the earthly counterpart of Paradise
+
+The thesis sees a correspondence between the two creations. Adam's body passed through stages in Paradise, from earth and water to a shaped form, and then received the spirit. Every one of his children passes through stages in the womb, from a drop to a clinging thing, a lump, bones and flesh, "then We produced him as another creation" (23:12–14), and receives the spirit (Bukhari 3208). What was done once for the first pair, by direct creation in Paradise, is repeated for each of their children, by the ordinary way of the womb, on the earth. The unity of humankind is therefore not only a unity of descent, but a unity of pattern: every human being is formed, as the first was, "in stages" (71:14).
+
+## 15. The thesis and the evidence of science
+
+### 15.1 What the thesis explains
+
+1. **The unity of humankind.** If all human beings descend from one pair who came to the earth complete, one would expect what genetics finds: one interfertile species, very small genetic differences, variation mostly within groups, and diversity spreading out from one region (sections 12.1–12.4).
+2. **The variety of human beings.** The hadith of the handful places every colour and temperament in the first father, and the thesis places their *appearance* on the earth, after the descent. Science shows that human variety arose by small changes within one family, shaped by climate and environment (section 12.5).
+3. **Change in the human form after the descent.** The hadith says that people "have continued to decrease"; the thesis expects that the human body adapted to the earth after the descent. Science confirms that human bodies change with environment, diet and climate.
+4. **The likeness between human beings and other creatures.** On the thesis, Adam was made from the same earth, the same elements and, as far as the body is concerned, the same kind of building blocks (cells, DNA, proteins) as the other living things of the earth. Likeness of material and plan is to be expected when one Creator makes many creatures from one earth. Muslim theologians have called this the unity of the Maker's work; the Quran says: "You do not see in the creation of the Most Merciful any inconsistency" (67:3).
+5. **The difference between human beings and all other creatures.** The thesis places the spirit, the knowledge of names, moral responsibility and the human mission (*khilafa*) in the final stages of Adam's development in Paradise. Science also finds that human beings differ from all other living things in language, abstract reasoning, cumulative culture, art and religion.
+
+### 15.2 The questions the thesis must answer
+
+An honest presentation must also state the questions that the scientific evidence raises for this thesis, as for every view that holds a special creation of Adam.
+
+1. **The fossil hominins.** If Adam was made in Paradise and descended complete, what were the human-like beings of the fossil record, from *Australopithecus* to *Homo erectus* and the Neanderthals? On the thesis, they were creatures of the earth, made by God, which lived and died before or alongside the children of Adam, but were not Adam's ancestors. Some classical scholars, interpreting 2:30 ("I am placing on the earth a successor", *khalifa*), held that beings had lived on the earth before Adam (al-Tabari reports this from Ibn 'Abbas about the jinn; others spoke of earlier creatures). The thesis does not require any particular identification of them.
+2. **The genetic likeness of human beings and apes.** Biologists regard shared broken genes, shared viral insertions and the fused chromosome 2 as signs of common descent, not only of common design. The thesis must answer that the body made in Paradise from the earth was given, by God's choice, a genome of the same pattern as the creatures of the earth, the earth from which it was taken. This is an answer of faith; science cannot test where Adam's body was formed.
+3. **The size of the ancestral population.** Genetics indicates that the ancestors of modern human beings did not pass through a population of two in the last several hundred thousand years (section 11.4). The thesis can meet this in two ways, without changing its central claim:
+- **(a) An early descent.** If the descent of Adam and Eve took place long ago, earlier than about 500,000 years before the present, some researchers argue that a single first pair is not ruled out by present genetic evidence (Hössjer and Gauger, 2019). Nothing in the Quran or authentic hadith fixes the date (section 8).
+- **(b) The genealogical reading.** If the descent took place more recently, the children of Adam and Eve may have married among other human-like people already on the earth, as the genome itself shows that the ancestors of living people mixed with Neanderthals and Denisovans (section 11.3). Adam and Eve would still be the genealogical parents of every human being alive today (section 12.7), as the Quran and hadith teach. This option raises theological questions about the status of those other people, which the texts do not address and which Jalajel (2009) argues should be left to God's knowledge.
+4. **Mitochondrial Eve and Y-chromosomal Adam.** These are not the scriptural pair (section 12.6), and their dates neither confirm nor refute the thesis.
+
+### 15.3 What science can and cannot test
+
+Paradise is part of the unseen (*al-ghayb*), and science, which studies the observable world, cannot confirm or refute that Adam's body was formed there. The thesis is therefore not a scientific theory, but a theological interpretation that seeks to be consistent with both the texts and the evidence. Science can test some of its consequences on the earth: that all living human beings are one family, that they share common ancestors, and that their variety arose within that family. These consequences agree with the evidence. Science cannot test its central claim, the place and manner of the first pair's formation. The author holds that claim on the basis of the texts in section 14.2.
+
+### 15.4 Objections and answers
+
+| Objection | Answer |
+|---|---|
+| "The word 'evolution' means descent from animals." | In this thesis the word is used in its general sense of development through stages (*tatawwur*), as in 71:14. The thesis does not hold that Adam descended from an animal. |
+| "Adam was created to be a successor *on the earth* (2:30), so he must have been created on the earth." | The verse announces his mission, not the place of his formation. The mission began after the descent: "for you on the earth is a place of settlement" (2:36). |
+| "Muslim 854 says Adam was created, *then* entered Paradise." | The entry may refer to his dwelling in the Garden as a living, ensouled being, after his body had been fashioned there (Muslim 2611). The two hadith are reconciled if "created" refers to the completion of his creation by the spirit. |
+| "The minority held the garden was on the earth." | The thesis follows the majority view and the hadith that speak of "Paradise" (Muslim 195, 2611; Bukhari 6614). |
+| "If the garden was the eternal Paradise, how did Satan enter it, and how could anyone leave it?" | The scholars answered that the eternal Paradise is a place from which no one is expelled *after the reward*, while Adam's stay was a time of testing; and that Satan's whispering did not require his presence inside (Ibn al-Qayyim discusses both answers). |
+| "Genetics rules out a single pair." | Genetics rules out a single pair in the recent past only for the whole of our DNA; it allows universal genealogical ancestry (section 12.7), and an early single pair is debated (section 11.4). |
+
+## 16. Evidence from nature: the signs
+
+The Quran repeatedly calls on its readers to look at the signs (*ayat*) in creation. Several of them bear on the subject of this paper.
+
+- **Pairs in all creation.** "And of everything We created pairs, that perhaps you will remember" (51:49); "Glory be to Him who created all the pairs, of what the earth grows, and of themselves, and of what they do not know" (36:36). The first human pair is part of a pattern that runs through living things, from plants to animals.
+- **Reproduction.** Every human being is born of a father and a mother. No human being arises from the soil today; life comes only from life, as Louis Pasteur showed in the 1860s. The first pair is therefore, on any view, unlike all their children in the manner of their origin, and the Quran points to this: "the first creation" (50:15; 56:62).
+- **The fingerprint.** "Yes, We are able to restore even his fingertips" (75:4). No two people, not even identical twins, have the same fingerprints. Each of the billions of the children of Adam is unique, yet all are of one kind.
+- **The womb.** The stages of the embryo (23:12–14; 22:5) are the same in every human being of every people.
+- **Language.** There are about 7,000 languages in the world. Every child of every people can learn any of them, and all of them share deep features of structure. The Quran places the teaching of the names (2:31) at the beginning of human history, and the diversity of languages among the signs (30:22).
+- **Human universals.** The anthropologist Donald Brown (1991) listed hundreds of features found in every known human society: language, music, marriage and family, mourning the dead, ideas of right and wrong, generosity, a sense of the sacred, and many more. Every people on the earth shares one human nature, the *fitra* (30:30).
+- **The return to the earth.** "From it We created you, and into it We return you, and from it We will bring you out another time" (20:55). The body returns to the elements of the earth from which it was made.
+
+# PART FIVE: CONSEQUENCES AND CONCLUSION
+
+## 17. The moral meaning of one family
+
+The belief that all human beings are the children of Adam and Eve is not only a statement about the past. In all three scriptures it is a moral teaching:
+
+1. **Equality.** "The most noble of you in the sight of Allah is the most righteous of you" (49:13); "your father is one; there is no superiority of an Arab over a non-Arab ... except by righteousness" (Ahmad 23489). No people, race, caste or tribe is superior by birth.
+2. **Against racism and pride of descent.** "You are the children of Adam, and Adam was from dust" (Abu Dawud 5116): pride in ancestry is the "arrogance of the Age of Ignorance". The Mishnah gives the same reason for the creation of one man: so that no one can say "my father is greater than yours".
+3. **The sanctity of life.** "Whoever kills a soul ... it is as if he had killed all of humankind" (5:32); the first son of Adam bears a share of every unjust killing (Bukhari 3335).
+4. **Kinship and care.** "Be mindful ... of the ties of the womb" (4:1): all human beings are relatives.
+5. **Human dignity.** "We have honoured the children of Adam" (17:70). The honour belongs to every human being, as a child of Adam, not to one people.
+
+The modern world has expressed the same truth in the Universal Declaration of Human Rights (1948), whose first article begins: "All human beings are born free and equal in dignity and rights." The Quran and the Sunnah grounded this equality fourteen centuries ago in the fact of common descent. In societies still divided by race, caste, colour or tribe, including in South Asia, this teaching remains urgent.
+
+## 18. Common misunderstandings
+
+1. **"Science has proved that there was no Adam and Eve."** Science cannot observe the first human pair. Genetics shows that the whole of our DNA did not pass through two people in the recent past, but it allows that all living people are genealogical descendants of one pair, and an early single pair is still debated (sections 11.4, 12.7).
+2. **"Mitochondrial Eve is the Eve of scripture."** She is not; she is the most recent common ancestor on the mother-to-mother line only (section 12.6).
+3. **"The different races have different origins."** This was the theory of polygenism, now abandoned. All living people are one species, and most genetic variation lies within groups (section 12.3).
+4. **"The Quran says the world is six thousand years old."** It does not. The Quran gives no date for Adam or for the world; such figures come from biblical chronologies and the reports of the People of the Book (sections 6.3, 8).
+5. **"Islam teaches that Eve caused the fall."** The Quran addresses, blames and forgives Adam and Eve together (7:20–23), and teaches that no soul bears the burden of another (53:38).
+6. **"All human beings descend from Noah's three sons, so all nations can be assigned to Shem, Ham or Japheth."** The Quran does not give this scheme; the hadith that does is disputed (section 3.11); and the idea that the colour of any people comes from a curse was rejected by Ibn Khaldun (section 6.2).
+7. **"The hadith of sixty cubits has been proved false by archaeology."** Ibn Hajar himself noted the difficulty. On the thesis of this paper, the sixty-cubit form was the form of Paradise, not of life on the earth (section 14.2).
+8. **"Believing in evolution means believing human beings come from monkeys."** Biologists do not say that human beings come from living monkeys or apes; they say that they share common ancestors. And many Muslim positions accept biological evolution for other creatures while holding that Adam was specially created (section 13).
+9. **"Evolution in Paradise is the same as the theory of evolution."** It is not. The thesis of Part Four speaks of the development of the first pair through stages, by God's command, in Paradise, and is a theological interpretation, not a biological theory (sections 1.5, 15.3).
+
+## 19. Conclusion
+
+The Quran, the authentic Sunnah and the Bible are united in teaching that every human being is a child of Adam and Eve. The Quran says so in its address to "the people" and to "the children of Adam", in its account of the single soul and its mate, of the progeny of Adam made from a fluid, and of "your two parents" driven out of the Garden. The Prophet ﷺ said: "You are the children of Adam, and Adam was from dust", and "your father is one". The Torah calls Eve "the mother of all living", and the New Testament says that God made "of one blood all nations of men".
+
+History shows human beings spreading over the whole earth from one region, and every people that history knows has been fully human and one with the rest. Science shows that all living human beings are one species, nearly identical in their DNA, with their variation spread out from one origin, and that their family trees are all joined in common ancestors. Science cannot see the first pair, and the question of the size of the earliest human population remains a real point of discussion; but the belief that all living human beings are the children of Adam and Eve does not conflict with what science has found.
+
+The author's thesis adds that the development of Adam and Eve took place in Paradise: earth from the whole earth, carried through the stages the Quran describes, shaped, given the spirit and knowledge, and paired, so that the human pair came down to the earth complete. On this view, the "evolution" that produced the first human beings is the work of God in Paradise, and the history of humanity on the earth is the story of their children, spreading out from one pair into "peoples and tribes, that you may know one another" (49:13).
+
+## Appendix A: Verses cited
+
+| Verse | Subject |
+|---|---|
+| 2:30–38 | The successor, the names, the prostration, the Garden, the slip, the repentance, the descent |
+| 2:213; 10:19 | People were one community |
+| 3:59 | Adam from dust by the word "Be" |
+| 4:1 | A single soul, its mate, and many men and women |
+| 5:27, 32 | The two sons of Adam; the killing of one soul |
+| 6:98 | Produced from a single soul |
+| 7:11 | Created, shaped, then the prostration |
+| 7:19–27 | The Garden, the slip, the descent, "O children of Adam", "your two parents" |
+| 7:172 | The offspring from the backs of the children of Adam |
+| 7:189; 39:6 | A single soul and its mate |
+| 11:61; 20:55 | Produced from the earth; returned to it |
+| 14:9; 25:38 | Generations known only to Allah |
+| 15:26–29 | Ringing clay, altered mud, proportioned, the spirit |
+| 17:70; 36:60 | The children of Adam honoured, and warned |
+| 19:58; 37:77 | The descendants of Adam and of Noah |
+| 20:115–123 | Adam's covenant, the Garden without hunger or nakedness, the descent |
+| 21:30 | Every living thing from water |
+| 23:12–14; 22:5 | The stages of the human being |
+| 30:20, 22 | From dust; languages and colours |
+| 32:7–9 | Begun from clay; progeny from a fluid |
+| 36:36; 51:49 | Pairs in all things |
+| 49:13 | A male and a female; peoples and tribes |
+| 53:38 | No soul bears another's burden |
+| 55:14 | Ringing clay like pottery |
+| 71:14, 17 | In stages; grown from the earth |
+| 75:4 | The fingertips |
+| 76:1 | A period of time when man was not a thing mentioned |
+
+## Appendix B: Biblical passages cited
+
+| Passage | Subject |
+|---|---|
+| Genesis 1:26–28 | Man and woman created in God's image; "be fruitful, and multiply" |
+| Genesis 2:7–8, 15 | Formed of dust; the breath of life; placed in the garden |
+| Genesis 2:21–24 | The woman made from the rib |
+| Genesis 3:19–20, 23 | "Unto dust shalt thou return"; Eve "the mother of all living"; sent from the garden |
+| Genesis 4:1–2, 25 | Cain, Abel and Seth |
+| Genesis 5:1–5 | The generations of Adam; 930 years |
+| Genesis 9:19; 10:32 | The nations from the sons of Noah |
+| Deuteronomy 32:8 | "When he separated the sons of Adam" |
+| 1 Chronicles 1:1 | "Adam, Sheth, Enosh" |
+| Malachi 2:10 | "Have we not all one father?" |
+| Tobit 8:6 | "Of them came mankind" |
+| Matthew 19:4 | "Male and female" |
+| Luke 3:38 | "Which was the son of Adam" |
+| Acts 17:26 | "Of one blood all nations of men" |
+| Romans 5:12–19; 1 Corinthians 15:22, 45 | "As in Adam all die"; "the first man Adam" |
+| Jude 1:14 | "Enoch ... the seventh from Adam" |
+
+## Appendix C: A timeline of figures
+
+| Time before the present | Event |
+|---|---|
+| 13.8 billion years | Beginning of the universe |
+| 4.54 billion years | Formation of the Earth |
+| about 4.2 billion years | Last universal common ancestor of living things (estimate) |
+| 3.5–3.7 billion years | Oldest signs of life |
+| about 7 million years | Oldest proposed hominins |
+| about 3.2 million years | "Lucy" (*Australopithecus afarensis*) |
+| about 1.9 million years | *Homo erectus*, spreading beyond Africa |
+| about 300,000 years | Oldest *Homo sapiens* (Jebel Irhoud) |
+| 150,000–200,000 years | "Mitochondrial Eve" (estimate) |
+| 45,000–50,000 years | Main mixing with Neanderthals |
+| 50,000–65,000 years | Human beings in Australia |
+| 21,000–23,000 years | Human footprints in North America |
+| about 11,500 years | Beginning of farming in the Fertile Crescent |
+| about 9,000 years | Mehrgarh, Balochistan |
+| about 5,200 years | Earliest writing |
+| 4,600–3,900 years | The mature Indus civilisation |
+| a few thousand years | Most recent common genealogical ancestor of all living people (estimate) |
+| 2022 | World population reaches 8 billion |
+
+## Appendix D: Glossary
+
+| Term | Meaning |
+|---|---|
+| *Bani Adam* | The children of Adam: all human beings |
+| *Nafs wahida* | A single soul: Adam, in the commentaries |
+| *Zawj* | Mate, pair |
+| *Nasl* | Progeny, descendants |
+| *Dhurriyya* | Offspring |
+| *Hubut* | Descent (from the Garden to the earth) |
+| *Jannat al-khuld* | The Paradise of eternity |
+| *Atwar* | Stages (71:14); *tatawwur*, development through stages |
+| *Taswir*, *taswiya* | Shaping; proportioning |
+| *Isra'iliyyat* | Reports taken from the People of the Book |
+| Genealogical ancestor | An ancestor through any line of fathers and mothers |
+| Genetic ancestor | An ancestor from whom one has inherited some DNA |
+| Effective population size | A measure of the genetic size of a population, usually much smaller than its census size |
+| Hominin | A member of the group of human beings and their extinct upright-walking relatives |
+| Monogenism, polygenism | The belief that all human beings come from one origin, or from many |
+| Serial founder effect | The loss of diversity each time a small group leaves to found a new population |
+
+## References
+
+### Quran and commentary
+
+1. *The Holy Quran*. Arabic text from the Tanzil Project (tanzil.net), Simple text.
+2. Abdel Haleem, M. A. S. (2004). *The Qur'an: A New Translation*. Oxford: Oxford University Press.
+3. Asad, M. (1980). *The Message of the Qur'an*. Gibraltar: Dar al-Andalus.
+4. al-Tabari, Muhammad ibn Jarir. *Jami' al-Bayan 'an Ta'wil Ay al-Qur'an*, on 2:30–38, 2:213, 4:1, 5:27, 7:11–27, 7:172, 14:9, 37:77.
+5. al-Razi, Fakhr al-Din. *Mafatih al-Ghayb (al-Tafsir al-Kabir)*, on 2:35 and 7:11.
+6. al-Qurtubi, Muhammad ibn Ahmad. *Al-Jami' li-Ahkam al-Qur'an*, on 2:35, 37:77, 49:13 and 76:1.
+7. Ibn Kathir, Isma'il. *Tafsir al-Qur'an al-'Azim*, on 4:1, 7:172 and 49:13.
+8. Ibn al-Qayyim al-Jawziyya. *Miftah Dar al-Sa'ada*, on the location of Adam's garden.
+
+### Hadith and commentaries on hadith
+
+9. al-Bukhari, Muhammad ibn Isma'il. *Sahih al-Bukhari*. Hadith 3208, 3326, 3327, 3330, 3331, 3335, 4476, 5186, 6227, 6614, 6867, 7321, 7410. English translation by M. Muhsin Khan, Riyadh: Darussalam, 1997.
+10. Muslim ibn al-Hajjaj. *Sahih Muslim*. Hadith 193, 195, 854, 1468, 1470, 1677, 2278, 2611, 2652, 2789, 2834, 2841, 2996.
+11. Abu Dawud al-Sijistani. *Sunan Abi Dawud*. Hadith 4673, 4693, 4703, 5116.
+12. al-Tirmidhi, Muhammad ibn 'Isa. *Jami' al-Tirmidhi*. Hadith 2955, 3075, 3076, 3231, 3270, 3955, 3956.
+13. Ahmad ibn Hanbal. *Al-Musnad*. Ed. Shu'ayb al-Arna'ut et al. Beirut: Mu'assasat al-Risala. Hadith 2455, 23489.
+14. Ibn Hibban. *Al-Sahih* (*al-Ihsan*). Hadith 6190.
+15. al-Hakim al-Naysaburi. *Al-Mustadrak 'ala al-Sahihayn*.
+16. Malik ibn Anas. *Al-Muwatta'*, Book of Divine Decree.
+17. Ibn Hajar al-'Asqalani. *Fath al-Bari bi-Sharh Sahih al-Bukhari*, on hadith 3326.
+18. al-Nawawi. *Sharh Sahih Muslim*, on hadith 2611 and 2841.
+
+### History
+
+19. al-Tabari. *Tarikh al-Rusul wa-l-Muluk* (*The History of al-Tabari*), vol. 1, *General Introduction and From the Creation to the Flood*, trans. F. Rosenthal. Albany: SUNY Press, 1989.
+20. Ibn Kathir. *Al-Bidaya wa-l-Nihaya* and *Qisas al-Anbiya'*.
+21. al-Mas'udi. *Muruj al-Dhahab wa-Ma'adin al-Jawhar*.
+22. Ibn Khaldun. *The Muqaddimah: An Introduction to History*, trans. F. Rosenthal. Princeton: Princeton University Press, 1958.
+23. Ussher, J. (1650). *Annales Veteris Testamenti*. London.
+
+### Bible and its interpretation
+
+24. *The Holy Bible*, King James Version (1611).
+25. *The Mishnah*, tractate *Sanhedrin* 4:5. Trans. H. Danby. Oxford: Oxford University Press, 1933.
+26. Augustine of Hippo. *The City of God*, book 12.
+27. Pius XII (1950). *Humani Generis*, encyclical, §37.
+28. Collins, F. S. (2006). *The Language of God*. New York: Free Press.
+29. Craig, W. L. (2021). *In Quest of the Historical Adam*. Grand Rapids: Eerdmans.
+
+### Islam and evolution
+
+30. Jalajel, D. S. (2009). *Islam and Biological Evolution: Exploring Classical Sources and Methodologies*. Bellville: University of the Western Cape.
+31. Guessoum, N. (2011). *Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science*. London: I. B. Tauris.
+32. Malik, S. A. (2021). *Islam and Evolution: Al-Ghazali and the Modern Evolutionary Paradigm*. London: Routledge.
+33. Iqbal, M. (1930). *The Reconstruction of Religious Thought in Islam*. Lahore.
+34. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
+
+### Archaeology and population
+
+35. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature* 546, 289–292.
+36. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco. *Nature* 546, 293–296.
+37. Vidal, C. M., et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature* 601, 579–583.
+38. White, T. D., et al. (2003). Pleistocene *Homo sapiens* from Middle Awash, Ethiopia. *Nature* 423, 742–747.
+39. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science* 359, 456–459.
+40. Clarkson, C., et al. (2017). Human occupation of northern Australia by 65,000 years ago. *Nature* 547, 306–310.
+41. Bennett, M. R., et al. (2021). Evidence of humans in North America during the Last Glacial Maximum. *Science* 373, 1528–1531.
+42. Jarrige, J.-F. (2008). Mehrgarh Neolithic. *Pragdhara* 18, 135–154.
+43. United Nations, Department of Economic and Social Affairs (2024). *World Population Prospects 2024*.
+44. Kaneda, T., and Haub, C. (2022). How many people have ever lived on Earth? Population Reference Bureau.
+
+### Chemistry and the origin of life
+
+45. Miller, S. L. (1953). A production of amino acids under possible primitive Earth conditions. *Science* 117, 528–529.
+46. Ferris, J. P., Hill, A. R., Liu, R., and Orgel, L. E. (1996). Synthesis of long prebiotic oligomers on mineral surfaces. *Nature* 381, 59–61.
+47. Cairns-Smith, A. G. (1982). *Genetic Takeover and the Mineral Origins of Life*. Cambridge: Cambridge University Press.
+48. Glavin, D. P., et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. *Nature Astronomy* 9, 199–210.
+49. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
+50. Emsley, J. (2011). *Nature's Building Blocks: An A–Z Guide to the Elements*. 2nd ed. Oxford: Oxford University Press.
+
+### Human evolution and genetics
+
+51. IJdo, J. W., et al. (1991). Origin of human chromosome 2: an ancestral telomere-telomere fusion. *PNAS* 88, 9051–9055.
+52. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
+53. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+54. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+55. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+56. Li, H., and Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature* 475, 493–496.
+57. Hu, W., et al. (2023). Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition. *Science* 381, 979–984.
+58. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
+59. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
+60. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+61. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+62. Lewontin, R. C. (1972). The apportionment of human diversity. *Evolutionary Biology* 6, 381–398.
+63. Rosenberg, N. A., et al. (2002). Genetic structure of human populations. *Science* 298, 2381–2385.
+64. Ramachandran, S., et al. (2005). Support from the relationship of genetic and geographic distance in human populations for a serial founder effect originating in Africa. *PNAS* 102, 15942–15947.
+65. Prugnolle, F., Manica, A., and Balloux, F. (2005). Geography predicts neutral genetic diversity of human populations. *Current Biology* 15, R159–R160.
+66. 1000 Genomes Project Consortium (2015). A global reference for human genetic variation. *Nature* 526, 68–74.
+67. Nurk, S., et al. (2022). The complete sequence of a human genome. *Science* 376, 44–53.
+68. Jablonski, N. G., and Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution* 39, 57–106.
+69. Chang, J. T. (1999). Recent common ancestors of all present-day individuals. *Advances in Applied Probability* 31, 1002–1026.
+70. Rohde, D. L. T., Olson, S., and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature* 431, 562–566.
+71. Ralph, P., and Coop, G. (2013). The geography of recent genetic ancestry across Europe. *PLoS Biology* 11, e1001555.
+72. Brown, D. E. (1991). *Human Universals*. New York: McGraw-Hill.
+73. United Nations (1948). *Universal Declaration of Human Rights*, Article 1.
