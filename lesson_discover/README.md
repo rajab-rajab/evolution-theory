@@ -1,6 +1,6 @@
 # Data files for the classroom lessons
 
-The lessons are in the repository root, in English and Urdu (`_Urdu`):
+The lessons are in this folder, in English and Urdu (`_Urdu`):
 
 - `Lesson_Discover_a_Law_from_Your_Measurements.pdf`: the pendulum law (files `pendulum_*` and `example_MADE_UP.csv`).
 - `Lesson_Plant_Growth_and_Sunlight.pdf`: plant growth and sunlight (files `plants_*`).
