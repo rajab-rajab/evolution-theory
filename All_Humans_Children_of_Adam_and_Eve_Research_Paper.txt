@@ -58,7 +58,10 @@ and paired with Eve, and only then did the complete human pair descend to the ea
 their children spread and diversified. The paper gives the textual basis of this thesis,
 sets it out as a series of stages, compares it with the scientific evidence and with the
 other Muslim positions, and states what it explains, what questions it must answer, and
-what science can and cannot test.
+what science can and cannot test. It also gives the author's view that plants and animals,
+unlike the first human pair, came into being on the earth through evolution, a gradual
+development over hundreds of millions of years by the laws that God placed in nature,
+which prepared the earth for the descent of Adam and Eve.
 
 Keywords: Adam, Eve, Hawwa', children of Adam (bani Adam), single soul (nafs wahida),
 unity of humankind, Paradise, the garden, descent (hubut), creation in stages (atwar),
@@ -166,10 +169,11 @@ Part One (sections 2–6) gives the evidence of the Quran, the hadith, the Bible
 traditions, and compares them. Part Two (sections 7–8) gives the evidence of history. Part
 Three (sections 9–13) gives the evidence of science: the body and the earth, chemical
 evolution, biological and human evolution, genetics, and the positions of Muslim scholars.
-Part Four (sections 14–16) sets out the author's thesis, compares it with the evidence,
-and draws out the signs in nature. Part Five (sections 17–19) gives the moral consequences
-of the unity of humankind, corrects common misunderstandings and concludes. Appendices
-list the verses, hadith and biblical passages, give a timeline of figures, and a glossary.
+Part Four (sections 14–17) sets out the author's thesis, compares it with the evidence,
+draws out the signs in nature, and gives the author's view that plants and animals came
+into being through evolution. Part Five (sections 18–20) gives the moral consequences of
+the unity of humankind, corrects common misunderstandings and concludes. Appendices list
+the verses, hadith and biblical passages, give a timeline of figures, and a glossary.
 
 ==========================================================================================
 
@@ -1387,7 +1391,9 @@ described in detail in From the Creation of the Universe to Adam, Eve and Their 
 
 The author's thesis, set out in Part Four, belongs with positions 2 and 3 in holding that
 Adam and Eve were created without parents and are the parents of all human beings, but
-adds a specific claim about where the development of the first pair took place.
+adds a specific claim about where the development of the first pair took place. The author
+also agrees with position 2 in accepting biological evolution for plants and animals
+(section 17).
 
 ==========================================================================================
 
@@ -1731,13 +1737,280 @@ of them bear on the subject of this paper.
     it We will bring you out another time" (20:55). The body returns to the elements of
     the earth from which it was made.
 
+
+==========================================================================================
+17. The author's view: plants and animals came into being through evolution
+==========================================================================================
+
+17.1 Statement of the view
+--------------------------
+
+This section, like sections 14 and 15, sets out the author's own view. It is offered as an
+interpretation of the texts and the evidence, not as an established doctrine.
+
+The plants and animals of the earth came into being through evolution: a long and gradual
+development, over hundreds of millions of years, in which, by God's will and through the
+laws (sunan) that He placed in creation, simple living things gave rise to more complex
+ones, and one kind gave rise to many. The first human pair is the exception. Adam and Eve
+were not produced by this process on the earth; they were formed and perfected in Paradise
+(section 14), and sent down complete to an earth that the evolution of plants and animals
+had already made ready for them.
+
+The view therefore distinguishes two arenas of God's creation:
+
+  *  | Plants and animals | Adam and Eve
+  * Place | On the earth | In Paradise
+  * Manner | Descent with change over many generations, through the laws God set in nature
+      | Direct creation by God's "two hands" through stages, without father or mother
+      (3:59; 38:75)
+  * Time | Hundreds of millions of years | "A period of time" (76:1)
+  * What was given | Life | Life, and the spirit breathed by God (15:29), knowledge (2:31)
+      and responsibility (33:72)
+  * Result | The variety of living things, and an earth prepared as a dwelling | The first
+      human pair, complete; then their children on the earth
+
+Both are "evolution" in the general sense of section 1.5, development through stages, and
+both are the work of God. They differ in place, manner and purpose. Biological evolution
+in the scientific sense, descent with modification, is accepted here for plants and
+animals, and not for the first human pair.
+
+17.2 The textual basis
+----------------------
+
+The Quran does not describe the creation of plants and animals in the detail with which it
+describes the creation of Adam. It speaks of them as brought out of water and the earth,
+in great variety, over periods of time, and it invites the reader to investigate how
+creation began. The author reads the following verses as consistent with a gradual
+development of living things on the earth, and as pointing towards it.
+
+  1. Every animal from water, in many forms.
+
+      ﴿وَاللَّهُ خَلَقَ كُلَّ دَابَّةٍ مِّن مَّاءٍ ۖ فَمِنْهُم مَّن يَمْشِي عَلَىٰ
+      بَطْنِهِ وَمِنْهُم مَّن يَمْشِي عَلَىٰ رِجْلَيْنِ وَمِنْهُم مَّن يَمْشِي عَلَىٰ
+      أَرْبَعٍ ۚ يَخْلُقُ اللَّهُ مَا يَشَاءُ ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ﴾
+      (24:45)
+
+"And Allah created every animal from water. Of them are some that creep on their bellies,
+some that walk on two legs, and some that walk on four. Allah creates what He wills.
+Indeed Allah has power over all things."
+
+The verse gives one origin, water, and from it a branching variety of forms, and it says
+"Allah creates (yakhluqu) what He wills" in a verb of continuing action. The Quran also
+says: "We made from water every living thing" (21:30). Science places the beginning of
+life in water, and for about three billion years all life on the earth lived in the sea.
+
+  2. "See how He began creation."
+
+      ﴿قُلْ سِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ بَدَأَ الْخَلْقَ ۚ ثُمَّ اللَّهُ
+      يُنشِئُ النَّشْأَةَ الْآخِرَةَ ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ﴾ (29:20)
+
+"Say: Travel in the land and see how He began creation; then Allah will produce the next
+creation. Indeed Allah has power over all things."
+
+The verse commands an investigation in the land into how creation began. The rocks and
+fossils of the earth are where that beginning is recorded. In the author's view, the study
+of the history of life is an answer to this command.
+
+  3. Created, then guided.
+
+      ﴿قَالَ رَبُّنَا الَّذِي أَعْطَىٰ كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَىٰ﴾ (20:50)
+
+"He said: Our Lord is He who gave everything its form, then guided it."
+
+      ﴿الَّذِي خَلَقَ فَسَوَّىٰ ۝ وَالَّذِي قَدَّرَ فَهَدَىٰ﴾ (87:2–3)
+
+"Who created and proportioned, and who determined and guided."
+
+Each creature is given its form and then guided in its way of life. The author sees in
+this guidance the fitting of every creature to its place in the world, which biology
+studies as adaptation.
+
+  4. Creation that continues and increases. "He increases in creation what He wills"
+     (35:1); "and He creates what you do not know" (16:8); "every day He is in a matter"
+     (55:29). Creation is not only one event in the past: God continues to create, to add
+     and to vary.
+  5. Creation in periods. The heavens and the earth were made in "days" (7:54), and of the
+     earth the Quran says that God "placed in it firm mountains above it, and blessed it,
+     and determined in it its provisions in four days" (41:10). It also says that "a day
+     with your Lord is like a thousand years of what you count" (22:47), and speaks of a
+     day "whose length is fifty thousand years" (70:4). The commentators did not hold that
+     these "days" were days of twenty-four hours. The author reads them as long ages,
+     within which the provisions of the earth, its plants and its animals, were developed.
+  6. Communities like you. "There is no creature on the earth, nor bird that flies with
+     its wings, but they are communities like you" (6:38). Animals are peoples (umam) with
+     their own histories. The Quran does not say that they came down from Paradise; it
+     speaks of them as belonging to the earth.
+  7. Plants grow stage after stage. "Do you not see that Allah sends down water from the
+     sky, and makes it flow as springs in the earth, then brings out by it crops of
+     different colours; then they dry, and you see them turn yellow; then He makes them
+     debris?" (39:21; compare 6:99). The Quran describes plants in the language of growth,
+     change and succession.
+  8. The earth prepared for human beings. "It is He who created for you all that is on the
+     earth" (2:29); "who made the earth a bed for you" (2:22); and to Adam and Eve at the
+     descent: "for you on the earth is a place of settlement and provision for a time"
+     (2:36). On the author's view, the long evolution of plants and animals is the
+     preparing of this "bed" and this "provision": the soils, forests, grasses, grains and
+     cattle that were waiting for the human pair when they came down.
+
+By contrast, the texts about Adam say what is not said of plants and animals: that he was
+created with God's own hands (38:75), without father or mother (3:59), fashioned in
+Paradise (Muslim 2611), and that God breathed into him of His spirit (15:29). These are
+the reasons why the author places the first human pair outside the process that produced
+the other living things of the earth.
+
+17.3 Muslim thinkers before Darwin
+----------------------------------
+
+The idea of a gradual, ordered development in the living world was familiar to Muslim
+thinkers centuries before Charles Darwin (1809–1882).
+
+  - Al-Jahiz (d. 255/868), in Kitab al-Hayawan (The Book of Animals), described the
+    struggle of animals for food, the chain in which one animal feeds on another, and the
+    effect of climate and environment on living things. Some modern writers have seen in
+    him an early form of the idea of natural selection, although he did not teach that one
+    species descends from another.
+  - Ibn Miskawayh (d. 421/1030), in al-Fawz al-Asghar, described an ascending order from
+    minerals to plants, from plants to animals, and from animals to human beings, in which
+    the highest members of each order stand close to the lowest of the next. Muhammad
+    Iqbal (1930) cited him as an anticipation of evolutionary thought.
+  - The Brethren of Purity (Ikhwan al-Safa, 4th/10th century) described a similar graded
+    order in their Epistles.
+  - Ibn Khaldun (d. 808/1406) wrote in the Muqaddimah that the world of creation is
+    arranged in a gradual order: the last stage of minerals is joined to the first stage
+    of plants, the last stage of plants, such as palms and vines, to the first stage of
+    animals, and the world of animals widens until it reaches the world of the monkey, and
+    then of man.
+
+These thinkers described a graded order of nature, a "ladder" of beings, and not descent
+through generations in the modern sense. But they show that a gradual development of
+living things was not felt by Muslim scholars to contradict the Quran.
+
+17.4 The scientific evidence
+----------------------------
+
+The history of life on the earth, as geology and palaeontology have reconstructed it, is
+summarised below. The dates are approximate.
+
+  * Approximate date | Event
+  * 4.5 billion years ago | The earth forms
+  * At least 3.5 billion years ago | The oldest widely accepted traces of life: layered
+      mats built by microbes (stromatolites) in shallow seas (Allwood et al., 2006)
+  * About 2.4 billion years ago | Oxygen builds up in the air, produced by microbes that
+      use sunlight (the "Great Oxidation Event")
+  * About 1.6 billion years ago | Complex cells with a nucleus (eukaryotes) are well
+      established
+  * About 575 million years ago | The first large many-celled organisms (the Ediacaran
+      life forms)
+  * About 538 million years ago | Most of the main body plans of animals appear (the
+      "Cambrian explosion")
+  * About 470 million years ago | The first land plants
+  * About 375 million years ago | Fish with limb-like fins, such as Tiktaalik, between
+      fish and land animals (Daeschler et al., 2006)
+  * About 360 million years ago | Seed plants; the first forests had appeared shortly
+      before
+  * About 225 million years ago | The first mammals and the first dinosaurs
+  * About 150 million years ago | Archaeopteryx, with features of both reptiles and birds
+  * About 130 million years ago | The first flowering plants
+  * About 50 million years ago | The first whales: land animals returning to the sea,
+      found in northern Pakistan (Pakicetus, Ambulocetus)
+  * About 10,000 years ago | Human beings domesticate wheat, barley, goats, sheep and
+      cattle (section 7.2)
+
+The evidence that plants and animals developed in this way comes from several independent
+sources:
+
+  1. The order of the fossils. The oldest rocks contain only microbes; many-celled animals
+     appear later, land plants later still, and flowering plants, birds and mammals only
+     in comparatively recent rocks. The order is the same on every continent.
+  2. Forms between groups. The fossil record contains many forms that join one group to
+     another: Tiktaalik between fish and four-legged animals; Archaeopteryx between
+     reptiles and birds; and a series of early whales with legs, several of them
+     discovered in Pakistan, such as Pakicetus, about 50 million years old (Gingerich et
+     al., 1983), and Ambulocetus, the "walking whale" (Thewissen et al., 1994).
+  3. One chemistry of life. All living things, from bacteria to trees to elephants, store
+     their inheritance in DNA, read it with almost the same genetic code, and build their
+     proteins from the same twenty amino acids. The likenesses and differences between
+     their genes fall into the pattern of a branching family tree.
+  4. Change seen today. Biologists have watched living things change. The beaks of the
+     finches of the Galápagos Islands changed in size within a few years of drought (Grant
+     and Grant, 2002). In a laboratory experiment running since 1988, one population of
+     bacteria evolved the ability to live on a new food (Blount et al., 2008). Bacteria
+     become resistant to antibiotics. New species of plants have arisen in the twentieth
+     century, such as two new species of goat's-beard (Tragopogon) in the north-west of
+     the United States (Ownbey, 1950).
+  5. Change under human hands. Domestication is evolution guided by human selection. Bread
+     wheat arose when cultivated emmer wheat crossed with a wild goat-grass; maize was
+     bred from a wild Mexican grass called teosinte (Matsuoka et al., 2002); every breed
+     of dog descends from wolves; and humped cattle were domesticated at Mehrgarh in
+     Balochistan. Darwin began On the Origin of Species (1859) with the change of plants
+     and animals under domestication.
+  6. Variety and extinction. About 8.7 million species of plants, animals and fungi are
+     estimated to live on the earth today (Mora et al., 2011), and the great majority of
+     the species that have ever lived are extinct. The living world has a long history of
+     beginnings and endings.
+
+17.5 How this view fits the thesis of Part Four
+-----------------------------------------------
+
+  1. Two arenas of creation. On the earth, God brought out plants and animals over
+     hundreds of millions of years, through the laws He placed in nature. In Paradise, He
+     formed and perfected the first human pair. The descent of Adam and Eve came when the
+     earth was ready, with "a place of settlement and provision for a time" (2:36).
+  2. The fossil human-like beings. On this view, the human-like beings of the fossil
+     record (section 11.2) belong to the evolution of animals on the earth. They were not
+     the ancestors of Adam, as section 15.2 already suggested.
+  3. The likeness between the human body and the animals. Adam's body was made from the
+     earth from which the animals had come, and in the pattern that God had already used
+     for the living things of the earth. A genetic likeness between human beings and
+     animals is therefore to be expected (section 15.2), and it does not mean that Adam
+     descended from them.
+  4. Human beings as stewards of evolution. The grains and cattle that human beings
+     domesticated were the fruit of this long evolution. By choosing which plants and
+     animals to breed, the children of Adam have continued it, as stewards (khulafa') on
+     the earth, by God's permission.
+  5. The process and the Creator. "Have you seen what you sow? Is it you who make it grow,
+     or are We the grower?" (56:63–64). The farmer sows, the rain falls and the seed grows
+     by known causes, and yet the Quran attributes the growth to God. In the same way, the
+     author holds that variation and selection are the means, and God is the Creator. A
+     process whose causes are known does not remove the One who made the causes.
+
+17.6 Questions and answers
+--------------------------
+
+  * Question | Answer
+  * "The Quran says that the cattle were 'sent down' (39:6), so animals came from
+      Paradise." | The same verb is used of iron (57:25) and of clothing (7:26), which no
+      one holds came down from the sky. The commentators explain "sent down" here as
+      "created and provided for you" (al-Tabari; al-Qurtubi).
+  * "If evolution is accepted for animals, why not for human beings?" | Because the texts
+      single out Adam: created by God's hands, without parents, fashioned in Paradise, and
+      given the spirit (section 14.2; 3:59; 38:75). There are no such texts about plants
+      and animals. The difference rests on the texts, and is not arbitrary.
+  * "Evolution means chance, and chance leaves no room for a Creator." | In biology,
+      "chance" means that changes in the genes are not directed by the needs of the
+      organism; it does not mean "without a cause". The author holds that the laws of
+      nature, including variation and selection, are God's laws: "you will never find any
+      change in the way of Allah" (35:43).
+  * "Every kind was created separately, in its present form." | The Quran does not say
+      that every species was created separately in its present form. It says that God
+      created the animals from water, in many forms, over periods, and that He increases
+      in creation what He wills.
+  * "How did life itself begin?" | Biological evolution begins with living things and does
+      not explain the first life; the chemical studies described in section 10 are still
+      incomplete. The author holds that the first life on the earth came into being by
+      God's command, through whatever means He chose.
+  * "How does this view relate to the positions in section 13?" | It agrees with position
+      2, which accepts evolution for other living things and holds that Adam was specially
+      created. It adds where Adam was formed (in Paradise), and that the evolution of
+      plants and animals prepared the earth for his descent.
+
 ==========================================================================================
 
                           PART FIVE: CONSEQUENCES AND CONCLUSION
 
 
 ==========================================================================================
-17. The moral meaning of one family
+18. The moral meaning of one family
 ==========================================================================================
 
 The belief that all human beings are the children of Adam and Eve is not only a statement
@@ -1767,7 +2040,7 @@ including in South Asia, this teaching remains urgent.
 
 
 ==========================================================================================
-18. Common misunderstandings
+19. Common misunderstandings
 ==========================================================================================
 
   1. "Science has proved that there was no Adam and Eve." Science cannot observe the first
@@ -1795,7 +2068,7 @@ including in South Asia, this teaching remains urgent.
   8. "Believing in evolution means believing human beings come from monkeys." Biologists
      do not say that human beings come from living monkeys or apes; they say that they
      share common ancestors. And many Muslim positions accept biological evolution for
-     other creatures while holding that Adam was specially created (section 13).
+     other creatures while holding that Adam was specially created (sections 13, 17).
   9. "Evolution in Paradise is the same as the theory of evolution." It is not. The thesis
      of Part Four speaks of the development of the first pair through stages, by God's
      command, in Paradise, and is a theological interpretation, not a biological theory
@@ -1803,7 +2076,7 @@ including in South Asia, this teaching remains urgent.
 
 
 ==========================================================================================
-19. Conclusion
+20. Conclusion
 ==========================================================================================
 
 The Quran, the authentic Sunnah and the Bible are united in teaching that every human
@@ -1825,10 +2098,12 @@ beings are the children of Adam and Eve does not conflict with what science has 
 The author's thesis adds that the development of Adam and Eve took place in Paradise:
 earth from the whole earth, carried through the stages the Quran describes, shaped, given
 the spirit and knowledge, and paired, so that the human pair came down to the earth
-complete. On this view, the "evolution" that produced the first human beings is the work
-of God in Paradise, and the history of humanity on the earth is the story of their
-children, spreading out from one pair into "peoples and tribes, that you may know one
-another" (49:13).
+complete. The plants and animals, on the author's view, came into being in a different
+way: on the earth, through a long evolution by the laws that God placed in nature, which
+prepared the earth as a dwelling for the human pair. On this view, the "evolution" that
+produced the first human beings is the work of God in Paradise, and the history of
+humanity on the earth is the story of their children, spreading out from one pair into
+"peoples and tribes, that you may know one another" (49:13).
 
 
 ==========================================================================================
@@ -1836,12 +2111,14 @@ Appendix A: Verses cited
 ==========================================================================================
 
   * Verse | Subject
+  * 2:22, 29 | The earth a bed; all that is on the earth created for human beings
   * 2:30–38 | The successor, the names, the prostration, the Garden, the slip, the
       repentance, the descent
   * 2:213; 10:19 | People were one community
   * 3:59 | Adam from dust by the word "Be"
   * 4:1 | A single soul, its mate, and many men and women
   * 5:27, 32 | The two sons of Adam; the killing of one soul
+  * 6:38 | Animals and birds are communities like you
   * 6:98 | Produced from a single soul
   * 7:11 | Created, shaped, then the prostration
   * 7:19–27 | The Garden, the slip, the descent, "O children of Adam", "your two parents"
@@ -1850,17 +2127,26 @@ Appendix A: Verses cited
   * 11:61; 20:55 | Produced from the earth; returned to it
   * 14:9; 25:38 | Generations known only to Allah
   * 15:26–29 | Ringing clay, altered mud, proportioned, the spirit
+  * 16:8; 35:1 | He creates what you do not know; He increases in creation what He wills
   * 17:70; 36:60 | The children of Adam honoured, and warned
   * 19:58; 37:77 | The descendants of Adam and of Noah
+  * 20:50; 87:2–3 | Given its form, then guided
   * 20:115–123 | Adam's covenant, the Garden without hunger or nakedness, the descent
   * 21:30 | Every living thing from water
   * 23:12–14; 22:5 | The stages of the human being
+  * 24:45 | Every animal from water, in many forms
+  * 29:20 | "See how He began creation"
   * 30:20, 22 | From dust; languages and colours
   * 32:7–9 | Begun from clay; progeny from a fluid
   * 36:36; 51:49 | Pairs in all things
+  * 39:6; 57:25; 7:26 | "Sent down": cattle, iron and clothing
+  * 39:21; 6:99 | Plants grow stage after stage
+  * 41:9–10; 22:47; 70:4 | Creation in periods; a day like a thousand or fifty thousand
+      years
   * 49:13 | A male and a female; peoples and tribes
   * 53:38 | No soul bears another's burden
   * 55:14 | Ringing clay like pottery
+  * 56:63–64 | "Is it you who make it grow, or are We the grower?"
   * 71:14, 17 | In stages; grown from the earth
   * 75:4 | The fingertips
   * 76:1 | A period of time when man was not a thing mentioned
@@ -2105,4 +2391,38 @@ Human evolution and genetics
      Europe. PLoS Biology 11, e1001555.
   72. Brown, D. E. (1991). Human Universals. New York: McGraw-Hill.
   73. United Nations (1948). Universal Declaration of Human Rights, Article 1.
+
+Plants, animals and the history of life
+---------------------------------------
+
+  74. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
+     1938–1945.
+  75. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
+  76. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
+     1957.
+  77. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
+     (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441,
+     714–718.
+  78. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
+     fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
+  79. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
+     whales in epicontinental remnant seas: new evidence from the early Eocene of
+     Pakistan. Science 220, 403–406.
+  80. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
+     origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
+  81. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
+     Darwin's finches. Science 296, 707–711.
+  82. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
+     the evolution of a key innovation in an experimental population of Escherichia coli.
+     Proceedings of the National Academy of Sciences 105, 7899–7906.
+  83. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
+     American Journal of Botany 37, 487–499.
+  84. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
+     Doebley, J. (2002). A single domestication for maize shown by multilocus
+     microsatellite genotyping. Proceedings of the National Academy of Sciences 99,
+     6080–6084.
+  85. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
+     many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
+  86. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
+     John Murray.
 
