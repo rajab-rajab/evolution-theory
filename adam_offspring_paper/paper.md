@@ -211,7 +211,7 @@ There is no verse in the Quran that speaks of any human being, after Adam and Ev
 
 In the long hadith of the intercession on the Day of Resurrection, the people gather and go first to Adam:
 
-> "On the Day of Resurrection the believers will gather and say: 'Why do we not ask someone to intercede for us with our Lord?' So they will come to Adam and say: 'You are the father of humankind (*abu al-nas*). Allah created you with His hand, made His angels prostrate to you, and taught you the names of all things ...'" (Sahih al-Bukhari 4476 and 7410; Sahih Muslim 193; narrated by Anas ibn Malik)
+> "On the Day of Resurrection the believers will gather and say: 'Why do we not ask someone to intercede for us with our Lord?' So they will come to Adam and say: 'You are the father of humankind (*abu al-nas*). Allah created you with His hand, made His angels prostrate to you, and taught you the names of all things ...'" (Sahih al-Bukhari 4476, and in similar words 7410; Sahih Muslim 193; narrated by Anas ibn Malik)
 
 The title "father of humankind" is given to Adam by all the people of all generations, gathered together, and the Prophet ﷺ reports it without correction.
 
