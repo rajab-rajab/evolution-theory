@@ -63,8 +63,8 @@ Other documents:
 
 | File | What it is |
 |---|---|
-| `Factors_of_Life.*`, `Factors_of_Life_Diagram.png` | A shorter explainer of the sixteen factors of life, with a diagram. |
-| `Evolution_of_Life_Discussion_2026-12-04.*` | The full discussion the papers above grew from: evolution, the origin of life, the RNA world, LUCA, the Cambrian explosion, mass extinctions and human evolution. |
+| `factors_of_life/Factors_of_Life.*`, `factors_of_life/Factors_of_Life_Diagram.png` | A shorter explainer of the sixteen factors of life, with a diagram. |
+| `evolution_of_life_discussion/Evolution_of_Life_Discussion_2026-12-04.*` | The full discussion the papers above grew from: evolution, the origin of life, the RNA world, LUCA, the Cambrian explosion, mass extinctions and human evolution. |
 | `lesson_discover/Lesson_Discover_a_Law_from_Your_Measurements.*`, `..._Urdu.*` | A classroom lesson for classes 9 and 10 (English and Urdu, `.docx`, `.pdf`, `.txt`): students time a pendulum, type their measurements into a CSV file, and `evolve_formula.py` finds T = k × √L and leaves out the mass. Includes a prediction step, discussion questions, honest-testing rules, projects, teacher notes and a one-page worksheet. Data files are in [lesson_discover/](lesson_discover/README.md). |
 | `lesson_discover/Lesson_Plant_Growth_and_Sunlight.*`, `..._Urdu.*` | A three-week classroom lesson (English and Urdu): bean plants in three places with about 6, 3 and 1 hours of sun, measured every two days, as a fair test. Students draw S-shaped growth curves, run `evolve_formula.py` and compare it with a straight line (`plan_b/check_marks.py`), and learn why a formula for living things is a rough trend, valid only inside the measured range, not a law. Data files in [lesson_discover/](lesson_discover/README.md). |
 | `paper/` | Journal manuscript about the evolution models in this repository, prepared for *Developmental Biology Advances*. See [paper/README.md](paper/README.md). |
