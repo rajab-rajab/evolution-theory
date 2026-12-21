@@ -829,6 +829,29 @@ An exact date therefore cannot be predicted. Genetic dates also carry margins of
 
 The evidence therefore allows a window, not a date. On the author's assumptions it points to a period near a million years before the present. The exact time remains with Allah, as the verse says.
 
+### 15.6 What a computer simulation shows
+
+The author's program *evolve_nature.py*, part of the same collection, simulates a population of animals that follows the rules of real genetics: two copies of every gene, chromosomes that exchange pieces, mutations (most of them slightly harmful), separate males and females, and a changing climate. It was extended to follow the two single-parent lines of section 12.6, the mother-to-child line (like mitochondrial DNA) and the father-to-son line (like the Y chromosome), and to report where the lines of all living animals meet. Time passes in steps, 24 to a simulated year. Four experiments bear on sections 12.6, 12.7 and 15.5.
+
+**1. A single first pair.** Twenty-four worlds were each started from one pair, placed together, with no harmful mutations and four different sets of genes between them. Twenty-two died out within about 270 steps; two grew into populations of several hundred. In both survivors the lines behaved as section 12.6 describes:
+
+| World (seed 2) | Mother-lines meet in | Father-lines meet in |
+|---|---|---|
+| Step 300 | The first mother | The first father |
+| Step 900 | A female born at step 113 | The first father |
+| Step 1,500 | The same female | A male born at step 623 |
+| Step 2,400 | The same female | A male born at step 1,618 |
+
+The first pair remained the ancestors of every animal, but the "mitochondrial Eve" and "Y-chromosomal Adam" of the simulated world moved later in time as lines died out, and they fell on different animals born at different times. Genetic diversity, measured on 16 neutral markers, fell from 0.81 to about 0.32–0.38 within a few hundred steps and had not recovered after 3,000 steps, while a population founded by 300 animals kept about 0.5–0.6. A first pair therefore leaves a long-lasting mark of low diversity, the kind of pattern population geneticists look for (section 11.4).
+
+**2. Noah's Ark.** In a world of 292 animals, a flood was made to leave seven: one father, three of his grown sons and a wife for each son. Immediately after the flood the father-lines of all males met in that father, "Noah"; later the meeting point moved to animals born after him (at steps 1,955, 2,003 and 2,479). The mother-lines still went back, through the three wives, to three different founders. Diversity fell from 0.58 to about 0.47 and stayed there. This is what section 12.7 says: on the universal reading, Y-chromosomal Adam is Noah or a later male-line descendant of his, and the mother-lines do not pass through Noah.
+
+**3. A population without a first pair.** Started from 300 animals, the father-lines met in an animal born at step 1,280, while the mother-lines had still not met after 4,000 steps. Mitochondrial Eve and Y-chromosomal Adam need not be contemporaries.
+
+**4. Population size.** On maps of different sizes, the mother-lines met further back in larger populations: about 20 generations back with 50–60 females, 35–50 with about 115, and 100–150 with about 330. These readings were given to the author's program *evolve_formula.py*, which evolves formulas from data. It proposed √females × log(females), while a straight line, about 0.35 × females, fits about as well. Both are far below the value of twice the number of females expected in an ideal population, because a few mothers leave many children. Real human populations likewise have an "effective" size much smaller than their head count, which is one reason the dates of section 12.6 are so uncertain.
+
+**Limits.** The simulated animals are not human beings: they bear litters, do not raise their young and have no culture; the populations number hundreds, not thousands; and the runs cover about a hundred generations, not tens of thousands. The simulation shows how the patterns of sections 12.6–12.7 arise, but it gives no date for Adam and Eve or for Noah. That twenty-two of twenty-four single pairs died out shows only that a lone pair of these animals is fragile; the scriptures speak of a pair whom God guided and sustained, which no simulation can test.
+
 ## 16. Evidence from nature: the signs
 
 The Quran repeatedly calls on its readers to look at the signs (*ayat*) in creation. Several of them bear on the subject of this paper.
