@@ -1738,7 +1738,8 @@ for this thesis, as for every view that holds a special creation of Adam.
   - (a) An early descent. If the descent of Adam and Eve took place long ago, earlier than
     about 500,000 years before the present, some researchers argue that a single first
     pair is not ruled out by present genetic evidence (Hössjer and Gauger, 2019). Nothing
-    in the Quran or authentic hadith fixes the date (section 8).
+    in the Quran or authentic hadith fixes the date (section 8). Section 15.5 considers
+    when it may have taken place.
   - (b) The genealogical reading. If the descent took place more recently, the children of
     Adam and Eve may have married among other human-like people already on the earth, as
     the genome itself shows that the ancestors of living people mixed with Neanderthals
@@ -1788,6 +1789,74 @@ The author holds that claim on the basis of the texts in section 14.2.
   * "Genetics rules out a single pair." | Genetics rules out a single pair in the recent
       past only for the whole of our DNA; it allows universal genealogical ancestry
       (section 12.8), and an early single pair is debated (section 11.4).
+
+15.5 When did Adam and Eve come to the earth?
+---------------------------------------------
+
+The Quran gives no date for the descent of Adam and Eve, and it says of the peoples of the
+past:
+
+      ﴿قَوْمِ نُوحٍ وَعَادٍ وَثَمُودَ ۛ وَالَّذِينَ مِن بَعْدِهِمْ ۛ لَا يَعْلَمُهُمْ
+      إِلَّا اللَّهُ﴾ (14:9)
+
+"... the people of Noah, and 'Ad and Thamud, and those after them, whom none knows but
+Allah."
+
+An exact date therefore cannot be predicted. Genetic dates also carry margins of tens or
+hundreds of thousands of years, because they depend on the mutation rates and generation
+lengths that are assumed. What can be done is to set, on the author's thesis, a latest and
+an earliest possible time, and to look for signs within that window. The author follows
+option (a) of section 15.2, an early descent, and holds that Adam and Eve came to the
+earth before the Neanderthals. On this view Neanderthals, Denisovans and modern human
+beings are all their descendants, while the earlier human-like beings, such as
+Australopithecus and Homo erectus, were creatures of the earth without the spirit (ruh),
+not children of Adam (section 15.2, question 1).
+
+1. The latest possible time. Genetic estimates place the separation of the Neanderthal
+line from the line of modern human beings about 550,000–765,000 years ago (Prüfer et al.,
+2014; Meyer et al., 2016), and fossils from Sima de los Huesos in Spain, about 430,000
+years old, already carry DNA of the Neanderthal line (Meyer et al., 2016). On the thesis
+the descent was earlier than this. The dates of mitochondrial Eve and Y-chromosomal Adam
+(sections 12.6–12.7) are later and give no closer limit.
+
+2. The earliest possible time. If Homo erectus, which appears about 1.9 million years ago
+(section 11.2), was among the creatures of the earth, the descent was later than that.
+Between the two limits lies Homo antecessor, found at Atapuerca in Spain and dated to
+about 800,000–900,000 years ago, which some researchers place near the common ancestor of
+Neanderthals and modern human beings (Bermúdez de Castro et al., 1997).
+
+3. A sign within the window. A first pair would be expected to leave a narrowing in the
+ancestral population. One study has proposed such a narrowing within this window: the
+ancestors of modern human beings fell to about 1,300 breeding individuals between about
+930,000 and 813,000 years ago, and remained few for about 117,000 years (Hu et al., 2023).
+Its authors suggested that the fusion that formed human chromosome 2, which modern human
+beings share with Neanderthals and Denisovans but not with the apes, may have taken place
+in that period; a fusion of this kind first occurs in a single individual. The finding is
+debated, and the number it gives is about 1,300, not two (section 11.4).
+
+4. What would test it. Two people carry at most four copies of each part of the genome. A
+single pair at this time therefore requires that most of the older variation seen today
+was either created in Adam and Eve or arose by mutation since. Hössjer and Gauger (2019)
+argue that this is possible for a pair earlier than about 500,000 years ago; most
+population geneticists disagree, pointing to gene variants, such as some immune (HLA)
+variants, that are older than a million years and are shared in part with the chimpanzees
+(Klein et al., 1998). The ancestors of Neanderthals and Denisovans also appear to have
+interbred with a much older human-like population that had separated about two million
+years ago (Rogers et al., 2020). On the thesis that population belonged to the creatures
+of the earth, and the thesis must account for this mixing, as option (b) of section 15.2
+does for later mixing.
+
+  * Evidence | What it gives
+  * The Quran (14:9) | No date: the generations are known only to Allah
+  * Descent before the Neanderthals | No later than about 550,000–765,000 years ago
+  * Homo erectus among the creatures of the earth | Later than about 1.9 million years ago
+  * Population narrowing (Hu et al., 2023) | A possible sign about 813,000–930,000 years
+      ago
+  * Window | About 800,000 to 1,000,000 years ago, with large uncertainty
+
+The evidence therefore allows a window, not a date. On the author's assumptions it points
+to a period near a million years before the present. The exact time remains with Allah, as
+the verse says.
 
 
 ==========================================================================================
@@ -2274,6 +2343,12 @@ Appendix C: A timeline of figures
   * about 7 million years | Oldest proposed hominins
   * about 3.2 million years | "Lucy" (Australopithecus afarensis)
   * about 1.9 million years | Homo erectus, spreading beyond Africa
+  * about 0.8–1 million years | The author's proposed window for the descent of Adam and
+      Eve (section 15.5)
+  * 813,000–930,000 years | Proposed narrowing of the ancestral population (Hu et al.,
+      2023)
+  * 550,000–765,000 years | Separation of the Neanderthal and modern human lines
+      (estimate)
   * about 300,000 years | Oldest Homo sapiens (Jebel Irhoud)
   * 150,000–200,000 years | "Mitochondrial Eve" (estimate)
   * 45,000–50,000 years | Main mixing with Neanderthals
@@ -2477,38 +2552,47 @@ Human evolution and genetics
      Europe. PLoS Biology 11, e1001555.
   72. Brown, D. E. (1991). Human Universals. New York: McGraw-Hill.
   73. United Nations (1948). Universal Declaration of Human Rights, Article 1.
+  74. Bermúdez de Castro, J. M., Arsuaga, J. L., Carbonell, E., Rosas, A., Martínez, I.,
+     and Mosquera, M. (1997). A hominid from the Lower Pleistocene of Atapuerca, Spain:
+     possible ancestor to Neandertals and modern humans. Science 276, 1392–1395.
+  75. Klein, J., Sato, A., Nagl, S., and O'hUigín, C. (1998). Molecular trans-species
+     polymorphism. Annual Review of Ecology and Systematics 29, 1–21.
+  76. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de
+     los Huesos hominins. Nature 531, 504–507.
+  77. Rogers, A. R., Harris, N. S., and Achenbach, A. A. (2020). Neanderthal-Denisovan
+     ancestors interbred with a distantly related hominin. Science Advances 6, eaay5483.
 
 Plants, animals and the history of life
 ---------------------------------------
 
-  74. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
+  78. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
      1938–1945.
-  75. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
-  76. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
+  79. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
+  80. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
      1957.
-  77. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
+  81. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
      (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441,
      714–718.
-  78. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
+  82. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
      fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  79. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
+  83. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
      whales in epicontinental remnant seas: new evidence from the early Eocene of
      Pakistan. Science 220, 403–406.
-  80. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
+  84. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
      origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  81. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
+  85. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
      Darwin's finches. Science 296, 707–711.
-  82. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
+  86. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
      the evolution of a key innovation in an experimental population of Escherichia coli.
      Proceedings of the National Academy of Sciences 105, 7899–7906.
-  83. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
+  87. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
      American Journal of Botany 37, 487–499.
-  84. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
+  88. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
      Doebley, J. (2002). A single domestication for maize shown by multilocus
      microsatellite genotyping. Proceedings of the National Academy of Sciences 99,
      6080–6084.
-  85. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
+  89. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
      many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
-  86. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
+  90. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
      John Murray.
 
