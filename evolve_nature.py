@@ -72,22 +72,38 @@ OPTIONS
     --no-parasites  --no-seasons  --climate stable|iceage
     --seeds N       repeat the whole run for N seeds and print averages
 
+LINES OF DESCENT (mitochondrial Eve and Y-chromosomal Adam)
+    Every report shows where the mother-to-child lines of all living animals
+    meet (like mitochondrial DNA) and where the father-to-son lines of all
+    living males meet (like the Y chromosome): in a founder, in an animal
+    born later, or not yet.
+    --start 2       one first pair (a female and a male) on one patch, with
+                    no harmful mutations; any --start up to 10 starts together
+    --noah STEP     a flood: only one father, up to 3 of his grown sons and
+                    one wife for each son survive
+    --bottleneck STEP,N   only N grown animals survive, half of them male
+    --width N       map width west to east (default 20): more land, more animals
+
 Usage:
     python evolve_nature.py --seed 7
     python evolve_nature.py --seed 7 --barrier 0.2,0.8 --choosy 1.0
     python evolve_nature.py --seeds 5 --steps 2000
+    python evolve_nature.py --start 2 --seed 2 --climate stable
+    python evolve_nature.py --seed 7 --noah 2000 --steps 4000 --report 500
     python validate_nature.py          (checks the genetics against theory)
 """
 import argparse
 import bisect
+import heapq
 import itertools
 import math
 import random
 
 # ------------------------------------------------------------------ settings
 
-W, H = 20, 30            # map: x = west..east, y = 0 warm south .. 29 cold north
+W, H = 20, 30            # map: x = west..east (--width), y = 0 warm south .. 29 cold north
 MAX_FOOD = 15.0          # most food one patch can hold
+FEW_FOUNDERS = 10        # --start at or below this: founders begin on one patch
 PLANT_RATE = 0.60        # plant regrowth rate in warm weather
 YEAR = 24                # steps per year (summer and winter)
 MATURE = 12              # age at which animals can breed
@@ -417,7 +433,54 @@ def plant_rate(temp):
 class Creature:
     __slots__ = ("x", "y", "energy", "age", "rest", "h1", "h2", "w", "male",
                  "asex", "anc", "comfort", "size", "speed", "litter", "colour",
-                 "m75", "surf", "imm1", "imm2", "eaten")
+                 "m75", "surf", "imm1", "imm2", "eaten", "mt", "yl")
+
+
+class Line:
+    """One animal's place on a single-parent line of descent.
+    mt: the mother-to-child line, like mitochondrial DNA (every child gets
+        its mother's; only daughters pass it on).
+    yl: the father-to-son line, like the Y chromosome (sons only).
+    Each animal gets its own Line pointing up to its parent's, so following
+    the pointers from every living animal shows where the lines meet: the
+    "mitochondrial Eve" and "Y-chromosomal Adam" of the simulated world.
+    Lines of animals that left no descendants on that line are forgotten
+    automatically. No random numbers are used, so runs are unchanged."""
+    __slots__ = ("up", "step", "fid")
+
+    def __init__(self, up, step, fid):
+        self.up, self.step, self.fid = up, step, fid
+
+
+def line_meeting(nodes):
+    """The most recent Line that every given Line descends from (None if the
+    lines go back to different founders), and the average number of
+    generations from the given animals back to it."""
+    nodes = [n for n in nodes if n is not None]
+    if not nodes:
+        return None, 0.0
+    heap, seen, k = [], set(), 0
+    for n in nodes:
+        if id(n) not in seen:
+            seen.add(id(n))
+            heap.append((-n.step, k, n))
+            k += 1
+    heapq.heapify(heap)
+    while len(heap) > 1:                     # replace the youngest by its parent
+        _, _, n = heapq.heappop(heap)
+        if n.up is None:
+            return None, 0.0
+        if id(n.up) not in seen:
+            seen.add(id(n.up))
+            heapq.heappush(heap, (-n.up.step, k, n.up))
+            k += 1
+    top = heap[0][2]
+    gens = 0
+    for n in nodes:
+        while n is not top:
+            n = n.up
+            gens += 1
+    return top, gens / len(nodes)
 
 
 class Predator:
@@ -467,6 +530,7 @@ def make_creature(world, x, y, energy, h1, h2, w, male, asex, anc):
     imm = world.immune_idx
     c.imm1 = tuple(a1[i] for i in imm)
     c.imm2 = tuple(a2[i] for i in imm)
+    c.mt = c.yl = None
     return c
 
 
@@ -823,8 +887,18 @@ class World:
             return gen.haplotype(a)
 
         male = self.args.sexes and i % 2 == 1
-        return make_creature(self, random.randrange(W), random.randrange(0, 6),
-                             3.0, hap(), hap(), 1.0, male, False, 0.5)
+        if self.args.start <= FEW_FOUNDERS:
+            # A few founders (--start 2: one first pair) begin together on one
+            # patch, so that they can find each other. They carry no harmful
+            # mutations, and their 4 sets of genes (2 each) are all the
+            # variety the population starts with.
+            x, y = W // 2, 2
+        else:
+            x, y = random.randrange(W), random.randrange(0, 6)
+        c = make_creature(self, x, y, 3.0, hap(), hap(), 1.0, male, False, 0.5)
+        c.mt = Line(None, 0, i)
+        c.yl = Line(None, 0, i) if male else None
+        return c
 
     # -------------------------------------------------- barrier (sea)
     def sea(self, x):
@@ -962,10 +1036,61 @@ class World:
             male = self.args.sexes and not c.asex and random.random() < 0.5
             asex = c.asex or (clone_ok and not male and random.random() < CLONE_CHANCE)
             anc = c.anc if mate is None else (c.anc + mate.anc) / 2
-            kids.append(make_creature(self, c.x, c.y, give / n, h1, h2, w,
-                                      male, asex, anc))
+            kid = make_creature(self, c.x, c.y, give / n, h1, h2, w, male, asex, anc)
+            kid.mt = Line(c.mt, step, c.mt.fid)               # mother's line
+            if male and mate is not None and mate.yl is not None:
+                kid.yl = Line(mate.yl, step, mate.yl.fid)     # father's line
+            kids.append(kid)
             self.births += 1
         return kids
+
+    # -------------------------------------------------- bottlenecks
+    def ark(self, step):
+        """--noah STEP: a flood that only an Ark survives. On board: one
+        father ("Noah"), up to 3 of his grown sons, and one unrelated grown
+        woman for each son (not the sons' mother or sister). Everyone else
+        dies."""
+        pop = self.pop
+        grown = [c for c in pop if c.age >= MATURE]
+        sons_of = {}
+        for c in grown:
+            if c.male and c.yl is not None and c.yl.up is not None:
+                sons_of.setdefault(id(c.yl.up), []).append(c)
+        fathers = [c for c in grown if c.male and id(c.yl) in sons_of]
+        if not fathers:
+            print(f"\nStep {step}: no grown man with a grown son; no Ark.")
+            return
+        most = max(len(sons_of[id(f.yl)]) for f in fathers)
+        noah = random.choice([f for f in fathers if len(sons_of[id(f.yl)]) == most])
+        sons = sons_of[id(noah.yl)]
+        sons = random.sample(sons, min(3, len(sons)))
+        mothers = {id(s.mt.up) for s in sons}
+        # not the sons' mother or their sisters by her (half-sisters by Noah
+        # cannot be told apart: a daughter carries no father-line)
+        women = [c for c in grown if not c.male and id(c.mt) not in mothers
+                 and id(c.mt.up) not in mothers]
+        wives = random.sample(women, min(len(sons), len(women)))
+        ark = [noah] + sons + wives
+        for c in ark:
+            c.x, c.y = noah.x, noah.y
+        self.deaths += len(pop) - len(ark)
+        self.pop = ark
+        print(f"\nStep {step}: THE ARK. Of {len(pop)} animals, {len(ark)} survive:"
+              f" Noah, {len(sons)} of his sons and {len(wives)} wives for them.")
+
+    def squeeze(self, step, n):
+        """--bottleneck STEP,N: only N grown animals survive (half of them
+        male), brought together on one patch."""
+        grown = [c for c in self.pop if c.age >= MATURE] or self.pop
+        males = [c for c in grown if c.male]
+        females = [c for c in grown if not c.male]
+        k = min(n // 2, len(males)) if self.args.sexes else 0
+        keep = random.sample(males, k) + random.sample(females, min(n - k, len(females)))
+        for c in keep:
+            c.x, c.y = keep[0].x, keep[0].y
+        print(f"\nStep {step}: BOTTLENECK. Of {len(self.pop)} animals, {len(keep)} survive.")
+        self.deaths += len(self.pop) - len(keep)
+        self.pop = keep
 
     # -------------------------------------------------- the whole world, one step
     def step(self, step):
@@ -1046,6 +1171,11 @@ class World:
                 else:
                     newborn.extend(self.breed(c, mate, step))
         self.pop = survivors + newborn
+        if getattr(a, "noah", 0) and step == a.noah:
+            self.ark(step)
+        neck = getattr(a, "bottleneck", None)
+        if neck and step == neck[0]:
+            self.squeeze(step, neck[1])
         if d:
             d.end_step(step, self)
         if a.parasites:
@@ -1110,6 +1240,37 @@ def correlation(xs, ys):
 ZONES = [("South (warm)", 0, 10), ("Middle", 10, 20), ("North (cold)", 20, 30)]
 
 
+def lines_of_descent(world):
+    """Where the mother-lines and the father-lines of the living meet."""
+    pop = world.pop
+    out = {}
+    for key, nodes in (("mt", [c.mt for c in pop]),
+                       ("y", [c.yl for c in pop if c.male])):
+        top, gens = line_meeting(nodes)
+        out[key] = (top, gens, len({n.fid for n in nodes if n is not None}))
+    return out
+
+
+def lines_text(world, step):
+    if not world.pop:
+        return ""
+    parts = []
+    for key, name in (("mt", "Mother-lines ('mitochondrial Eve')"),
+                      ("y", "father-lines ('Y-chromosomal Adam')")):
+        top, gens, left = lines_of_descent(world)[key]
+        if key == "y" and not world.args.sexes:
+            continue
+        if top is None:
+            parts.append(f"{name}: not met yet, {left} founders' lines left")
+        elif top.up is None and top.step == 0:
+            parts.append(f"{name}: meet in founder {top.fid} (step 0, "
+                         f"{gens:.0f} generations back)")
+        else:
+            parts.append(f"{name}: meet in an animal born at step {top.step}"
+                         f" ({step - top.step} steps, {gens:.0f} generations back)")
+    return "  " + ";\n  ".join(parts)
+
+
 def summary(world):
     pop = world.pop
     zones = [[c for c in pop if a <= c.y < b] for _, a, b in ZONES]
@@ -1127,6 +1288,7 @@ def summary(world):
         "size": sum(c.size for c in pop) / max(1, len(pop)),
         "speed": sum(c.speed for c in pop) / max(1, len(pop)),
         "preds": len(world.preds),
+        "lines": lines_of_descent(world) if pop else None,
     }
 
 
@@ -1146,6 +1308,7 @@ def report(world, step, shift, temps):
     if a.parasites and pop:
         extra += f"   infected {sum(world.infection(c) for c in pop) / len(pop):4.0%}"
     print(extra)
+    print(lines_text(world, step))
     if a.predators and step >= PRED_START:
         pr = world.preds
         if pr:
@@ -1242,6 +1405,7 @@ def run(args, seed, quiet=False):
 
 
 def main():
+    global W
     p = argparse.ArgumentParser(description="Evolution without a target, version 3.")
     p.add_argument("--steps", type=int, default=3000)
     p.add_argument("--start", type=int, default=300)
@@ -1273,6 +1437,13 @@ def main():
                         "of hunting when no adult female is within 1 patch (round 4)")
     p.add_argument("--scent-retention", dest="scent_retention", type=float,
                    default=SCENT_RETENTION, help="share of scent left after a step")
+    p.add_argument("--noah", type=int, default=0,
+                   help="at this step a flood: only one father, up to 3 of his "
+                        "grown sons and a wife for each son survive")
+    p.add_argument("--bottleneck", type=str, default="",
+                   help="STEP,N: at STEP only N grown animals survive")
+    p.add_argument("--width", type=int, default=W,
+                   help=f"map width, west to east (default {W}); more land, more animals")
     p.add_argument("--no-parasites", dest="parasites", action="store_false")
     p.add_argument("--virulence", type=float, default=0.15)
     p.add_argument("--no-seasons", dest="seasons", action="store_false")
@@ -1288,6 +1459,13 @@ def main():
         except ValueError:
             p.error("--barrier needs two fractions, e.g. 0.2,0.8")
         args.barrier = (a, b)
+    if args.bottleneck:
+        try:
+            a, b = (int(v) for v in args.bottleneck.split(","))
+        except ValueError:
+            p.error("--bottleneck needs a step and a number, e.g. 1500,8")
+        args.bottleneck = (a, b)
+    W = args.width
 
     if not args.seeds:
         run(args, args.seed)

@@ -1,0 +1,111 @@
+Seed 2. 2 founders in the warm south, a natural mix of genes. Reproduction: males and females.
+Genome: 2 copies of 49 genes on 4 chromosomes, about 0.50 new harmful mutations per child.
+
+Step     0   climate  +0.0 C   population 2   (1 males)
+  DNA markers: diversity 0.81   difference between zones (Fst) 0.000   miscarriages 0   infected   0%
+  Mother-lines ('mitochondrial Eve'): not met yet, 2 founders' lines left;
+  father-lines ('Y-chromosomal Adam'): meet in founder 1 (step 0, 0 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C      2   19.4 C   1.05   0.99    1.64   -0.36      0.0   1.00
+  Middle         10.0C      0
+  North (cold)   -3.8C      0
+
+Step   300   climate  +0.0 C   population 520   (268 males)
+  DNA markers: diversity 0.37   difference between zones (Fst) 0.005   miscarriages 231   infected  77%
+  Mother-lines ('mitochondrial Eve'): meet in founder 0 (step 0, 8 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in founder 1 (step 0, 10 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    274   20.2 C   0.98   0.99    2.36   -0.35      3.2   0.95
+  Middle         10.0C    181   20.1 C   0.98   1.00    2.41   -0.34      3.7   0.94
+  North (cold)   -3.8C     65   19.9 C   0.99   1.04    2.42   -0.35      3.2   0.95
+
+Step   600   climate  +0.0 C   population 423   (222 males)
+  DNA markers: diversity 0.43   difference between zones (Fst) 0.014   miscarriages 576   infected  67%
+  Mother-lines ('mitochondrial Eve'): meet in founder 0 (step 0, 17 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in founder 1 (step 0, 19 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    311   20.0 C   0.95   0.96    2.34   -0.31      6.3   0.93
+  Middle         10.0C     86   19.5 C   0.95   0.96    2.37   -0.37      7.7   0.92
+  North (cold)   -3.8C     26   19.6 C   0.95   1.04    2.24   -0.33      6.0   0.91
+
+Step   900   climate  +0.0 C   population 572   (291 males)
+  DNA markers: diversity 0.42   difference between zones (Fst) 0.010   miscarriages 1,120   infected  58%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (787 steps, 23 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in founder 1 (step 0, 28 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    316   18.6 C   0.93   0.87    2.33   -0.48     11.3   0.90
+  Middle         10.0C    203   17.8 C   0.92   0.88    2.33   -0.53     10.4   0.90
+  North (cold)   -3.8C     53   17.5 C   0.91   0.90    2.34   -0.46     10.5   0.90
+
+Step  1200   climate  +0.0 C   population 460   (245 males)
+  DNA markers: diversity 0.40   difference between zones (Fst) 0.010   miscarriages 1,694   infected  55%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (1087 steps, 31 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in founder 1 (step 0, 35 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    329   17.0 C   0.91   0.85    2.53   -0.48     15.4   0.88
+  Middle         10.0C     88   16.2 C   0.89   0.79    2.50   -0.42     15.7   0.87
+  North (cold)   -3.8C     43   15.3 C   0.91   0.89    2.54   -0.19     13.4   0.91
+
+Step  1500   climate  +0.0 C   population 607   (293 males)
+  DNA markers: diversity 0.33   difference between zones (Fst) 0.009   miscarriages 2,678   infected  51%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (1387 steps, 38 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in an animal born at step 623 (877 steps, 24 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    321   15.5 C   0.87   0.77    2.62   -0.42     19.7   0.84
+  Middle         10.0C    231   13.8 C   0.86   0.76    2.55   -0.22     19.6   0.84
+  North (cold)   -3.8C     55   14.3 C   0.85   0.96    2.47   -0.33     21.2   0.83
+
+Step  1800   climate  +0.0 C   population 460   (263 males)
+  DNA markers: diversity 0.32   difference between zones (Fst) 0.016   miscarriages 3,854   infected  50%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (1687 steps, 45 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in an animal born at step 752 (1048 steps, 30 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    321   13.9 C   0.85   0.76    2.53   -0.30     21.4   0.82
+  Middle         10.0C    122   11.6 C   0.84   0.70    2.52   -0.30     21.9   0.83
+  North (cold)   -3.8C     17   10.3 C   0.82   0.92    2.60   -0.54     20.7   0.82
+
+Step  2100   climate  +0.0 C   population 516   (275 males)
+  DNA markers: diversity 0.32   difference between zones (Fst) 0.014   miscarriages 5,138   infected  49%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (1987 steps, 55 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in an animal born at step 752 (1348 steps, 39 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    271   10.5 C   0.85   0.66    2.54   -0.35     28.0   0.78
+  Middle         10.0C    203    8.5 C   0.84   0.66    2.57   -0.25     29.1   0.78
+  North (cold)   -3.8C     42    8.1 C   0.83   0.71    2.46   -0.14     29.9   0.78
+
+Step  2400   climate  +0.0 C   population 447   (232 males)
+  DNA markers: diversity 0.32   difference between zones (Fst) 0.013   miscarriages 6,747   infected  49%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (2287 steps, 62 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in an animal born at step 1618 (782 steps, 22 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    292    8.4 C   0.84   0.75    2.92   -0.28     31.7   0.77
+  Middle         10.0C    123    7.8 C   0.83   0.72    3.02   -0.20     31.6   0.77
+  North (cold)   -3.8C     32    6.7 C   0.81   0.82    2.76   -0.33     34.5   0.75
+
+Step  2700   climate  +0.0 C   population 631   (308 males)
+  DNA markers: diversity 0.32   difference between zones (Fst) 0.008   miscarriages 8,357   infected  46%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (2587 steps, 71 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in an animal born at step 1618 (1082 steps, 31 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    268    7.4 C   0.80   0.85    3.17   -0.34     34.2   0.79
+  Middle         10.0C    249    6.8 C   0.79   0.78    3.06   -0.68     34.3   0.80
+  North (cold)   -3.8C    114    7.0 C   0.78   0.88    2.86   -0.71     33.0   0.82
+
+Step  3000   climate  +0.0 C   population 421   (209 males)
+  DNA markers: diversity 0.32   difference between zones (Fst) 0.011   miscarriages 9,966   infected  46%
+  Mother-lines ('mitochondrial Eve'): meet in an animal born at step 113 (2887 steps, 78 generations back);
+  father-lines ('Y-chromosomal Adam'): meet in an animal born at step 1618 (1382 steps, 38 generations back)
+  zone            temp  count  comfort   size  speed  litter  colour  harmful  viab.
+  South (warm)   23.8C    291    6.2 C   0.76   0.86    3.08   -0.77     36.3   0.79
+  Middle         10.0C    118    5.4 C   0.77   0.80    3.11   -0.73     37.3   0.78
+  North (cold)   -3.8C     12    4.7 C   0.75   0.89    2.98   -0.78     36.4   0.79
+
+50,988 births, 9,966 miscarriages, 50,569 deaths.
+Average age at death 27.8 steps; harmful mutations that spread to everyone: 0 (fitness cost 0.0%).
+7,257 times a ready female found no mate.
+
+Patterns to compare with nature:
+  Bergmann's rule (bigger bodies in the cold): size-latitude correlation -0.05  -> not seen
+  Comfort cline (lower preferred temperature further north): comfort-latitude correlation -0.30  -> cline present (a cline alone does not prove local adaptation)
+  Between-zone genetic differentiation (Fst, neutral markers): 0.011
+  Segregating harmful-allele copies per animal: 36.6 (both copies counted, recessive or not)

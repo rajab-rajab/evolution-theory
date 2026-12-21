@@ -1,0 +1,25 @@
+python evolve_nature.py --start 2 --seed N --steps 3000 --report 300 --climate stable, N = 1..24
+seed 1: extinct at step 66
+seed 2: survived 3000 steps
+seed 3: extinct at step 150
+seed 4: extinct at step 88
+seed 5: extinct at step 72
+seed 6: extinct at step 94
+seed 7: extinct at step 71
+seed 8: extinct at step 46
+seed 9: extinct at step 48
+seed 10: extinct at step 67
+seed 11: extinct at step 75
+seed 12: extinct at step 152
+seed 13: extinct at step 119
+seed 14: extinct at step 121
+seed 15: extinct at step 70
+seed 16: extinct at step 90
+seed 17: extinct at step 79
+seed 18: extinct at step 270
+seed 19: extinct at step 123
+seed 20: extinct at step 104
+seed 21: survived 3000 steps
+seed 22: extinct at step 65
+seed 23: extinct at step 71
+seed 24: extinct at step 86
