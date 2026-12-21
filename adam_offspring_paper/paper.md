@@ -610,7 +610,42 @@ The visible differences between peoples, such as skin colour, hair, the shape of
 
 The mitochondrial DNA of every living person traces back, mother to mother, to one woman, who lived in Africa about 150,000–200,000 years ago, called "mitochondrial Eve" (Cann et al., 1987). The Y chromosome of every living man traces back, father to son, to one man, called "Y-chromosomal Adam", with estimates from about 120,000 to more than 300,000 years ago (Poznik et al., 2013; Mendez et al., 2013). These findings show that the maternal and paternal lines of all humanity converge on one woman and one man. But geneticists stress that they are **not** the scriptural Adam and Eve: each is the latest common ancestor along one line only, they need not have lived at the same time, and they lived among other people from whom we have inherited the rest of our DNA (see *The Creation of Eve in the Holy Quran*, section 12.5). They do not prove the scriptural pair, and they do not disprove it.
 
-### 12.7 Genealogy: everyone shares recent common ancestors
+### 12.7 Noah, his three sons and the two lines
+
+Section 2.6 gave two readings of the verse "And We made his descendants those who remained" (37:77). The two lines of section 12.6 allow these readings to be compared with the evidence, because the Y chromosome and the mitochondria are inherited in different ways.
+
+**How the two lines pass.** The Y chromosome passes only from father to son, unchanged except for rare mutations. Mitochondrial DNA passes from a mother to all her children, but only her daughters pass it on. A man's Y chromosome is therefore his father's, and his mitochondria are his mother's.
+
+**The reading that all people descend from Noah's three sons.** If every person alive after the Flood descends from Noah through his three sons, named in a disputed hadith as Sam, Ham and Yafith (section 3.11), two things follow.
+
+1. *The father's line passes through Noah.* The three sons carried their father's Y chromosome. Every man alive today would carry Noah's Y chromosome, and the father-to-son lines of all men would meet in Noah, or in one of his sons if the male lines of the other two came to an end. On this reading "Y-chromosomal Adam" would be **Noah**, not the Adam of scripture. Adam stands further back on the same line (Adam → … → Noah → his sons → all men), but genetics cannot see past the point where the lines meet, and on this reading they meet in Noah.
+2. *The mother's line does not pass through Noah.* A son cannot pass on his mother's mitochondria. The Quran also counts Noah's wife among the disbelievers (66:10), and many commentators held that she was among those excepted from the saved in the verse:
+
+> ﴿قُلْنَا احْمِلْ فِيهَا مِن كُلٍّ زَوْجَيْنِ اثْنَيْنِ وَأَهْلَكَ إِلَّا مَن سَبَقَ عَلَيْهِ الْقَوْلُ وَمَنْ آمَنَ ۚ وَمَا آمَنَ مَعَهُ إِلَّا قَلِيلٌ﴾ (11:40)
+
+"We said: 'Load into it of every kind a pair, and your family, except those against whom the word has already gone forth, and those who have believed.' And none had believed with him except a few."
+
+The mitochondria of later people would come from the women on the Ark, chiefly the wives of the three sons. They were of different families, so their mother-to-mother lines would meet in a woman who lived before Noah. "Mitochondrial Eve" would then be some woman before Noah's time, and could be any woman back to Eve herself.
+
+**What this reading predicts.** Two consequences can be compared with the evidence.
+
+- *Noah would be as old as Y-chromosomal Adam*, about 120,000 to more than 300,000 years ago (section 12.6). A Noah of only a few thousand years ago, where the genealogies of Genesis would place him (section 8), cannot be the father of every living man: the Y chromosomes of all men would then differ at only a few dozen positions, whereas men of the deepest lineages, among them the A00 lineage found in Cameroon, differ from other men at thousands (Mendez et al., 2013).
+- *Mitochondrial Eve would be older than Y-chromosomal Adam.* Present estimates place the two at broadly similar dates, and with the A00 lineage the father's line appears, if anything, older (Poznik et al., 2013; Mendez et al., 2013). These dates depend on the mutation rates and generation lengths assumed and are too uncertain to settle the question, but at present they do not show the order this reading expects.
+
+The Quran gives no date for the Flood, so a very ancient Noah is not excluded by the Quran itself. But the hadith of "ten centuries" between Adam and Noah (section 3.11) would then place Adam in the same remote period, and that meets the question of section 11.4: the genetic variation of living people suggests that in that period the whole human population was never reduced to the few people of the Ark, or to a single pair shortly before them.
+
+**The reading that Noah's descendants were his own people.** On the second reading reported by al-Qurtubi (section 2.6), the descendants of Noah were the survivors among his own people, and other peoples continued as well. Noah then need not be Y-chromosomal Adam, and nothing in the two lines contradicts the account. Noah, his sons, Adam and Eve can each still be an ancestor of every living person in the sense of section 12.8, provided that they lived early enough and their descendants did not die out, even if little or none of their Y chromosome or mitochondria survives.
+
+| | Father's line (Y chromosome) | Mother's line (mitochondria) |
+|---|---|---|
+| Adam | On the line, before the meeting point | — |
+| Eve | — | On the line, at or before mitochondrial Eve |
+| Noah | The meeting point: Y-chromosomal Adam (first reading only) | Not on the line |
+| His three sons | Carried Noah's Y chromosome | Not on the line; their wives carried it |
+
+The first reading therefore makes a claim that genetics can test, and on the present evidence it requires a Noah far older than the scriptural chronologies allow. The second reading makes no such claim. On both readings Noah was a descendant of Adam, and all human beings are the children of Adam and Eve.
+
+### 12.8 Genealogy: everyone shares recent common ancestors
 
 Genetics follows the inheritance of pieces of DNA; **genealogy** follows the family tree of fathers and mothers. The two are different. Every person has 2 parents, 4 grandparents, 8 great-grandparents, and 2^n ancestors n generations back. Forty generations back (about a thousand years) this gives 2^40, more than a trillion ancestors, far more than all the people who have ever lived. The family trees must therefore fold over on themselves: the same ancestors appear many times, and all human family trees are joined.
 
@@ -618,7 +653,7 @@ Using computer models of human populations and migrations, Douglas Rohde, Steve 
 
 This has an important consequence. A man and a woman who lived more than several thousand years ago, and whose children did not die out, would be the **genealogical ancestors of every human being alive today**, even though only a small part of our DNA might come from them. The scientist and Christian writer S. Joshua Swamidass has shown that this is consistent with all the genetic evidence (Swamidass, 2019). For the question of this paper, it means that the belief that **every living human being is a child of Adam and Eve** does not conflict with genetics.
 
-### 12.8 Summary: what science says about the unity of humankind
+### 12.9 Summary: what science says about the unity of humankind
 
 | Finding | What it shows |
 |---|---|
@@ -628,6 +663,7 @@ This has an important consequence. A man and a woman who lived more than several
 | Diversity falls with distance from East Africa | One origin, spreading over the earth |
 | Visible differences from few genes, shaped by climate | Variety within one family |
 | Maternal and paternal lines converge on one woman and one man | Common ancestry (though not the scriptural pair) |
+| On the reading that all descend from Noah's sons, Noah would be Y-chromosomal Adam | That reading needs a very ancient Noah; the other reading needs none |
 | All family trees join; common ancestors of all within a few thousand years | All living people share common ancestors |
 
 ## 13. The positions of Muslim scholars
@@ -747,8 +783,8 @@ An honest presentation must also state the questions that the scientific evidenc
 2. **The genetic likeness of human beings and apes.** Biologists regard shared broken genes, shared viral insertions and the fused chromosome 2 as signs of common descent, not only of common design. The thesis must answer that the body made in Paradise from the earth was given, by God's choice, a genome of the same pattern as the creatures of the earth, the earth from which it was taken. This is an answer of faith; science cannot test where Adam's body was formed.
 3. **The size of the ancestral population.** Genetics indicates that the ancestors of modern human beings did not pass through a population of two in the last several hundred thousand years (section 11.4). The thesis can meet this in two ways, without changing its central claim:
 - **(a) An early descent.** If the descent of Adam and Eve took place long ago, earlier than about 500,000 years before the present, some researchers argue that a single first pair is not ruled out by present genetic evidence (Hössjer and Gauger, 2019). Nothing in the Quran or authentic hadith fixes the date (section 8).
-- **(b) The genealogical reading.** If the descent took place more recently, the children of Adam and Eve may have married among other human-like people already on the earth, as the genome itself shows that the ancestors of living people mixed with Neanderthals and Denisovans (section 11.3). Adam and Eve would still be the genealogical parents of every human being alive today (section 12.7), as the Quran and hadith teach. This option raises theological questions about the status of those other people, which the texts do not address and which Jalajel (2009) argues should be left to God's knowledge.
-4. **Mitochondrial Eve and Y-chromosomal Adam.** These are not the scriptural pair (section 12.6), and their dates neither confirm nor refute the thesis.
+- **(b) The genealogical reading.** If the descent took place more recently, the children of Adam and Eve may have married among other human-like people already on the earth, as the genome itself shows that the ancestors of living people mixed with Neanderthals and Denisovans (section 11.3). Adam and Eve would still be the genealogical parents of every human being alive today (section 12.8), as the Quran and hadith teach. This option raises theological questions about the status of those other people, which the texts do not address and which Jalajel (2009) argues should be left to God's knowledge.
+4. **Mitochondrial Eve and Y-chromosomal Adam.** These are not the scriptural pair (sections 12.6–12.7), and their dates neither confirm nor refute the thesis.
 
 ### 15.3 What science can and cannot test
 
@@ -763,7 +799,7 @@ Paradise is part of the unseen (*al-ghayb*), and science, which studies the obse
 | "Muslim 854 says Adam was created, *then* entered Paradise." | The entry may refer to his dwelling in the Garden as a living, ensouled being, after his body had been fashioned there (Muslim 2611). The two hadith are reconciled if "created" refers to the completion of his creation by the spirit. |
 | "The minority held the garden was on the earth." | The thesis follows the majority view and the hadith that speak of "Paradise" (Muslim 195, 2611; Bukhari 6614). |
 | "If the garden was the eternal Paradise, how did Satan enter it, and how could anyone leave it?" | The scholars answered that the eternal Paradise is a place from which no one is expelled *after the reward*, while Adam's stay was a time of testing; and that Satan's whispering did not require his presence inside (Ibn al-Qayyim discusses both answers). |
-| "Genetics rules out a single pair." | Genetics rules out a single pair in the recent past only for the whole of our DNA; it allows universal genealogical ancestry (section 12.7), and an early single pair is debated (section 11.4). |
+| "Genetics rules out a single pair." | Genetics rules out a single pair in the recent past only for the whole of our DNA; it allows universal genealogical ancestry (section 12.8), and an early single pair is debated (section 11.4). |
 
 ## 16. Evidence from nature: the signs
 
