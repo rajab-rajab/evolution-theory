@@ -618,19 +618,19 @@ Section 2.6 gave two readings of the verse "And We made his descendants those wh
 
 **The reading that all people descend from Noah's three sons.** If every person alive after the Flood descends from Noah through his three sons, named in a disputed hadith as Sam, Ham and Yafith (section 3.11), two things follow.
 
-1. *The father's line passes through Noah.* The three sons carried their father's Y chromosome. Every man alive today would carry Noah's Y chromosome, and the father-to-son lines of all men would meet in Noah, or in one of his sons if the male lines of the other two came to an end. On this reading "Y-chromosomal Adam" would be **Noah**, not the Adam of scripture. Adam stands further back on the same line (Adam → … → Noah → his sons → all men), but genetics cannot see past the point where the lines meet, and on this reading they meet in Noah.
+1. *The father's line passes through Noah.* The three sons carried their father's Y chromosome. Every man alive today would carry Noah's Y chromosome, and the father-to-son lines of all men would meet in Noah, or, if the male lines of all but one of his descendants came to an end, in a later man descended from him. On this reading "Y-chromosomal Adam" would be **Noah or one of his male-line descendants**, not the Adam of scripture. Adam stands further back on the same line (Adam → … → Noah → his sons → all men), but genetics cannot see past the point where the lines meet, and on this reading that point is at Noah or after him.
 2. *The mother's line does not pass through Noah.* A son cannot pass on his mother's mitochondria. The Quran also counts Noah's wife among the disbelievers (66:10), and many commentators held that she was among those excepted from the saved in the verse:
 
 > ﴿قُلْنَا احْمِلْ فِيهَا مِن كُلٍّ زَوْجَيْنِ اثْنَيْنِ وَأَهْلَكَ إِلَّا مَن سَبَقَ عَلَيْهِ الْقَوْلُ وَمَنْ آمَنَ ۚ وَمَا آمَنَ مَعَهُ إِلَّا قَلِيلٌ﴾ (11:40)
 
 "We said: 'Load into it of every kind a pair, and your family, except those against whom the word has already gone forth, and those who have believed.' And none had believed with him except a few."
 
-The mitochondria of later people would come from the women on the Ark, chiefly the wives of the three sons. They were of different families, so their mother-to-mother lines would meet in a woman who lived before Noah. "Mitochondrial Eve" would then be some woman before Noah's time, and could be any woman back to Eve herself.
+The mitochondria of later people would come from the women on the Ark, chiefly the wives of the three sons. They were of different families. If the mother-to-mother lines of more than one of them survive, those lines meet in a woman who lived before Noah, who could be any woman back to Eve herself. If only one wife's line survives, "mitochondrial Eve" would be that wife or a later woman descended from her.
 
-**What this reading predicts.** Two consequences can be compared with the evidence.
+**What this reading requires.** Its firm consequence concerns the date of Noah; the order of the two meeting points is left open.
 
-- *Noah would be as old as Y-chromosomal Adam*, about 120,000 to more than 300,000 years ago (section 12.6). A Noah of only a few thousand years ago, where the genealogies of Genesis would place him (section 8), cannot be the father of every living man: the Y chromosomes of all men would then differ at only a few dozen positions, whereas men of the deepest lineages, among them the A00 lineage found in Cameroon, differ from other men at thousands (Mendez et al., 2013).
-- *Mitochondrial Eve would be older than Y-chromosomal Adam.* Present estimates place the two at broadly similar dates, and with the A00 lineage the father's line appears, if anything, older (Poznik et al., 2013; Mendez et al., 2013). These dates depend on the mutation rates and generation lengths assumed and are too uncertain to settle the question, but at present they do not show the order this reading expects.
+- *Noah would be at least as old as Y-chromosomal Adam*, who lived about 120,000 to more than 300,000 years ago (section 12.6). A Noah of only a few thousand years ago, where the genealogies of Genesis would place him (section 8), cannot be the father of every living man: the Y chromosomes of all men would then differ at only a few dozen positions, whereas men of the deepest lineages, among them the A00 lineage found in Cameroon, differ from other men at thousands (Mendez et al., 2013).
+- *No fixed order between the two.* Since either meeting point may fall after the Ark, this reading does not require mitochondrial Eve to be older or younger than Y-chromosomal Adam. The present estimates, which place the two at broadly similar dates (Poznik et al., 2013; Mendez et al., 2013), therefore neither support nor weaken it.
 
 The Quran gives no date for the Flood, so a very ancient Noah is not excluded by the Quran itself. But the hadith of "ten centuries" between Adam and Noah (section 3.11) would then place Adam in the same remote period, and that meets the question of section 11.4: the genetic variation of living people suggests that in that period the whole human population was never reduced to the few people of the Ark, or to a single pair shortly before them.
 
@@ -640,7 +640,7 @@ The Quran gives no date for the Flood, so a very ancient Noah is not excluded by
 |---|---|---|
 | Adam | On the line, before the meeting point | — |
 | Eve | — | On the line, at or before mitochondrial Eve |
-| Noah | The meeting point: Y-chromosomal Adam (first reading only) | Not on the line |
+| Noah | At or before the meeting point, Y-chromosomal Adam (first reading only) | Not on the line |
 | His three sons | Carried Noah's Y chromosome | Not on the line; their wives carried it |
 
 The first reading therefore makes a claim that genetics can test, and on the present evidence it requires a Noah far older than the scriptural chronologies allow. The second reading makes no such claim. On both readings Noah was a descendant of Adam, and all human beings are the children of Adam and Eve.
@@ -663,7 +663,7 @@ This has an important consequence. A man and a woman who lived more than several
 | Diversity falls with distance from East Africa | One origin, spreading over the earth |
 | Visible differences from few genes, shaped by climate | Variety within one family |
 | Maternal and paternal lines converge on one woman and one man | Common ancestry (though not the scriptural pair) |
-| On the reading that all descend from Noah's sons, Noah would be Y-chromosomal Adam | That reading needs a very ancient Noah; the other reading needs none |
+| On the reading that all descend from Noah's sons, Noah would be at least as old as Y-chromosomal Adam | That reading needs a very ancient Noah; the other reading needs none |
 | All family trees join; common ancestors of all within a few thousand years | All living people share common ancestors |
 
 ## 13. The positions of Muslim scholars
