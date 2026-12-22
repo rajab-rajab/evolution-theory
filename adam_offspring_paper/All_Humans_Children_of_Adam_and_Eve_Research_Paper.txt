@@ -1723,7 +1723,9 @@ for this thesis, as for every view that holds a special creation of Adam.
      ancestors. Some classical scholars, interpreting 2:30 ("I am placing on the earth a
      successor", khalifa), held that beings had lived on the earth before Adam (al-Tabari
      reports this from Ibn 'Abbas about the jinn; others spoke of earlier creatures). The
-     thesis does not require any particular identification of them.
+     thesis does not require any particular identification of them. The author's own view,
+     set out in section 15.7, counts the Neanderthals among the children of Adam and draws
+     the line after Homo erectus.
   2. The genetic likeness of human beings and apes. Biologists regard shared broken genes,
      shared viral insertions and the fused chromosome 2 as signs of common descent, not
      only of common design. The thesis must answer that the body made in Paradise from the
@@ -1919,6 +1921,102 @@ patterns of sections 12.6–12.7 arise, but it gives no date for Adam and Eve or
 That twenty-two of twenty-four single pairs died out shows only that a lone pair of these
 animals is fragile; the scriptures speak of a pair whom God guided and sustained, which no
 simulation can test.
+
+15.7 Where is the line between Adam's children and the animals?
+---------------------------------------------------------------
+
+If the human-like beings of the past were creatures of the earth, and Adam and Eve were
+specially created, the thesis must say where the line falls. This section sets out the
+author's answer, the standards that were considered and set aside, and the difficulties
+that remain.
+
+1. A percentage of DNA is not enough. Living people are about 99.9% alike (section 12.2),
+and it may seem natural to call every being below some such figure an animal. The groups
+compare as follows, counting only DNA that can be aligned letter by letter:
+
+  * Group | Likeness to living people
+  * Living people, to one another | About 99.9%
+  * Neanderthals | About 99.7% (Green et al., 2010)
+  * Denisovans | Close to the Neanderthal figure
+  * Homo erectus | Unknown: no DNA has been recovered
+  * Chimpanzee and bonobo | About 98.8%
+
+  - A line at 99.9% is too high. It is a rounded average, and some pairs of living people
+    differ slightly more. It would also make the Neanderthals animals, although they had
+    children with the ancestors of living people (section 11.3).
+  - A line at 99% separates all living people from all living animals, but it is too low
+    for the past. DNA differences build up with time, and by a rough calculation 99%
+    corresponds to a separation of several million years. Homo erectus, and perhaps even
+    Australopithecus, would then count as human.
+  - No figure between them can be tested. Homo erectus may have been only a fraction of a
+    per cent further from us than the Neanderthals were, and without its DNA no one can
+    choose a number that places the two on different sides.
+
+A percentage describes the living species well. It does not define a human being.
+
+2. The Neanderthals as the standard. The author therefore draws the line by descent, and
+takes the Neanderthals as the standard:
+
+      A human being is a descendant of Adam and Eve, and has the spirit (ruh). All
+      descendants of the last common ancestors of modern human beings and Neanderthals are
+      counted as their children. Human-like beings outside that family, such as Homo
+      erectus, are counted as animals without the spirit.
+
+This standard has a reason of its own: Neanderthals and the ancestors of living people had
+children together, and those children had descendants. It includes the Denisovans, who are
+close relatives of the Neanderthals, and it agrees with the window of section 15.5, in
+which the descent came before the Neanderthal line separated.
+
+3. Homo erectus as the last animal stage. The author holds that life developed from a last
+universal common ancestor (LUCA) through a long evolution (section 17), and that among the
+human-like beings Homo erectus represents the last animal stage before Adam and Eve. Adam
+and Eve did not descend from it. This does not mean that evolution stopped there, or at
+the chimpanzees and gorillas:
+
+  - Other living things have continued to change, and still do (section 17.4).
+  - The children of Adam also changed after the descent. On this view the differences
+    between Neanderthals, Denisovans and modern human beings all arose within his family,
+    as did later adaptations such as the digestion of milk by adults.
+  - Homo erectus did not vanish when Adam came. It survived in Java until about
+    117,000–108,000 years ago (Rizal et al., 2020), and so lived on the earth at the same
+    time as the children of Adam.
+
+  * Group | Place on the author's view
+  * Plants, animals, apes | Creatures of the earth, through evolution
+  * Australopithecus, Homo erectus | Creatures of the earth; animals without the spirit
+  * Adam and Eve | Specially created in Paradise, then sent down to the earth
+  * Neanderthals, Denisovans, modern human beings | Children of Adam and Eve
+
+4. What stands against this view. An honest account must state the following:
+
+  - The fossils show no clear break. Later Homo erectus overlaps in brain size and form
+    with the beings that followed it, such as Homo heidelbergensis. Most scientists think
+    that a population like Homo erectus was an ancestor of modern human beings, not only a
+    neighbour.
+  - The DNA points to continuity. The fused chromosome 2, the shared broken genes and
+    viral remains, and the very old gene variants are read by biologists as signs of
+    descent from earlier beings (sections 11.2 and 15.5). The thesis answers this by
+    faith, as section 15.2 explains.
+  - Some beings stand near the line. The proteins of Homo antecessor, about
+    800,000–900,000 years old, show a close relative of the family of modern human beings,
+    Neanderthals and Denisovans, but probably one that branched off just before it (Welker
+    et al., 2020). The standard does not settle whether it was human.
+  - Older mixing. If the ancestors of Neanderthals and Denisovans had children with a much
+    older population (Rogers et al., 2020), possibly related to Homo erectus, then
+    children of Adam had offspring with beings that this view calls animals. This is the
+    hardest difficulty, and it remains open.
+  - The date of the split is debated. A study of the Yunxian 2 skull from China places the
+    separation of the Neanderthal and modern human lines more than a million years ago, at
+    about 1.38 million years (Feng et al., 2025). If that is right, the window of section
+    15.5 must be moved earlier.
+
+5. What is science and what is faith. That living things share a common origin, that
+human-like beings lived before us, and that Neanderthals mixed with our ancestors are
+findings of science. Where the line between animal and human is drawn, who had the spirit,
+and that Adam and Eve were created in Paradise are matters of interpretation and faith.
+Science does not show the special creation of Adam and Eve, and the genetic evidence by
+itself favours continuity. The author holds to it on the basis of the texts in section
+14.2.
 
 
 ==========================================================================================
@@ -2174,8 +2272,10 @@ sources:
      formed and perfected the first human pair. The descent of Adam and Eve came when the
      earth was ready, with "a place of settlement and provision for a time" (2:36).
   2. The fossil human-like beings. On this view, the human-like beings of the fossil
-     record (section 11.2) belong to the evolution of animals on the earth. They were not
-     the ancestors of Adam, as section 15.2 already suggested.
+     record (section 11.2) belong to the evolution of animals on the earth, up to and
+     including Homo erectus; the Neanderthals and Denisovans are counted among the
+     children of Adam (section 15.7). The earlier beings were not the ancestors of Adam,
+     as section 15.2 already suggested.
   3. The likeness between the human body and the animals. Adam's body was made from the
      earth from which the animals had come, and in the pattern that God had already used
      for the living things of the earth. A genetic likeness between human beings and
@@ -2623,38 +2723,44 @@ Human evolution and genetics
      los Huesos hominins. Nature 531, 504–507.
   77. Rogers, A. R., Harris, N. S., and Achenbach, A. A. (2020). Neanderthal-Denisovan
      ancestors interbred with a distantly related hominin. Science Advances 6, eaay5483.
+  78. Welker, F., et al. (2020). The dental proteome of Homo antecessor. Nature 580,
+     235–238.
+  79. Rizal, Y., et al. (2020). Last appearance of Homo erectus at Ngandong, Java,
+     117,000–108,000 years ago. Nature 577, 381–385.
+  80. Feng, X., et al. (2025). The phylogenetic position of the Yunxian cranium elucidates
+     the origin of Homo longi and the Denisovans. Science 389, 1320–1324.
 
 Plants, animals and the history of life
 ---------------------------------------
 
-  78. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
+  81. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
      1938–1945.
-  79. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
-  80. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
+  82. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
+  83. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
      1957.
-  81. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
+  84. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
      (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441,
      714–718.
-  82. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
+  85. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
      fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  83. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
+  86. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
      whales in epicontinental remnant seas: new evidence from the early Eocene of
      Pakistan. Science 220, 403–406.
-  84. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
+  87. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
      origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  85. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
+  88. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
      Darwin's finches. Science 296, 707–711.
-  86. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
+  89. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
      the evolution of a key innovation in an experimental population of Escherichia coli.
      Proceedings of the National Academy of Sciences 105, 7899–7906.
-  87. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
+  90. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
      American Journal of Botany 37, 487–499.
-  88. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
+  91. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
      Doebley, J. (2002). A single domestication for maize shown by multilocus
      microsatellite genotyping. Proceedings of the National Academy of Sciences 99,
      6080–6084.
-  89. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
+  92. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
      many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
-  90. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
+  93. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
      John Murray.
 
