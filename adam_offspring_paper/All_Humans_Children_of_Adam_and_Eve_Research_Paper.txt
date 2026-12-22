@@ -1006,6 +1006,7 @@ Two simple calculations help to understand these figures:
     generation doubled. They took far longer, because for most of history births and
     deaths were nearly in balance. This shows that the size of the population today cannot
     be used to calculate the date of Adam; the rate of growth has changed too much.
+    Section 15.8 tests this with a simple model.
   - All who have ever lived. Demographers of the Population Reference Bureau estimate that
     about 117 billion human beings have been born in all, of whom the 8.3 billion living
     today are about 7%.
@@ -2110,6 +2111,62 @@ and that Adam and Eve were created in Paradise are matters of interpretation and
 Science does not show the special creation of Adam and Eve, and the genetic evidence by
 itself favours continuity. The author holds to it on the basis of the texts in section
 14.2.
+
+15.8 Could one pair have become today's population?
+---------------------------------------------------
+
+The view of sections 15.5 and 15.7 raises a simple question of numbers: could one pair,
+living 2.1 to 2.3 million years ago, have become the 8.3 billion people of today? The
+author's program population_model.py, part of the same collection, was written to test
+this. It counts people only; it says nothing about DNA or evolution.
+
+1. How the model works. It divides history into three stages: hunter-gatherers until
+10,000 BCE, farming until 1804, and the modern age until 2026. In the first stage the
+population cannot grow far beyond what the land can feed, there are good and bad times,
+and a disaster kills 50–95% of the people about once in 10,000 years. In a small family
+the number of children is a matter of chance, so the family can die out. Three known
+figures from section 7.3 set the model: those of 10,000 BCE, 1804 and 2026. Nine others,
+from 1 CE to 2011, were held back to test it.
+
+2. The results. Each starting point was run 100 times. The figures are the middle values
+of the runs that survived. The error shows by how many times the model typically misses
+the known figures of the years 1, 1000 and 1500; 1.0 would be perfect. All starting points
+used the same sets of random numbers, so the equal survival of the three pairs is one
+result, not three.
+
+  * Starting point | Families that survived | Population in 2026 | Error
+  * One pair, 2.3 million years ago | 21 of 100 | 8.0 billion | 1.88
+  * One pair, 2.1 million years ago | 21 of 100 | 8.5 billion | 1.99
+  * One pair, 300,000 years ago | 21 of 100 | 7.7 billion | 1.94
+  * 10,000 people, 2.3 million years ago | 100 of 100 | 8.0 billion | 1.91
+
+3. What it shows.
+
+  - One pair can be enough. Where the family survived its first generations, it reached a
+    population of today's order, even after disasters and after the long narrowing
+    proposed by Hu et al. (2023).
+  - Large families matter most at the beginning. With 2.6 grown children per couple, about
+    20% of families survive; with 4.2, about 67%. Both figures leave out the disasters.
+  - Growth was not steady. One unchanging rate from two people would give about 7.4
+    billion already in 10,000 BCE, when the real figure was about 4 million. For most of
+    history the population must have stayed small.
+
+4. What it does not show.
+
+  - It does not prove a first pair, or a date. A pair 300,000 years ago and a group of
+    10,000 people fit the known figures about equally well. The number of people today
+    cannot tell these beginnings apart, as section 7.3 also says.
+  - The 2026 figure is not evidence, because it was used to set the model.
+  - The model is rough. It gives nearly twice the known population between the years 1 and
+    1500.
+  - It rests on assumptions, such as how many hunter-gatherers the land could feed. It
+    also leaves out the harm that comes when close relatives have children together, which
+    would lower the chance of survival.
+
+The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million years ago
+could have become the humanity of today; the model does not prove that this happened. That
+a lone pair would often die out by chance is no objection from the side of faith, for the
+scriptures speak of a pair whom God guided and sustained, which no model can test.
 
 
 ==========================================================================================
