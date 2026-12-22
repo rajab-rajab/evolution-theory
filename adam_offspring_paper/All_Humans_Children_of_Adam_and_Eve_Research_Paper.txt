@@ -1814,27 +1814,36 @@ beings are all their descendants, while the earlier human-like beings, such as
 Australopithecus and Homo erectus, were creatures of the earth without the spirit (ruh),
 not children of Adam (section 15.2, question 1).
 
-1. The latest possible time. Genetic estimates place the separation of the Neanderthal
-line from the line of modern human beings about 550,000–765,000 years ago (Prüfer et al.,
-2014; Meyer et al., 2016), and fossils from Sima de los Huesos in Spain, about 430,000
-years old, already carry DNA of the Neanderthal line (Meyer et al., 2016). On the thesis
-the descent was earlier than this. The dates of mitochondrial Eve and Y-chromosomal Adam
+1. The latest possible time. The descent must be earlier than the separation of the
+Neanderthal line from the line of modern human beings, and there are two kinds of estimate
+for that separation. Genetic studies place it about 550,000–765,000 years ago (Prüfer et
+al., 2014; Meyer et al., 2016), and fossils from Sima de los Huesos in Spain, about
+430,000 years old, already carry DNA of the Neanderthal line (Meyer et al., 2016). A study
+of the shape of fossil skulls, including the reconstructed Yunxian 2 skull from China,
+about one million years old, places it much earlier, at about 1.38 million years ago (Feng
+et al., 2025). The two disagree, and the question is open. The author takes the earlier
+date as the limit, because a descent before 1.38 million years ago comes before the
+Neanderthals on either estimate. The dates of mitochondrial Eve and Y-chromosomal Adam
 (sections 12.6–12.7) are later and give no closer limit.
 
 2. The earliest possible time. If Homo erectus, which appears about 1.9 million years ago
-(section 11.2), was among the creatures of the earth, the descent was later than that.
-Between the two limits lies Homo antecessor, found at Atapuerca in Spain and dated to
-about 800,000–900,000 years ago, which some researchers place near the common ancestor of
-Neanderthals and modern human beings (Bermúdez de Castro et al., 1997).
+(section 11.2), was among the creatures of the earth, the descent was later than that. The
+two limits together give a window of about 1.4 to 1.9 million years ago. Homo antecessor,
+found at Atapuerca in Spain, dated to about 800,000–900,000 years ago and placed by some
+researchers near the common ancestor of Neanderthals and modern human beings (Bermúdez de
+Castro et al., 1997), lived after this window.
 
-3. A sign within the window. A first pair would be expected to leave a narrowing in the
-ancestral population. One study has proposed such a narrowing within this window: the
-ancestors of modern human beings fell to about 1,300 breeding individuals between about
-930,000 and 813,000 years ago, and remained few for about 117,000 years (Hu et al., 2023).
-Its authors suggested that the fusion that formed human chromosome 2, which modern human
+3. Is there a sign of a first pair? A first pair would be expected to leave a narrowing in
+the ancestral population. No such narrowing has been shown within this window. One study
+has proposed a later one: the ancestors of modern human beings fell to about 1,300
+breeding individuals between about 930,000 and 813,000 years ago, and remained few for
+about 117,000 years (Hu et al., 2023). On the present window this would be a hardship that
+befell the children of Adam long after the descent, not the mark of the first pair. Its
+authors suggested that the fusion that formed human chromosome 2, which modern human
 beings share with Neanderthals and Denisovans but not with the apes, may have taken place
-in that period; a fusion of this kind first occurs in a single individual. The finding is
-debated, and the number it gives is about 1,300, not two (section 11.4).
+in that period. If the Neanderthal line had already separated by 1.38 million years ago,
+the fusion must be older than that, and on the thesis it would have been present in Adam
+and Eve. The finding of a narrowing is itself debated (section 11.4).
 
 4. What would test it. Two people carry at most four copies of each part of the genome. A
 single pair at this time therefore requires that most of the older variation seen today
@@ -1850,15 +1859,18 @@ does for later mixing.
 
   * Evidence | What it gives
   * The Quran (14:9) | No date: the generations are known only to Allah
-  * Descent before the Neanderthals | No later than about 550,000–765,000 years ago
+  * Descent before the Neanderthals | Before about 1.38 million years ago (Feng et al.,
+      2025); the genetic estimates, 550,000–765,000 years, are later
   * Homo erectus among the creatures of the earth | Later than about 1.9 million years ago
-  * Population narrowing (Hu et al., 2023) | A possible sign about 813,000–930,000 years
-      ago
-  * Window | About 800,000 to 1,000,000 years ago, with large uncertainty
+  * Population narrowing (Hu et al., 2023) | About 813,000–930,000 years ago: after the
+      window, so not a sign of the first pair
+  * Window | About 1.4 to 1.9 million years ago, with large uncertainty
 
-The evidence therefore allows a window, not a date. On the author's assumptions it points
-to a period near a million years before the present. The exact time remains with Allah, as
-the verse says.
+The evidence therefore allows a window, not a date. On the author's assumptions it lies
+between about 1.4 and 1.9 million years before the present. Its later limit rests mainly
+on one recent study; if the genetic estimates prove right, a later descent, down to about
+765,000 years ago, would also be possible. The exact time remains with Allah, as the verse
+says.
 
 15.6 What a computer simulation shows
 -------------------------------------
@@ -2006,9 +2018,13 @@ the chimpanzees and gorillas:
     children of Adam had offspring with beings that this view calls animals. This is the
     hardest difficulty, and it remains open.
   - The date of the split is debated. A study of the Yunxian 2 skull from China places the
-    separation of the Neanderthal and modern human lines more than a million years ago, at
-    about 1.38 million years (Feng et al., 2025). If that is right, the window of section
-    15.5 must be moved earlier.
+    separation of the Neanderthal and modern human lines at about 1.38 million years ago
+    (Feng et al., 2025), while genetic studies place it at about 550,000–765,000 years
+    ago. The window of section 15.5, about 1.4 to 1.9 million years ago, comes before
+    both. But it places the descent close to the first appearance of Homo erectus, so that
+    the children of Adam would have shared the earth with it for more than a million
+    years, and no human remains or works are known from so early a time that can be told
+    apart from those of Homo erectus.
 
 5. What is science and what is faith. That living things share a common origin, that
 human-like beings lived before us, and that Neanderthals mixed with our ancestors are
@@ -2505,12 +2521,14 @@ Appendix C: A timeline of figures
   * about 7 million years | Oldest proposed hominins
   * about 3.2 million years | "Lucy" (Australopithecus afarensis)
   * about 1.9 million years | Homo erectus, spreading beyond Africa
-  * about 0.8–1 million years | The author's proposed window for the descent of Adam and
+  * about 1.4–1.9 million years | The author's proposed window for the descent of Adam and
       Eve (section 15.5)
+  * about 1.38 million years | Separation of the Neanderthal and modern human lines
+      (estimate from fossil skulls; Feng et al., 2025)
   * 813,000–930,000 years | Proposed narrowing of the ancestral population (Hu et al.,
       2023)
-  * 550,000–765,000 years | Separation of the Neanderthal and modern human lines
-      (estimate)
+  * 550,000–765,000 years | Separation of the Neanderthal and modern human lines (genetic
+      estimate)
   * about 300,000 years | Oldest Homo sapiens (Jebel Irhoud)
   * 150,000–200,000 years | "Mitochondrial Eve" (estimate)
   * 45,000–50,000 years | Main mixing with Neanderthals
