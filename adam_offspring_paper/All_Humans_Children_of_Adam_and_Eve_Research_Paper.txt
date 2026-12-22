@@ -1724,8 +1724,8 @@ for this thesis, as for every view that holds a special creation of Adam.
      successor", khalifa), held that beings had lived on the earth before Adam (al-Tabari
      reports this from Ibn 'Abbas about the jinn; others spoke of earlier creatures). The
      thesis does not require any particular identification of them. The author's own view,
-     set out in section 15.7, counts the Neanderthals among the children of Adam and draws
-     the line after Homo erectus.
+     set out in section 15.7, counts the Neanderthals among the children of Adam and
+     counts Homo erectus among the animals.
   2. The genetic likeness of human beings and apes. Biologists regard shared broken genes,
      shared viral insertions and the fused chromosome 2 as signs of common descent, not
      only of common design. The thesis must answer that the body made in Paradise from the
@@ -1810,7 +1810,7 @@ lengths that are assumed. What can be done is to set, on the author's thesis, a 
 an earliest possible time, and to look for signs within that window. The author follows
 option (a) of section 15.2, an early descent, and holds that Adam and Eve came to the
 earth before the Neanderthals. On this view Neanderthals, Denisovans and modern human
-beings are all their descendants, while the earlier human-like beings, such as
+beings are all their descendants, while the other human-like beings, such as
 Australopithecus and Homo erectus, were creatures of the earth without the spirit (ruh),
 not children of Adam (section 15.2, question 1).
 
@@ -1826,20 +1826,29 @@ date as the limit, because a descent before 1.38 million years ago comes before 
 Neanderthals on either estimate. The dates of mitochondrial Eve and Y-chromosomal Adam
 (sections 12.6–12.7) are later and give no closer limit.
 
-2. The earliest possible time. If Homo erectus, which appears about 1.9 million years ago
-(section 11.2), was among the creatures of the earth, the descent was later than that. The
-two limits together give a window of about 1.4 to 1.9 million years ago. Homo antecessor,
-found at Atapuerca in Spain, dated to about 800,000–900,000 years ago and placed by some
+2. The author's window. The ancestors of Neanderthals and Denisovans appear to have mixed
+with an older population, whose separation is estimated at between about 1.6 and 2.3
+million years ago, depending on how fast DNA is assumed to change (Rogers et al., 2020).
+The author holds that this population too was descended from Adam and Eve (section 15.7),
+so the descent must have come before its separation. The author therefore places the
+descent between 2.1 and 2.3 million years ago. This comes before the middle estimate of
+that separation, about 1.9 million years; if the oldest estimate, about 2.3 million, is
+right, only the early end of the window will serve. It is a working window, chosen because
+it agrees with the thesis; it is not a measurement. It falls after Australopithecus
+afarensis and the first members of the genus Homo, about 2.8 million years ago (section
+11.2), and before Homo erectus, whose oldest known skull, from Drimolen in South Africa,
+is about 1.95–2.04 million years old (Herries et al., 2020). Homo antecessor, found at
+Atapuerca in Spain, dated to about 800,000–900,000 years ago and placed by some
 researchers near the common ancestor of Neanderthals and modern human beings (Bermúdez de
-Castro et al., 1997), lived after this window.
+Castro et al., 1997), lived long after it.
 
 3. Is there a sign of a first pair? A first pair would be expected to leave a narrowing in
 the ancestral population. No such narrowing has been shown within this window. One study
 has proposed a later one: the ancestors of modern human beings fell to about 1,300
 breeding individuals between about 930,000 and 813,000 years ago, and remained few for
-about 117,000 years (Hu et al., 2023). On the present window this would be a hardship that
-befell the children of Adam long after the descent, not the mark of the first pair. Its
-authors suggested that the fusion that formed human chromosome 2, which modern human
+about 117,000 years (Hu et al., 2023). On the author's window this would be a hardship
+that befell the children of Adam long after the descent, not the mark of the first pair.
+Its authors suggested that the fusion that formed human chromosome 2, which modern human
 beings share with Neanderthals and Denisovans but not with the apes, may have taken place
 in that period. If the Neanderthal line had already separated by 1.38 million years ago,
 the fusion must be older than that, and on the thesis it would have been present in Adam
@@ -1853,24 +1862,28 @@ population geneticists disagree, pointing to gene variants, such as some immune 
 variants, that are older than a million years and are shared in part with the chimpanzees
 (Klein et al., 1998). The ancestors of Neanderthals and Denisovans also appear to have
 interbred with a much older human-like population that had separated about two million
-years ago (Rogers et al., 2020). On the thesis that population belonged to the creatures
-of the earth, and the thesis must account for this mixing, as option (b) of section 15.2
-does for later mixing.
+years ago (Rogers et al., 2020). Section 15.7 considers what this mixing means for the
+thesis.
 
   * Evidence | What it gives
   * The Quran (14:9) | No date: the generations are known only to Allah
   * Descent before the Neanderthals | Before about 1.38 million years ago (Feng et al.,
       2025); the genetic estimates, 550,000–765,000 years, are later
-  * Homo erectus among the creatures of the earth | Later than about 1.9 million years ago
-  * Population narrowing (Hu et al., 2023) | About 813,000–930,000 years ago: after the
-      window, so not a sign of the first pair
-  * Window | About 1.4 to 1.9 million years ago, with large uncertainty
+  * The older population as an early branch of Adam's family | Before about 1.6–2.3
+      million years ago (Rogers et al., 2020)
+  * Homo erectus among the creatures of the earth | Appears about 2 million years ago,
+      after the descent (Herries et al., 2020)
+  * Population narrowing (Hu et al., 2023) | About 813,000–930,000 years ago: long after
+      the descent, so not a sign of the first pair
+  * The author's window | 2.1 to 2.3 million years ago: a working window, with large
+      uncertainty
 
-The evidence therefore allows a window, not a date. On the author's assumptions it lies
-between about 1.4 and 1.9 million years before the present. Its later limit rests mainly
-on one recent study; if the genetic estimates prove right, a later descent, down to about
-765,000 years ago, would also be possible. The exact time remains with Allah, as the verse
-says.
+The evidence therefore does not give a date; it sets limits within which the author has
+chosen a window. On the author's assumptions the descent took place between 2.1 and 2.3
+million years before the present. If the older population was not of Adam's family, a
+later descent would also be possible, down to about 1.4 million years ago, or to about
+765,000 years ago if the genetic estimates of the Neanderthal separation prove right. The
+exact time remains with Allah, as the verse says.
 
 15.6 What a computer simulation shows
 -------------------------------------
@@ -1981,17 +1994,19 @@ which the descent came before the Neanderthal line separated.
 
 3. Homo erectus as the last animal stage. The author holds that life developed from a last
 universal common ancestor (LUCA) through a long evolution (section 17), and that among the
-human-like beings Homo erectus represents the last animal stage before Adam and Eve. Adam
-and Eve did not descend from it. This does not mean that evolution stopped there, or at
+human-like beings Homo erectus represents the last and highest animal stage. On the window
+of section 15.5, 2.1 to 2.3 million years ago, the animals that lived before Adam and Eve
+were Australopithecus and the first members of the genus Homo, such as Homo habilis; Homo
+erectus developed from the animals of the earth shortly after the descent. Adam and Eve
+did not descend from any of them. This does not mean that evolution stopped there, or at
 the chimpanzees and gorillas:
 
   - Other living things have continued to change, and still do (section 17.4).
   - The children of Adam also changed after the descent. On this view the differences
     between Neanderthals, Denisovans and modern human beings all arose within his family,
     as did later adaptations such as the digestion of milk by adults.
-  - Homo erectus did not vanish when Adam came. It survived in Java until about
-    117,000–108,000 years ago (Rizal et al., 2020), and so lived on the earth at the same
-    time as the children of Adam.
+  - Homo erectus lived on the earth at the same time as the children of Adam. It survived
+    in Java until about 117,000–108,000 years ago (Rizal et al., 2020).
 
   * Group | Place on the author's view
   * Plants, animals, apes | Creatures of the earth, through evolution
@@ -2013,20 +2028,63 @@ the chimpanzees and gorillas:
     800,000–900,000 years old, show a close relative of the family of modern human beings,
     Neanderthals and Denisovans, but probably one that branched off just before it (Welker
     et al., 2020). The standard does not settle whether it was human.
-  - Older mixing. If the ancestors of Neanderthals and Denisovans had children with a much
-    older population (Rogers et al., 2020), possibly related to Homo erectus, then
-    children of Adam had offspring with beings that this view calls animals. This is the
-    hardest difficulty, and it remains open.
-  - The date of the split is debated. A study of the Yunxian 2 skull from China places the
-    separation of the Neanderthal and modern human lines at about 1.38 million years ago
-    (Feng et al., 2025), while genetic studies place it at about 550,000–765,000 years
-    ago. The window of section 15.5, about 1.4 to 1.9 million years ago, comes before
-    both. But it places the descent close to the first appearance of Homo erectus, so that
-    the children of Adam would have shared the earth with it for more than a million
-    years, and no human remains or works are known from so early a time that can be told
-    apart from those of Homo erectus.
+  - Older mixing. The ancestors of Neanderthals and Denisovans appear to have had children
+    with a much older population (Rogers et al., 2020). If that population was not of
+    Adam's family, then children of Adam had offspring with beings that this view calls
+    animals. This is the hardest difficulty, and it is answered separately below.
+  - The dates are debated. A study of the Yunxian 2 skull from China places the separation
+    of the Neanderthal and modern human lines at about 1.38 million years ago (Feng et
+    al., 2025), while genetic studies place it at about 550,000–765,000 years ago. The
+    window of section 15.5, 2.1 to 2.3 million years ago, comes before both. But it is
+    also earlier than the oldest known Homo erectus. No human remains or works that can be
+    told apart from those of the animals of that age are known from so early a time, and
+    the children of Adam would have left no recognised trace for more than a million
+    years. Moreover, the beings that appear in the fossil record soon after that time are
+    the very ones that this view calls animals, and a critic may ask why they should not
+    be counted as Adam's children.
 
-5. What is science and what is faith. That living things share a common origin, that
+5. Did the children of Adam mix with animals? The mixing of Neanderthals and Denisovans
+with modern human beings raises no difficulty on this view, because all three are Adam's
+children. The question concerns the older population only. That the ancestors of the
+Neanderthals were Adam's children does not by itself rule out the mixing, since descent
+tells us who their forefathers were and not with whom they later had children. The genetic
+evidence for it is considerable: of eight models compared by Rogers et al. (2020), those
+without this mixing received no support, and a separate study found that about 1% of the
+Denisovan genome came from an unknown and very distant relative (Hubisz et al., 2020). But
+the population is known only from these traces. Its own DNA has not been recovered, and no
+fossil has been firmly linked to it.
+
+The author's answer has two parts:
+
+  - The older population was probably also of Adam's family. Its separation is dated to
+    about 1.9 million years ago (range 1.8–2.2 million), or about 2.3 million if DNA is
+    assumed to change more slowly, while a faster rate brings the lower end of the range
+    to about 1.6 million (Rogers et al., 2020). The author places the descent between 2.1
+    and 2.3 million years ago (section 15.5), before the middle estimate and, at its early
+    end, not later than the oldest. The older population may then have been an early
+    branch of the children of Adam and Eve, and the mixing took place within one human
+    family, not between human beings and animals.
+  - If it was not, the offspring were still human. They descended from Adam and Eve, and
+    the spirit is not carried in DNA: the hadith says that it is breathed into each child
+    in the womb (Bukhari 3208). A trace of other ancestry in the genome therefore does not
+    make a person less human. In that case, however, Adam and Eve would be ancestors of
+    all human beings without being their only ancestors in that remote age, which some
+    will find hard to reconcile with 4:1. For this reason the author prefers the first
+    answer.
+
+The first answer has a price, and it is not proved. Rogers et al. suggest that the older
+population may descend from the first settlers of Eurasia, such as those of Dmanisi in
+Georgia, about 1.85 million years ago. These are often classed as Homo erectus. If the
+suggestion is right, some of the early fossils given that name would belong to children of
+Adam, and the name alone would not show on which side of the line a fossil stands. The
+dates also rest on different assumptions: Rogers et al. take the Neanderthal line to have
+separated about 750,000 years ago, while section 15.5 also allows for the date of 1.38
+million years (Feng et al., 2025). If the earlier date is right, the separation of the
+older population would probably also have to be moved back, perhaps to a time before 2.3
+million years ago. The evidence allows the author's answer but does not establish it, and
+the texts do not mention the matter. Its full truth is known to Allah.
+
+6. What is science and what is faith. That living things share a common origin, that
 human-like beings lived before us, and that Neanderthals mixed with our ancestors are
 findings of science. Where the line between animal and human is drawn, who had the spirit,
 and that Adam and Eve were created in Paradise are matters of interpretation and faith.
@@ -2290,8 +2348,8 @@ sources:
   2. The fossil human-like beings. On this view, the human-like beings of the fossil
      record (section 11.2) belong to the evolution of animals on the earth, up to and
      including Homo erectus; the Neanderthals and Denisovans are counted among the
-     children of Adam (section 15.7). The earlier beings were not the ancestors of Adam,
-     as section 15.2 already suggested.
+     children of Adam (section 15.7). The other beings were not the ancestors of Adam, as
+     section 15.2 already suggested.
   3. The likeness between the human body and the animals. Adam's body was made from the
      earth from which the animals had come, and in the pattern that God had already used
      for the living things of the earth. A genetic likeness between human beings and
@@ -2527,9 +2585,9 @@ Appendix C: A timeline of figures
   * 3.5–3.7 billion years | Oldest signs of life
   * about 7 million years | Oldest proposed hominins
   * about 3.2 million years | "Lucy" (Australopithecus afarensis)
+  * 2.1–2.3 million years | The author's working window for the descent of Adam and Eve
+      (section 15.5)
   * about 1.9 million years | Homo erectus, spreading beyond Africa
-  * about 1.4–1.9 million years | The author's proposed window for the descent of Adam and
-      Eve (section 15.5)
   * about 1.38 million years | Separation of the Neanderthal and modern human lines
       (estimate from fossil skulls; Feng et al., 2025)
   * 813,000–930,000 years | Proposed narrowing of the ancestral population (Hu et al.,
@@ -2754,38 +2812,43 @@ Human evolution and genetics
      117,000–108,000 years ago. Nature 577, 381–385.
   80. Feng, X., et al. (2025). The phylogenetic position of the Yunxian cranium elucidates
      the origin of Homo longi and the Denisovans. Science 389, 1320–1324.
+  81. Hubisz, M. J., Williams, A. L., and Siepel, A. (2020). Mapping gene flow between
+     ancient hominins through demography-aware inference of the ancestral recombination
+     graph. PLoS Genetics 16, e1008895.
+  82. Herries, A. I. R., et al. (2020). Contemporaneity of Australopithecus, Paranthropus,
+     and early Homo erectus in South Africa. Science 368, eaaw7293.
 
 Plants, animals and the history of life
 ---------------------------------------
 
-  81. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
+  83. al-Jahiz. Kitab al-Hayawan, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi,
      1938–1945.
-  82. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
-  83. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
+  84. Ibn Miskawayh. al-Fawz al-Asghar. Beirut: Dar Maktabat al-Hayat.
+  85. Ikhwan al-Safa. Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'. Beirut: Dar Sadir,
      1957.
-  84. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
+  86. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
      (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441,
      714–718.
-  85. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
+  87. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
      fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  86. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
+  88. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
      whales in epicontinental remnant seas: new evidence from the early Eocene of
      Pakistan. Science 220, 403–406.
-  87. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
+  89. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
      origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  88. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
+  90. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
      Darwin's finches. Science 296, 707–711.
-  89. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
+  91. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
      the evolution of a key innovation in an experimental population of Escherichia coli.
      Proceedings of the National Academy of Sciences 105, 7899–7906.
-  90. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
+  92. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
      American Journal of Botany 37, 487–499.
-  91. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
+  93. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and
      Doebley, J. (2002). A single domestication for maize shown by multilocus
      microsatellite genotyping. Proceedings of the National Academy of Sciences 99,
      6080–6084.
-  92. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
+  94. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
      many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
-  93. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
+  95. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
      John Murray.
 
