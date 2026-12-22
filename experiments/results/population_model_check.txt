@@ -1,0 +1,7 @@
+PASS  same seed, same history: seed 3
+PASS  survival of one couple at 0.25%: model 0.0443, exact calculation 0.0440, allowed +/-0.0058
+PASS  survival of one couple at 1.00%: model 0.2120, exact calculation 0.2126, allowed +/-0.0116
+PASS  survival of one couple at 3.00%: model 0.6801, exact calculation 0.6858, allowed +/-0.0131
+PASS  a shrinking family always dies out: 0 of 500 survived
+PASS  ceiling meets the set figures: 4 million, 1 billion
+PASS  steady growth ends at today's figure: 8.3 billion

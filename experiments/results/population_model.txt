@@ -1,0 +1,55 @@
+1. CHANCE THAT ONE COUPLE'S FAMILY SURVIVES (4,000 trials, no disasters)
+   growth 0.25% a year (2.1 grown children per couple): 4%
+   growth 0.50% a year (2.3 grown children per couple): 9%
+   growth 1.00% a year (2.6 grown children per couple): 20%
+   growth 2.00% a year (3.3 grown children per couple): 46%
+   growth 3.00% a year (4.2 grown children per couple): 67%
+
+2. ONE STEADY GROWTH RATE from 2 people (no stages)
+   10,000 BCE: 7.39 billion  (known: about 4 million)
+   error factor: before 1804 26.0, after 1804 2.3
+
+3. THREE STAGES (100 runs each; middle value of the surviving runs)
+
+   A pair, 2.3 Ma, gradual ceiling
+      families that survived: 21 of 100
+      10,000 BCE: 4.03 million; 1: 425 million; 1000: 594 million; 1500: 824 million; 1804: 929 million; 1927: 2.99 billion; 1999: 6.05 billion; 2026: 7.79 billion
+      error factor on held-back figures: before 1804 1.88, after 1804 1.27
+      fewest people after the first 5,000 years: 2,053
+      long-term breeding size (harmonic mean x 0.33): 14,089  (DNA studies: roughly 10,000)
+
+   B pair, 2.3 Ma, late ceiling
+      families that survived: 21 of 100
+      10,000 BCE: 4.01 million; 1: 419 million; 1000: 601 million; 1500: 835 million; 1804: 952 million; 1927: 3 billion; 1999: 6.16 billion; 2026: 7.99 billion
+      error factor on held-back figures: before 1804 1.88, after 1804 1.27
+      fewest people after the first 5,000 years: 1,227
+      long-term breeding size (harmonic mean x 0.33): 6,561  (DNA studies: roughly 10,000)
+
+   C pair, 2.3 Ma, late + squeeze
+      families that survived: 21 of 100
+      10,000 BCE: 3.97 million; 1: 402 million; 1000: 619 million; 1500: 868 million; 1804: 910 million; 1927: 2.92 billion; 1999: 5.85 billion; 2026: 7.57 billion
+      error factor on held-back figures: before 1804 1.89, after 1804 1.24
+      fewest people after the first 5,000 years: 311
+      long-term breeding size (harmonic mean x 0.33): 5,266  (DNA studies: roughly 10,000)
+
+   D pair, 2.1 Ma, late ceiling
+      families that survived: 21 of 100
+      10,000 BCE: 3.97 million; 1: 428 million; 1000: 696 million; 1500: 875 million; 1804: 1.02 billion; 1927: 3.41 billion; 1999: 6.81 billion; 2026: 8.48 billion
+      error factor on held-back figures: before 1804 1.99, after 1804 1.37
+      fewest people after the first 5,000 years: 1,227
+      long-term breeding size (harmonic mean x 0.33): 6,381  (DNA studies: roughly 10,000)
+
+   E pair, 0.3 Ma, late ceiling
+      families that survived: 21 of 100
+      10,000 BCE: 3.89 million; 1: 399 million; 1000: 668 million; 1500: 760 million; 1804: 921 million; 1927: 2.98 billion; 1999: 5.82 billion; 2026: 7.69 billion
+      error factor on held-back figures: before 1804 1.94, after 1804 1.25
+      fewest people after the first 5,000 years: 1,799
+      long-term breeding size (harmonic mean x 0.33): 2,128  (DNA studies: roughly 10,000)
+
+   F 10,000 people, 2.3 Ma, late
+      families that survived: 100 of 100
+      10,000 BCE: 3.8 million; 1: 412 million; 1000: 656 million; 1500: 832 million; 1804: 962 million; 1927: 3.11 billion; 1999: 6.26 billion; 2026: 7.99 billion
+      error factor on held-back figures: before 1804 1.91, after 1804 1.28
+      fewest people after the first 5,000 years: 1,213
+      long-term breeding size (harmonic mean x 0.33): 9,626  (DNA studies: roughly 10,000)
+

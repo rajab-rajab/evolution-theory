@@ -137,3 +137,19 @@ python evolve_formula.py --data experiments/results/lines_vs_population.csv
 Raw data: `results/lines_vs_population.csv` (columns `females`, `generations`).
 
 Summary of that run: `results/lines_vs_population.txt`. The mother-lines meet further back in larger populations (about 20 generations with 50-60 females, 35-50 with about 115, 100-150 with about 330). At width 40 the lines often had not met in 8000 steps, so its few readings are biased low. Without width 40, a straight line `generations = 0.35 x females` fits slightly better than the formula `evolve_formula.py` evolved (`sqrt(females) x log(females)`, errors 0.52 and 0.55); with it, the evolved formula fits better (0.50 against 0.58). The data are too noisy to decide between them. Both are far below the ideal-population value of 2 x females, because a few mothers leave many children.
+
+## Population model - can one pair become 8.3 billion?
+
+```
+python population_model.py --check
+python population_model.py --runs 100 --csv experiments/results/population_model_runs.csv
+```
+
+Raw output: `results/population_model_check.txt`, `results/population_model.txt`, `results/population_model_runs.csv` (seed 1).
+
+- **Set by hand:** the 10,000 BCE, 1804 and 2026 populations; the hunter-gatherer ceiling, growth limit, disasters and breeding share are assumptions. All were fixed before the first run.
+- **Held back for scoring:** nine other known figures, from 1 CE to 2011.
+- **Result:** possible, not proved. A pair at 2.3, 2.1 or 0.3 million years ago, and a group of 10,000, all give nearly the same error, so the head counts cannot tell them apart.
+- **Weakness:** the model gives nearly twice the known population between 1 CE and 1500.
+- **Read with care:** scenarios A to E use the same random seeds, so their equal survival (21 of 100) is one result, not five.
+- **Changed after the first trial run:** the survival check only. It compared the model with a theory that ignored the need for a man; it now uses an exact calculation. The model's rules were not changed.
