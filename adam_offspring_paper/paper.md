@@ -886,6 +886,8 @@ The Neanderthals and Denisovans are included for a clear reason: they and the an
 - **Works.** It made well-shaped hand axes and spread from Africa to Georgia, China and Java. A shell from Trinil in Java, about 500,000 years old, bears an engraved pattern attributed to it (Joordens et al., 2015).
 - **Kinship.** If it had children with the ancestors of the Denisovans, as some evidence suggests (point 5 below), it belonged to one family with them.
 
+The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings. The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it.
+
 This does not mean that evolution stopped with Adam, or at the chimpanzees and gorillas:
 
 - Other living things have continued to change, and still do (section 17.4).
