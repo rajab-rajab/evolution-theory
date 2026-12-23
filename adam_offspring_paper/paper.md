@@ -886,7 +886,7 @@ The Neanderthals and Denisovans are included for a clear reason: they and the an
 - **Works.** It made well-shaped hand axes and spread from Africa to Georgia, China and Java. A shell from Trinil in Java, about 500,000 years old, bears an engraved pattern attributed to it (Joordens et al., 2015).
 - **Kinship.** If it had children with the ancestors of the Denisovans, as some evidence suggests (point 5 below), it belonged to one family with them.
 
-The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings. The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it.
+The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings (for example, Asfaw et al., 2002; Indriati et al., 2011). The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it.
 
 This does not mean that evolution stopped with Adam, or at the chimpanzees and gorillas:
 
@@ -1375,19 +1375,21 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 83. Fu, Q., et al. (2026). Enamel proteins from six *Homo erectus* specimens across China. *Nature*, doi:10.1038/s41586-026-10478-8.
 84. Tu, H., et al. (2026). The oldest in situ *Homo erectus* crania in eastern Asia: the Yunxian site dates to ~1.77 Ma. *Science Advances* 12, eady2270.
 85. Joordens, J. C. A., et al. (2015). *Homo erectus* at Trinil on Java used shells for tool production and engraving. *Nature* 518, 228–231.
+86. Asfaw, B., et al. (2002). Remains of *Homo erectus* from Bouri, Middle Awash, Ethiopia. *Nature* 416, 317–320.
+87. Indriati, E., et al. (2011). The age of the 20 meter Solo River terrace, Java, Indonesia and the survival of *Homo erectus* in Asia. *PLoS ONE* 6, e21562.
 
 ### Plants, animals and the history of life
 
-86. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
-87. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
-88. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
-89. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-90. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-91. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-92. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-93. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-94. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-95. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-96. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
-97. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
-98. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+88. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
+89. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
+90. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
+91. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+92. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+93. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+94. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+95. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+96. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+97. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+98. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
+99. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+100. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.

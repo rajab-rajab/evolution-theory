@@ -941,7 +941,7 @@ Homo erectus	مجهول: لم يُستخرج منه حمض نووي
   - الأعمال. فقد صنع فؤوسًا يدوية حسنة الشكل، وانتشر من إفريقيا إلى جورجيا والصين وجاوة. وتحمل صدفة من Trinil في جاوة، عمرها نحو 500 ألف سنة، نقشًا محفورًا يُنسب إليه (Joordens et al., 2015).
   - القرابة. فإن كان قد أنجب مع أسلاف الدينيسوفيين، كما تشير بعض الأدلة (النقطة 5 فيما يلي)، فهو وإياهم من عائلة واحدة.
 
-ويرى المؤلف أيضًا أن Homo erectus يقع في الخط المباشر للعائلة: فالفروع اللاحقة، أي النياندرتال والدينيسوفيون والبشر المحدثون، تحدّرت من جزء من جماعته، وبقيت جماعات أخرى منه منفصلة، كما في جاوة. وكثير من العلماء أيضًا يعدّون Homo erectus، أو قريبًا وثيقًا له، من أسلاف البشر اللاحقين. غير أن الخط الدقيق موضع نقاش، ولم يُستخرج من Homo erectus حمض نووي يُختبر به ذلك.
+ويرى المؤلف أيضًا أن Homo erectus يقع في الخط المباشر للعائلة: فالفروع اللاحقة، أي النياندرتال والدينيسوفيون والبشر المحدثون، تحدّرت من جزء من جماعته، وبقيت جماعات أخرى منه منفصلة، كما في جاوة. وكثير من العلماء أيضًا يعدّون Homo erectus، أو قريبًا وثيقًا له، من أسلاف البشر اللاحقين (مثلًا: Asfaw et al., 2002; Indriati et al., 2011). غير أن الخط الدقيق موضع نقاش، ولم يُستخرج من Homo erectus حمض نووي يُختبر به ذلك.
 
 ولا يعني هذا أن التطور توقف عند آدم، ولا عند الشمبانزي والغوريلا:
 
@@ -1452,21 +1452,23 @@ N = 0.5 × P × c
   81- Fu, Q., et al. (2026). Enamel proteins from six Homo erectus specimens across China. Nature, doi:10.1038/s41586-026-10478-8.
   82- Tu, H., et al. (2026). The oldest in situ Homo erectus crania in eastern Asia: the Yunxian site dates to ~1.77 Ma. Science Advances 12, eady2270.
   83- Joordens, J. C. A., et al. (2015). Homo erectus at Trinil on Java used shells for tool production and engraving. Nature 518, 228–231.
+  84- Asfaw, B., et al. (2002). Remains of Homo erectus from Bouri, Middle Awash, Ethiopia. Nature 416, 317–320.
+  85- Indriati, E., et al. (2011). The age of the 20 meter Solo River terrace, Java, Indonesia and the survival of Homo erectus in Asia. PLoS ONE 6, e21562.
 
 النبات والحيوان وتاريخ الحياة
 ------------------------------
 
-  84- الجاحظ. كتاب الحيوان، تحقيق عبد السلام محمد هارون. القاهرة: مصطفى البابي الحلبي، 1938–1945.
-  85- ابن مسكويه. الفوز الأصغر. بيروت: دار مكتبة الحياة.
-  86- إخوان الصفا. رسائل إخوان الصفاء وخلان الوفاء. بيروت: دار صادر، 1957.
-  87- Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
-  88- Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  89- Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
-  90- Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  91- Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
-  92- Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
-  93- Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
-  94- Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. Proceedings of the National Academy of Sciences 99, 6080–6084.
-  95- Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
-  96- Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London: John Murray.
+  86- الجاحظ. كتاب الحيوان، تحقيق عبد السلام محمد هارون. القاهرة: مصطفى البابي الحلبي، 1938–1945.
+  87- ابن مسكويه. الفوز الأصغر. بيروت: دار مكتبة الحياة.
+  88- إخوان الصفا. رسائل إخوان الصفاء وخلان الوفاء. بيروت: دار صادر، 1957.
+  89- Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
+  90- Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
+  91- Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
+  92- Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
+  93- Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
+  94- Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
+  95- Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
+  96- Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. Proceedings of the National Academy of Sciences 99, 6080–6084.
+  97- Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
+  98- Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London: John Murray.
 
