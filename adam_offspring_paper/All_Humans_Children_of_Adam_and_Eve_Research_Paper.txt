@@ -2163,10 +2163,57 @@ result, not three.
     also leaves out the harm that comes when close relatives have children together, which
     would lower the chance of survival.
 
+5. A proof by formula that one pair is enough. The same question can be answered with a
+short calculation. If each couple raises c children who have families of their own, the
+population is multiplied by c ÷ 2 in every generation. Starting from two people, the
+population after g generations is therefore:
+
+      P = 2 × (c ÷ 2)^g
+
+and the number of generations needed to reach a population P is:
+
+      g = ln(P ÷ 2) ÷ ln(c ÷ 2)
+
+With four such children per couple, 32 generations give 2 × 2^32 = 8,589,934,592 people,
+more than are alive today. The timeline of section 15.5 needs far smaller families. The
+table starts from one pair 2.2 million years ago and counts 25 years to a generation:
+
+  * Stage | Generations | Children per couple (c) | Population at the end
+  * Hunter-gatherers, to 10,000 BCE | 87,519 | 2.0003 | 4 million
+  * Farming, to 1804 | 472 | 2.024 | 1 billion
+  * Modern age, to 2026 | 8.9 | 2.54 | 8.3 billion
+
+The values of c were worked out from the known populations, so the last figure is not a
+separate test. What the calculation proves is that one pair is sufficient, with an average
+of barely more than two such children per couple. It is an average only: it leaves out the
+chance that a small family dies out, which the model above includes.
+
+6. The same rule found by the evolution program. The author's program evolve_formula.py
+(section 15.6) was given 40 examples of simulated populations, each with the size of its
+next generation, and was not told the rule. Ten examples were held back to test the
+result. Five of six runs found essentially the same rule:
+
+      Next population = 0.5 × P × c
+
+This is the formula of point 5, one generation at a time. Applied again and again from two
+people, the best run gives the same figures as the formula:
+
+  * Children per couple (c) | Generations | Formula | Best run
+  * 4 | 32 | 8.59 billion | 8.59 billion
+  * 3 | 55 | 9.68 billion | 9.68 billion
+  * 2.6 | 84 | 7.45 billion | 7.45 billion
+
+Three of the six runs came within 1% of these figures. In two others small errors built up
+over the generations, and they gave 3.2 to 6.8 billion; the sixth found a wrong rule. A
+harder test, in which the program had to find the whole formula in one step, failed in all
+six runs. The examples came from simulated families that follow this rule, so the program
+rediscovered the rule; it did not find new evidence about history.
+
 The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million years ago
-could have become the humanity of today; the model does not prove that this happened. That
-a lone pair would often die out by chance is no objection from the side of faith, for the
-scriptures speak of a pair whom God guided and sustained, which no model can test.
+could have become the humanity of today; neither the model nor the formula proves that
+this happened. That a lone pair would often die out by chance is no objection from the
+side of faith, for the scriptures speak of a pair whom God guided and sustained, which no
+model can test.
 
 
 ==========================================================================================
