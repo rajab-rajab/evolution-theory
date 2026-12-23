@@ -61,7 +61,12 @@ other Muslim positions, and states what it explains, what questions it must answ
 what science can and cannot test. It also gives the author's view that plants and animals,
 unlike the first human pair, came into being on the earth through evolution, a gradual
 development over hundreds of millions of years by the laws that God placed in nature,
-which prepared the earth for the descent of Adam and Eve.
+which prepared the earth for the descent of Adam and Eve. On the author's view the descent
+took place between about 2.1 and 2.3 million years ago, before Homo erectus appeared, and
+Homo erectus, the Neanderthals, the Denisovans and modern human beings are all counted
+among the children of Adam and Eve. This is a working window, not a measured date. A
+formula and a computer model show that one pair could have become the population of today;
+they do not prove that this happened.
 
 Keywords: Adam, Eve, Hawwa', children of Adam (bani Adam), single soul (nafs wahida),
 unity of humankind, Paradise, the garden, descent (hubut), creation in stages (atwar),
@@ -112,7 +117,12 @@ The paper argues three things:
      Paradise, where Adam was "fashioned" (Sahih Muslim 2611). The human pair came down to
      the earth complete. On this thesis, the development (evolution) that produced the
      first human beings happened in Paradise, and the development that has happened on the
-     earth since then is the spreading and diversifying of their children.
+     earth since then is the spreading and diversifying of their children. The author
+     places the descent between about 2.1 and 2.3 million years ago, as a working window
+     and not a measured date (section 15.5), counts Homo erectus, the Neanderthals and the
+     Denisovans, together with modern human beings, among the children of Adam and Eve
+     (section 15.7), and shows that in terms of numbers one pair could have become the
+     population of today (section 15.8).
 
 1.3 Relation to the other papers in this collection
 ---------------------------------------------------
@@ -1189,7 +1199,7 @@ human-like beings (hominins) that are not modern human beings:
   * Australopithecus afarensis ("Lucy") | 3.9–2.9 million years | Ethiopia, Tanzania;
       upright walking, small brain (about 450 cc)
   * Early Homo (H. habilis) | 2.8–1.5 million years | East Africa; stone tools
-  * Homo erectus | 1.9 million – about 110,000 years | Africa, Asia (Java, China),
+  * Homo erectus | about 2 million – about 110,000 years | Africa, Asia (Java, China),
       Georgia; spread beyond Africa
   * Homo heidelbergensis | about 700,000–200,000 years | Africa and Europe
   * Neanderthals (H. neanderthalensis) | about 400,000–40,000 years | Europe, West and
@@ -1718,15 +1728,16 @@ An honest presentation must also state the questions that the scientific evidenc
 for this thesis, as for every view that holds a special creation of Adam.
 
   1. The fossil hominins. If Adam was made in Paradise and descended complete, what were
-     the human-like beings of the fossil record, from Australopithecus to Homo erectus and
-     the Neanderthals? On the thesis, they were creatures of the earth, made by God, which
-     lived and died before or alongside the children of Adam, but were not Adam's
-     ancestors. Some classical scholars, interpreting 2:30 ("I am placing on the earth a
-     successor", khalifa), held that beings had lived on the earth before Adam (al-Tabari
-     reports this from Ibn 'Abbas about the jinn; others spoke of earlier creatures). The
-     thesis does not require any particular identification of them. The author's own view,
-     set out in section 15.7, counts Homo erectus, the Neanderthals and the Denisovans
-     among the children of Adam.
+     the human-like beings of the fossil record, such as Australopithecus, Homo erectus
+     and the Neanderthals? The author's answer, set out in section 15.7, divides them into
+     two groups. The earlier ones, such as Australopithecus and Homo habilis, were
+     creatures of the earth, made by God, which lived and died before or alongside the
+     children of Adam, but were not Adam's ancestors. Homo erectus, the Neanderthals and
+     the Denisovans are counted among his children. Some classical scholars, interpreting
+     2:30 ("I am placing on the earth a successor", khalifa), held that beings had lived
+     on the earth before Adam (al-Tabari reports this from Ibn 'Abbas about the jinn;
+     others spoke of earlier creatures). The thesis does not require any particular
+     identification of them.
   2. The genetic likeness of human beings and apes. Biologists regard shared broken genes,
      shared viral insertions and the fused chromosome 2 as signs of common descent, not
      only of common design. The thesis must answer that the body made in Paradise from the
@@ -2560,7 +2571,7 @@ including in South Asia, this teaching remains urgent.
   1. "Science has proved that there was no Adam and Eve." Science cannot observe the first
      human pair. Genetics shows that the whole of our DNA did not pass through two people
      in the recent past, but it allows that all living people are genealogical descendants
-     of one pair, and an early single pair is still debated (sections 11.4, 12.7).
+     of one pair, and an early single pair is still debated (sections 11.4, 12.8).
   2. "Mitochondrial Eve is the Eve of scripture." She is not; she is the most recent
      common ancestor on the mother-to-mother line only (section 12.6).
   3. "The different races have different origins." This was the theory of polygenism, now
@@ -2621,10 +2632,15 @@ earth from the whole earth, carried through the stages the Quran describes, shap
 the spirit and knowledge, and paired, so that the human pair came down to the earth
 complete. The plants and animals, on the author's view, came into being in a different
 way: on the earth, through a long evolution by the laws that God placed in nature, which
-prepared the earth as a dwelling for the human pair. On this view, the "evolution" that
-produced the first human beings is the work of God in Paradise, and the history of
-humanity on the earth is the story of their children, spreading out from one pair into
-"peoples and tribes, that you may know one another" (49:13).
+prepared the earth as a dwelling for the human pair. The author places the descent between
+about 2.1 and 2.3 million years ago and counts Homo erectus, the Neanderthals, the
+Denisovans and modern human beings among the children of Adam and Eve. This is a working
+view, not a measurement, and section 15.7 states its difficulties. Calculation shows that
+one pair is enough to give the population of today, though it cannot prove that this
+happened (section 15.8). On this view, the "evolution" that produced the first human
+beings is the work of God in Paradise, and the history of humanity on the earth is the
+story of their children, spreading out from one pair into "peoples and tribes, that you
+may know one another" (49:13).
 
 
 ==========================================================================================
@@ -2710,7 +2726,7 @@ Appendix C: A timeline of figures
   * about 3.2 million years | "Lucy" (Australopithecus afarensis)
   * 2.1–2.3 million years | The author's working window for the descent of Adam and Eve
       (section 15.5)
-  * about 1.9 million years | Homo erectus, spreading beyond Africa
+  * about 2 million years | Homo erectus appears, and soon spreads beyond Africa
   * about 1.38 million years | Separation of the Neanderthal and modern human lines
       (estimate from fossil skulls; Feng et al., 2025)
   * 813,000–930,000 years | Proposed narrowing of the ancestral population (Hu et al.,
