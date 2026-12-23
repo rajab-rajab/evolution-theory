@@ -1011,6 +1011,10 @@ The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million
 
 The tree shows the author's view, which rests on faith as well as on fossils; most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair. It is not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. *Australopithecus* and *Homo habilis* are left out, because the author counts them as creatures of the earth, and the place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open.
 
+**8. The three lines from Noah to 1973.** After the Flood, on the author's view, only the offspring of Noah's three sons continued (section 2.6). Figures 2, 3 and 4 follow one line through each of them, Sam, Ham and Yafith, down to a person born in 1973. The top of each figure comes from the Quran, hadith, the Bible and tradition. The names below each son are from Genesis 10 and 11; Abraham, Ishmael and Isaac are named in the Quran as well. Then comes a gap, because neither the number nor the names of the generations are known. The last five generations, born from the 1870s to 1973, are a simulated example: a program invented the people and their birth years. All three figures draw on one list of names, so no name points to a nation.
+
+The figures show what such a line could look like. They do not prove anyone's descent, and they give no date for Noah (section 12.7). Each follows only the line from father to son, while everyone has many other lines through mothers. The three lines are those of three brothers and not three ranks of people: the noblest in the sight of Allah is the most righteous (49:13).
+
 ## 16. Evidence from nature: the signs
 
 The Quran repeatedly calls on its readers to look at the signs (*ayat*) in creation. Several of them bear on the subject of this paper.
@@ -1020,6 +1024,13 @@ The Quran repeatedly calls on its readers to look at the signs (*ayat*) in creat
 - **The fingerprint.** "Yes, We are able to restore even his fingertips" (75:4). No two people, not even identical twins, have the same fingerprints. Each of the billions of the children of Adam is unique, yet all are of one kind.
 - **The womb.** The stages of the embryo (23:12–14; 22:5) are the same in every human being of every people.
 - **Language.** There are about 7,000 languages in the world. Every child of every people can learn any of them, and all of them share deep features of structure. The Quran places the teaching of the names (2:31) at the beginning of human history, and the diversity of languages among the signs (30:22).
+
+![**Figure 2.** From Noah to 1973 through Sam. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Sam_to_1973.png)
+
+![**Figure 3.** From Noah to 1973 through Ham. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Ham_to_1973.png)
+
+![**Figure 4.** From Noah to 1973 through Yafith. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Yafith_to_1973.png)
+
 - **Human universals.** The anthropologist Donald Brown (1991) listed hundreds of features found in every known human society: language, music, marriage and family, mourning the dead, ideas of right and wrong, generosity, a sense of the sacred, and many more. Every people on the earth shares one human nature, the *fitra* (30:30).
 - **The return to the earth.** "From it We created you, and into it We return you, and from it We will bring you out another time" (20:55). The body returns to the elements of the earth from which it was made.
 
@@ -1234,6 +1245,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | Genesis 4:1–2, 25 | Cain, Abel and Seth |
 | Genesis 5:1–5 | The generations of Adam; 930 years |
 | Genesis 9:19; 10:32 | The nations from the sons of Noah |
+| Genesis 10:2–24; 11:12–26 | The descendants of Japheth, Ham and Shem; from Shem to Abraham (Figures 2 to 4) |
 | Deuteronomy 32:8 | "When he separated the sons of Adam" |
 | 1 Chronicles 1:1 | "Adam, Sheth, Enosh" |
 | Malachi 2:10 | "Have we not all one father?" |

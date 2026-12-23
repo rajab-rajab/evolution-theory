@@ -1,7 +1,9 @@
 """Three simulated family trees, one for each son of Noah, up to an invented person born in 1973,
 and an overview page that sets the three side by side.
 
-    python build_noah_sons_trees.py [en ur ar]
+    python build_noah_sons_trees.py [en ur ar] [--figure]
+
+--figure makes only the versions for the paper (Figure_Noah_Tree_*.png): larger text, without title and notes.
 
 Top of each tree: names from the Quran, hadith, Bible and tradition. Early names: Genesis 10-11
 (checked against the World English Bible, Smith and Van Dyke in Arabic, and the Urdu Geo Version).
@@ -170,11 +172,20 @@ h1{margin:0;font-size:33px;color:var(--c)}.sub{margin:3px 0 12px;font-size:17px}
 .cols{display:flex;width:100%;gap:16px}.col{flex:1 1 0;display:flex;flex-direction:column;align-items:center}.col .b{width:100%}
 """
 
+# the figure for the paper: as tall as Figure 1, with the largest text that fits and longer lines to fill the page
+FIG_H = 1469
+FIG_CSS = CSS.replace("1500px", f"{FIG_H}px") + """h1,.notes p{display:none}.sub{margin:0 0 10px;white-space:nowrap;max-width:100%}.gap{text-wrap:balance}.notes{border:0;padding:12px 0 0}.b span{text-wrap:balance}
+#p>.v{flex:1 0 16px;max-height:34px}#p>.gv{flex:1 0 16px;max-height:34px}.gv .v{height:100%}
+"""
+FIT = ("<script>(()=>{let p=document.getElementById('p'),z=1.6,bad=()=>p.scrollHeight>p.clientHeight||[...document.querySelectorAll('.b,.gap,.key,.sub')]"
+       ".some(d=>d.scrollWidth>d.clientWidth+2||(d.matches('.b,.gap')&&d.scrollHeight>d.clientHeight+3));"
+       "do{z-=.01;document.body.style.setProperty('--z',z)}while(z>1&&bad());document.body.dataset.z=z.toFixed(2)})()</script>")
+
 V, DOT = "<div class='v'></div>", "<div class='v dot'></div>"
 GV = f"<div class='gv'>{V}</div>"
 
 
-def html(k, title, body, c, tint, zoom):
+def html(k, title, body, c, tint, zoom, fig=False):
     t = T[k]
     check = ("<script>(()=>{let p=document.getElementById('p'),o=[];if(p.scrollHeight>p.clientHeight)o.push('page '+p.scrollHeight+'>'+p.clientHeight);"
              "document.querySelectorAll('.b,.gap').forEach(d=>{if(d.scrollWidth>d.clientWidth+2||d.scrollHeight>d.clientHeight+3)o.push(d.innerText.slice(0,20))});"
@@ -183,8 +194,8 @@ def html(k, title, body, c, tint, zoom):
     if k != "en":       # number ranges such as 11:42–43 keep their order inside right-to-left text
         body = re.sub(r"\d[\d:]*–\d+", lambda m: f"<bdi dir='ltr'>{m.group(0)}</bdi>", body)
     sub = f"<b>{t['tag']}</b> &nbsp; {t['sub']}"
-    return (f"<!DOCTYPE html><html lang='{k}' dir='{'ltr' if k == 'en' else 'rtl'}'><head><meta charset='utf-8'><title>{title}</title><style>{CSS}</style></head>"
-            f"<body style=\"--c:{c};--t:{tint};--z:{zoom};--f:{t['font']};--lh:{t['lh']};--ws:{t['ws']}\"><div id='p'><h1>{title}</h1><div class='sub'>{sub}</div>{body}</div>{check}</body></html>")
+    return (f"<!DOCTYPE html><html lang='{k}' dir='{'ltr' if k == 'en' else 'rtl'}'><head><meta charset='utf-8'><title>{title}</title><style>{FIG_CSS if fig else CSS}</style></head>"
+            f"<body style=\"--c:{c};--t:{tint};--z:{zoom};--f:{t['font']};--lh:{t['lh']};--ws:{t['ws']}\"><div id='p'><h1>{title}</h1><div class='sub'>{sub}</div>{body}</div>{FIT if fig else ''}{check}</body></html>")
 
 
 def two(cls, pair):
@@ -206,7 +217,7 @@ def born(t, name, year):
     return t["born"].format(n=(t["people_names"] or {}).get(name, name), y=year)
 
 
-def tree(k, name):
+def tree(k, name, fig=False):
     t, s = T[k], SONS[name]
     n, fam = t["name"][name], simulate(s["seed"])
     kids = "".join(f"<div><u></u><div class='b g'><b>{a}</b>" + (f"<span>{x}</span>" if x else "") + "</div><s></s></div>" for a, x in t["kids"][name])
@@ -226,7 +237,7 @@ def tree(k, name):
         body += (GV if i else "") + f"<div class='gen'><div class='l'>{t['label'][i]}</div><div class='b {cls}'><div>{who}</div></div><div class='o'>{side}</div></div>"
     fill = dict(n=n, ref=s["ref"], g11=t["g11"] if name == "Sam" else "", people=t["people"][name])
     body += notes(t, [x.format(**fill) for x in t["notes"]], " g'")
-    return html(k, t["title"].format(n=n), body, s["colour"], s["tint"], t["zoom"])
+    return html(k, t["title"].format(n=n), body, s["colour"], s["tint"], t["zoom"], fig)
 
 
 def overview(k):
@@ -273,17 +284,19 @@ def make(job):
         time.sleep(0.3)
     edge(tmp / "dom.txt", b"</html>", "--dump-dom")
     dom = (tmp / "dom.txt").read_text(encoding="utf-8", errors="replace")
-    pdf = HERE / (name + ".pdf")
+    pdf = (tmp if name.startswith("Figure") else HERE) / (name + ".pdf")
     edge(pdf, b"%%EOF", f"--print-to-pdf={pdf}", "--no-pdf-header-footer")
     subprocess.run(["pdftoppm", "-r", "192", "-singlefile", "-png", str(pdf), str(HERE / name)], check=True)
-    return name, dom.split('data-r="')[1].split('"')[0] if 'data-r="' in dom else "not checked"
+    zoom = "zoom " + dom.split('data-z="')[1].split('"')[0] + " | " if 'data-z="' in dom else ""
+    return name, zoom + dom.split('data-r="')[1].split('"')[0] if 'data-r="' in dom else "not checked"
 
 
 if __name__ == "__main__":
-    jobs = []
-    for k in sys.argv[1:] or list(T):
-        jobs += [("Noah_Three_Sons_Overview_to_1973" + T[k]["suffix"], overview(k))]
-        jobs += [(f"Noah_Tree_{n}_to_1973{T[k]['suffix']}", tree(k, n)) for n in SONS]
-    with ThreadPoolExecutor(2) as pool:
+    jobs, fig = [], "--figure" in sys.argv
+    for k in [a for a in sys.argv[1:] if a != "--figure"] or list(T):
+        if not fig:
+            jobs += [("Noah_Three_Sons_Overview_to_1973" + T[k]["suffix"], overview(k))]
+        jobs += [(("Figure_" if fig else "") + f"Noah_Tree_{n}_to_1973{T[k]['suffix']}", tree(k, n, fig)) for n in SONS]
+    with ThreadPoolExecutor(3) as pool:
         for name, result in pool.map(make, jobs):
             print(name, "|", result, flush=True)

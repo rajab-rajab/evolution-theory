@@ -2301,6 +2301,22 @@ all living people are one species, and their lines have mixed. Australopithecus 
 habilis are left out, because the author counts them as creatures of the earth, and the
 place of Homo heidelbergensis, Homo floresiensis and Homo naledi is left open.
 
+8. The three lines from Noah to 1973. After the Flood, on the author's view, only the
+offspring of Noah's three sons continued (section 2.6). Figures 2, 3 and 4 follow one line
+through each of them, Sam, Ham and Yafith, down to a person born in 1973. The top of each
+figure comes from the Quran, hadith, the Bible and tradition. The names below each son are
+from Genesis 10 and 11; Abraham, Ishmael and Isaac are named in the Quran as well. Then
+comes a gap, because neither the number nor the names of the generations are known. The
+last five generations, born from the 1870s to 1973, are a simulated example: a program
+invented the people and their birth years. All three figures draw on one list of names, so
+no name points to a nation.
+
+The figures show what such a line could look like. They do not prove anyone's descent, and
+they give no date for Noah (section 12.7). Each follows only the line from father to son,
+while everyone has many other lines through mothers. The three lines are those of three
+brothers and not three ranks of people: the noblest in the sight of Allah is the most
+righteous (49:13).
+
 
 ==========================================================================================
 16. Evidence from nature: the signs
@@ -2327,6 +2343,16 @@ of them bear on the subject of this paper.
     can learn any of them, and all of them share deep features of structure. The Quran
     places the teaching of the names (2:31) at the beginning of human history, and the
     diversity of languages among the signs (30:22).
+
+[Figure 2. From Noah to 1973 through Sam. The last five generations are a simulated
+example. family_tree/Figure_Noah_Tree_Sam_to_1973.png]
+
+[Figure 3. From Noah to 1973 through Ham. The last five generations are a simulated
+example. family_tree/Figure_Noah_Tree_Ham_to_1973.png]
+
+[Figure 4. From Noah to 1973 through Yafith. The last five generations are a simulated
+example. family_tree/Figure_Noah_Tree_Yafith_to_1973.png]
+
   - Human universals. The anthropologist Donald Brown (1991) listed hundreds of features
     found in every known human society: language, music, marriage and family, mourning the
     dead, ideas of right and wrong, generosity, a sense of the sacred, and many more.
@@ -2782,6 +2808,8 @@ Appendix B: Biblical passages cited
   * Genesis 4:1–2, 25 | Cain, Abel and Seth
   * Genesis 5:1–5 | The generations of Adam; 930 years
   * Genesis 9:19; 10:32 | The nations from the sons of Noah
+  * Genesis 10:2–24; 11:12–26 | The descendants of Japheth, Ham and Shem; from Shem to
+      Abraham (Figures 2 to 4)
   * Deuteronomy 32:8 | "When he separated the sons of Adam"
   * 1 Chronicles 1:1 | "Adam, Sheth, Enosh"
   * Malachi 2:10 | "Have we not all one father?"
