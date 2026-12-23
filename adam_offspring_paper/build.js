@@ -6,6 +6,7 @@
 //   "C:\Program Files\LibreOffice\program\soffice.exe" --headless --convert-to pdf <docx>
 // Markdown handled: "# " title, "%% " centred subtitle lines, "## " and "### "
 // headings, paragraphs, "- " bullets, "1. " numbered items, "> " quotations,
+// "![caption](file.png)" figures (full text width, caption below),
 // "|" tables, **bold**, *italic*, and 10^-36 style powers.
 // Urdu and Arabic are right-to-left; Latin words inside them (names, species,
 // references) are set as left-to-right runs in Times New Roman.
@@ -13,7 +14,7 @@ const fs = require("fs");
 const path = require("path");
 const {
   Document, Packer, Paragraph, TextRun, HeadingLevel, Table, TableRow, TableCell,
-  WidthType, BorderStyle, AlignmentType, Footer, PageNumber, ShadingType,
+  WidthType, BorderStyle, AlignmentType, Footer, PageNumber, ShadingType, ImageRun,
 } = require("docx");
 
 const BASE = "All_Humans_Children_of_Adam_and_Eve_Research_Paper";
@@ -131,12 +132,14 @@ for (let i = 0; i < lines.length; ) {
     }
     blocks.push({ k: "table", rows }); continue;
   }
+  const fig = l.match(/^!\[(.*)\]\((.+)\)$/);
+  if (fig) { blocks.push({ k: "fig", t: fig[1], file: fig[2] }); i++; continue; }
   if (l.startsWith("> ")) { blocks.push({ k: "quote", t: l.slice(2) }); i++; continue; }
   if (l.startsWith("- ")) { blocks.push({ k: "bullet", t: l.slice(2) }); i++; continue; }
   const num = l.match(/^(\d+)\. (.*)$/);
   if (num) { blocks.push({ k: "num", n: num[1], t: num[2] }); i++; continue; }
   let t = l; i++;
-  while (i < lines.length && lines[i].trim() && !/^(#|%%|\||> |- |\d+\. )/.test(lines[i])) t += " " + lines[i++];
+  while (i < lines.length && lines[i].trim() && !/^(#|%%|!\[|\||> |- |\d+\. )/.test(lines[i])) t += " " + lines[i++];
   blocks.push({ k: "p", t });
 }
 
@@ -166,6 +169,16 @@ for (const b of blocks) {
     case "p":
       children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), spacing: { after: 140, line: L.line },
         children: runs(b.t) })); break;
+    case "fig": {
+      const data = fs.readFileSync(path.join(__dirname, b.file));
+      const wpx = Math.floor(TEXT_W / 15);                       // text width in pixels (15 twips each)
+      const hpx = Math.round((wpx * data.readUInt32BE(20)) / data.readUInt32BE(16));   // PNG height / width
+      children.push(new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 120, after: 100 },
+        children: [new ImageRun({ type: "png", data, transformation: { width: wpx, height: hpx },
+          altText: { title: plain(b.t), description: plain(b.t), name: path.basename(b.file) } })] }));
+      children.push(new Paragraph({ bidirectional: rtl, alignment: AlignmentType.CENTER, spacing: { after: 200, line: L.rtl ? 320 : 260 },
+        children: runs(b.t, { size: Math.round(21 * L.scale) }) })); break;
+    }
     case "quote":
       children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), indent: { left: 720, right: 720 },
         spacing: { after: 140, line: L.line }, children: runs(b.t, { italics: !L.rtl }) })); break;
@@ -248,6 +261,7 @@ for (let bi = 0; bi < blocks.length; bi++) {
     case "h2": if (txt[txt.length - 1] !== RULE) txt.push("", RULE); else txt.push(""); txt.push(t, RULE, ""); break;
     case "h3": txt.push(t, "-".repeat(L.rtl ? 30 : t.length), ""); break;
     case "p": txt.push(...wrap(t), ""); break;
+    case "fig": txt.push(...wrap("[" + t + " " + b.file + "]"), ""); break;
     case "quote": txt.push(...wrap(t, "      "), ""); break;
     case "bullet": txt.push(...wrap(t, "    ", "  - ")); break;
     case "num": txt.push(...wrap(t, "     ", ("  " + b.n + (L.rtl ? L.numSep : ".") + " ").padStart(5))); break;

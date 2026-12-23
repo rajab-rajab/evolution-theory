@@ -1,6 +1,9 @@
 """Draws the summary family tree (English, Urdu, Arabic) as PDF and PNG with Microsoft Edge.
 
-Usage: python build_family_tree.py [en ur ar]
+Figure_*.png is the version set in the paper: larger text, and no title or notes,
+because the paper gives them in its own caption and text.
+
+Usage: python build_family_tree.py [en ur ar] [--figure]
 """
 import os, pathlib, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -8,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = pathlib.Path(__file__).resolve().parent
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 W, H = 1060, 1500
+STRETCH, FIG_FONT, FIG_H = 1.2, 1.2, 1386
 HE = "<i dir='ltr'>Homo erectus</i>"
 
 T = {
@@ -89,24 +93,27 @@ CSS = """@page{size:%dpx %dpx;margin:0}*{box-sizing:border-box}html,body{margin:
 .lane{background:#fffdf7;border:1.5px dotted #b08d3c;border-radius:10px}""" % (W, H, W, H)
 
 
-def page(k):
+def page(k, fig=False):
     t, rtl = T[k], k != "en"
     out, svg = [], []
+    # the figure leaves out the title and notes and is stretched downwards to hold larger text
+    top, sy = (115, STRETCH) if fig else (0, 1)
+    height = FIG_H if fig else H
     X = lambda x, w=0: W - x - w if rtl else x              # mirror for right-to-left
 
     def box(x, y, w, h, text, cls="b", style=""):
         body = f"<b>{text[0]}</b><span>{text[1]}</span>" if isinstance(text, tuple) else f"<span>{text}</span>"
-        out.append(f"<div class='{cls}' style='left:{X(x, w)}px;top:{y}px;width:{w}px;height:{h}px;{style}'>{body}</div>")
+        out.append(f"<div class='{cls}' style='left:{X(x, w)}px;top:{(y - top) * sy:.1f}px;width:{w}px;height:{h * sy:.1f}px;{style}'>{body}</div>")
 
     def line(kind, *pts, arrow=False):
-        d = " ".join(f"{X(x)},{y}" for x, y in pts)
+        d = " ".join(f"{X(x)},{(y - top) * sy:.1f}" for x, y in pts)
         c, extra = {"solid": ("#1f4e79", ""), "dash": ("#c05621", "stroke-dasharray='8 5'"),
                     "dot": ("#b08d3c", "stroke-dasharray='2 5' stroke-linecap='round'")}[kind]
         svg.append(f"<polyline points='{d}' fill='none' stroke='{c}' stroke-width='2.4' {extra}"
                    + (" marker-end='url(#a)'" if arrow else "") + "/>")
 
-    box(30, 18, 1000, 48, t["title"], "t", "font-size:1.75em;font-weight:bold;color:#1f4e79;line-height:1.4")
-    box(30, 72, 1000, 34, t["sub"], "t")
+    if not fig: box(30, 18, 1000, 48, t["title"], "t", "font-size:1.75em;font-weight:bold;color:#1f4e79;line-height:1.4")
+    if not fig: box(30, 72, 1000, 34, t["sub"], "t")
     # main tree
     line("solid", (400, 225), (400, 243)); line("solid", (400, 315), (400, 333))
     line("solid", (400, 433), (400, 451)); line("solid", (400, 547), (400, 570), (680, 570), (680, 640))
@@ -123,14 +130,14 @@ def page(k):
     box(30, 856, 640, 32, t["reg"], "t")
     box(30, 1125, 740, 92, t["now"], "b now")
     # lane of names
-    lane = f"<div class='lane' style='left:{X(795, 240)}px;top:125px;width:240px;height:1092px'></div>"
+    lane = f"<div class='lane' style='left:{X(795, 240)}px;top:{(125 - top) * sy:.1f}px;width:240px;height:{1092 * sy:.1f}px'></div>"
     line("dot", (645, 175), (782, 175), (782, 312), (815, 312))
     box(803, 132, 224, 118, (t["lane"], t["lanesub"]), "t")
     ys = [255, 430, 555, 735, 870]; hs = [125, 85, 130, 90, 90]
     for y, h, n in zip(ys, hs, t["names"]): box(815, y, 200, h, n, "b n")
     for i in range(4): line("dot", (915, ys[i] + hs[i]), (915, ys[i + 1]))
     line("dot", (915, 960), (915, 1035))
-    box(845, 980, 140, 32, t["gap"], "t", "background:#fffdf7;color:#8a6d1f")
+    box(817, 980, 196, 32, t["gap"], "t", "background:#fffdf7;color:#8a6d1f")
     box(803, 1040, 224, 120, t["lane_end"], "t")
     # key and notes
     for i, (kind, text) in enumerate(t["key"]):
@@ -138,32 +145,38 @@ def page(k):
         line(kind, (x, 1249), (x + 48, 1249))
         box(x + 56, 1232, 262, 34, text, "t", "text-align:start")
     y = 1280
-    for n, h in zip(t["notes"], (56, 56, 56)):
+    for n, h in zip([] if fig else t["notes"], (56, 56, 56)):
         box(40, y, 980, h, n, "t", "text-align:start;"); y += h + 8
-    fs = f"font-family:{t['font']},'Times New Roman',serif;font-size:{t['size']}px;line-height:{t['lh']};word-spacing:{t.get('ws', 0)}em"
+    fs = f"font-family:{t['font']},'Times New Roman',serif;font-size:{t['size'] * (FIG_FONT if fig else 1)}px;line-height:{t['lh']};word-spacing:{t.get('ws', 0)}em"
     check = ("<script>document.fonts.ready.then(()=>{let o=[];document.querySelectorAll('#p>div').forEach(d=>{"
              "if(d.scrollHeight>d.clientHeight+2||d.scrollWidth>d.clientWidth+2)o.push(d.innerText.slice(0,25)+' '+d.scrollHeight+'>'+d.clientHeight)});"
              "document.body.dataset.over=o.join(' ; ')||'none'})</script>")
     return (f"<!DOCTYPE html><html lang='{k}' dir='{'rtl' if rtl else 'ltr'}'><head><meta charset='utf-8'><title>{t['title']}</title>"
-            f"<style>{CSS}</style></head><body><div id='p' style=\"{fs}\">{lane}<svg width='{W}' height='{H}'>{''.join(svg)}</svg>{''.join(out)}</div>{check}</body></html>")
+            f"<style>{CSS.replace(f'{H}px', f'{height}px')}</style></head><body><div id='p' style=\"{fs}\">{lane}<svg width='{W}' height='{height}'>{''.join(svg)}</svg>{''.join(out)}</div>{check}</body></html>")
 
 
-def make(k):
+def make(job):
+    k, fig = job
     t = T[k]
     tmp = pathlib.Path(tempfile.mkdtemp(prefix="tree_" + k))
     src = tmp / "tree.html"
-    src.write_text(page(k), encoding="utf-8")
+    src.write_text(page(k, fig), encoding="utf-8")
+    name = ("Figure_" if fig else "") + t["name"]
 
     def edge(*a):
         return subprocess.run([EDGE, "--headless", "--disable-gpu", "--no-first-run", f"--user-data-dir={tmp / 'profile'}",
                                "--virtual-time-budget=4000", *a, src.as_uri()], capture_output=True, timeout=90).stdout.decode("utf-8", "replace")
     dom = edge("--dump-dom")
-    edge(f"--print-to-pdf={HERE / (t['name'] + '.pdf')}", "--no-pdf-header-footer")
-    edge(f"--screenshot={HERE / (t['name'] + '.png')}", f"--window-size={W},{H}", "--force-device-scale-factor=2", "--hide-scrollbars")
-    return k, dom.split('data-over="')[1].split('"')[0] if 'data-over="' in dom else "not checked"
+    if not fig:
+        edge(f"--print-to-pdf={HERE / (name + '.pdf')}", "--no-pdf-header-footer")
+    edge(f"--screenshot={HERE / (name + '.png')}", f"--window-size={W},{FIG_H if fig else H}", "--force-device-scale-factor=2", "--hide-scrollbars")
+    return name, dom.split('data-over="')[1].split('"')[0] if 'data-over="' in dom else "not checked"
 
 
 if __name__ == "__main__":
+    args = sys.argv[1:]
+    kinds = [True] if "--figure" in args else [False, True]      # --figure: only the version for the paper
+    langs = [a for a in args if a != "--figure"] or list(T)
     with ThreadPoolExecutor(3) as pool:
-        for k, over in pool.map(make, sys.argv[1:] or list(T)):
-            print(k, "text that does not fit its box:", over)
+        for name, over in pool.map(make, [(k, f) for f in kinds for k in langs]):
+            print(name, "| text that does not fit its box:", over)

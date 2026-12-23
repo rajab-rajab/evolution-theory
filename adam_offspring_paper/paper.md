@@ -886,7 +886,7 @@ The Neanderthals and Denisovans are included for a clear reason: they and the an
 - **Works.** It made well-shaped hand axes and spread from Africa to Georgia, China and Java. A shell from Trinil in Java, about 500,000 years old, bears an engraved pattern attributed to it (Joordens et al., 2015).
 - **Kinship.** If it had children with the ancestors of the Denisovans, as some evidence suggests (point 5 below), it belonged to one family with them.
 
-The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings (for example, Asfaw et al., 2002; Indriati et al., 2011). The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it.
+The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings (for example, Asfaw et al., 2002; Indriati et al., 2011). The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it. The line is drawn in Figure 1, at the end of section 15.8.
 
 This does not mean that evolution stopped with Adam, or at the chimpanzees and gorillas:
 
@@ -983,6 +983,12 @@ This is the formula of point 5, one generation at a time. Applied again and agai
 Three of the six runs came within 1% of these figures. In two others small errors built up over the generations, and they gave 3.2 to 6.8 billion; the sixth found a wrong rule. A harder test, in which the program had to find the whole formula in one step, failed in all six runs. The examples came from simulated families that follow this rule, so the program rediscovered the rule; it did not find new evidence about history.
 
 The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million years ago could have become the humanity of today; neither the model nor the formula proves that this happened. That a lone pair would often die out by chance is no objection from the side of faith, for the scriptures speak of a pair whom God guided and sustained, which no model can test.
+
+**7. The view as a family tree.** Figure 1 brings sections 15.5, 15.7 and 15.8 together in one tree, from Adam and Eve to 2026. Only the branches and approximate dates can be shown, because the names of almost all the people in between are unknown. The names given by revelation and tradition stand in a separate column without dates, since neither the Quran nor any authentic hadith gives one (section 7.4).
+
+The tree shows the author's view, which rests on faith as well as on fossils; most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair. It is not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. *Australopithecus* and *Homo habilis* are left out, because the author counts them as creatures of the earth, and the place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open.
+
+![**Figure 1.** From Adam and Eve to 2026: a summary family tree on the author's view.](family_tree/Figure_Family_Tree_Adam_and_Eve_to_2026.png)
 
 ## 16. Evidence from nature: the signs
 
