@@ -166,6 +166,8 @@ The verse traces the prophets through three levels of descent: from Adam, then f
 
 Many commentators understood this verse to mean that all people after the Flood are descended from Noah, through his three sons (al-Tabari, Ibn Kathir). Others, noting that 19:58 speaks also of "those We carried with Noah", and that the Quran does not say the Flood covered the whole earth, held that Noah's descendants were the survivors among *his people* (al-Qurtubi reports both views). On either view, Noah himself was a descendant of Adam.
 
+**The author's view.** The author follows the first reading: after the Flood only the offspring of Noah's three sons continued, and all people living today descend from them. Revelation supports this in three places. The Quran says that Noah's descendants were "those who remained" (37:77), without giving the number or names of the sons who survived; it also tells of a son who was drowned (11:42–43). The hadith names them: the Prophet ﷺ explained this verse with the words "Ham, Sam and Yafith" (al-Tirmidhi 3230, graded *hasan gharib*; section 3.11). The Bible names three, Shem, Ham and Japheth, and says that "of them was the whole earth overspread" (Genesis 9:19). Section 12.7 sets out what this reading requires.
+
 ### 2.7 One community at the beginning
 
 > ﴿كَانَ النَّاسُ أُمَّةً وَاحِدَةً﴾ (2:213)
@@ -295,9 +297,11 @@ The first hadith distinguishes three kinds of rational creation by their origin.
 
 The word *qarn* can mean a century or a generation; the scholars differed which is meant here. On either meaning, the hadith presents Noah as Adam's descendant after a known number of generations or centuries.
 
+> The Prophet ﷺ said, about the words of Allah "And We made his descendants those who remained" (37:77): "Ham, Sam and Yafith." (Jami' al-Tirmidhi 3230; narrated by Samura ibn Jundub)
+
 > "Sam is the father of the Arabs, Ham is the father of the Abyssinians, and Yafith is the father of the Romans." (Jami' al-Tirmidhi 3231; narrated by Samura ibn Jundub)
 
-Al-Tirmidhi graded this report *hasan*; other scholars considered its chain weak, because al-Hasan al-Basri's hearing from Samura is disputed. It agrees with the biblical genealogy of the sons of Noah (Genesis 10).
+The first of these two reports explains the verse itself: the descendants who remained are those of the three sons. Al-Tirmidhi, whose *Jami'* is one of the six principal books of hadith, graded the first *hasan gharib* and the second *hasan* (he repeats it as 3931), and the author accepts them on his judgment. Later scholars, among them Ahmad Shakir and al-Albani, graded their chains weak, because al-Hasan al-Basri's hearing from Samura is disputed. The reports agree with the biblical genealogy of the sons of Noah (Genesis 10).
 
 ### 3.12 Summary of the hadith evidence
 
@@ -318,6 +322,7 @@ Al-Tirmidhi graded this report *hasan*; other scholars considered its chain weak
 | Woman from a rib; "were it not for Hawwa'" | Bukhari 3331, 3330; Muslim 1468, 1470 | Sahih | Eve as the mother |
 | Angels, jinn and Adam | Muslim 2996 | Sahih | Human beings defined by descent from Adam |
 | Ten centuries between Adam and Noah | Ibn Hibban 6190; al-Hakim | Sahih (al-Hakim, al-Albani) | Noah a descendant of Adam |
+| Ham, Sam and Yafith are "those who remained" (37:77) | Tirmidhi 3230 | Hasan gharib (Tirmidhi); weak (others) | People after the Flood descend from the three sons |
 | Sam, Ham and Yafith | Tirmidhi 3231 | Hasan (Tirmidhi); weak (others) | Peoples from the sons of Noah |
 
 ## 4. The Bible: "the mother of all living"
@@ -616,7 +621,7 @@ Section 2.6 gave two readings of the verse "And We made his descendants those wh
 
 **How the two lines pass.** The Y chromosome passes only from father to son, unchanged except for rare mutations. Mitochondrial DNA passes from a mother to all her children, but only her daughters pass it on. A man's Y chromosome is therefore his father's, and his mitochondria are his mother's.
 
-**The reading that all people descend from Noah's three sons.** If every person alive after the Flood descends from Noah through his three sons, named in a disputed hadith as Sam, Ham and Yafith (section 3.11), two things follow.
+**The reading that all people descend from Noah's three sons.** If every person alive after the Flood descends from Noah through his three sons, named in the hadith as Sam, Ham and Yafith (section 3.11), two things follow.
 
 1. *The father's line passes through Noah.* The three sons carried their father's Y chromosome. Every man alive today would carry Noah's Y chromosome, and the father-to-son lines of all men would meet in Noah, or, if the male lines of all but one of his descendants came to an end, in a later man descended from him. On this reading "Y-chromosomal Adam" would be **Noah or one of his male-line descendants**, not the Adam of scripture. Adam stands further back on the same line (Adam → … → Noah → his sons → all men), but genetics cannot see past the point where the lines meet, and on this reading that point is at Noah or after him.
 2. *The mother's line does not pass through Noah.* A son cannot pass on his mother's mitochondria. The Quran also counts Noah's wife among the disbelievers (66:10), and many commentators held that she was among those excepted from the saved in the verse:
@@ -644,6 +649,22 @@ The Quran gives no date for the Flood, so a very ancient Noah is not excluded by
 | His three sons | Carried Noah's Y chromosome | Not on the line; their wives carried it |
 
 The first reading therefore makes a claim that genetics can test, and on the present evidence it requires a Noah far older than the scriptural chronologies allow. The second reading makes no such claim. On both readings Noah was a descendant of Adam, and all human beings are the children of Adam and Eve.
+
+**The author's position.** The author holds the first reading (section 2.6), as a matter of faith, following the verse, the hadith that explains it and the Bible. The other branches of the family must then be explained: Neanderthals, Denisovans and *Homo erectus* were still living 120,000 years ago or later (section 15.7), and any of them who lived after the Flood would also have descended from Noah.
+
+**Dating Noah by the Flood.** The Quran gives no date, but it describes a real flood, and floods leave deposits that can be dated. If the deposit of Noah's Flood were identified, its date would be the date of Noah. The Quran says where the Ark came to rest, on al-Judi (11:44). Two great floods of the wider region have been dated:
+
+| Flood | Measured date | What is known of it |
+|---|---|---|
+| Mesopotamia (Kish and Shuruppak) | About 3000 BCE, some 5,000 years ago | A river flood of the plain; the layers in different cities do not all have the same date (Mallowan, 1964; Kramer, 1967) |
+| Black Sea | About 9,400 years ago | The sea entered a lower lake; the rise is put at 5–10 metres, or much more in earlier studies (Giosan et al., 2009) |
+
+Neither has been shown to be the Flood of Noah, and no layer of a flood covering the whole earth has been found. Each date would lead to a different result:
+
+- *A Flood 5,000 to 9,400 years ago.* The three sons could be ancestors of every living person through fathers and mothers together (section 12.8). But the Y chromosomes of all living men could not then come from Noah alone, as shown above, and so other people must also have left descendants.
+- *A Flood more than about 120,000 years ago.* Only the offspring of the three sons could then have continued, as the first reading says, but no deposit of such a flood has yet been identified.
+
+The first reading in its full sense therefore points to a very ancient Flood. The author leaves the date open until the Flood itself is identified.
 
 ### 12.8 Genealogy: everyone shares recent common ancestors
 
@@ -886,7 +907,7 @@ The Neanderthals and Denisovans are included for a clear reason: they and the an
 - **Works.** It made well-shaped hand axes and spread from Africa to Georgia, China and Java. A shell from Trinil in Java, about 500,000 years old, bears an engraved pattern attributed to it (Joordens et al., 2015).
 - **Kinship.** If it had children with the ancestors of the Denisovans, as some evidence suggests (point 5 below), it belonged to one family with them.
 
-The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings (for example, Asfaw et al., 2002; Indriati et al., 2011). The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it. The line is drawn in Figure 1, at the end of section 15.8.
+The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings (for example, Asfaw et al., 2002; Indriati et al., 2011). The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it. The line is drawn in Figure 1 (section 15.8).
 
 This does not mean that evolution stopped with Adam, or at the chimpanzees and gorillas:
 
@@ -986,9 +1007,9 @@ The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million
 
 **7. The view as a family tree.** Figure 1 brings sections 15.5, 15.7 and 15.8 together in one tree, from Adam and Eve to 2026. Only the branches and approximate dates can be shown, because the names of almost all the people in between are unknown. The names given by revelation and tradition stand in a separate column without dates, since neither the Quran nor any authentic hadith gives one (section 7.4).
 
-The tree shows the author's view, which rests on faith as well as on fossils; most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair. It is not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. *Australopithecus* and *Homo habilis* are left out, because the author counts them as creatures of the earth, and the place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open.
-
 ![**Figure 1.** From Adam and Eve to 2026: a summary family tree on the author's view.](family_tree/Figure_Family_Tree_Adam_and_Eve_to_2026.png)
+
+The tree shows the author's view, which rests on faith as well as on fossils; most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair. It is not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. *Australopithecus* and *Homo habilis* are left out, because the author counts them as creatures of the earth, and the place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open.
 
 ## 16. Evidence from nature: the signs
 
@@ -1147,7 +1168,7 @@ The modern world has expressed the same truth in the Universal Declaration of Hu
 3. **"The different races have different origins."** This was the theory of polygenism, now abandoned. All living people are one species, and most genetic variation lies within groups (section 12.3).
 4. **"The Quran says the world is six thousand years old."** It does not. The Quran gives no date for Adam or for the world; such figures come from biblical chronologies and the reports of the People of the Book (sections 6.3, 8).
 5. **"Islam teaches that Eve caused the fall."** The Quran addresses, blames and forgives Adam and Eve together (7:20–23), and teaches that no soul bears the burden of another (53:38).
-6. **"All human beings descend from Noah's three sons, so all nations can be assigned to Shem, Ham or Japheth."** The Quran does not give this scheme; the hadith that does is disputed (section 3.11); and the idea that the colour of any people comes from a curse was rejected by Ibn Khaldun (section 6.2).
+6. **"Descent from Noah's three sons divides humankind into higher and lower peoples."** This is wrong. That all people descend from Ham, Sam and Yafith is the author's view, following 37:77, the hadith and the Bible (sections 2.6, 3.11). Marriage between peoples does not change it: every man has one line from father to father, and on this view that line reaches one of the three. But the hadith names only three peoples, the Arabs, the Abyssinians and the Romans; the longer lists come from Genesis 10 and the historians. The three were brothers, sons of one prophet; the idea that the colour of any people comes from a curse was rejected by Ibn Khaldun (section 6.2); and the noblest in the sight of Allah is the most righteous (49:13).
 7. **"Archaeology has disproved the hadith of sixty cubits."** It has not. The hadith is authentic (Bukhari 3326; Muslim 2841), and the author accepts it as true. Science has not found the remains of Adam and Eve and has no means of identifying them, so no one can claim on the basis of science that the hadith is wrong. The human remains found so far do not show bodies of that height, a difficulty that Ibn Hajar himself noted; on the thesis of this paper this is to be expected, because the sixty-cubit form was the form of Paradise, not of life on the earth (section 14.2). The author also sees in the words "people have continued to decrease in stature until now" a testimony to evolution within the human family: the human form has changed over the generations since Adam.
 8. **"Believing in evolution means believing human beings come from monkeys."** Biologists do not say that human beings come from living monkeys or apes; they say that they share common ancestors. And many Muslim positions accept biological evolution for other creatures while holding that Adam was specially created (sections 13, 17).
 9. **"Evolution in Paradise is the same as the theory of evolution."** It is not. The thesis of Part Four speaks of the development of the first pair through stages, by God's command, in Paradise, and is a theological interpretation, not a biological theory (sections 1.5, 15.3).
@@ -1289,7 +1310,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 9. al-Bukhari, Muhammad ibn Isma'il. *Sahih al-Bukhari*. Hadith 3208, 3326, 3327, 3330, 3331, 3335, 4476, 5186, 6227, 6614, 6867, 7321, 7410. English translation by M. Muhsin Khan, Riyadh: Darussalam, 1997.
 10. Muslim ibn al-Hajjaj. *Sahih Muslim*. Hadith 193, 195, 854, 1468, 1470, 1677, 2278, 2611, 2652, 2789, 2834, 2841, 2996.
 11. Abu Dawud al-Sijistani. *Sunan Abi Dawud*. Hadith 4673, 4693, 4703, 5116.
-12. al-Tirmidhi, Muhammad ibn 'Isa. *Jami' al-Tirmidhi*. Hadith 2955, 3075, 3076, 3231, 3270, 3955, 3956.
+12. al-Tirmidhi, Muhammad ibn 'Isa. *Jami' al-Tirmidhi*. Hadith 2955, 3075, 3076, 3230, 3231, 3931, 3270, 3955, 3956.
 13. Ahmad ibn Hanbal. *Al-Musnad*. Ed. Shu'ayb al-Arna'ut et al. Beirut: Mu'assasat al-Risala. Hadith 2455, 23489.
 14. Ibn Hibban. *Al-Sahih* (*al-Ihsan*). Hadith 6190.
 15. al-Hakim al-Naysaburi. *Al-Mustadrak 'ala al-Sahihayn*.
@@ -1383,19 +1404,22 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 85. Joordens, J. C. A., et al. (2015). *Homo erectus* at Trinil on Java used shells for tool production and engraving. *Nature* 518, 228–231.
 86. Asfaw, B., et al. (2002). Remains of *Homo erectus* from Bouri, Middle Awash, Ethiopia. *Nature* 416, 317–320.
 87. Indriati, E., et al. (2011). The age of the 20 meter Solo River terrace, Java, Indonesia and the survival of *Homo erectus* in Asia. *PLoS ONE* 6, e21562.
+88. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
+89. Kramer, S. N. (1967). Reflections on the Mesopotamian Flood. *Expedition* 9(4).
+90. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
 
 ### Plants, animals and the history of life
 
-88. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
-89. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
-90. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
-91. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-92. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-93. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-94. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-95. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-96. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-97. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-98. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
-99. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
-100. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+91. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
+92. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
+93. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
+94. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+95. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+96. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+97. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+98. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+99. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+100. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+101. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
+102. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+103. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
