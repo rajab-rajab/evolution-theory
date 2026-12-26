@@ -561,23 +561,57 @@
 
 ### 11.2 فوسل ریکارڈ میں انسان نما مخلوقات
 
-ماہرینِ حیاتیات انسانوں کو پرائمیٹس میں شمار کرتے ہیں، اور فوسل ریکارڈ میں بہت سی انسان نما مخلوقات (*ہومینن*) ہیں جو جدید انسان نہیں:
+ماہرینِ حیاتیات انسانوں کو پرائمیٹس میں شمار کرتے ہیں، اور فوسل ریکارڈ میں بہت سی انسان نما مخلوقات (*ہومینن*) ہیں جو جدید انسان نہیں۔ ذیل کے جدولوں میں 2026ء تک معلوم اہم گروہ درج ہیں۔ کسی فوسل کے بارے میں ثابت نہیں کیا جا سکتا کہ وہ زندہ انسانوں کا براہِ راست جد ہے، اس لیے پہلے جدول میں صرف ممکنہ یا غالب اجداد ہیں، جیسا کہ بہت سے ماہرینِ حیاتیات سمجھتے ہیں۔
 
-| نام | تقریبی عمر | تفصیل |
+**1۔ ماہرینِ حیاتیات کی رائے میں ممکنہ یا غالب اجداد**
+
+| نام (نام رکھنے کا سال) | تقریبی عمر | مقام اور تفصیل |
 |---|---|---|
-| *Sahelanthropus tchadensis* | تقریباً 70 لاکھ سال | چاڈ؛ ایک کھوپڑی؛ سیدھا چلنا متنازع |
-| *Ardipithecus ramidus* | تقریباً 44 لاکھ سال | ایتھوپیا؛ زمین پر سیدھا چلتا، درختوں پر چڑھتا |
-| *Australopithecus afarensis* ("لوسی") | 39 لاکھ تا 29 لاکھ سال | ایتھوپیا، تنزانیہ؛ سیدھا چلنا، چھوٹا دماغ (تقریباً 450 سی سی) |
-| ابتدائی *Homo* (*H. habilis*) | 28 لاکھ تا 15 لاکھ سال | مشرقی افریقہ؛ پتھر کے اوزار |
-| *Homo erectus* | تقریباً 20 لاکھ سال تا تقریباً 1 لاکھ 10 ہزار سال | افریقہ، ایشیا (جاوا، چین)، جارجیا؛ افریقہ سے باہر پھیلاؤ |
-| *Homo heidelbergensis* | تقریباً 7 لاکھ تا 2 لاکھ سال | افریقہ اور یورپ |
-| نینڈرتھال (*H. neanderthalensis*) | تقریباً 4 لاکھ تا 40 ہزار سال | یورپ، مغربی اور وسطی ایشیا؛ بڑے دماغ، تدفین، اوزار |
-| ڈینیسووا | ڈی این اے سے معلوم، تقریباً 3 لاکھ تا 50 ہزار سال | ایشیا؛ چند ہڈیاں |
-| *Homo floresiensis* | تقریباً 1 لاکھ تا 50 ہزار سال | انڈونیشیا؛ بہت چھوٹا جسم |
-| *Homo naledi* | 3 لاکھ 35 ہزار تا 2 لاکھ 36 ہزار سال | جنوبی افریقہ؛ چھوٹا دماغ |
-| *Homo sapiens* | تقریباً 3 لاکھ سال سے آج تک | افریقہ، پھر پوری زمین |
+| 1۔ *Sahelanthropus tchadensis* (2002) | تقریباً 70 لاکھ سال | چاڈ؛ ایک کھوپڑی اور بازو ٹانگ کی چند ہڈیاں؛ سیدھا چلنا متنازع |
+| 2۔ *Orrorin tugenensis* (2001) | تقریباً 60 لاکھ سال | کینیا؛ ران کی ہڈی سے سیدھا چلنے کا اشارہ ملتا ہے |
+| 3۔ *Ardipithecus kadabba* (2001) | 58 لاکھ تا 52 لاکھ سال | ایتھوپیا؛ دانت اور چند ہڈیاں |
+| 4۔ *Ardipithecus ramidus* (1994) | تقریباً 44 لاکھ سال | ایتھوپیا؛ زمین پر سیدھا چلتا، درختوں پر چڑھتا |
+| 5۔ *Australopithecus anamensis* (1995) | 42 لاکھ تا 38 لاکھ سال | کینیا، ایتھوپیا؛ غالباً *A. afarensis* کا پیش رو |
+| 6۔ *Australopithecus afarensis* ("لوسی") (1978) | 39 لاکھ تا 29 لاکھ سال | ایتھوپیا، تنزانیہ؛ سیدھا چلنا، چھوٹا دماغ (تقریباً 450 سی سی) |
+| 7۔ *Australopithecus africanus* (1925) | تقریباً 33 لاکھ تا 21 لاکھ سال | جنوبی افریقہ؛ سلسلے میں اس کا مقام متنازع |
+| 8۔ *Australopithecus garhi* (1999) | تقریباً 25 لاکھ سال | ایتھوپیا؛ سلسلے میں اس کا مقام متنازع |
+| 9۔ قدیم ترین *Homo* (Ledi-Geraru) | تقریباً 28 لاکھ سال | ایتھوپیا؛ ایک جبڑا اور دانت؛ نوع کا نام ابھی نہیں رکھا گیا (Villmoare et al., 2025) |
+| 10۔ *Homo habilis* (1964) | تقریباً 24 لاکھ تا 14 لاکھ سال | مشرقی افریقہ؛ پتھر کے اوزار |
+| 11۔ *Homo erectus* (ابتدائی افریقی صورت: *H. ergaster*) (1893) | تقریباً 20 لاکھ سال تا تقریباً 1 لاکھ 10 ہزار سال | افریقہ، ایشیا (جاوا، چین)، جارجیا؛ افریقہ سے باہر پھیلاؤ؛ سب سے مضبوط امیدوار |
+| 12۔ *Homo antecessor* (1997) | تقریباً 9 لاکھ تا 8 لاکھ سال | اسپین؛ جدید انسانوں، نینڈرتھال اور ڈینیسووا کے مشترک جد کے قریب |
+| 13۔ Thomas Quarry کے فوسلز | تقریباً 7 لاکھ 73 ہزار سال | کاسابلانکا، مراکش؛ *Homo sapiens* کے سلسلے کی جڑ کے قریب؛ نوع کا نام نہیں رکھا گیا (Hublin et al., 2026) |
+| 14۔ *Homo heidelbergensis* (1908) | تقریباً 7 لاکھ تا 2 لاکھ سال | افریقہ اور یورپ؛ افریقی فوسلز کو *H. rhodesiensis* یا *H. bodoensis* بھی کہا جاتا ہے؛ نام متنازع ہیں |
+| 15۔ *Homo sapiens* (1758) | تقریباً 3 لاکھ سال سے آج تک | افریقہ، پھر پوری زمین؛ ہماری اپنی نوع |
 
-اکثر ماہرینِ حیاتیات انہیں ایک خاندانی درخت کی شاخیں سمجھتے ہیں جس سے جدید انسان افریقہ میں ظاہر ہوئے۔ جینیاتی شواہد اس سے متفق ہیں: انسان اور چمپینزی اپنے ڈی این اے کا بڑا حصہ مشترک رکھتے ہیں (ترتیب کا تقریباً 98.8 فیصد جو ملایا جا سکتا ہے، اور اضافوں، کمیوں اور دوسرے فرقوں کو شامل کرنے پر کم)، غیر فعال جینز مشترک رکھتے ہیں جیسے وٹامن سی بنانے کا ٹوٹا ہوا جین (*GULO*)، قدیم وائرسوں کی باقیات جینوم میں ایک ہی جگہوں پر رکھتے ہیں، اور انسانی کروموسوم 2 دو کروموسومز کے جڑنے کے نشانات دکھاتا ہے جو دوسرے بن مانسوں میں الگ ہیں (IJdo et al., 1991)۔ ماہرینِ حیاتیات ان مشترک خصوصیات کو مشترک نسب کی مضبوط دلیل سمجھتے ہیں۔
+**2۔ وہ رشتہ دار جن کی زندہ انسانوں کے آبا کے ساتھ مشترک اولاد ہوئی** (فصل 11.3)
+
+| نام (نام رکھنے کا سال) | تقریبی عمر | مقام اور تفصیل |
+|---|---|---|
+| 16۔ نینڈرتھال (*H. neanderthalensis*) (1864) | تقریباً 4 لاکھ تا 40 ہزار سال | یورپ، مغربی اور وسطی ایشیا؛ بڑے دماغ، تدفین، اوزار |
+| 17۔ ڈینیسووا | ڈی این اے سے معلوم، تقریباً 3 لاکھ تا 50 ہزار سال | ایشیا؛ چند ہڈیاں؛ چین کی ہاربن (Harbin) کھوپڑی، جسے 2021ء میں *Homo longi* کا نام دیا گیا، ان سے جوڑی گئی ہے (Fu et al., 2025) |
+
+**3۔ وہ گروہ جو عموماً ضمنی شاخیں سمجھے جاتے ہیں**
+
+| نام (نام رکھنے کا سال) | تقریبی عمر | مقام اور تفصیل |
+|---|---|---|
+| 18۔ *Australopithecus deyiremeda* (2015) | 35 لاکھ تا 33 لاکھ سال | ایتھوپیا |
+| 19۔ *Australopithecus bahrelghazali* (1996) | تقریباً 35 لاکھ سال | چاڈ |
+| 20۔ *Kenyanthropus platyops* (2001) | 35 لاکھ تا 33 لاکھ سال | کینیا؛ چپٹا چہرہ |
+| 21۔ Ledi-Geraru کا *Australopithecus* | تقریباً 26 لاکھ سال | ایتھوپیا؛ دانت؛ نوع کا نام ابھی نہیں رکھا گیا (Villmoare et al., 2025) |
+| 22۔ *Australopithecus sediba* (2010) | تقریباً 20 لاکھ سال | جنوبی افریقہ؛ دریافت کرنے والوں نے اسے جد تجویز کیا |
+| 23۔ *Paranthropus aethiopicus* (1968) | تقریباً 27 لاکھ تا 23 لاکھ سال | مشرقی افریقہ؛ چبانے کے بڑے دانت۔ عفار، ایتھوپیا کا تقریباً 26 لاکھ سال پرانا ایک جبڑا *Paranthropus* کا ہے، مگر اس کی نوع طے نہیں (Alemseged et al., 2026) |
+| 24۔ *Paranthropus boisei* (1959) | تقریباً 23 لاکھ تا 12 لاکھ سال | مشرقی افریقہ؛ چبانے کے بہت بڑے دانت |
+| 25۔ *Paranthropus robustus* (1938) | تقریباً 20 لاکھ تا 10 لاکھ سال | جنوبی افریقہ |
+| 26۔ *Homo rudolfensis* (1986) | تقریباً 20 لاکھ سال | کینیا؛ کبھی انسانی سلسلے کے قریب رکھا جاتا ہے |
+| 27۔ *Homo naledi* (2015) | 3 لاکھ 35 ہزار تا 2 لاکھ 36 ہزار سال | جنوبی افریقہ؛ چھوٹا دماغ؛ یہ دعویٰ کہ وہ اپنے مردے دفن کرتا تھا متنازع ہے |
+| 28۔ *Homo floresiensis* (2004) | تقریباً 1 لاکھ تا 50 ہزار سال | انڈونیشیا؛ بہت چھوٹا جسم |
+| 29۔ *Homo luzonensis* (2019) | کم از کم 67 ہزار سال | فلپائن؛ چند دانت اور چھوٹی ہڈیاں |
+
+بعض دوسرے نام، جیسے *Australopithecus prometheus*، *Homo georgicus*، *Homo gautengensis*، *Homo cepranensis* اور *Homo juluensis*، متنازع ہیں، اور ان کے فوسلز عموماً دوسرے گروہوں میں رکھے جاتے ہیں۔
+
+ان جدولوں میں "اجداد" کا لفظ ماہرینِ حیاتیات کی رائے بیان کرتا ہے، مصنف کی نہیں۔ مصنف کی رائے میں آدم و حوا ان میں سے کسی کی نسل سے نہیں تھے: *Australopithecus* اور *Homo habilis* زمین کی مخلوقات تھے، جبکہ *Homo erectus*، *Homo antecessor*، نینڈرتھال، ڈینیسووا اور جدید انسان آدم کی اولاد میں شمار ہوتے ہیں (فصل 15.7)۔ *Homo heidelbergensis*، *Homo floresiensis* اور *Homo naledi* کا مقام کھلا چھوڑا گیا ہے (فصل 15.8)۔
+
+اکثر ماہرینِ حیاتیات ان سب گروہوں کو ایک خاندانی درخت کی شاخیں سمجھتے ہیں جس سے جدید انسان افریقہ میں ظاہر ہوئے۔ جینیاتی شواہد اس سے متفق ہیں: انسان اور چمپینزی اپنے ڈی این اے کا بڑا حصہ مشترک رکھتے ہیں (ترتیب کا تقریباً 98.8 فیصد جو ملایا جا سکتا ہے، اور اضافوں، کمیوں اور دوسرے فرقوں کو شامل کرنے پر کم)، غیر فعال جینز مشترک رکھتے ہیں جیسے وٹامن سی بنانے کا ٹوٹا ہوا جین (*GULO*)، قدیم وائرسوں کی باقیات جینوم میں ایک ہی جگہوں پر رکھتے ہیں، اور انسانی کروموسوم 2 دو کروموسومز کے جڑنے کے نشانات دکھاتا ہے جو دوسرے بن مانسوں میں الگ ہیں (IJdo et al., 1991)۔ ماہرینِ حیاتیات ان مشترک خصوصیات کو مشترک نسب کی مضبوط دلیل سمجھتے ہیں۔
 
 ### 11.3 دوسری انسانی صورتوں سے اختلاط
 
@@ -1420,19 +1454,23 @@
 88. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
 89. Kramer, S. N. (1967). Reflections on the Mesopotamian Flood. *Expedition* 9(4).
 90. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
+91. Villmoare, B., et al. (2025). New discoveries of *Australopithecus* and *Homo* from Ledi-Geraru, Ethiopia. *Nature* 650, 374–380.
+92. Hublin, J.-J., et al. (2026). Early hominins from Morocco basal to the *Homo sapiens* lineage. *Nature* 649, 902–908.
+93. Alemseged, Z., et al. (2026). Afar fossil shows broad distribution and versatility of *Paranthropus*. *Nature* 650, 381–388.
+94. Fu, Q., et al. (2025). The proteome of the late Middle Pleistocene Harbin individual. *Science* 389, 704–707.
 
 ### نباتات، حیوانات اور زندگی کی تاریخ
 
-91. الجاحظ۔ *کتاب الحیوان*، تحقیق عبد السلام محمد ہارون۔ قاہرہ: مصطفیٰ البابی الحلبی، 1938ء تا 1945ء۔
-92. ابنِ مسکویہ۔ *الفوز الاصغر*۔ بیروت: دار مکتبۃ الحیاۃ۔
-93. اخوان الصفا۔ *رسائل اخوان الصفا وخلان الوفا*۔ بیروت: دار صادر، 1957ء۔
-94. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-95. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-96. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-97. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-98. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-99. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-100. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-101. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
-102. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
-103. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+95. الجاحظ۔ *کتاب الحیوان*، تحقیق عبد السلام محمد ہارون۔ قاہرہ: مصطفیٰ البابی الحلبی، 1938ء تا 1945ء۔
+96. ابنِ مسکویہ۔ *الفوز الاصغر*۔ بیروت: دار مکتبۃ الحیاۃ۔
+97. اخوان الصفا۔ *رسائل اخوان الصفا وخلان الوفا*۔ بیروت: دار صادر، 1957ء۔
+98. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+99. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+100. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+101. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+102. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+103. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+104. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+105. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
+106. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+107. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.

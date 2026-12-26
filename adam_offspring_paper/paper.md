@@ -561,23 +561,57 @@ Biologists hold that all living things descend from common ancestors, and that s
 
 ### 11.2 Human-like beings in the fossil record
 
-Biologists place human beings among the primates, and the fossil record contains many human-like beings (*hominins*) that are not modern human beings:
+Biologists place human beings among the primates, and the fossil record contains many human-like beings (*hominins*) that are not modern human beings. The tables list the main groups known up to 2026. No fossil can be proved to be a direct ancestor of living people, so the first table gives possible or likely ancestors only, as many biologists see them.
 
-| Name | Approximate age | Notes |
+**1. Possible or likely ancestors, in the view of biologists**
+
+| Name (year named) | Approximate age | Where found, and notes |
 |---|---|---|
-| *Sahelanthropus tchadensis* | about 7 million years | Chad; a skull; whether it walked upright is debated |
-| *Ardipithecus ramidus* | about 4.4 million years | Ethiopia; walked upright on the ground, climbed trees |
-| *Australopithecus afarensis* ("Lucy") | 3.9–2.9 million years | Ethiopia, Tanzania; upright walking, small brain (about 450 cc) |
-| Early *Homo* (*H. habilis*) | 2.8–1.5 million years | East Africa; stone tools |
-| *Homo erectus* | about 2 million – about 110,000 years | Africa, Asia (Java, China), Georgia; spread beyond Africa |
-| *Homo heidelbergensis* | about 700,000–200,000 years | Africa and Europe |
-| Neanderthals (*H. neanderthalensis*) | about 400,000–40,000 years | Europe, West and Central Asia; large brains, burials, tools |
-| Denisovans | known from DNA, about 300,000–50,000 years | Asia; few bones |
-| *Homo floresiensis* | about 100,000–50,000 years | Indonesia; very small body |
-| *Homo naledi* | 335,000–236,000 years | South Africa; small brain |
-| *Homo sapiens* | about 300,000 years to the present | Africa, then the whole earth |
+| 1. *Sahelanthropus tchadensis* (2002) | about 7 million years | Chad; a skull and a few limb bones; whether it walked upright is debated |
+| 2. *Orrorin tugenensis* (2001) | about 6 million years | Kenya; the thigh bone suggests upright walking |
+| 3. *Ardipithecus kadabba* (2001) | 5.8–5.2 million years | Ethiopia; teeth and a few bones |
+| 4. *Ardipithecus ramidus* (1994) | about 4.4 million years | Ethiopia; walked upright on the ground, climbed trees |
+| 5. *Australopithecus anamensis* (1995) | 4.2–3.8 million years | Kenya, Ethiopia; a likely forerunner of *A. afarensis* |
+| 6. *Australopithecus afarensis* ("Lucy") (1978) | 3.9–2.9 million years | Ethiopia, Tanzania; upright walking, small brain (about 450 cc) |
+| 7. *Australopithecus africanus* (1925) | about 3.3–2.1 million years | South Africa; its place in the line is debated |
+| 8. *Australopithecus garhi* (1999) | about 2.5 million years | Ethiopia; its place in the line is debated |
+| 9. Earliest *Homo* (Ledi-Geraru) | about 2.8 million years | Ethiopia; a jaw and teeth; no species name yet (Villmoare et al., 2025) |
+| 10. *Homo habilis* (1964) | about 2.4–1.4 million years | East Africa; stone tools |
+| 11. *Homo erectus* (early African form: *H. ergaster*) (1893) | about 2 million – about 110,000 years | Africa, Asia (Java, China), Georgia; spread beyond Africa; the strongest candidate |
+| 12. *Homo antecessor* (1997) | about 900,000–800,000 years | Spain; close to the shared ancestor of modern human beings, Neanderthals and Denisovans |
+| 13. Thomas Quarry fossils | about 773,000 years | Casablanca, Morocco; near the root of the *Homo sapiens* line; no species name (Hublin et al., 2026) |
+| 14. *Homo heidelbergensis* (1908) | about 700,000–200,000 years | Africa and Europe; African fossils are also called *H. rhodesiensis* or *H. bodoensis*; the names are disputed |
+| 15. *Homo sapiens* (1758) | about 300,000 years to the present | Africa, then the whole earth; our own species |
 
-Most biologists interpret these as branches of a family tree from which modern human beings emerged in Africa. The genetic evidence agrees: human beings and chimpanzees share a large part of their DNA (about 98.8% of the sequence that can be aligned, less when insertions, deletions and other differences are counted), share inactive genes such as the broken gene for making vitamin C (*GULO*), share the remains of ancient viruses inserted at the same places in the genome, and human chromosome 2 shows the marks of a fusion of two chromosomes that remain separate in other apes (IJdo et al., 1991). Biologists regard these shared features as strong evidence of common descent.
+**2. Relatives who had children with the ancestors of living people** (section 11.3)
+
+| Name (year named) | Approximate age | Where found, and notes |
+|---|---|---|
+| 16. Neanderthals (*H. neanderthalensis*) (1864) | about 400,000–40,000 years | Europe, West and Central Asia; large brains, burials, tools |
+| 17. Denisovans | known from DNA, about 300,000–50,000 years | Asia; few bones; the Harbin skull from China, named *Homo longi* in 2021, has been linked to them (Fu et al., 2025) |
+
+**3. Groups usually considered side branches**
+
+| Name (year named) | Approximate age | Where found, and notes |
+|---|---|---|
+| 18. *Australopithecus deyiremeda* (2015) | 3.5–3.3 million years | Ethiopia |
+| 19. *Australopithecus bahrelghazali* (1996) | about 3.5 million years | Chad |
+| 20. *Kenyanthropus platyops* (2001) | 3.5–3.3 million years | Kenya; a flat face |
+| 21. *Australopithecus* from Ledi-Geraru | about 2.6 million years | Ethiopia; teeth; no species name yet (Villmoare et al., 2025) |
+| 22. *Australopithecus sediba* (2010) | about 2 million years | South Africa; its discoverers proposed it as an ancestor |
+| 23. *Paranthropus aethiopicus* (1968) | about 2.7–2.3 million years | East Africa; large chewing teeth. A jaw from Afar, Ethiopia, about 2.6 million years old, is *Paranthropus* of an undecided species (Alemseged et al., 2026) |
+| 24. *Paranthropus boisei* (1959) | about 2.3–1.2 million years | East Africa; very large chewing teeth |
+| 25. *Paranthropus robustus* (1938) | about 2–1 million years | South Africa |
+| 26. *Homo rudolfensis* (1986) | about 2 million years | Kenya; sometimes placed near the human line |
+| 27. *Homo naledi* (2015) | 335,000–236,000 years | South Africa; small brain; the claim that it buried its dead is disputed |
+| 28. *Homo floresiensis* (2004) | about 100,000–50,000 years | Indonesia; very small body |
+| 29. *Homo luzonensis* (2019) | at least 67,000 years | Philippines; a few teeth and small bones |
+
+Some other names, such as *Australopithecus prometheus*, *Homo georgicus*, *Homo gautengensis*, *Homo cepranensis* and *Homo juluensis*, are disputed, and their fossils are usually placed in other groups.
+
+The word "ancestors" in these tables gives the view of biologists, not the author's. On the author's view Adam and Eve did not descend from any of these beings: *Australopithecus* and *Homo habilis* were creatures of the earth, while *Homo erectus*, *Homo antecessor*, the Neanderthals, the Denisovans and modern human beings are counted among the children of Adam (section 15.7). The place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open (section 15.8).
+
+Most biologists interpret all these groups as branches of a family tree from which modern human beings emerged in Africa. The genetic evidence agrees: human beings and chimpanzees share a large part of their DNA (about 98.8% of the sequence that can be aligned, less when insertions, deletions and other differences are counted), share inactive genes such as the broken gene for making vitamin C (*GULO*), share the remains of ancient viruses inserted at the same places in the genome, and human chromosome 2 shows the marks of a fusion of two chromosomes that remain separate in other apes (IJdo et al., 1991). Biologists regard these shared features as strong evidence of common descent.
 
 ### 11.3 Mixing with other human forms
 
@@ -1419,19 +1453,23 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 88. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
 89. Kramer, S. N. (1967). Reflections on the Mesopotamian Flood. *Expedition* 9(4).
 90. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
+91. Villmoare, B., et al. (2025). New discoveries of *Australopithecus* and *Homo* from Ledi-Geraru, Ethiopia. *Nature* 650, 374–380.
+92. Hublin, J.-J., et al. (2026). Early hominins from Morocco basal to the *Homo sapiens* lineage. *Nature* 649, 902–908.
+93. Alemseged, Z., et al. (2026). Afar fossil shows broad distribution and versatility of *Paranthropus*. *Nature* 650, 381–388.
+94. Fu, Q., et al. (2025). The proteome of the late Middle Pleistocene Harbin individual. *Science* 389, 704–707.
 
 ### Plants, animals and the history of life
 
-91. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
-92. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
-93. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
-94. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-95. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-96. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-97. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-98. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-99. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-100. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-101. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
-102. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
-103. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+95. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
+96. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
+97. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
+98. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+99. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+100. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+101. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+102. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+103. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+104. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+105. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
+106. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+107. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
