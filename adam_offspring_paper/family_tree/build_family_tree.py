@@ -22,6 +22,7 @@ T = {
  early=("Their early children", "They spread over the earth. Names and numbers unknown."),
  erectus=(HE, "Appeared about 2 million years ago; Africa, Georgia, China, Java. The later branches came from it. One group lived on in Java until about 108,000 to 117,000 years ago."),
  common=("Common ancestors of the later branches", "The lines of the Neanderthals and of modern human beings separated about 550,000 to 765,000 years ago (DNA), or about 1.38 million years ago (one study of skulls)."),
+ rot=("Homo Rotto", "The author's own name for a group unnamed before. Known only from DNA; separated about 1.9 million years ago. Probably of Adam's family."),
  den=("Denisovans", "Asia; about 200,000 to 40,000 years ago"),
  nea=("Neanderthals", "Europe, West and Central Asia; about 400,000 to 40,000 years ago"),
  mod=("Modern human beings", "Oldest known remains: Morocco, about 300,000 years ago"),
@@ -44,6 +45,7 @@ T = {
  early=("ان کی ابتدائی اولاد", "زمین پر پھیل گئی۔ نام اور تعداد نامعلوم۔"),
  erectus=(HE, "تقریباً 20 لاکھ سال پہلے ظاہر ہوا؛ افریقہ، جارجیا، چین، جاوا۔ بعد کی شاخیں اسی سے نکلیں۔ ایک گروہ جاوا میں تقریباً 1 لاکھ 8 ہزار سے 1 لاکھ 17 ہزار سال پہلے تک باقی رہا۔"),
  common=("بعد کی شاخوں کے مشترک آبا", "نینڈرتھال اور جدید انسانوں کے سلسلے تقریباً 5 لاکھ 50 ہزار سے 7 لاکھ 65 ہزار سال پہلے (ڈی این اے)، یا تقریباً 13 لاکھ 80 ہزار سال پہلے (کھوپڑیوں کی ایک تحقیق) الگ ہوئے۔"),
+ rot=("ہومو روٹو", "پہلے بے نام گروہ؛ یہ نام مصنف کا اپنا ہے۔ صرف ڈی این اے سے معلوم؛ تقریباً 19 لاکھ سال پہلے الگ ہوا۔ غالباً آدم کے خاندان سے۔"),
  den=("ڈینیسووا", "ایشیا؛ تقریباً 2 لاکھ سے 40 ہزار سال پہلے تک"),
  nea=("نینڈرتھال", "یورپ، مغربی اور وسطی ایشیا؛ تقریباً 4 لاکھ سے 40 ہزار سال پہلے تک"),
  mod=("جدید انسان", "قدیم ترین معلوم باقیات: مراکش، تقریباً 3 لاکھ سال پہلے"),
@@ -66,6 +68,7 @@ T = {
  early=("أولادهما الأوائل", "انتشروا في الأرض. أسماؤهم وأعدادهم مجهولة."),
  erectus=(HE, "ظهر قبل نحو مليوني سنة؛ إفريقيا وجورجيا والصين وجاوة. ومنه خرجت الفروع اللاحقة. وبقيت جماعة منه في جاوة إلى ما قبل نحو 108 آلاف إلى 117 ألف سنة."),
  common=("الأسلاف المشتركون للفروع اللاحقة", "انفصل خط النياندرتال عن خط البشر المحدثين قبل نحو 550 ألفًا إلى 765 ألف سنة (الحمض النووي)، أو قبل نحو 1.38 مليون سنة (دراسة واحدة للجماجم)."),
+ rot=("هومو روتو", "مجموعة كانت بلا اسم؛ والاسم من وضع المؤلف. لا تُعرف إلا من الحمض النووي؛ انفصلت قبل نحو 1.9 مليون سنة. من عائلة آدم على الأرجح."),
  den=("الدينيسوفيون", "آسيا؛ من نحو 200 ألف إلى 40 ألف سنة مضت"),
  nea=("النياندرتال", "أوروبا وغرب آسيا ووسطها؛ من نحو 400 ألف إلى 40 ألف سنة مضت"),
  mod=("البشر المحدثون", "أقدم بقايا معروفة: المغرب، قبل نحو 300 ألف سنة"),
@@ -122,6 +125,9 @@ def page(k, fig=False):
     line("solid", (680, 790), (680, 890)); line("solid", (102, 925), (102, 890), (698, 890), (698, 925))
     for x in (251, 400, 549): line("solid", (x, 890), (x, 925))
     for x in (102, 251, 400, 549, 698): line("solid", (x, 1037), (x, 1080), (400, 1080), (400, 1125))
+    # Homo Rotto: a branch of Homo erectus on the author's view; broken border because its place is probable, not certain; it mixed with the ancestors of Neanderthals and Denisovans
+    line("solid", (90, 383), (60, 383), (60, 620)); line("dash", (160, 620), (160, 585), (400, 585))
+    box(30, 620, 192, 195, t["rot"], "b", "border-style:dashed;padding:4px 6px;font-size:.93em")
     box(155, 125, 490, 100, t["adam"], "b root"); box(220, 243, 360, 72, t["early"])
     box(90, 333, 620, 100, t["erectus"]); box(90, 451, 620, 96, t["common"])
     box(240, 640, 155, 150, t["den"]); box(405, 640, 165, 150, t["nea"]); box(590, 640, 180, 150, t["mod"], "b mod")
