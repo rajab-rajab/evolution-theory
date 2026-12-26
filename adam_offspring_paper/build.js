@@ -167,7 +167,7 @@ for (const b of blocks) {
       children.push(new Paragraph({ bidirectional: rtl, heading: HeadingLevel.HEADING_2, spacing: { before: 240, after: 120 },
         keepNext: true, children: runs(b.t, { size: Math.round(25 * L.scale), bold: true }) })); break;
     case "p":
-      children.push(new Paragraph({ keepNext: (blocks[blocks.indexOf(b) + 1] || {}).k === "table",   // a table's heading stays with it
+      children.push(new Paragraph({ keepNext: b.t.length < 250 && (blocks[blocks.indexOf(b) + 1] || {}).k === "table",   // a table's heading or short lead-in stays with it
         bidirectional: rtl, alignment: just(b.t), spacing: { after: 140, line: L.line },
         children: runs(b.t) })); break;
     case "fig": {
