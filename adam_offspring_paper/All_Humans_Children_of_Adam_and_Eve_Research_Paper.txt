@@ -2197,6 +2197,10 @@ section 11.2, numbers 1 to 10 and 18 to 25, are counted as creatures of the eart
 them, such as Paranthropus boisei, were still living after the descent, so the test is
 descent from Adam and Eve and not date alone.
 
+One more population was probably also of the family, although it is known only from traces
+in DNA and is not in the tables of section 11.2. It was an unnamed group before; the
+author calls it "Homo Rotto" (point 5 below).
+
 4. What stands against this view. An honest account must state the following:
 
   - The brain of Homo erectus was small. It ranged from about 550 to 1,250 cc, against
@@ -2231,12 +2235,15 @@ descent from Adam and Eve and not date alone.
 
 5. Did the children of Adam mix with animals? The mixing of Neanderthals and Denisovans
 with modern human beings raises no difficulty on this view, because all three are Adam's
-children. The question concerns the older population only. That the ancestors of the
-Neanderthals were Adam's children does not by itself rule out the mixing, since descent
-tells us who their forefathers were and not with whom they later had children. The genetic
-evidence for it is considerable: of eight models compared by Rogers et al. (2020), those
-without this mixing received no support, and a separate study found that about 1% of the
-Denisovan genome came from an unknown and very distant relative (Hubisz et al., 2020). The
+children. The question concerns the older population only. This was an unnamed group
+before: scientists have given it no species name. In this paper the author calls it "Homo
+Rotto". The name is the author's own and not a recognised scientific name, which would
+require a published description based on a fossil. That the ancestors of the Neanderthals
+were Adam's children does not by itself rule out the mixing, since descent tells us who
+their forefathers were and not with whom they later had children. The genetic evidence for
+it is considerable: of eight models compared by Rogers et al. (2020), those without this
+mixing received no support, and a separate study found that about 1% of the Denisovan
+genome came from an unknown and very distant relative (Hubisz et al., 2020). The
 population's own DNA has not been recovered. It may have been Homo erectus: a study of
 proteins from six teeth from China, about 400,000 years old and assigned to Homo erectus,
 found a variant shared with the Denisovans, and its authors propose that it passed from
@@ -2245,12 +2252,12 @@ protein, and at least one researcher argues that the teeth may themselves be Den
 
 The author's answer has two parts:
 
-  - The older population was probably also of Adam's family. Its separation is dated to
-    about 1.9 million years ago (range 1.8–2.2 million), or about 2.3 million if DNA is
-    assumed to change more slowly, while a faster rate brings the lower end of the range
-    to about 1.6 million (Rogers et al., 2020). The author places the descent between 2.1
-    and 2.3 million years ago (section 15.5), before the middle estimate and, at its early
-    end, not later than the oldest. The older population may then have been an early
+  - The older population, Homo Rotto, was probably also of Adam's family. Its separation
+    is dated to about 1.9 million years ago (range 1.8–2.2 million), or about 2.3 million
+    if DNA is assumed to change more slowly, while a faster rate brings the lower end of
+    the range to about 1.6 million (Rogers et al., 2020). The author places the descent
+    between 2.1 and 2.3 million years ago (section 15.5), before the middle estimate and,
+    at its early end, not later than the oldest. Homo Rotto may then have been an early
     branch of the children of Adam and Eve, and the mixing took place within one human
     family, not between human beings and animals.
   - If it was not, the offspring were still human. They descended from Adam and Eve, and
