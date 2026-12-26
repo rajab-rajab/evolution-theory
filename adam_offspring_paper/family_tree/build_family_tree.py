@@ -35,7 +35,7 @@ T = {
  gap="generations unknown", lane_end="Where these people stand beside the dated branches is not known.",
  key=[("solid","descent, on the author's view"),("dash","children between branches"),("dot","order of names, without dates")],
  notes=["This tree shows the author's view, which rests on faith as well as on fossils. Most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair.",
-  "<i>Australopithecus</i> and <i>Homo habilis</i> are not in the tree: the author counts them as creatures of the earth. The place of <i>Homo heidelbergensis</i>, <i>Homo floresiensis</i> and <i>Homo naledi</i> is left open.",
+  "<i>Australopithecus</i> and <i>Homo habilis</i> are not in the tree: the author counts them as creatures of the earth. The place of <i>Homo rudolfensis</i>, <i>Homo naledi</i>, <i>Homo floresiensis</i> and <i>Homo luzonensis</i> is left open.",
   "Not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. Sources: sections 6.1, 7.1, 11.2, 11.3, 15.5, 15.7 and 15.8 of the paper."]),
 "ur": dict(name="Family_Tree_Adam_and_Eve_to_2026_Urdu", font="'Jameel Noori Nastaleeq'", size=17, lh=1.6, ws=0.14,
  title="آدم و حوا سے 2026 تک: خلاصہ شجرۂ نسب",
@@ -57,7 +57,7 @@ T = {
  gap="نسلیں نامعلوم", lane_end="یہ معلوم نہیں کہ یہ شخصیات تاریخ والی شاخوں کے مقابل کہاں آتی ہیں۔",
  key=[("solid","نسب، مصنف کی رائے میں"),("dash","شاخوں کے درمیان اولاد"),("dot","ناموں کی ترتیب، بغیر تاریخ")],
  notes=["یہ شجرہ مصنف کی رائے دکھاتا ہے، جو فوسلز کے ساتھ ایمان پر بھی قائم ہے۔ اکثر سائنس دانوں کے نزدیک انسان پہلے کی مخلوقات سے بتدریج وجود میں آئے اور ان کی ابتدا ایک جوڑے سے نہیں ہوئی۔",
-  "<i dir='ltr'>Australopithecus</i> اور <i dir='ltr'>Homo habilis</i> شجرے میں شامل نہیں: مصنف انہیں زمین کی مخلوقات شمار کرتا ہے۔ <i dir='ltr'>Homo heidelbergensis</i> اور <i dir='ltr'>Homo floresiensis</i> اور <i dir='ltr'>Homo naledi</i> کا مقام کھلا چھوڑا گیا ہے۔",
+  "<i dir='ltr'>Australopithecus</i> اور <i dir='ltr'>Homo habilis</i> شجرے میں شامل نہیں: مصنف انہیں زمین کی مخلوقات شمار کرتا ہے۔ <i dir='ltr'>Homo rudolfensis</i>، <i dir='ltr'>Homo naledi</i>، <i dir='ltr'>Homo floresiensis</i> اور <i dir='ltr'>Homo luzonensis</i> کا مقام کھلا چھوڑا گیا ہے۔",
   "پیمانے کے مطابق نہیں۔ خطے الگ الگ نسلیں نہیں: تمام زندہ انسان ایک نوع ہیں اور ان کے سلسلے آپس میں ملے ہوئے ہیں۔ مآخذ: مقالے کی فصل 6.1، 7.1، 11.2، 11.3، 15.5، 15.7 اور 15.8۔"]),
 "ar": dict(name="Family_Tree_Adam_and_Eve_to_2026_Arabic", font="'Amiri'", size=16, lh=1.45,
  title="من آدم وحواء إلى سنة 2026: شجرة نسب موجزة",
@@ -79,7 +79,7 @@ T = {
  gap="أجيال مجهولة", lane_end="لا يُعرف موضع هؤلاء بإزاء الفروع المؤرَّخة.",
  key=[("solid","النسب، على رأي المؤلف"),("dash","إنجاب بين الفروع"),("dot","ترتيب الأسماء بلا تواريخ")],
  notes=["تعرض هذه الشجرة رأي المؤلف، وهو قائم على الإيمان كما هو قائم على الأحافير. ويرى أكثر العلماء أن البشر نشؤوا تدريجيًا من كائنات سابقة، ولم يبدؤوا بزوج واحد.",
-  "لا تشمل الشجرة <i dir='ltr'>Australopithecus</i> ولا <i dir='ltr'>Homo habilis</i>، فالمؤلف يعدّهما من مخلوقات الأرض. وتُرك موضع <i dir='ltr'>Homo heidelbergensis</i> و<i dir='ltr'>Homo floresiensis</i> و<i dir='ltr'>Homo naledi</i> مفتوحًا.",
+  "لا تشمل الشجرة <i dir='ltr'>Australopithecus</i> ولا <i dir='ltr'>Homo habilis</i>، فالمؤلف يعدّهما من مخلوقات الأرض. وتُرك موضع <i dir='ltr'>Homo rudolfensis</i> و<i dir='ltr'>Homo naledi</i> و<i dir='ltr'>Homo floresiensis</i> و<i dir='ltr'>Homo luzonensis</i> مفتوحًا.",
   "ليست مرسومة بمقياس. وليست المناطق أعراقًا منفصلة: فالبشر الأحياء جميعًا نوع واحد، وقد اختلطت خطوطهم. المصادر: الفصول 6.1 و7.1 و11.2 و11.3 و15.5 و15.7 و15.8 من البحث."]),
 }
 

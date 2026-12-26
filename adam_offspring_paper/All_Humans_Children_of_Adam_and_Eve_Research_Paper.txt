@@ -1287,9 +1287,10 @@ other groups.
 The word "ancestors" in these tables gives the view of biologists, not the author's. On
 the author's view Adam and Eve did not descend from any of these beings: Australopithecus
 and Homo habilis were creatures of the earth, while Homo erectus, Homo antecessor, the
-Neanderthals, the Denisovans and modern human beings are counted among the children of
-Adam (section 15.7). The place of Homo heidelbergensis, Homo floresiensis and Homo naledi
-is left open (section 15.8).
+Thomas Quarry fossils, Homo heidelbergensis, the Neanderthals, the Denisovans and modern
+human beings are counted among the children of Adam. The place of Homo rudolfensis, Homo
+naledi, Homo floresiensis and Homo luzonensis is left open. The full list is in section
+15.7.
 
 Most biologists interpret all these groups as branches of a family tree from which modern
 human beings emerged in Africa. The genetic evidence agrees: human beings and chimpanzees
@@ -2160,7 +2161,39 @@ This does not mean that evolution stopped with Adam, or at the chimpanzees and g
   * Plants, animals, apes | Creatures of the earth, through evolution
   * Australopithecus, Homo habilis | Creatures of the earth; animals without the spirit
   * Adam and Eve | Specially created in Paradise, then sent down to the earth
-  * Homo erectus, Neanderthals, Denisovans, modern human beings | Children of Adam and Eve
+  * Homo erectus, Neanderthals, Denisovans, modern human beings, and the related groups
+      listed below | Children of Adam and Eve
+
+By this standard, the groups of section 11.2 that the author counts among the children of
+Adam and Eve are the following. The numbers are those of the tables in that section:
+
+  * Group | Lived (years ago) | Reason for counting it
+  * 11. Homo erectus, with H. ergaster and the people of Dmanisi in Georgia | about 2
+      million – 110,000 | The first children known from fossils; the four reasons given
+      above
+  * 12. Homo antecessor | about 900,000–800,000 | Its proteins show a close relative of
+      the later branches (Welker et al., 2020)
+  * 13. Thomas Quarry fossils, Morocco | about 773,000 | Near the root of the Homo sapiens
+      line (Hublin et al., 2026)
+  * 14. Homo heidelbergensis | about 700,000–200,000 | Usually placed between Homo erectus
+      and the later branches
+  * 16. Neanderthals | about 400,000–40,000 | Had children with the ancestors of living
+      people
+  * 17. Denisovans, with the Harbin skull if it is rightly linked to them | about
+      300,000–50,000 | Had children with the ancestors of living people
+  * 15. Homo sapiens | about 300,000 to the present | All people living today
+
+Numbers 13 and 14 are counted because they lived long after Homo erectus appeared and are
+placed on or near the line that leads from it to living people. This is a judgement from
+their age and form; no DNA has settled it.
+
+Four groups are left open. Homo floresiensis and Homo luzonensis would belong to the
+family if they came from Homo erectus, but not if they came from a being like Homo
+habilis. The origin of Homo naledi is unknown. Homo rudolfensis is about as old as the
+first Homo erectus, but is usually grouped with Homo habilis. The remaining groups of
+section 11.2, numbers 1 to 10 and 18 to 25, are counted as creatures of the earth. Some of
+them, such as Paranthropus boisei, were still living after the descent, so the test is
+descent from Adam and Eve and not date alone.
 
 4. What stands against this view. An honest account must state the following:
 
@@ -2362,7 +2395,9 @@ scientists hold that human beings developed gradually from earlier beings and di
 begin with a single pair. It is not drawn to scale. The regions are not separate races:
 all living people are one species, and their lines have mixed. Australopithecus and Homo
 habilis are left out, because the author counts them as creatures of the earth, and the
-place of Homo heidelbergensis, Homo floresiensis and Homo naledi is left open.
+place of Homo rudolfensis, Homo naledi, Homo floresiensis and Homo luzonensis is left
+open. Homo antecessor, the Thomas Quarry fossils and Homo heidelbergensis are counted in
+the family (section 15.7) but are not drawn separately.
 
 8. The three lines from Noah to 1973. After the Flood, on the author's view, only the
 offspring of Noah's three sons continued (section 2.6). Figures 2, 3 and 4 follow one line

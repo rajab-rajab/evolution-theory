@@ -609,7 +609,7 @@ Biologists place human beings among the primates, and the fossil record contains
 
 Some other names, such as *Australopithecus prometheus*, *Homo georgicus*, *Homo gautengensis*, *Homo cepranensis* and *Homo juluensis*, are disputed, and their fossils are usually placed in other groups.
 
-The word "ancestors" in these tables gives the view of biologists, not the author's. On the author's view Adam and Eve did not descend from any of these beings: *Australopithecus* and *Homo habilis* were creatures of the earth, while *Homo erectus*, *Homo antecessor*, the Neanderthals, the Denisovans and modern human beings are counted among the children of Adam (section 15.7). The place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open (section 15.8).
+The word "ancestors" in these tables gives the view of biologists, not the author's. On the author's view Adam and Eve did not descend from any of these beings: *Australopithecus* and *Homo habilis* were creatures of the earth, while *Homo erectus*, *Homo antecessor*, the Thomas Quarry fossils, *Homo heidelbergensis*, the Neanderthals, the Denisovans and modern human beings are counted among the children of Adam. The place of *Homo rudolfensis*, *Homo naledi*, *Homo floresiensis* and *Homo luzonensis* is left open. The full list is in section 15.7.
 
 Most biologists interpret all these groups as branches of a family tree from which modern human beings emerged in Africa. The genetic evidence agrees: human beings and chimpanzees share a large part of their DNA (about 98.8% of the sequence that can be aligned, less when insertions, deletions and other differences are counted), share inactive genes such as the broken gene for making vitamin C (*GULO*), share the remains of ancient viruses inserted at the same places in the genome, and human chromosome 2 shows the marks of a fusion of two chromosomes that remain separate in other apes (IJdo et al., 1991). Biologists regard these shared features as strong evidence of common descent.
 
@@ -954,7 +954,23 @@ This does not mean that evolution stopped with Adam, or at the chimpanzees and g
 | Plants, animals, apes | Creatures of the earth, through evolution |
 | *Australopithecus*, *Homo habilis* | Creatures of the earth; animals without the spirit |
 | **Adam and Eve** | **Specially created in Paradise, then sent down to the earth** |
-| *Homo erectus*, Neanderthals, Denisovans, modern human beings | Children of Adam and Eve |
+| *Homo erectus*, Neanderthals, Denisovans, modern human beings, and the related groups listed below | Children of Adam and Eve |
+
+By this standard, the groups of section 11.2 that the author counts among the children of Adam and Eve are the following. The numbers are those of the tables in that section:
+
+| Group | Lived (years ago) | Reason for counting it |
+|---|---|---|
+| 11. *Homo erectus*, with *H. ergaster* and the people of Dmanisi in Georgia | about 2 million – 110,000 | The first children known from fossils; the four reasons given above |
+| 12. *Homo antecessor* | about 900,000–800,000 | Its proteins show a close relative of the later branches (Welker et al., 2020) |
+| 13. Thomas Quarry fossils, Morocco | about 773,000 | Near the root of the *Homo sapiens* line (Hublin et al., 2026) |
+| 14. *Homo heidelbergensis* | about 700,000–200,000 | Usually placed between *Homo erectus* and the later branches |
+| 16. Neanderthals | about 400,000–40,000 | Had children with the ancestors of living people |
+| 17. Denisovans, with the Harbin skull if it is rightly linked to them | about 300,000–50,000 | Had children with the ancestors of living people |
+| 15. *Homo sapiens* | about 300,000 to the present | All people living today |
+
+Numbers 13 and 14 are counted because they lived long after *Homo erectus* appeared and are placed on or near the line that leads from it to living people. This is a judgement from their age and form; no DNA has settled it.
+
+Four groups are left open. *Homo floresiensis* and *Homo luzonensis* would belong to the family if they came from *Homo erectus*, but not if they came from a being like *Homo habilis*. The origin of *Homo naledi* is unknown. *Homo rudolfensis* is about as old as the first *Homo erectus*, but is usually grouped with *Homo habilis*. The remaining groups of section 11.2, numbers 1 to 10 and 18 to 25, are counted as creatures of the earth. Some of them, such as *Paranthropus boisei*, were still living after the descent, so the test is descent from Adam and Eve and not date alone.
 
 **4. What stands against this view.** An honest account must state the following:
 
@@ -1043,7 +1059,7 @@ The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million
 
 ![**Figure 1.** From Adam and Eve to 2026: a summary family tree on the author's view.](family_tree/Figure_Family_Tree_Adam_and_Eve_to_2026.png)
 
-The tree shows the author's view, which rests on faith as well as on fossils; most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair. It is not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. *Australopithecus* and *Homo habilis* are left out, because the author counts them as creatures of the earth, and the place of *Homo heidelbergensis*, *Homo floresiensis* and *Homo naledi* is left open.
+The tree shows the author's view, which rests on faith as well as on fossils; most scientists hold that human beings developed gradually from earlier beings and did not begin with a single pair. It is not drawn to scale. The regions are not separate races: all living people are one species, and their lines have mixed. *Australopithecus* and *Homo habilis* are left out, because the author counts them as creatures of the earth, and the place of *Homo rudolfensis*, *Homo naledi*, *Homo floresiensis* and *Homo luzonensis* is left open. *Homo antecessor*, the Thomas Quarry fossils and *Homo heidelbergensis* are counted in the family (section 15.7) but are not drawn separately.
 
 **8. The three lines from Noah to 1973.** After the Flood, on the author's view, only the offspring of Noah's three sons continued (section 2.6). Figures 2, 3 and 4 follow one line through each of them, Sam, Ham and Yafith, down to a person born in 1973. The top of each figure comes from the Quran, hadith, the Bible and tradition. The names below each son are from Genesis 10 and 11; Abraham, Ishmael and Isaac are named in the Quran as well. Then comes a gap, because neither the number nor the names of the generations are known. The last five generations, born from the 1870s to 1973, are a simulated example: a program invented the people and their birth years. All three figures draw on one list of names, so no name points to a nation.
 
