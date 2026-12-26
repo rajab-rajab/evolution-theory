@@ -2258,9 +2258,14 @@ The author's answer has two parts:
     if DNA is assumed to change more slowly, while a faster rate brings the lower end of
     the range to about 1.6 million (Rogers et al., 2020). The author places the descent
     between 2.1 and 2.3 million years ago (section 15.5), before the middle estimate and,
-    at its early end, not later than the oldest. Homo Rotto may then have been an early
-    branch of the children of Adam and Eve, and the mixing took place within one human
-    family, not between human beings and animals.
+    at its early end, not later than the oldest. The author holds that Homo Rotto was a
+    branch of Homo erectus, as Figure 1 shows (section 15.8); this has not been
+    established. On this view it was an early branch of the children of Adam and Eve, and
+    the mixing took place within one human family, not between human beings and animals.
+    The dates allow this only in part. The middle estimate, about 1.9 million years ago,
+    fits a branch of Homo erectus, whose oldest known skull is about 1.95–2.04 million
+    years old (Herries et al., 2020). The oldest estimate, about 2.3 million, does not
+    fit, unless Homo erectus is older than the fossils now known.
   - If it was not, the offspring were still human. They descended from Adam and Eve, and
     the spirit is not carried in DNA: the hadith says that it is breathed into each child
     in the womb (Bukhari 3208). A trace of other ancestry in the genome therefore does not
