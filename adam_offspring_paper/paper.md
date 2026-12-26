@@ -599,7 +599,7 @@ Biologists place human beings among the primates, and the fossil record contains
 | 20. *Kenyanthropus platyops* (2001) | 3.5–3.3 million years | Kenya; a flat face |
 | 21. *Australopithecus* from Ledi-Geraru | about 2.6 million years | Ethiopia; teeth; no species name yet (Villmoare et al., 2025) |
 | 22. *Australopithecus sediba* (2010) | about 2 million years | South Africa; its discoverers proposed it as an ancestor |
-| 23. *Paranthropus aethiopicus* (1968) | about 2.7–2.3 million years | East Africa; large chewing teeth. A jaw from Afar, Ethiopia, about 2.6 million years old, is *Paranthropus* of an undecided species (Alemseged et al., 2026) |
+| 23. *Paranthropus aethiopicus* (1967 or 1968; sources differ) | about 2.7–2.3 million years | East Africa; large chewing teeth. A jaw from Afar, Ethiopia, about 2.6 million years old, is *Paranthropus* of an undecided species (Alemseged et al., 2026) |
 | 24. *Paranthropus boisei* (1959) | about 2.3–1.2 million years | East Africa; very large chewing teeth |
 | 25. *Paranthropus robustus* (1938) | about 2–1 million years | South Africa |
 | 26. *Homo rudolfensis* (1986) | about 2 million years | Kenya; sometimes placed near the human line |
