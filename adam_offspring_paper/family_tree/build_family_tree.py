@@ -59,7 +59,7 @@ T = {
  gap="نسلیں نامعلوم", lane_end="یہ معلوم نہیں کہ یہ شخصیات تاریخ والی شاخوں کے مقابل کہاں آتی ہیں۔",
  key=[("solid","نسب، مصنف کی رائے میں"),("dash","شاخوں کے درمیان اولاد"),("dot","ناموں کی ترتیب، بغیر تاریخ")],
  notes=["یہ شجرہ مصنف کی رائے دکھاتا ہے، جو فوسلز کے ساتھ ایمان پر بھی قائم ہے۔ اکثر سائنس دانوں کے نزدیک انسان پہلے کی مخلوقات سے بتدریج وجود میں آئے اور ان کی ابتدا ایک جوڑے سے نہیں ہوئی۔",
-  "<i dir='ltr'>Australopithecus</i> اور <i dir='ltr'>Homo habilis</i> شجرے میں شامل نہیں: مصنف انہیں زمین کی مخلوقات شمار کرتا ہے۔ <i dir='ltr'>Homo rudolfensis</i>، <i dir='ltr'>Homo naledi</i>، <i dir='ltr'>Homo floresiensis</i> اور <i dir='ltr'>Homo luzonensis</i> کا مقام کھلا چھوڑا گیا ہے۔",
+  "<i dir='ltr'>Australopithecus</i> اور <i dir='ltr'>Homo habilis</i> شجرے میں شامل نہیں: مصنف انہیں زمین کی مخلوقات شمار کرتے ہیں۔ <i dir='ltr'>Homo rudolfensis</i>، <i dir='ltr'>Homo naledi</i>، <i dir='ltr'>Homo floresiensis</i> اور <i dir='ltr'>Homo luzonensis</i> کا مقام کھلا چھوڑا گیا ہے۔",
   "پیمانے کے مطابق نہیں۔ خطے الگ الگ نسلیں نہیں: تمام زندہ انسان ایک نوع ہیں اور ان کے سلسلے آپس میں ملے ہوئے ہیں۔ مآخذ: مقالے کی فصل 6.1، 7.1، 11.2، 11.3، 15.5، 15.7 اور 15.8۔"]),
 "ar": dict(name="Family_Tree_Adam_and_Eve_to_2026_Arabic", font="'Amiri'", size=16, lh=1.45,
  title="من آدم وحواء إلى سنة 2026: شجرة نسب موجزة",
