@@ -655,15 +655,15 @@
 نام (نام رکھنے کا سال)	تقریبی عمر	مقام اور تفصیل
 1۔ Sahelanthropus tchadensis (2002)	تقریباً 70 لاکھ سال	چاڈ؛ ایک کھوپڑی اور بازو ٹانگ کی چند ہڈیاں؛ سیدھا چلنا متنازع
 2۔ Orrorin tugenensis (2001)	تقریباً 60 لاکھ سال	کینیا؛ ران کی ہڈی سے سیدھا چلنے کا اشارہ ملتا ہے
-3۔ Ardipithecus kadabba (2001)	58 لاکھ تا 52 لاکھ سال	ایتھوپیا؛ دانت اور چند ہڈیاں
+3۔ Ardipithecus kadabba (2001 بطور ذیلی نوع، 2004 بطور نوع)	58 لاکھ تا 52 لاکھ سال	ایتھوپیا؛ دانت اور چند ہڈیاں
 4۔ Ardipithecus ramidus (1994)	تقریباً 44 لاکھ سال	ایتھوپیا؛ زمین پر سیدھا چلتا، درختوں پر چڑھتا
 5۔ Australopithecus anamensis (1995)	42 لاکھ تا 38 لاکھ سال	کینیا، ایتھوپیا؛ غالباً A. afarensis کا پیش رو
 6۔ Australopithecus afarensis ("لوسی") (1978)	39 لاکھ تا 29 لاکھ سال	ایتھوپیا، تنزانیہ؛ سیدھا چلنا، چھوٹا دماغ (تقریباً 450 سی سی)
-7۔ Australopithecus africanus (1925)	تقریباً 33 لاکھ تا 21 لاکھ سال	جنوبی افریقہ؛ سلسلے میں اس کا مقام متنازع
+7۔ Australopithecus africanus (1925)	تقریباً 33 لاکھ تا 21 لاکھ سال	جنوبی افریقہ؛ سلسلے میں اس کا مقام متنازع۔ ایک تحقیق Sterkfontein کے اہم فوسلز کو تقریباً 34 لاکھ تا 37 لاکھ سال پرانا بتاتی ہے (Granger et al., 2022)، مگر یہ متنازع ہے
 8۔ Australopithecus garhi (1999)	تقریباً 25 لاکھ سال	ایتھوپیا؛ سلسلے میں اس کا مقام متنازع
 9۔ قدیم ترین Homo (Ledi-Geraru)	تقریباً 28 لاکھ سال	ایتھوپیا؛ ایک جبڑا اور دانت؛ نوع کا نام ابھی نہیں رکھا گیا (Villmoare et al., 2025)
 10۔ Homo habilis (1964)	تقریباً 24 لاکھ تا 14 لاکھ سال	مشرقی افریقہ؛ پتھر کے اوزار
-11۔ Homo erectus (ابتدائی افریقی صورت: H. ergaster) (1893)	تقریباً 20 لاکھ سال تا تقریباً 1 لاکھ 10 ہزار سال	افریقہ، ایشیا (جاوا، چین)، جارجیا؛ افریقہ سے باہر پھیلاؤ؛ سب سے مضبوط امیدوار
+11۔ Homo erectus (ابتدائی افریقی صورت: H. ergaster) (1893 یا 1894؛ مآخذ میں اختلاف ہے)	تقریباً 20 لاکھ سال تا تقریباً 1 لاکھ 10 ہزار سال	افریقہ، ایشیا (جاوا، چین)، جارجیا؛ افریقہ سے باہر پھیلاؤ؛ سب سے مضبوط امیدوار
 12۔ Homo antecessor (1997)	تقریباً 9 لاکھ تا 8 لاکھ سال	اسپین؛ جدید انسانوں، نینڈرتھال اور ڈینیسووا کے مشترک جد کے قریب
 13۔ Thomas Quarry کے فوسلز	تقریباً 7 لاکھ 73 ہزار سال	کاسابلانکا، مراکش؛ Homo sapiens کے سلسلے کی جڑ کے قریب؛ نوع کا نام نہیں رکھا گیا (Hublin et al., 2026)
 14۔ Homo heidelbergensis (1908)	تقریباً 7 لاکھ تا 2 لاکھ سال	افریقہ اور یورپ؛ افریقی فوسلز کو H. rhodesiensis یا H. bodoensis بھی کہا جاتا ہے؛ نام متنازع ہیں
@@ -673,7 +673,7 @@
 
 نام (نام رکھنے کا سال)	تقریبی عمر	مقام اور تفصیل
 16۔ نینڈرتھال (H. neanderthalensis) (1864)	تقریباً 4 لاکھ تا 40 ہزار سال	یورپ، مغربی اور وسطی ایشیا؛ بڑے دماغ، تدفین، اوزار
-17۔ ڈینیسووا	ڈی این اے سے معلوم، تقریباً 3 لاکھ تا 50 ہزار سال	ایشیا؛ چند ہڈیاں؛ چین کی ہاربن (Harbin) کھوپڑی، جسے 2021ء میں Homo longi کا نام دیا گیا، ان سے جوڑی گئی ہے (Fu et al., 2025)
+17۔ ڈینیسووا	ڈی این اے سے معلوم، تقریباً 2 لاکھ تا 40 ہزار سال	ایشیا؛ چند ہڈیاں، تقریباً 2 لاکھ سال پرانے ایک دانت سے لے کر تبت کی ایک پسلی تک جو تقریباً 48 ہزار تا 32 ہزار سال پرانی ہے (Peyrégne et al., 2025; Xia et al., 2024)؛ چین کی ہاربن (Harbin) کھوپڑی، جسے 2021ء میں Homo longi کا نام دیا گیا، ان سے جوڑی گئی ہے (Fu et al., 2025)
 
 3۔ وہ گروہ جو عموماً ضمنی شاخیں سمجھے جاتے ہیں
 
@@ -689,7 +689,7 @@
 26۔ Homo rudolfensis (1986)	تقریباً 20 لاکھ سال	کینیا؛ کبھی انسانی سلسلے کے قریب رکھا جاتا ہے
 27۔ Homo naledi (2015)	3 لاکھ 35 ہزار تا 2 لاکھ 36 ہزار سال	جنوبی افریقہ؛ چھوٹا دماغ؛ یہ دعویٰ کہ وہ اپنے مردے دفن کرتا تھا متنازع ہے
 28۔ Homo floresiensis (2004)	تقریباً 1 لاکھ تا 50 ہزار سال	انڈونیشیا؛ بہت چھوٹا جسم
-29۔ Homo luzonensis (2019)	کم از کم 67 ہزار سال	فلپائن؛ چند دانت اور چھوٹی ہڈیاں
+29۔ Homo luzonensis (2019)	کم از کم تقریباً 1 لاکھ 34 ہزار سال	فلپائن؛ چند دانت اور چھوٹی ہڈیاں؛ پہلے اندازہ کم از کم 67 ہزار سال تھا (Grün and Stringer, 2023)
 
 بعض دوسرے نام، جیسے Australopithecus prometheus، Homo georgicus، Homo gautengensis، Homo cepranensis اور Homo juluensis، متنازع ہیں، اور ان کے فوسلز عموماً دوسرے گروہوں میں رکھے جاتے ہیں۔
 
@@ -1077,7 +1077,7 @@ Homo erectus، نینڈرتھال، ڈینیسووا، جدید انسان، ا�
 13۔ مراکش کے Thomas Quarry کے فوسلز	تقریباً 7 لاکھ 73 ہزار	Homo sapiens کے سلسلے کی جڑ کے قریب (Hublin et al., 2026)
 14۔ Homo heidelbergensis	تقریباً 7 لاکھ تا 2 لاکھ	عموماً Homo erectus اور بعد کی شاخوں کے درمیان رکھا جاتا ہے
 16۔ نینڈرتھال	تقریباً 4 لاکھ تا 40 ہزار	زندہ انسانوں کے آبا کے ساتھ مشترک اولاد ہوئی
-17۔ ڈینیسووا، اور ہاربن (Harbin) کی کھوپڑی اگر اس کا ان سے تعلق درست ہو	تقریباً 3 لاکھ تا 50 ہزار	زندہ انسانوں کے آبا کے ساتھ مشترک اولاد ہوئی
+17۔ ڈینیسووا، اور ہاربن (Harbin) کی کھوپڑی اگر اس کا ان سے تعلق درست ہو	تقریباً 2 لاکھ تا 40 ہزار	زندہ انسانوں کے آبا کے ساتھ مشترک اولاد ہوئی
 15۔ Homo sapiens	تقریباً 3 لاکھ سے آج تک	آج کے تمام زندہ انسان
 
 نمبر 13 اور 14 اس لیے شمار کیے گئے ہیں کہ وہ Homo erectus کے ظاہر ہونے کے بہت بعد کے ہیں اور اس سلسلے پر یا اس کے قریب رکھے جاتے ہیں جو اس سے زندہ انسانوں تک پہنچتا ہے۔ یہ ان کی عمر اور شکل پر مبنی رائے ہے؛ کسی ڈی این اے نے اس کا فیصلہ نہیں کیا۔
@@ -1617,21 +1617,25 @@ N = 0.5 × P × c
   92۔ Hublin, J.-J., et al. (2026). Early hominins from Morocco basal to the Homo sapiens lineage. Nature 649, 902–908.
   93۔ Alemseged, Z., et al. (2026). Afar fossil shows broad distribution and versatility of Paranthropus. Nature 650, 381–388.
   94۔ Fu, Q., et al. (2025). The proteome of the late Middle Pleistocene Harbin individual. Science 389, 704–707.
+  95۔ Granger, D. E., et al. (2022). Cosmogenic nuclide dating of Australopithecus at Sterkfontein, South Africa. PNAS 119, e2123516119.
+  96۔ Grün, R., and Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. Quaternary Science Reviews 322, 108379.
+  97۔ Peyrégne, S., et al. (2025). A high-coverage genome from a 200,000-year-old Denisovan. bioRxiv (preprint, not yet peer-reviewed), doi:10.1101/2025.10.20.683404.
+  98۔ Xia, H., et al. (2024). Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave. Nature 632, 108–113.
 
 نباتات، حیوانات اور زندگی کی تاریخ
 ------------------------------
 
-  95۔ الجاحظ۔ کتاب الحیوان، تحقیق عبد السلام محمد ہارون۔ قاہرہ: مصطفیٰ البابی الحلبی، 1938ء تا 1945ء۔
-  96۔ ابنِ مسکویہ۔ الفوز الاصغر۔ بیروت: دار مکتبۃ الحیاۃ۔
-  97۔ اخوان الصفا۔ رسائل اخوان الصفا وخلان الوفا۔ بیروت: دار صادر، 1957ء۔
-  98۔ Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
-  99۔ Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  100۔ Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
-  101۔ Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  102۔ Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
-  103۔ Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
-  104۔ Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
-  105۔ Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. Proceedings of the National Academy of Sciences 99, 6080–6084.
-  106۔ Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
-  107۔ Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London: John Murray.
+  99۔ الجاحظ۔ کتاب الحیوان، تحقیق عبد السلام محمد ہارون۔ قاہرہ: مصطفیٰ البابی الحلبی، 1938ء تا 1945ء۔
+  100۔ ابنِ مسکویہ۔ الفوز الاصغر۔ بیروت: دار مکتبۃ الحیاۃ۔
+  101۔ اخوان الصفا۔ رسائل اخوان الصفا وخلان الوفا۔ بیروت: دار صادر، 1957ء۔
+  102۔ Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
+  103۔ Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
+  104۔ Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
+  105۔ Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
+  106۔ Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
+  107۔ Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
+  108۔ Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
+  109۔ Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. Proceedings of the National Academy of Sciences 99, 6080–6084.
+  110۔ Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
+  111۔ Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London: John Murray.
 

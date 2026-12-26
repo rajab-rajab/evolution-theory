@@ -569,15 +569,15 @@ Biologists place human beings among the primates, and the fossil record contains
 |---|---|---|
 | 1. *Sahelanthropus tchadensis* (2002) | about 7 million years | Chad; a skull and a few limb bones; whether it walked upright is debated |
 | 2. *Orrorin tugenensis* (2001) | about 6 million years | Kenya; the thigh bone suggests upright walking |
-| 3. *Ardipithecus kadabba* (2001) | 5.8–5.2 million years | Ethiopia; teeth and a few bones |
+| 3. *Ardipithecus kadabba* (2001 as a subspecies, 2004 as a species) | 5.8–5.2 million years | Ethiopia; teeth and a few bones |
 | 4. *Ardipithecus ramidus* (1994) | about 4.4 million years | Ethiopia; walked upright on the ground, climbed trees |
 | 5. *Australopithecus anamensis* (1995) | 4.2–3.8 million years | Kenya, Ethiopia; a likely forerunner of *A. afarensis* |
 | 6. *Australopithecus afarensis* ("Lucy") (1978) | 3.9–2.9 million years | Ethiopia, Tanzania; upright walking, small brain (about 450 cc) |
-| 7. *Australopithecus africanus* (1925) | about 3.3–2.1 million years | South Africa; its place in the line is debated |
+| 7. *Australopithecus africanus* (1925) | about 3.3–2.1 million years | South Africa; its place in the line is debated. One study dates the main Sterkfontein fossils to about 3.4–3.7 million years (Granger et al., 2022), which is disputed |
 | 8. *Australopithecus garhi* (1999) | about 2.5 million years | Ethiopia; its place in the line is debated |
 | 9. Earliest *Homo* (Ledi-Geraru) | about 2.8 million years | Ethiopia; a jaw and teeth; no species name yet (Villmoare et al., 2025) |
 | 10. *Homo habilis* (1964) | about 2.4–1.4 million years | East Africa; stone tools |
-| 11. *Homo erectus* (early African form: *H. ergaster*) (1893) | about 2 million – about 110,000 years | Africa, Asia (Java, China), Georgia; spread beyond Africa; the strongest candidate |
+| 11. *Homo erectus* (early African form: *H. ergaster*) (1893 or 1894; sources differ) | about 2 million – about 110,000 years | Africa, Asia (Java, China), Georgia; spread beyond Africa; the strongest candidate |
 | 12. *Homo antecessor* (1997) | about 900,000–800,000 years | Spain; close to the shared ancestor of modern human beings, Neanderthals and Denisovans |
 | 13. Thomas Quarry fossils | about 773,000 years | Casablanca, Morocco; near the root of the *Homo sapiens* line; no species name (Hublin et al., 2026) |
 | 14. *Homo heidelbergensis* (1908) | about 700,000–200,000 years | Africa and Europe; African fossils are also called *H. rhodesiensis* or *H. bodoensis*; the names are disputed |
@@ -588,7 +588,7 @@ Biologists place human beings among the primates, and the fossil record contains
 | Name (year named) | Approximate age | Where found, and notes |
 |---|---|---|
 | 16. Neanderthals (*H. neanderthalensis*) (1864) | about 400,000–40,000 years | Europe, West and Central Asia; large brains, burials, tools |
-| 17. Denisovans | known from DNA, about 300,000–50,000 years | Asia; few bones; the Harbin skull from China, named *Homo longi* in 2021, has been linked to them (Fu et al., 2025) |
+| 17. Denisovans | known from DNA, about 200,000–40,000 years | Asia; few bones, from a tooth about 200,000 years old to a rib from Tibet of about 48,000–32,000 years (Peyrégne et al., 2025; Xia et al., 2024); the Harbin skull from China, named *Homo longi* in 2021, has been linked to them (Fu et al., 2025) |
 
 **3. Groups usually considered side branches**
 
@@ -605,7 +605,7 @@ Biologists place human beings among the primates, and the fossil record contains
 | 26. *Homo rudolfensis* (1986) | about 2 million years | Kenya; sometimes placed near the human line |
 | 27. *Homo naledi* (2015) | 335,000–236,000 years | South Africa; small brain; the claim that it buried its dead is disputed |
 | 28. *Homo floresiensis* (2004) | about 100,000–50,000 years | Indonesia; very small body |
-| 29. *Homo luzonensis* (2019) | at least 67,000 years | Philippines; a few teeth and small bones |
+| 29. *Homo luzonensis* (2019) | at least about 134,000 years | Philippines; a few teeth and small bones; earlier dated to at least 67,000 years (Grün and Stringer, 2023) |
 
 Some other names, such as *Australopithecus prometheus*, *Homo georgicus*, *Homo gautengensis*, *Homo cepranensis* and *Homo juluensis*, are disputed, and their fossils are usually placed in other groups.
 
@@ -965,7 +965,7 @@ By this standard, the groups of section 11.2 that the author counts among the ch
 | 13. Thomas Quarry fossils, Morocco | about 773,000 | Near the root of the *Homo sapiens* line (Hublin et al., 2026) |
 | 14. *Homo heidelbergensis* | about 700,000–200,000 | Usually placed between *Homo erectus* and the later branches |
 | 16. Neanderthals | about 400,000–40,000 | Had children with the ancestors of living people |
-| 17. Denisovans, with the Harbin skull if it is rightly linked to them | about 300,000–50,000 | Had children with the ancestors of living people |
+| 17. Denisovans, with the Harbin skull if it is rightly linked to them | about 200,000–40,000 | Had children with the ancestors of living people |
 | 15. *Homo sapiens* | about 300,000 to the present | All people living today |
 
 Numbers 13 and 14 are counted because they lived long after *Homo erectus* appeared and are placed on or near the line that leads from it to living people. This is a judgement from their age and form; no DNA has settled it.
@@ -1473,19 +1473,23 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 92. Hublin, J.-J., et al. (2026). Early hominins from Morocco basal to the *Homo sapiens* lineage. *Nature* 649, 902–908.
 93. Alemseged, Z., et al. (2026). Afar fossil shows broad distribution and versatility of *Paranthropus*. *Nature* 650, 381–388.
 94. Fu, Q., et al. (2025). The proteome of the late Middle Pleistocene Harbin individual. *Science* 389, 704–707.
+95. Granger, D. E., et al. (2022). Cosmogenic nuclide dating of *Australopithecus* at Sterkfontein, South Africa. *PNAS* 119, e2123516119.
+96. Grün, R., and Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. *Quaternary Science Reviews* 322, 108379.
+97. Peyrégne, S., et al. (2025). A high-coverage genome from a 200,000-year-old Denisovan. *bioRxiv* (preprint, not yet peer-reviewed), doi:10.1101/2025.10.20.683404.
+98. Xia, H., et al. (2024). Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave. *Nature* 632, 108–113.
 
 ### Plants, animals and the history of life
 
-95. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
-96. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
-97. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
-98. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-99. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-100. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-101. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-102. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-103. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-104. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-105. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
-106. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
-107. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+99. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
+100. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
+101. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
+102. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+103. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+104. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+105. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+106. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+107. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+108. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+109. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
+110. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+111. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.

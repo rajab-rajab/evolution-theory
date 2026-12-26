@@ -167,7 +167,8 @@ for (const b of blocks) {
       children.push(new Paragraph({ bidirectional: rtl, heading: HeadingLevel.HEADING_2, spacing: { before: 240, after: 120 },
         keepNext: true, children: runs(b.t, { size: Math.round(25 * L.scale), bold: true }) })); break;
     case "p":
-      children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), spacing: { after: 140, line: L.line },
+      children.push(new Paragraph({ keepNext: (blocks[blocks.indexOf(b) + 1] || {}).k === "table",   // a table's heading stays with it
+        bidirectional: rtl, alignment: just(b.t), spacing: { after: 140, line: L.line },
         children: runs(b.t) })); break;
     case "fig": {
       const data = fs.readFileSync(path.join(__dirname, b.file));

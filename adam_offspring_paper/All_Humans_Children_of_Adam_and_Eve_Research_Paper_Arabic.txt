@@ -611,15 +611,15 @@
 الاسم (سنة التسمية)	العمر التقريبي	مكان الاكتشاف وملاحظات
 1- Sahelanthropus tchadensis (2002)	نحو 7 ملايين سنة	تشاد؛ جمجمة وبعض عظام الأطراف؛ المشي المنتصب مختلف فيه
 2- Orrorin tugenensis (2001)	نحو 6 ملايين سنة	كينيا؛ عظم الفخذ يوحي بالمشي المنتصب
-3- Ardipithecus kadabba (2001)	5.8–5.2 ملايين سنة	إثيوبيا؛ أسنان وعظام قليلة
+3- Ardipithecus kadabba (2001 نويعًا، ثم 2004 نوعًا)	5.8–5.2 ملايين سنة	إثيوبيا؛ أسنان وعظام قليلة
 4- Ardipithecus ramidus (1994)	نحو 4.4 ملايين سنة	إثيوبيا؛ يمشي منتصبًا على الأرض ويتسلق الأشجار
 5- Australopithecus anamensis (1995)	4.2–3.8 ملايين سنة	كينيا وإثيوبيا؛ يُرجَّح أنه سابق على A. afarensis في خطه
 6- Australopithecus afarensis ("لوسي") (1978)	3.9–2.9 ملايين سنة	إثيوبيا وتنزانيا؛ مشي منتصب، دماغ صغير (نحو 450 سم³)
-7- Australopithecus africanus (1925)	نحو 3.3–2.1 ملايين سنة	جنوب إفريقيا؛ موضعه في الخط مختلف فيه
+7- Australopithecus africanus (1925)	نحو 3.3–2.1 ملايين سنة	جنوب إفريقيا؛ موضعه في الخط مختلف فيه. وتؤرخ دراسة أهم أحافير Sterkfontein بنحو 3.4–3.7 ملايين سنة (Granger et al., 2022)، وهو تأريخ مختلف فيه
 8- Australopithecus garhi (1999)	نحو 2.5 مليون سنة	إثيوبيا؛ موضعه في الخط مختلف فيه
 9- أقدم Homo (Ledi-Geraru)	نحو 2.8 مليون سنة	إثيوبيا؛ فك وأسنان؛ لم يُسمَّ نوعه بعد (Villmoare et al., 2025)
 10- Homo habilis (1964)	نحو 2.4–1.4 مليون سنة	شرق إفريقيا؛ أدوات حجرية
-11- Homo erectus (الصورة الإفريقية المبكرة: H. ergaster) (1893)	نحو مليوني سنة – نحو 110 آلاف سنة	إفريقيا وآسيا (جاوة، الصين) وجورجيا؛ انتشر خارج إفريقيا؛ أقوى المرشحين
+11- Homo erectus (الصورة الإفريقية المبكرة: H. ergaster) (1893 أو 1894؛ تختلف المصادر)	نحو مليوني سنة – نحو 110 آلاف سنة	إفريقيا وآسيا (جاوة، الصين) وجورجيا؛ انتشر خارج إفريقيا؛ أقوى المرشحين
 12- Homo antecessor (1997)	نحو 900–800 ألف سنة	إسبانيا؛ قريب من السلف المشترك للبشر المحدثين والنياندرتال والدينيسوفيين
 13- أحافير Thomas Quarry	نحو 773 ألف سنة	الدار البيضاء، المغرب؛ قريبة من أصل خط Homo sapiens؛ لم يُسمَّ نوعها (Hublin et al., 2026)
 14- Homo heidelbergensis (1908)	نحو 700–200 ألف سنة	إفريقيا وأوروبا؛ وتسمى الأحافير الإفريقية أيضًا H. rhodesiensis أو H. bodoensis؛ والأسماء مختلف فيها
@@ -629,7 +629,7 @@
 
 الاسم (سنة التسمية)	العمر التقريبي	مكان الاكتشاف وملاحظات
 16- النياندرتال (H. neanderthalensis) (1864)	نحو 400–40 ألف سنة	أوروبا وغرب آسيا ووسطها؛ أدمغة كبيرة، دفن، أدوات
-17- الدينيسوفيون	معروفون من الحمض النووي، نحو 300–50 ألف سنة	آسيا؛ عظام قليلة؛ وقد رُبطت بهم جمجمة هاربن (Harbin) من الصين، التي سُميت Homo longi عام 2021 (Fu et al., 2025)
+17- الدينيسوفيون	معروفون من الحمض النووي، نحو 200–40 ألف سنة	آسيا؛ عظام قليلة، من سنّ عمرها نحو 200 ألف سنة إلى ضلع من التبت عمرها نحو 48–32 ألف سنة (Peyrégne et al., 2025; Xia et al., 2024)؛ وقد رُبطت بهم جمجمة هاربن (Harbin) من الصين، التي سُميت Homo longi عام 2021 (Fu et al., 2025)
 
 3- مجموعات تُعدّ عادةً فروعًا جانبية
 
@@ -645,7 +645,7 @@
 26- Homo rudolfensis (1986)	نحو مليوني سنة	كينيا؛ يوضع أحيانًا قرب الخط البشري
 27- Homo naledi (2015)	335–236 ألف سنة	جنوب إفريقيا؛ دماغ صغير؛ والقول بأنه دفن موتاه مختلف فيه
 28- Homo floresiensis (2004)	نحو 100–50 ألف سنة	إندونيسيا؛ جسم صغير جدًا
-29- Homo luzonensis (2019)	67 ألف سنة على الأقل	الفلبين؛ أسنان وعظام صغيرة قليلة
+29- Homo luzonensis (2019)	نحو 134 ألف سنة على الأقل	الفلبين؛ أسنان وعظام صغيرة قليلة؛ وكان التقدير السابق 67 ألف سنة على الأقل (Grün and Stringer, 2023)
 
 وهناك أسماء أخرى مختلف فيها، مثل Australopithecus prometheus وHomo georgicus وHomo gautengensis وHomo cepranensis وHomo juluensis، وتوضع أحافيرها عادةً في مجموعات أخرى.
 
@@ -1015,7 +1015,7 @@ Homo erectus والنياندرتال والدينيسوفيون والبشر ا
 13- أحافير Thomas Quarry في المغرب	نحو 773 ألفًا	قريبة من أصل خط Homo sapiens (Hublin et al., 2026)
 14- Homo heidelbergensis	نحو 700–200 ألف	يوضع عادةً بين Homo erectus والفروع اللاحقة
 16- النياندرتال	نحو 400–40 ألفًا	كان لهم نسل مشترك مع أسلاف البشر الأحياء
-17- الدينيسوفيون، ومعهم جمجمة هاربن (Harbin) إن صحّ ربطها بهم	نحو 300–50 ألفًا	كان لهم نسل مشترك مع أسلاف البشر الأحياء
+17- الدينيسوفيون، ومعهم جمجمة هاربن (Harbin) إن صحّ ربطها بهم	نحو 200–40 ألفًا	كان لهم نسل مشترك مع أسلاف البشر الأحياء
 15- Homo sapiens	نحو 300 ألف إلى اليوم	جميع البشر الأحياء اليوم
 
 وقد عُدّ الرقمان 13 و14 لأنهما عاشا بعد ظهور Homo erectus بزمن طويل، ويوضعان على الخط الممتد منه إلى البشر الأحياء أو قريبًا منه. وهذا حكم مبني على العمر والشكل، ولم يحسمه حمض نووي.
@@ -1546,21 +1546,25 @@ N = 0.5 × P × c
   90- Hublin, J.-J., et al. (2026). Early hominins from Morocco basal to the Homo sapiens lineage. Nature 649, 902–908.
   91- Alemseged, Z., et al. (2026). Afar fossil shows broad distribution and versatility of Paranthropus. Nature 650, 381–388.
   92- Fu, Q., et al. (2025). The proteome of the late Middle Pleistocene Harbin individual. Science 389, 704–707.
+  93- Granger, D. E., et al. (2022). Cosmogenic nuclide dating of Australopithecus at Sterkfontein, South Africa. PNAS 119, e2123516119.
+  94- Grün, R., and Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. Quaternary Science Reviews 322, 108379.
+  95- Peyrégne, S., et al. (2025). A high-coverage genome from a 200,000-year-old Denisovan. bioRxiv (preprint, not yet peer-reviewed), doi:10.1101/2025.10.20.683404.
+  96- Xia, H., et al. (2024). Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave. Nature 632, 108–113.
 
 النبات والحيوان وتاريخ الحياة
 ------------------------------
 
-  93- الجاحظ. كتاب الحيوان، تحقيق عبد السلام محمد هارون. القاهرة: مصطفى البابي الحلبي، 1938–1945.
-  94- ابن مسكويه. الفوز الأصغر. بيروت: دار مكتبة الحياة.
-  95- إخوان الصفا. رسائل إخوان الصفاء وخلان الوفاء. بيروت: دار صادر، 1957.
-  96- Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
-  97- Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  98- Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
-  99- Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  100- Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
-  101- Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
-  102- Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
-  103- Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. Proceedings of the National Academy of Sciences 99, 6080–6084.
-  104- Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
-  105- Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London: John Murray.
+  97- الجاحظ. كتاب الحيوان، تحقيق عبد السلام محمد هارون. القاهرة: مصطفى البابي الحلبي، 1938–1945.
+  98- ابن مسكويه. الفوز الأصغر. بيروت: دار مكتبة الحياة.
+  99- إخوان الصفا. رسائل إخوان الصفاء وخلان الوفاء. بيروت: دار صادر، 1957.
+  100- Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
+  101- Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
+  102- Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
+  103- Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
+  104- Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
+  105- Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
+  106- Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
+  107- Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. Proceedings of the National Academy of Sciences 99, 6080–6084.
+  108- Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
+  109- Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London: John Murray.
 
