@@ -1,7 +1,10 @@
 """Draws the family tree from Adam and Eve through Noah to Homo sapiens
 (English, Urdu, Arabic) as PDF and PNG with Microsoft Edge.
 
-Usage: python build_noah_family_tree.py [en ur ar]
+Figure_*.png is the version set in the paper: larger text, and no title or notes,
+because the paper gives them in its own caption and text.
+
+Usage: python build_noah_family_tree.py [en ur ar] [--figure]
 """
 import pathlib, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -9,6 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = pathlib.Path(__file__).resolve().parent
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 W, H = 1060, 1650
+TOP, STRETCH, FIG_FONT, FIG_H = 112, 1.13, 1.17, 1440   # figure version
 NAME = "Family_Tree_Adam_to_Noah_to_Homo_sapiens"
 I = lambda s: f"<i dir='ltr'>{s}</i>"
 HE, HS = I("Homo erectus"), I("Homo sapiens")
@@ -79,7 +83,7 @@ T = {
   "تقوم هذه الشجرة على الإيمان كما تقوم على الأحافير والحمض النووي. ويرى أكثر العلماء أن البشر نشؤوا تدريجيًا، ولم يبدؤوا بزوج واحد."]),
 }
 
-CSS = f"""@page{{size:{W}px {H}px;margin:0}}*{{box-sizing:border-box}}html,body{{margin:0;background:#fff;-webkit-print-color-adjust:exact}}
+CSS = lambda H: f"""@page{{size:{W}px {H}px;margin:0}}*{{box-sizing:border-box}}html,body{{margin:0;background:#fff;-webkit-print-color-adjust:exact}}
 #p{{position:relative;width:{W}px;height:{H}px;overflow:hidden;color:#1f2933}}
 #p>div{{position:absolute}}svg{{position:absolute;left:0;top:0}}
 .b{{border:1.5px solid #7b8794;border-radius:8px;background:#f7f9fb;text-align:center;padding:4px 9px;display:flex;flex-direction:column;justify-content:center}}
@@ -89,22 +93,24 @@ CSS = f"""@page{{size:{W}px {H}px;margin:0}}*{{box-sizing:border-box}}html,body{
 .four{{background:#fdf1ea;border:2px dashed #c05621}}"""
 
 
-def page(k):
+def page(k, fig=False):
     t, rtl = T[k], k != "en"
+    top, sy, height = (TOP, STRETCH, FIG_H) if fig else (0, 1, H)
+    Y = lambda y: round((y - top) * sy, 1)
     out, svg = [], []
     X = lambda x, w=0: W - x - w if rtl else x              # mirror for right-to-left
 
     def box(x, y, w, h, text, cls="b", style=""):
         body = f"<b>{text[0]}</b><span>{text[1]}</span>" if isinstance(text, tuple) else f"<span>{text}</span>"
-        out.append(f"<div class='{cls}' style='left:{X(x, w)}px;top:{y}px;width:{w}px;height:{h}px;{style}'>{body}</div>")
+        out.append(f"<div class='{cls}' style='left:{X(x, w)}px;top:{Y(y)}px;width:{w}px;height:{h * sy:.1f}px;{style}'>{body}</div>")
 
     def line(kind, *pts):
-        d = " ".join(f"{X(x)},{y}" for x, y in pts)
+        d = " ".join(f"{X(x)},{Y(y)}" for x, y in pts)
         c, extra = {"solid": ("#1f4e79", ""), "dash": ("#c05621", "stroke-dasharray='8 5'")}[kind]
         svg.append(f"<polyline points='{d}' fill='none' stroke='{c}' stroke-width='2.4' {extra}/>")
 
-    box(30, 16, 1000, 52, t["title"], "t", "font-size:1.75em;font-weight:bold;color:#1f4e79;line-height:1.4")
-    box(30, 74, 1000, 34, t["sub"], "t")
+    if not fig: box(30, 16, 1000, 52, t["title"], "t", "font-size:1.75em;font-weight:bold;color:#1f4e79;line-height:1.4")
+    if not fig: box(30, 74, 1000, 34, t["sub"], "t")
     line("solid", (530, 205), (530, 235))
     line("solid", (215, 285), (155, 285), (155, 375))                     # Homo Rotto
     line("solid", (590, 335), (590, 375))
@@ -118,7 +124,7 @@ def page(k):
     line("dash", (922, 1035), (922, 1110))
     line("dash", (122, 740), (122, 1157), (425, 1157)); line("dash", (317, 740), (317, 765), (122, 765))
     line("solid", (727, 1205), (727, 1245))
-    box(285, 120, 490, 85, t["adam"], "b root"); box(215, 235, 630, 100, t["erectus"])
+    box(285, 114, 490, 91, t["adam"], "b root"); box(215, 235, 630, 100, t["erectus"])
     box(30, 375, 250, 150, t["rot"], "b", "border-style:dashed"); box(310, 375, 560, 105, t["common"])
     box(30, 610, 185, 130, t["nea"], "b", "padding:4px 5px"); box(225, 610, 185, 130, t["den"], "b", "padding:4px 5px")
     box(626, 610, 280, 60, t["fore"], "k")
@@ -132,33 +138,38 @@ def page(k):
         x = 150 + i * 420
         line(kind, (x, 1363), (x + 48, 1363)); box(x + 58, 1346, 320, 36, text, "k")
     y = 1392
-    for n, h in zip(t["notes"], (66, 86, 34, 50)):
+    for n, h in zip([] if fig else t["notes"], (56, 56, 34, 50)):
         box(40, y, 980, h, n, "k"); y += h + 4
-    fs = f"font-family:{t['font']},'Times New Roman',serif;font-size:{t['size']}px;line-height:{t['lh']};word-spacing:{t.get('ws', 0)}em"
+    fs = f"font-family:{t['font']},'Times New Roman',serif;font-size:{t['size'] * (FIG_FONT if fig else 1):.2f}px;line-height:{t['lh']};word-spacing:{t.get('ws', 0)}em"
     check = ("<script>document.fonts.ready.then(()=>{let o=[];document.querySelectorAll('#p>div').forEach(d=>{"
              "if(d.scrollHeight>d.clientHeight+2||d.scrollWidth>d.clientWidth+2)o.push(d.innerText.slice(0,25)+' '+d.scrollHeight+'>'+d.clientHeight)});"
              "document.body.dataset.over=o.join(' ; ')||'none'})</script>")
     title = t["title"].replace(HS, "Homo sapiens")
     return (f"<!DOCTYPE html><html lang='{k}' dir='{'rtl' if rtl else 'ltr'}'><head><meta charset='utf-8'><title>{title}</title>"
-            f"<style>{CSS}</style></head><body><div id='p' style=\"{fs}\"><svg width='{W}' height='{H}'>{''.join(svg)}</svg>{''.join(out)}</div>{check}</body></html>")
+            f"<style>{CSS(height)}</style></head><body><div id='p' style=\"{fs}\"><svg width='{W}' height='{height}'>{''.join(svg)}</svg>{''.join(out)}</div>{check}</body></html>")
 
 
-def make(k):
-    name = T[k]["name"]
+def make(job):
+    k, fig = job
+    name = ("Figure_" if fig else "") + T[k]["name"]
     tmp = pathlib.Path(tempfile.mkdtemp(prefix="noahtree_" + k))
     src = tmp / "tree.html"
-    src.write_text(page(k), encoding="utf-8")
+    src.write_text(page(k, fig), encoding="utf-8")
 
     def edge(*a):
         return subprocess.run([EDGE, "--headless", "--disable-gpu", "--no-first-run", f"--user-data-dir={tmp / 'profile'}",
                                "--virtual-time-budget=4000", *a, src.as_uri()], capture_output=True, timeout=90).stdout.decode("utf-8", "replace")
     dom = edge("--dump-dom")
-    edge(f"--print-to-pdf={HERE / (name + '.pdf')}", "--no-pdf-header-footer")
-    edge(f"--screenshot={HERE / (name + '.png')}", f"--window-size={W},{H}", "--force-device-scale-factor=2", "--hide-scrollbars")
+    if not fig:
+        edge(f"--print-to-pdf={HERE / (name + '.pdf')}", "--no-pdf-header-footer")
+    edge(f"--screenshot={HERE / (name + '.png')}", f"--window-size={W},{FIG_H if fig else H}", "--force-device-scale-factor=2", "--hide-scrollbars")
     return name, dom.split('data-over="')[1].split('"')[0] if 'data-over="' in dom else "not checked"
 
 
 if __name__ == "__main__":
+    args = sys.argv[1:]
+    kinds = [True] if "--figure" in args else [False, True]
+    langs = [a for a in args if a != "--figure"] or list(T)
     with ThreadPoolExecutor(3) as pool:
-        for name, over in pool.map(make, sys.argv[1:] or list(T)):
+        for name, over in pool.map(make, [(k, f) for f in kinds for k in langs]):
             print(name, "| text that does not fit its box:", over)

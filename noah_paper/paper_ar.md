@@ -243,6 +243,12 @@
 
 وعلى هذا الزمن تكون الأقوام المذكورة في الحديث وفي التكوين 10 ذرية بعيدة جدًا للثلاثة. وأسماء الأجيال بينهم غير معروفة.
 
+### 6.5 شجرة النسب
+
+يعرض الشكل 1 الترتيب المقترح في صورة شجرة نسب. فالخطوط المتصلة تبين النسب على رأي المؤلف، والخطوط المتقطعة تبين الإنجاب بين الفروع. أما الخانة المجاورة للأبناء الثلاثة، وهي "السلف الرابع"، فجماعة لا تُعرف إلا من الحمض النووي، ويأتي شرحها في الفصل 8.9 أدناه.
+
+![**الشكل 1.** من آدم وحواء إلى نوح ثم إلى *Homo sapiens*: شجرة نسب للترتيب الذي يقترحه المؤلف. وليست مرسومة بمقياس.](family_tree/Figure_Family_Tree_Adam_to_Noah_to_Homo_sapiens_Arabic.png)
+
 ## 7. الطوفان والفروع الأخرى
 
 ### 7.1 لماذا يلزم أن يكون الطوفان إقليميًا على هذا الاقتراح
@@ -402,6 +408,25 @@
 
 وعلى الدعاوى الثلاث كلها، كل إنسان من أبناء آدم وحواء. وليس في واحدة منها ما يرفع قومًا أو يضع آخرين.
 
+### 8.9 هل من سلف رابع إلى جانب سام وحام ويافث؟
+
+**لا تُثبت المصادر التاريخية سلفًا رابعًا.** ويوجد فيها ثلاثة مرشحين:
+
+- **الابن الذي غرق** (المذكور في الآيتين 11:42 و11:43 من القرآن). وتسميه الروايات اللاحقة كنعان أو يام. ولا تُعرف له ذرية.
+- **يونطون،** وهو ابن لنوح في بعض الكتب المسيحية السريانية، ويُعدّ عادةً الرابع. ويعدّ الباحثون قصته أسطورة (Gero, 1980).
+- **سائر المؤمنين في الفلك.** رأى بعض المفسرين أن لهم نسلًا أيضًا، وخالفهم الأكثر (الفصل 2.6).
+
+**ويقدم علم الوراثة أقوى المرشحين سندًا، لكنه جماعة لا شخص بعينه.** وهي الصغرى من جماعتي الأسلاف في الفصل 8.5 أعلاه. انفصلت عن الخط الرئيس قبل نحو 1.5 مليون سنة، ثم اجتمعت به قبل نحو 300 ألف سنة. ومنها جاء نحو 20 في المائة من نسب جميع الأحياء (Cousins et al., 2025). وتسمى في الشكل 1 باسم "السلف الرابع".
+
+ولا بد من بيان أربعة حدود:
+
+- ليس لها اسم، ولم تُنسب إليها أحفورة.
+- استُنتجت من الحمض النووي للأحياء بواسطة نموذج رياضي. وقد تغيّر البحوث اللاحقة هذه الأرقام.
+- لا شيء يربطها بنوح. ووضعها في الشجرة فرعًا من *Homo erectus* رأي المؤلف.
+- ترتيب الأحداث مهم. فإن كانت قد اجتمعت بخطنا بعد نوح فهي خط من الأسلاف إلى جانب أبنائه، كما في الشكل 1 أعلاه. وإن كانت قد اجتمعت به قبله فقد كان نوح وأسرته يحملون نصيبها من قبل. والتواريخ أقرب إلى التقدير من أن تفصل في ذلك.
+
+فلا يختار هذا الفصل أيضًا واحدة من الدعاوى الثلاث.
+
 ## 9. ما يعترض على الاقتراح
 
 ### 9.1 القرون العشرة
@@ -516,50 +541,51 @@
 13. ابن كثير، إسماعيل. *البداية والنهاية*، الجزء الأول، قصة نوح.
 14. ابن خلدون. *المقدمة*. الترجمة الإنجليزية: F. Rosenthal, Princeton University Press, 1958.
 15. رجب بيغ (2026). *البشر جميعًا أبناء آدم وحواء*. الفصول 2.6 و3.11 و11.2 و12.6–12.8 و15.7.
-16. Popkin, R. H. (1987). *Isaac La Peyrère (1596–1676): His Life, Work and Influence*. Leiden: Brill.
+16. Gero, S. (1980). The legend of the fourth son of Noah. *Harvard Theological Review* 73, 321–330.
+17. Popkin, R. H. (1987). *Isaac La Peyrère (1596–1676): His Life, Work and Influence*. Leiden: Brill.
 
 ### الأحافير والآثار
 
-17. Barham, L., et al. (2023). Evidence for the earliest structural use of wood at least 476,000 years ago. *Nature* 622, 107–111.
-18. Bennett, M. R., et al. (2021). Evidence of humans in North America during the Last Glacial Maximum. *Science* 373, 1528–1531.
-19. Clarkson, C., et al. (2017). Human occupation of northern Australia by 65,000 years ago. *Nature* 547, 306–310.
-20. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science* 359, 456–459.
-21. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature* 546, 289–292.
-22. Pigati, J. S., et al. (2023). Independent age estimates resolve the controversy of ancient human footprints at White Sands. *Science* 382, 73–75.
-23. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. *Nature* 546, 293–296.
-24. Rizal, Y., et al. (2020). Last appearance of *Homo erectus* at Ngandong, Java, 117,000–108,000 years ago. *Nature* 577, 381–385.
-25. Scerri, E. M. L., et al. (2018). Did our species evolve in subdivided populations across Africa, and why does it matter? *Trends in Ecology and Evolution* 33, 582–594.
-26. Vidal, C. M., et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature* 601, 579–583.
+18. Barham, L., et al. (2023). Evidence for the earliest structural use of wood at least 476,000 years ago. *Nature* 622, 107–111.
+19. Bennett, M. R., et al. (2021). Evidence of humans in North America during the Last Glacial Maximum. *Science* 373, 1528–1531.
+20. Clarkson, C., et al. (2017). Human occupation of northern Australia by 65,000 years ago. *Nature* 547, 306–310.
+21. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science* 359, 456–459.
+22. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature* 546, 289–292.
+23. Pigati, J. S., et al. (2023). Independent age estimates resolve the controversy of ancient human footprints at White Sands. *Science* 382, 73–75.
+24. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. *Nature* 546, 293–296.
+25. Rizal, Y., et al. (2020). Last appearance of *Homo erectus* at Ngandong, Java, 117,000–108,000 years ago. *Nature* 577, 381–385.
+26. Scerri, E. M. L., et al. (2018). Did our species evolve in subdivided populations across Africa, and why does it matter? *Trends in Ecology and Evolution* 33, 582–594.
+27. Vidal, C. M., et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature* 601, 579–583.
 
 ### علم الوراثة
 
-27. Chen, L., et al. (2020). Identifying and interpreting apparent Neanderthal ancestry in African individuals. *Cell* 180, 677–687.
-28. Cousins, T., Scally, A., and Durbin, R. (2025). A structured coalescent model reveals deep ancestral structure shared by all modern humans. *Nature Genetics* 57, 856–864.
-29. Deng, Y., Nielsen, R., and Song, Y. S. (2025). A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact. *Genetics* 229(1), iyae192.
-30. Durvasula, A., and Sankararaman, S. (2020). Recovering signals of ghost archaic introgression in African populations. *Science Advances* 6, eaax5097.
-31. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-32. Gretzinger, J., et al. (2024). 9,000 years of genetic continuity in southernmost Africa demonstrated at Oakhurst rockshelter. *Nature Ecology and Evolution* 8, 2121–2134.
-33. Hammer, M. F., et al. (2011). Genetic evidence for archaic admixture in Africa. *Proceedings of the National Academy of Sciences* 108, 15123–15128.
-34. Hu, W., et al. (2023). Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition. *Science* 381, 979–984.
-35. Karmin, M., et al. (2015). A recent bottleneck of Y chromosome diversity coincides with a global change in culture. *Genome Research* 25, 459–466.
-36. Li, H., and Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature* 475, 493–496.
-37. Li, L., et al. (2024). Recurrent gene flow between Neanderthals and modern humans over the past 200,000 years. *Science* 385, eadi1768.
-38. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-39. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
-40. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-41. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-42. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-43. Ragsdale, A. P., et al. (2023). A weakly structured stem for human origins in Africa. *Nature* 617, 755–763.
-44. Ralph, P., and Coop, G. (2013). The geography of recent genetic ancestry across Europe. *PLoS Biology* 11, e1001555.
-45. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-46. Rogers, A. R., Harris, N. S., and Achenbach, A. A. (2020). Neanderthal-Denisovan ancestors interbred with a distantly related hominin. *Science Advances* 6, eaay5483.
-47. Rohde, D. L. T., Olson, S., and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature* 431, 562–566.
-48. Schlebusch, C. M., et al. (2017). Southern African ancient genomes estimate modern human divergence to 350,000 to 260,000 years ago. *Science* 358, 652–655.
-49. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: InterVarsity Press.
+28. Chen, L., et al. (2020). Identifying and interpreting apparent Neanderthal ancestry in African individuals. *Cell* 180, 677–687.
+29. Cousins, T., Scally, A., and Durbin, R. (2025). A structured coalescent model reveals deep ancestral structure shared by all modern humans. *Nature Genetics* 57, 856–864.
+30. Deng, Y., Nielsen, R., and Song, Y. S. (2025). A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact. *Genetics* 229(1), iyae192.
+31. Durvasula, A., and Sankararaman, S. (2020). Recovering signals of ghost archaic introgression in African populations. *Science Advances* 6, eaax5097.
+32. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+33. Gretzinger, J., et al. (2024). 9,000 years of genetic continuity in southernmost Africa demonstrated at Oakhurst rockshelter. *Nature Ecology and Evolution* 8, 2121–2134.
+34. Hammer, M. F., et al. (2011). Genetic evidence for archaic admixture in Africa. *Proceedings of the National Academy of Sciences* 108, 15123–15128.
+35. Hu, W., et al. (2023). Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition. *Science* 381, 979–984.
+36. Karmin, M., et al. (2015). A recent bottleneck of Y chromosome diversity coincides with a global change in culture. *Genome Research* 25, 459–466.
+37. Li, H., and Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature* 475, 493–496.
+38. Li, L., et al. (2024). Recurrent gene flow between Neanderthals and modern humans over the past 200,000 years. *Science* 385, eadi1768.
+39. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+40. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+41. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+42. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+43. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+44. Ragsdale, A. P., et al. (2023). A weakly structured stem for human origins in Africa. *Nature* 617, 755–763.
+45. Ralph, P., and Coop, G. (2013). The geography of recent genetic ancestry across Europe. *PLoS Biology* 11, e1001555.
+46. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+47. Rogers, A. R., Harris, N. S., and Achenbach, A. A. (2020). Neanderthal-Denisovan ancestors interbred with a distantly related hominin. *Science Advances* 6, eaay5483.
+48. Rohde, D. L. T., Olson, S., and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature* 431, 562–566.
+49. Schlebusch, C. M., et al. (2017). Southern African ancient genomes estimate modern human divergence to 350,000 to 260,000 years ago. *Science* 358, 652–655.
+50. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: InterVarsity Press.
 
 ### الفيضانات والمناخ
 
-50. Friedrich, M., et al. (2004). The 12,460-year Hohenheim oak and pine tree-ring chronology from central Europe. *Radiocarbon* 46, 1111–1122.
-51. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
-52. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
-53. Raymo, M. E., and Mitrovica, J. X. (2012). Collapse of polar ice sheets during the stage 11 interglacial. *Nature* 483, 453–456.
+51. Friedrich, M., et al. (2004). The 12,460-year Hohenheim oak and pine tree-ring chronology from central Europe. *Radiocarbon* 46, 1111–1122.
+52. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
+53. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
+54. Raymo, M. E., and Mitrovica, J. X. (2012). Collapse of polar ice sheets during the stage 11 interglacial. *Nature* 483, 453–456.
