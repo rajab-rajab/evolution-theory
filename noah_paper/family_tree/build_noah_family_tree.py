@@ -4,9 +4,9 @@
 Figure_*.png is the version set in the paper: larger text, and no title or notes,
 because the paper gives them in its own caption and text.
 
-Usage: python build_noah_family_tree.py [en ur ar] [--figure]
+Usage: python build_noah_family_tree.py [en ur ar] [--figure | --poster]
 """
-import pathlib, subprocess, sys, tempfile
+import pathlib, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -22,64 +22,70 @@ T = {
  title="From Adam and Eve through Noah to " + HS,
  sub="The order proposed by the author, with approximate dates. Time runs downwards; not drawn to scale.",
  adam=("Adam and Eve", "Came down to the earth about 2.1 to 2.3 million years ago (the author's working window, not a measured date)"),
- erectus=(HE, "From about 2 million years ago; Africa, Georgia, China, Java. On the author's view the later branches came from it. Some lived on in Java until about 108,000 to 117,000 years ago."),
+ erectus=(HE, "The first are known from about 2 million years ago (South Africa). On the author's view they were early children of Adam."),
  rot=("Homo Rotto", "The author's own name for a group known only from DNA. Separated about 1.9 million years ago."),
- common=("Common ancestors of the later branches", "The line of the Neanderthals and Denisovans separated from ours about 550,000 to 765,000 years ago (DNA)."),
+ common=("Common ancestors", "The line of the Neanderthals and Denisovans separated from ours about 550,000 to 765,000 years ago (DNA)."),
  nea=("Neanderthals", "Europe, West and Central Asia; about 400,000 to 40,000 years ago"),
  den=("Denisovans", "Asia; about 200,000 to 40,000 years ago"),
  fore="Noah's forefathers: almost all names unknown",
- noah=("Noah", "About 300,000 to 400,000 years ago: the author's inference, with no direct evidence. Another son was drowned (11:42–43)."),
+ noah=("Noah", "About 1.9 to 2 million years ago: the author's inference, with no direct evidence. Another son was drowned (11:42–43)."),
+ later=("Later "+HE, "Georgia, China, Java; in Java until about 108,000 to 117,000 years ago"),
+ opn="On the author's view all the later branches, and all living people, descend from Noah alone.",
  sons=[("Sam","son of Noah"),("Ham","son of Noah"),("Yafith","son of Noah")],
  four=("Fourth ancestor", "A population known only from DNA; no name is known. It separated about 1.5 million years ago and joined our line again about 300,000 years ago. About 20 per cent of the ancestry of all living people."),
  mix="Both had children with the ancestors of living people",
  sap=(HS, "Oldest known remains: Morocco, about 300,000 years ago"),
  now=("Today: one human family", "Every human being is a child of Adam and Eve. No branch gives any people a higher or a lower rank."),
- key=[("solid","descent, on the author's view"),("dash","children between branches")],
- notes=["<b>The fourth ancestor</b> is a population, not a person (Cousins, Scally and Durbin, <i>Nature Genetics</i>, 2025). It is an inference from the DNA of living people. No fossil has been matched to it, and nothing connects it with Noah by name. That it came from "+HE+" is the author's view.",
+ key=[("solid","descent, on the proposed order"),("dash","children between branches")],
+ notes=["<b>The fourth ancestor</b> is a population, not a person (Cousins, Scally and Durbin, <i>Nature Genetics</i>, 2025). It is an inference from the DNA of living people. No fossil has been matched to it, and nothing connects it with Noah by name. It separated long after the proposed date of Noah, so it is drawn as a later branch and not beside the three sons.",
   "<b>In the historical sources</b> no fourth line is established. The drowned son has no known descendants. “Yonton”, a fourth son in some Syriac Christian books, is a legend. Some commentators held that other believers on the Ark also left offspring (17:3; 11:48); most did not.",
-  "<b>Left open:</b> whether all living people descend from Noah, and whether from him alone. See section 8 of the paper.",
+  "<b>The author's view:</b> all living people descend from Noah alone (37:77). DNA neither proves nor clearly excludes this. For other views see section 8 of the paper.",
   "The tree rests on faith as well as on fossils and DNA. Most scientists hold that human beings developed gradually and did not begin with a single pair."]),
 "ur": dict(name=NAME+"_Urdu", font="'Jameel Noori Nastaleeq'", size=17, lh=1.6, ws=0.14,
  title="آدم و حوا سے نوح اور پھر " + HS + " تک",
  sub="مصنف کی مجوزہ ترتیب، تقریبی تاریخوں کے ساتھ۔ زمانہ اوپر سے نیچے چلتا ہے؛ پیمانے کے مطابق نہیں۔",
  adam=("آدم و حوا", "تقریباً 21 لاکھ سے 23 لاکھ سال پہلے زمین پر اترے (مصنف کا عملی اندازہ، پیمائش سے معلوم تاریخ نہیں)"),
- erectus=(HE, "تقریباً 20 لاکھ سال پہلے سے؛ افریقہ، جارجیا، چین، جاوا۔ مصنف کی رائے میں بعد کی شاخیں اسی سے نکلیں۔ کچھ لوگ جاوا میں تقریباً 1 لاکھ 8 ہزار سے 1 لاکھ 17 ہزار سال پہلے تک باقی رہے۔"),
+ erectus=(HE, "پہلے افراد تقریباً 20 لاکھ سال پہلے سے معلوم ہیں (جنوبی افریقہ)۔ مصنف کی رائے میں آدم کی ابتدائی اولاد۔"),
  rot=("ہومو روٹو", "یہ نام مصنف کا اپنا ہے؛ گروہ صرف ڈی این اے سے معلوم ہے۔ تقریباً 19 لاکھ سال پہلے الگ ہوا۔"),
- common=("بعد کی شاخوں کے مشترک آبا", "نینڈرتھال اور ڈینیسووا کا سلسلہ ہمارے سلسلے سے تقریباً 5 لاکھ 50 ہزار سے 7 لاکھ 65 ہزار سال پہلے الگ ہوا (ڈی این اے)۔"),
+ common=("مشترک آبا", "نینڈرتھال اور ڈینیسووا کا سلسلہ ہم سے تقریباً 5 لاکھ 50 ہزار سے 7 لاکھ 65 ہزار سال پہلے الگ ہوا (ڈی این اے)۔"),
  nea=("نینڈرتھال", "یورپ، مغربی اور وسطی ایشیا؛ تقریباً 4 لاکھ سے 40 ہزار سال پہلے تک"),
  den=("ڈینیسووا", "ایشیا؛ تقریباً 2 لاکھ سے 40 ہزار سال پہلے تک"),
  fore="نوح کے آبا و اجداد: تقریباً تمام نام نامعلوم",
- noah=("نوح", "تقریباً 3 لاکھ سے 4 لاکھ سال پہلے: مصنف کا استنباط، کوئی براہِ راست شہادت نہیں۔ ایک اور بیٹا ڈوب گیا (11:42 اور 43)۔"),
+ noah=("نوح", "تقریباً 19 لاکھ سے 20 لاکھ سال پہلے: مصنف کا استنباط، کوئی براہِ راست شہادت نہیں۔ ایک اور بیٹا ڈوب گیا (11:42 اور 43)۔"),
+ later=("بعد کے "+HE, "جارجیا، چین، جاوا؛ جاوا میں تقریباً 1 لاکھ 8 ہزار سے 1 لاکھ 17 ہزار سال پہلے تک"),
+ opn="مصنف کی رائے میں بعد کی تمام شاخیں اور تمام زندہ انسان صرف نوح کی نسل سے ہیں۔",
  sons=[("سام","نوح کے بیٹے"),("حام","نوح کے بیٹے"),("یافث","نوح کے بیٹے")],
  four=("چوتھا جد", "ایک آبادی جو صرف ڈی این اے سے معلوم ہے؛ اس کا کوئی نام معلوم نہیں۔ تقریباً 15 لاکھ سال پہلے الگ ہوئی اور تقریباً 3 لاکھ سال پہلے ہمارے سلسلے سے دوبارہ مل گئی۔ تمام زندہ انسانوں کے نسب کا تقریباً 20 فیصد۔"),
  mix="دونوں کی زندہ انسانوں کے آبا کے ساتھ اولاد ہوئی",
  sap=(HS, "قدیم ترین معلوم باقیات: مراکش، تقریباً 3 لاکھ سال پہلے"),
  now=("آج: ایک انسانی خاندان", "ہر انسان آدم و حوا کی اولاد ہے۔ کوئی شاخ کسی قوم کا درجہ نہ بڑھاتی ہے نہ گھٹاتی ہے۔"),
- key=[("solid","نسب، مصنف کی رائے میں"),("dash","شاخوں کے درمیان اولاد")],
- notes=["<b>چوتھا جد</b> ایک آبادی ہے، کوئی فرد نہیں ("+"<span dir='ltr'>Cousins, Scally and Durbin, <i>Nature Genetics</i>, 2025</span>"+")۔ یہ زندہ انسانوں کے ڈی این اے سے نکالا گیا نتیجہ ہے۔ کوئی فوسل اس سے منسوب نہیں ہوا، اور کوئی چیز اسے نام لے کر نوح سے نہیں جوڑتی۔ اس کا "+HE+" سے نکلنا مصنف کی رائے ہے۔",
+ key=[("solid","نسب، مجوزہ ترتیب پر"),("dash","شاخوں کے درمیان اولاد")],
+ notes=["<b>چوتھا جد</b> ایک آبادی ہے، کوئی فرد نہیں ("+"<span dir='ltr'>Cousins, Scally and Durbin, <i>Nature Genetics</i>, 2025</span>"+")۔ یہ زندہ انسانوں کے ڈی این اے سے نکالا گیا نتیجہ ہے۔ کوئی فوسل اس سے منسوب نہیں ہوا، اور کوئی چیز اسے نام لے کر نوح سے نہیں جوڑتی۔ وہ نوح کے مجوزہ زمانے کے بہت بعد الگ ہوئی، اس لیے اسے تین بیٹوں کے ساتھ نہیں بلکہ بعد کی شاخ دکھایا گیا ہے۔",
   "<b>تاریخی مآخذ میں</b> کوئی چوتھا سلسلہ ثابت نہیں۔ ڈوبنے والے بیٹے کی کوئی اولاد معلوم نہیں۔ ”یونطون“، جسے بعض سریانی مسیحی کتابیں چوتھا بیٹا بتاتی ہیں، ایک افسانوی روایت ہے۔ بعض مفسرین کے نزدیک کشتی کے دوسرے ایمان والوں کی نسل بھی چلی (17:3 اور 11:48 کی بنا پر)؛ اکثر کے نزدیک نہیں۔",
-  "<b>کھلا سوال:</b> کیا تمام زندہ انسان نوح کی نسل سے ہیں، اور کیا صرف انہی کی نسل سے؟ دیکھیے مقالے کی فصل 8۔",
+  "<b>مصنف کی رائے:</b> تمام زندہ انسان صرف نوح کی نسل سے ہیں (37:77)۔ ڈی این اے نہ اسے ثابت کرتا ہے نہ صاف طور پر خارج۔ دوسری آرا مقالے کی فصل 8 میں ہیں۔",
   "یہ شجرہ فوسلز اور ڈی این اے کے ساتھ ایمان پر بھی قائم ہے۔ اکثر سائنس دانوں کے نزدیک انسان بتدریج وجود میں آئے اور ان کی ابتدا ایک جوڑے سے نہیں ہوئی۔"]),
 "ar": dict(name=NAME+"_Arabic", font="'Amiri'", size=16, lh=1.4,
  title="من آدم وحواء إلى نوح ثم إلى " + HS,
  sub="الترتيب الذي يقترحه المؤلف، مع تواريخ تقريبية. يجري الزمن من أعلى إلى أسفل؛ وليست الشجرة مرسومة بمقياس.",
  adam=("آدم وحواء", "هبطا إلى الأرض قبل نحو 2.1 إلى 2.3 مليون سنة (فترة تقديرية وضعها المؤلف، لا تاريخ مَقيس)"),
- erectus=(HE, "منذ نحو مليوني سنة؛ إفريقيا وجورجيا والصين وجاوة. ومنه خرجت الفروع اللاحقة على رأي المؤلف. وبقي بعضه في جاوة إلى ما قبل نحو 108 آلاف إلى 117 ألف سنة."),
+ erectus=(HE, "أوائلهم معروفون من نحو مليوني سنة مضت (جنوب إفريقيا). وهم في رأي المؤلف من أوائل أبناء آدم."),
  rot=("هومو روتو", "اسم وضعه المؤلف لجماعة لا تُعرف إلا من الحمض النووي. انفصلت قبل نحو 1.9 مليون سنة."),
- common=("الأسلاف المشتركون للفروع اللاحقة", "انفصل خط النياندرتال والدينيسوفيين عن خطنا قبل نحو 550 ألفًا إلى 765 ألف سنة (الحمض النووي)."),
+ common=("الأسلاف المشتركون", "انفصل خط النياندرتال والدينيسوفيين عن خطنا قبل نحو 550 ألفًا إلى 765 ألف سنة (الحمض النووي)."),
  nea=("النياندرتال", "أوروبا وغرب آسيا ووسطها؛ من نحو 400 ألف إلى 40 ألف سنة مضت"),
  den=("الدينيسوفيون", "آسيا؛ من نحو 200 ألف إلى 40 ألف سنة مضت"),
  fore="آباء نوح: أسماء جميعهم تقريبًا مجهولة",
- noah=("نوح", "قبل نحو 300 ألف إلى 400 ألف سنة: استنتاج المؤلف، بلا دليل مباشر. وغرق ابن آخر له (11:42 و43)."),
+ noah=("نوح", "قبل نحو 1.9 إلى مليوني سنة: استنتاج المؤلف، بلا دليل مباشر. وغرق ابن آخر له (11:42 و43)."),
+ later=("المتأخرون من "+HE, "جورجيا والصين وجاوة؛ وفي جاوة إلى ما قبل نحو 108 آلاف إلى 117 ألف سنة"),
+ opn="في رأي المؤلف الفروع اللاحقة كلها، وجميع الأحياء، من ذرية نوح وحده.",
  sons=[("سام","ابن نوح"),("حام","ابن نوح"),("يافث","ابن نوح")],
  four=("السلف الرابع", "جماعة لا تُعرف إلا من الحمض النووي، ولا يُعرف لها اسم. انفصلت قبل نحو 1.5 مليون سنة ثم اجتمعت بخطنا قبل نحو 300 ألف سنة. ومنها نحو 20 في المائة من نسب جميع الأحياء."),
  mix="أنجب كلاهما مع أسلاف البشر الأحياء",
  sap=(HS, "أقدم بقايا معروفة: المغرب، قبل نحو 300 ألف سنة"),
  now=("اليوم: عائلة بشرية واحدة", "كل إنسان من أبناء آدم وحواء. وليس في أي فرع ما يرفع قومًا أو يضع آخرين."),
- key=[("solid","النسب، على رأي المؤلف"),("dash","إنجاب بين الفروع")],
- notes=["<b>السلف الرابع</b> جماعة لا شخص بعينه (<span dir='ltr'>Cousins, Scally and Durbin, <i>Nature Genetics</i>, 2025</span>). وهو استنتاج من الحمض النووي للأحياء. ولم تُنسب إليه أحفورة، ولا شيء يربطه بنوح باسمه. وخروجه من "+HE+" رأي المؤلف.",
+ key=[("solid","النسب، على الترتيب المقترح"),("dash","إنجاب بين الفروع")],
+ notes=["<b>السلف الرابع</b> جماعة لا شخص بعينه (<span dir='ltr'>Cousins, Scally and Durbin, <i>Nature Genetics</i>, 2025</span>). وهو استنتاج من الحمض النووي للأحياء. ولم تُنسب إليه أحفورة، ولا شيء يربطه بنوح باسمه. وقد انفصل بعد الزمن المقترح لنوح بكثير، فرُسم فرعًا لاحقًا لا إلى جانب الأبناء الثلاثة.",
   "<b>وفي المصادر التاريخية</b> لا يثبت خط رابع. فالابن الذي غرق لا تُعرف له ذرية. و«يونطون»، وهو ابن رابع في بعض الكتب المسيحية السريانية، رواية أسطورية. ورأى بعض المفسرين أن لغير أهل نوح من مؤمني الفلك نسلًا أيضًا (استدلالًا بالآيتين 17:3 و11:48)، وخالفهم الأكثر.",
-  "<b>مسألة مفتوحة:</b> هل جميع الأحياء من ذرية نوح، وهل هم من ذريته وحده؟ انظر الفصل 8 من البحث.",
+  "<b>رأي المؤلف:</b> جميع الأحياء من ذرية نوح وحده (37:77). ولا يثبت الحمض النووي ذلك ولا ينفيه نفيًا واضحًا. وللآراء الأخرى انظر الفصل 8 من البحث.",
   "تقوم هذه الشجرة على الإيمان كما تقوم على الأحافير والحمض النووي. ويرى أكثر العلماء أن البشر نشؤوا تدريجيًا، ولم يبدؤوا بزوج واحد."]),
 }
 
@@ -111,28 +117,27 @@ def page(k, fig=False):
 
     if not fig: box(30, 16, 1000, 52, t["title"], "t", "font-size:1.75em;font-weight:bold;color:#1f4e79;line-height:1.4")
     if not fig: box(30, 74, 1000, 34, t["sub"], "t")
-    line("solid", (530, 205), (530, 235))
-    line("solid", (215, 285), (155, 285), (155, 375))                     # Homo Rotto
-    line("solid", (590, 335), (590, 375))
-    line("solid", (845, 285), (922, 285), (922, 775))                     # fourth ancestor
-    line("solid", (590, 480), (590, 510)); line("solid", (300, 510), (612, 510))
-    line("solid", (300, 510), (300, 585)); line("solid", (122, 610), (122, 585), (317, 585), (317, 610))
-    line("dash", (155, 525), (155, 555), (300, 555))                      # Homo Rotto mixed with their ancestors
-    line("solid", (612, 510), (612, 775)); line("solid", (612, 895), (612, 935))
-    line("solid", (484, 935), (484, 915), (740, 915), (740, 935))
-    line("solid", (484, 1035), (484, 1070), (740, 1070), (740, 1035)); line("solid", (612, 1035), (612, 1110))
-    line("dash", (922, 1035), (922, 1110))
-    line("dash", (122, 740), (122, 1157), (425, 1157)); line("dash", (317, 740), (317, 765), (122, 765))
-    line("solid", (727, 1205), (727, 1245))
-    box(285, 114, 490, 91, t["adam"], "b root"); box(215, 235, 630, 100, t["erectus"])
-    box(30, 375, 250, 150, t["rot"], "b", "border-style:dashed"); box(310, 375, 560, 105, t["common"])
-    box(30, 610, 185, 130, t["nea"], "b", "padding:4px 5px"); box(225, 610, 185, 130, t["den"], "b", "padding:4px 5px")
-    box(626, 610, 280, 60, t["fore"], "k")
-    box(425, 775, 374, 120, t["noah"], "b n")
-    for i, s in enumerate(t["sons"]): box(425 + 128 * i, 935, 118, 100, s, "b n")
-    box(815, 775, 215, 260, t["four"], "b four", "padding:4px 7px")
-    box(134, 1075, 280, 66, t["mix"], "t", "color:#a3460f")
-    box(425, 1110, 605, 95, t["sap"], "b mod")
+    line("solid", (530, 205), (530, 235)); line("solid", (530, 320), (530, 385))
+    line("solid", (530, 495), (530, 520)); line("solid", (402, 540), (402, 520), (658, 520), (658, 540)); line("solid", (530, 520), (530, 540))
+    line("solid", (402, 615), (402, 635), (658, 635), (658, 615)); line("solid", (530, 615), (530, 665))
+    line("solid", (137, 690), (137, 665), (922, 665), (922, 690))         # the four later branches
+    line("solid", (365, 665), (365, 690)); line("solid", (640, 665), (640, 690))
+    line("solid", (560, 810), (560, 865), (412, 865), (412, 905))         # line of the Neanderthals and Denisovans
+    line("solid", (312, 930), (312, 905), (512, 905), (512, 930))
+    line("dash", (365, 840), (365, 885), (412, 885))                      # Homo Rotto mixed with their ancestors
+    line("solid", (727, 810), (727, 1130)); line("dash", (922, 940), (922, 1130))
+    line("dash", (312, 1060), (312, 1172), (425, 1172)); line("dash", (512, 1060), (512, 1085), (312, 1085))
+    line("solid", (727, 1215), (727, 1245))
+    box(285, 114, 490, 91, t["adam"], "b root"); box(245, 235, 570, 85, t["erectus"])
+    box(546, 334, 400, 38, t["fore"], "k")
+    box(323, 385, 414, 110, t["noah"], "b n"); box(752, 385, 283, 130, t["opn"], "k")
+    for i, s in enumerate(t["sons"]): box(343 + 128 * i, 540, 118, 75, s, "b n")
+    box(30, 690, 215, 150, t["later"], "b", "padding:4px 6px"); box(260, 690, 210, 150, t["rot"], "b", "border-style:dashed;padding:4px 6px")
+    box(485, 690, 315, 120, t["common"], "b", "padding:4px 6px")
+    box(815, 690, 215, 250, t["four"], "b four", "padding:4px 7px")
+    box(220, 930, 185, 130, t["nea"], "b", "padding:4px 5px"); box(420, 930, 185, 130, t["den"], "b", "padding:4px 5px")
+    box(30, 1085, 268, 80, t["mix"], "t", "color:#a3460f")
+    box(425, 1130, 605, 85, t["sap"], "b mod")
     box(30, 1245, 1000, 85, t["now"], "b root")
     for i, (kind, text) in enumerate(t["key"]):
         x = 150 + i * 420
@@ -156,20 +161,42 @@ def make(job):
     src = tmp / "tree.html"
     src.write_text(page(k, fig), encoding="utf-8")
 
-    def edge(*a):
-        return subprocess.run([EDGE, "--headless", "--disable-gpu", "--no-first-run", f"--user-data-dir={tmp / 'profile'}",
-                               "--virtual-time-budget=4000", *a, src.as_uri()], capture_output=True, timeout=90).stdout.decode("utf-8", "replace")
-    dom = edge("--dump-dom")
+    def edge(flag, out, *more):
+        """Runs Edge until its output is complete, then stops it: Edge often stays open afterwards."""
+        out.unlink(missing_ok=True)
+        dump = flag == "--dump-dom"
+        with open(out if dump else tmp / "log.txt", "wb") as f:
+            p = subprocess.Popen([EDGE, "--headless", "--disable-gpu", "--no-first-run", "--disable-extensions", "--disable-sync",
+                                  "--no-proxy-server", "--disable-background-networking", "--disable-component-update",   # much quicker start
+                                  f"--user-data-dir={tmp / ('profile' + out.suffix)}", "--virtual-time-budget=4000",
+                                  flag if dump else f"{flag}={out}", *more, src.as_uri()], stdout=f, stderr=subprocess.DEVNULL)
+            end, last = {".html": b"</html>", ".pdf": b"%%EOF", ".png": b"IEND\xaeB`\x82"}[out.suffix], time.time() + 60
+
+            def done():
+                try:
+                    return out.exists() and out.read_bytes().rstrip().endswith(end)
+                except PermissionError:          # Edge is still writing it
+                    return False
+            while time.time() < last and not done():
+                time.sleep(0.2)
+            subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
+            p.wait()
+        if not done():
+            raise RuntimeError(f"Edge did not finish {out.name}")
+
+    dump = tmp / "dom.html"
+    edge("--dump-dom", dump)
+    dom = dump.read_text(encoding="utf-8", errors="replace")
     if not fig:
-        edge(f"--print-to-pdf={HERE / (name + '.pdf')}", "--no-pdf-header-footer")
-    edge(f"--screenshot={HERE / (name + '.png')}", f"--window-size={W},{FIG_H if fig else H}", "--force-device-scale-factor=2", "--hide-scrollbars")
+        edge("--print-to-pdf", HERE / (name + ".pdf"), "--no-pdf-header-footer")
+    edge("--screenshot", HERE / (name + ".png"), f"--window-size={W},{FIG_H if fig else H}", "--force-device-scale-factor=2", "--hide-scrollbars")
     return name, dom.split('data-over="')[1].split('"')[0] if 'data-over="' in dom else "not checked"
 
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    kinds = [True] if "--figure" in args else [False, True]
-    langs = [a for a in args if a != "--figure"] or list(T)
-    with ThreadPoolExecutor(3) as pool:
+    kinds = [True] if "--figure" in args else [False] if "--poster" in args else [False, True]
+    langs = [a for a in args if a not in ("--figure", "--poster")] or list(T)
+    with ThreadPoolExecutor(2) as pool:
         for name, over in pool.map(make, [(k, f) for f in kinds for k in langs]):
             print(name, "| text that does not fit its box:", over)

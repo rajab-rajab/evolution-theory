@@ -1,4 +1,4 @@
-# NOAH AND HIS THREE SONS IN HUMAN HISTORY: A PROPOSED PLACE BETWEEN THE EARLIER HUMAN GROUPS AND *HOMO SAPIENS*
+# NOAH AND HIS THREE SONS IN HUMAN HISTORY: A PROPOSED PLACE BETWEEN THE FIRST *HOMO ERECTUS* AND THE LATER HUMAN GROUPS
 
 %% A study of where Prophet Noah (peace be upon him) and his sons Sam, Ham and Yafith may stand among the known human groups: the evidence of the Quran, the hadith, the commentators and the Bible, compared with fossils, genetics and geology; with the author's proposed order, what supports it and what stands against it
 
@@ -6,13 +6,13 @@
 
 ## Abstract
 
-The Quran says of Noah: "And We made his descendants those who remained" (37:77). It does not say when he lived. This paper asks where he and his three sons may be placed among the human groups known from fossils and DNA. The author's proposed order is: Adam and Eve; *Homo erectus*; an older population known only from DNA, which the author calls "Homo Rotto"; the Neanderthals and Denisovans; Noah and his sons; and then *Homo sapiens*. This would put Noah roughly 300,000 to 400,000 years ago, close to the first known *Homo sapiens*.
+The Quran says of Noah: "And We made his descendants those who remained" (37:77). It does not say when he lived. This paper asks where he and his three sons may be placed among the human groups known from fossils and DNA. The author's proposed order is: Adam and Eve; the first *Homo erectus*; Noah and his sons; and then the later branches, namely an older population known only from DNA, which the author calls "Homo Rotto", the Neanderthals and Denisovans, and *Homo sapiens*. This would put Noah roughly 1.9 to 2 million years ago.
 
-The proposal has some support. It agrees with the genetic requirement that a man from whom all living men descend, father to son, must be very ancient. It is compatible with the belief that every living person descends from Noah, but does not depend on it. But it has a cost. The Neanderthals and Denisovans did not die out until long after this date, so they must have come from Adam by an earlier branch and survived the Flood. The author therefore proposes that the Flood did not reach them. This departs from the view of most commentators.
+The proposal has some support. All the later branches separated at about this date or after it, so all of them could descend from Noah. This agrees with the view of most commentators on 37:77. It also agrees with the genetic requirement that a man from whom all living men descend, father to son, must be very ancient. But it has a cost. Nothing known from so early a time resembles the life that the texts describe: a ship of planks, idols and gardens.
 
-The paper also asks whether living people descend from others besides Noah. It sets out three claims: that Noah's family are the only ancestors from his time, that others are ancestors as well, and that some living people do not descend from him. It gives what supports each claim and what stands against it, and does not choose between them.
+The paper also asks whether living people descend from others besides Noah. It sets out three claims: that Noah's family are the only ancestors from his time, that others are ancestors as well, and that some living people do not descend from him. It gives what supports each claim and what stands against it. The author holds the first: all living people descend from Noah alone. This view rests on the plain reading of 37:77 and on most commentators. At the proposed date genetics neither confirms it nor clearly excludes it.
 
-The date is an inference from the proposed order and not a measurement. No fossil, artefact or flood deposit has been linked to Noah, and the hadith of "ten *qurun*" between Adam and Noah is a serious difficulty. The paper states these limits openly and says what evidence would count against the proposal.
+The date is an inference from the proposed order and not a measurement. No fossil, artefact or flood deposit has been linked to Noah, and the hadith of "ten *qurun*" between Adam and Noah remains a serious difficulty. The paper states these limits openly and says what evidence would count against the proposal.
 
 **Keywords:** Noah, Nuh, Sam, Ham, Yafith, the Flood, the Ark, al-Judi, *Homo sapiens*, Neanderthals, Denisovans, *Homo erectus*, Homo Rotto, Y-chromosomal Adam, genealogical ancestry
 
@@ -29,13 +29,13 @@ Noah is honoured by Muslims, Christians and Jews. The scriptures give his story,
 
 ### 1.2 The author's proposal
 
-> Noah and his sons stand after the Neanderthal and Denisovan branch had separated and before *Homo sapiens*. The Neanderthals and Denisovans came from Adam and Eve by an earlier branch, and the Flood did not reach them.
+> Noah and his sons stand after the first *Homo erectus* and before the separation of the later branches: Homo Rotto, the Neanderthals, the Denisovans and *Homo sapiens*. All of these branches descend from him, and all living people descend from Noah alone.
 
-This is a proposal, offered as an interpretation. It is not a teaching of the Quran or the hadith, and it is not a finding of science. It concerns Noah's place in the order only. Whether all living people descend from him, and whether from him alone, is left open and is discussed in section 8.
+This is a proposal, offered as an interpretation. The order and the date are not a teaching of the Quran or the hadith, and they are not a finding of science. That all living people descend from Noah alone is the author's understanding of 37:77, which most commentators share. It is not a result of genetics. Section 8 sets out the other views and the evidence, so that the reader can judge.
 
 ### 1.3 Relation to the earlier paper
 
-The author's paper *All Human Beings Are the Children of Adam and Eve* discusses Noah in sections 2.6 and 12.7. There the author held that after the Flood *only* the offspring of Noah's three sons continued, left the date open, and noted that any Neanderthals living after the Flood would then also descend from Noah. The present paper does not begin from that position. It leaves open whether all living people descend from Noah, and it proposes that other branches of Adam's family also lived on after the Flood for a time. Where the two papers differ, the difference is deliberate and is set out in sections 6 to 8.
+The author's paper *All Human Beings Are the Children of Adam and Eve* discusses Noah in sections 2.6 and 12.7. There the author held that after the Flood *only* the offspring of Noah's three sons continued, left the date open, and noted that any Neanderthals living after the Flood would then also descend from Noah. The present paper holds the same view. It adds a proposed date and a place in the order of human groups, and it sets out the evidence and the other views at greater length. The proposed order agrees with that view, because it places Noah before the Neanderthal line separated.
 
 ### 1.4 Three kinds of statement
 
@@ -116,7 +116,7 @@ Al-Qurtubi, on 37:77, reports two views:
 
 *Ma'arif al-Qur'an*, a twentieth-century commentary by Mufti Muhammad Shafi', describes the first view as that of the majority. It mentions a very small number of scholars who held that the Flood was limited to one region, and it prefers the first view.
 
-**The author's proposal does not match either view exactly.** It leaves open the conclusion of the first, that all later people descend from Noah. It resembles the second in allowing that others also left offspring. But the second view speaks of those on the Ark, whereas the proposal speaks of distant peoples who were never on it. For that it depends on the regional reading of the Flood, which few of the older scholars held.
+**The author holds the first view.** The proposal places Noah before the later branches separated, so all later people can descend from him. The second view, that others on the Ark also left offspring, is reported here but not adopted. Ibn Kathir explains 11:48 as speaking of Noah's own children yet to be born (section 8.2). A third possibility, that people in distant lands lived on after the Flood and have descendants today, goes beyond both views. The author does not adopt it either.
 
 ## 3. Noah in the hadith
 
@@ -139,7 +139,7 @@ Two authentic hadith bear on the reach of the Flood, and they seem to point in d
 - The Prophet ﷺ said that every prophet before him was sent to his own people in particular, while he was sent to all people (Bukhari 335; Muslim 521). If Noah was sent only to his own people, the punishment for rejecting him would most naturally fall on them.
 - In the hadith of intercession, people will call Noah "the first of the messengers to the people of the earth" (Bukhari 3340; Muslim 194). This may suggest a wider mission.
 
-The commentators sought to reconcile the two. One explanation is that Noah's people were then the only people on the earth. The proposal needs a different one: that "the people of the earth" does not mean every branch of Adam's family in every distant land. The words allow this, but do not require it.
+The commentators sought to reconcile the two. One explanation is that Noah's people were then the only people on the earth. This is easier to accept at an early date than at a late one, though traces of people in distant lands are known even from about the proposed date (section 7.1). Another explanation is that "the people of the earth" does not mean every branch of Adam's family in every distant land. The words allow this, but do not require it.
 
 ### 3.4 The idols of his people
 
@@ -153,7 +153,7 @@ Genesis 6 to 9 tells of the Flood, and Genesis 10 of the nations. Three verses m
 - "These are the three sons of Noah: and of them was the whole earth overspread" (Genesis 9:19).
 - "By these were the nations divided in the earth after the flood" (Genesis 10:32).
 
-The plain sense of Genesis 7 is that no one outside the Ark survived. The proposal does not agree with that sense. Some Christian interpreters have read "the earth" as the land known to the writer, but this is a matter of dispute.
+The plain sense of Genesis 7 is that no one outside the Ark survived. The proposal neither requires that sense nor excludes it. Some Christian interpreters have read "the earth" as the land known to the writer, but this is a matter of dispute.
 
 The genealogies of Genesis, added up as complete lists, put the Flood only a few thousand years ago. The Quran gives no such figure.
 
@@ -184,9 +184,10 @@ The table lists the groups that the author counts among the children of Adam and
 
 "Homo Rotto" is not a recognised scientific name. It stands for an older population that had children with the ancestors of the Neanderthals and Denisovans (Rogers et al., 2020). The author holds that it was a branch of *Homo erectus*; this has not been established.
 
-Two points of time are important for what follows:
+Three points of time are important for what follows:
 
-- **The branches are older than the first fossils that carry their names.** Genetic studies put the separation of the line of *Homo sapiens* from the line of the Neanderthals and Denisovans at about 550,000 to 765,000 years ago (Prüfer et al., 2014). DNA from Sima de los Huesos in Spain, about 430,000 years old, already belongs to the Neanderthal side (Meyer et al., 2016).
+- **The oldest known fossil usually placed in *Homo erectus*** comes from Drimolen in South Africa and is about 1.95 to 2.04 million years old (Herries et al., 2020). In Georgia, tools and fossils at Dmanisi are about 1.8 million years old (Ferring et al., 2011).
+- **The later branches separated after this.** Homo Rotto is put at about 1.9 million years ago, but the estimates run from about 1.8 to 2.2 million or more. Genetic studies put the separation of the line of *Homo sapiens* from the line of the Neanderthals and Denisovans at about 550,000 to 765,000 years ago (Prüfer et al., 2014). DNA from Sima de los Huesos in Spain, about 430,000 years old, already belongs to the Neanderthal side (Meyer et al., 2016).
 - **The oldest known fossils usually placed in *Homo sapiens*** come from Jebel Irhoud in Morocco and are about 300,000 years old (Hublin et al., 2017; Richter et al., 2017).
 
 ### 5.2 The father's line
@@ -199,7 +200,7 @@ The Y chromosome passes from father to son. The Y chromosomes of all living men 
 | Karmin et al., 2015 | About 254,000 (192,000 to 307,000) |
 | Mendez et al., 2013 | About 338,000 (237,000 to 581,000) |
 
-If all living men descend from Noah's three sons by the line of fathers, Noah must be this man or stand before him on the same line. He could not then have lived only a few thousand years ago. **The proposed date, 300,000 to 400,000 years ago, meets this condition on most of these estimates**, though not at the upper end of the range given by Mendez et al.
+If all living men descend from Noah's three sons by the line of fathers, Noah must be this man or stand before him on the same line. He could not then have lived only a few thousand years ago. **The proposed date, 1.9 to 2 million years ago, meets this condition on all of these estimates.** Noah would then stand far before this man on the same line.
 
 This is agreement, not proof. Any man on that line of fathers, at any earlier date, would meet the condition equally well.
 
@@ -211,7 +212,7 @@ Mitochondrial DNA passes from the mother. Noah's sons carried their mother's, bu
 
 Genetic variation in living people suggests that their ancestors were never reduced to a few persons in the last several hundred thousand years. Estimates of the effective population size are usually around ten thousand (Li and Durbin, 2011). One study concludes that the ancestors of all living people belonged to two populations, which separated about 1.5 million years ago and came together again about 300,000 years ago, in a proportion of about 80 to 20 (Cousins et al., 2025).
 
-If this is right, and if Noah lived at about that time, it is difficult to see the people of the Ark as the *only* ancestors of living people. Noah could still be an ancestor of everyone. Section 8 sets out the different views.
+These studies speak mainly of the last million years or so. If Noah lived within that time, it is difficult to see the people of the Ark as the *only* ancestors of living people. At the proposed date the genetic evidence is much weaker and does not settle the question. Section 8 sets out the different views.
 
 ### 5.5 Being an ancestor of everyone
 
@@ -226,58 +227,58 @@ The belief that all living people descend from Noah is therefore consistent with
 | Order | Who | Date (years ago) | Kind of evidence |
 |---|---|---|---|
 | 1 | Adam and Eve | About 2.1 to 2.3 million | The author's working window |
-| 2 | *Homo erectus* | From about 2 million | Fossils |
-| 3 | Homo Rotto | Separated about 1.9 million | DNA; its place is the author's view |
-| 4 | *Homo antecessor*, Thomas Quarry fossils, *Homo heidelbergensis* | From about 900,000 | Fossils and proteins |
-| 5 | Neanderthals and Denisovans | Line separated about 550,000 to 765,000 | DNA and fossils |
-| 6 | **Noah, then Sam, Ham and Yafith** | **About 300,000 to 400,000** | **The author's inference; no direct evidence** |
+| 2 | The first *Homo erectus* | About 2 million | Fossils |
+| 3 | **Noah, then Sam, Ham and Yafith** | **About 1.9 to 2 million** | **The author's inference; no direct evidence** |
+| 4 | Homo Rotto | Separated about 1.9 million | DNA; its place is the author's view |
+| 5 | *Homo antecessor*, Thomas Quarry fossils, *Homo heidelbergensis* | From about 900,000 | Fossils and proteins |
+| 6 | Neanderthals and Denisovans | Line separated about 550,000 to 765,000 | DNA and fossils |
 | 7 | *Homo sapiens* | From about 300,000 | Fossils and DNA |
 
-The list shows the order of beginnings. It does not mean that each group descended from the one before it, or that one ended when the next began. *Homo erectus*, the Neanderthals and the Denisovans were all still living after the proposed date of Noah.
+The list shows the order of beginnings. It does not mean that each group descended from the one before it, or that one ended when the next began. *Homo erectus* lived on long after the proposed date of Noah, in Java until about 108,000 to 117,000 years ago (Rizal et al., 2020). On the author's view these later people of *Homo erectus* also descend from him.
 
-The oldest Denisovan remains are about 200,000 years old, later than the first *Homo sapiens*. They are placed before Noah because their *line* had separated much earlier.
+The oldest Denisovan remains are about 200,000 years old, later than the first *Homo sapiens*. They are placed before *Homo sapiens* because their *line* had separated much earlier.
 
 ### 6.2 How the date is obtained
 
-The range of 300,000 to 400,000 years comes from two limits:
+The range of 1.9 to 2 million years comes from two limits:
 
-- **The later limit** is the first known *Homo sapiens*, about 300,000 years ago. If Noah stands before them, he is at least that old.
-- **The earlier limit** is a choice. The Neanderthal line had certainly separated by about 430,000 years ago. The author rounds this to 400,000, the date from which Neanderthals are usually counted.
+- **The earlier limit** is the first known *Homo erectus*, about 2 million years ago. Noah is placed after them.
+- **The later limit** is the separation of Homo Rotto, about 1.9 million years ago. The author places Noah before it, so that every later branch comes after him. This is a choice.
 
-The date therefore depends on the order. If the order is wrong, the date is wrong too. It must not be quoted as evidence for the order.
+The range is narrower than the uncertainty of the dates on which it rests. It should be read as "about 2 million years ago, near the beginning of *Homo erectus*". It also depends on the order. If the order is wrong, the date is wrong too. It must not be quoted as evidence for the order.
 
-### 6.3 Noah and the first *Homo sapiens*
+### 6.3 Noah and the first *Homo erectus*
 
-On this proposal Noah belonged to the population from which *Homo sapiens* developed, and his sons stand near the beginning of that line. Two cautions are needed:
+On this proposal Noah belonged to the early people whose fossils are called *Homo erectus*, and his sons stand near the beginning of the later branches. Two cautions are needed:
 
-- A species name is given by scientists to a group of fossils. It does not begin with one man or one family. Many researchers hold that the features of *Homo sapiens* developed gradually, in several connected populations across Africa (Scerri et al., 2018).
-- Noah was a complete human being, as were his forefathers back to Adam. The proposal does not make him "less than" *Homo sapiens*, nor his sons a new kind of being.
+- A species name is given by scientists to a group of fossils. It does not begin or end with one man or one family.
+- On the author's view Noah was a complete human being, as were his forefathers back to Adam. The name *Homo erectus* describes bones. It does not measure a person's mind, faith or worth.
 
 ### 6.4 The three sons
 
-Sam, Ham and Yafith stand side by side, one generation after Noah. They are not three human groups. In particular, they must not be matched with Neanderthals, Denisovans and *Homo sapiens*, or with three "races" of living people. No text says so, and the first match would contradict the proposal itself, in which the Neanderthals and Denisovans separated before Noah was born.
+Sam, Ham and Yafith stand side by side, one generation after Noah. They are not three human groups. In particular, they must not be matched with Neanderthals, Denisovans and *Homo sapiens*, or with three "races" of living people. No text says so, and the lines of the Neanderthals and of *Homo sapiens* separated more than a million years after the proposed date of the three brothers.
 
 At this date the peoples named in the hadith and in Genesis 10 would be very distant descendants of the three. The names of the generations between are not known.
 
 ### 6.5 The family tree
 
-Figure 1 draws the proposed order as a family tree. Solid lines show descent on the author's view. Dashed lines show children between branches. The box beside the three sons, the "fourth ancestor", is a population known only from DNA; it is explained in section 8.9.
+Figure 1 draws the proposed order as a family tree. Solid lines show descent on the proposed order. Dashed lines show children between branches. The tree shows all later branches after the three sons, because on the author's view they all descend from them. Section 8 gives the reasons and the other views. The "fourth ancestor" is a population known only from DNA and is explained in section 8.9.
 
 ![**Figure 1.** From Adam and Eve through Noah to *Homo sapiens*: a family tree of the order proposed by the author. Not drawn to scale.](family_tree/Figure_Family_Tree_Adam_to_Noah_to_Homo_sapiens.png)
 
-## 7. The Flood and the other branches
+## 7. The Flood and the later branches
 
-### 7.1 Why the Flood must be regional on this proposal
+### 7.1 How far did the Flood reach?
 
-Neanderthals lived in Europe and Asia until about 40,000 years ago, Denisovans in Asia until about the same time, and *Homo erectus* in Java until about 108,000 to 117,000 years ago (Rizal et al., 2020). No general break in their fossils and tools is known between 300,000 and 400,000 years ago. If Noah lived then, these peoples passed through his time. Either the Flood did not reach them, or the proposed date is wrong.
+On this proposal the Neanderthals, the Denisovans and *Homo sapiens* came long after the Flood. They did not have to survive it. The question concerns only the people of Noah's own time. The fossil from Drimolen in South Africa is of about that age, and stone tools from Shangchen in China are about 2.1 million years old (Zhu et al., 2018). If these belonged to children of Adam, people already lived far apart. The finds are too few and their dates too rough to show what became of such people. On the author's view none of their lines remains: either the Flood reached them, or their lines ended later.
 
-The author therefore proposes that the Flood destroyed Noah's own people, in their own land, and did not reach the distant branches. In support:
+Both readings of the Flood therefore remain possible. The author's view needs only that no line from outside Noah's family has remained until today. **For a Flood in the land of Noah's people only:**
 
 - Noah was sent "to his people" (71:1), and those drowned were "those who denied Our signs" (7:64). Distant peoples had not received his message.
 - "We never punish until We have sent a messenger" (17:15).
 - The word *al-ard* can mean a particular land.
 
-Against it:
+**For a Flood that reached all human beings, or the whole earth:**
 
 - The prayer of 71:26 is general in its wording.
 - Loading "of every kind a pair" (11:40) seems to make more sense if the Flood was very wide.
@@ -285,24 +286,22 @@ Against it:
 
 ### 7.2 Were the Neanderthals descendants of Noah?
 
-**By origin, no.** On this proposal their line had separated from ours before Noah. They came from Adam and Eve by an earlier branch.
+**On the author's view, yes.** Their line separated from ours about 550,000 to 765,000 years ago, more than a million years after the proposed date. If our line comes from Noah, so does theirs. The same holds for the Denisovans.
 
-**Through later mixing, some of them may have been.** This point is easily missed, and it softens the conclusion:
+**Later mixing brought the branches together again:**
 
 - Modern human ancestors passed DNA to the Neanderthals, in one wave about 200,000 to 250,000 years ago and in another about 100,000 to 120,000 years ago (Li et al., 2024). If those people descended from Noah, so did their Neanderthal children.
 - The Y chromosomes of the late Neanderthals that have been studied are closer to ours than to those of the Denisovans. The two lines meet about 370,000 years ago. The authors conclude that the older Neanderthal Y chromosome was replaced by one received from early relatives of modern human beings (Petr et al., 2020).
 
-The date of 370,000 years falls inside the range proposed for Noah. If Noah lived before that meeting point and stood on that line, these late Neanderthal men would also have carried his Y chromosome. This is a possibility and no more: the date is uncertain, and nothing connects it with Noah in particular.
+Homo Rotto is less certain, because its line separated at about the same time as the proposed date of Noah. The author holds that it separated after him and descends from him. The dates allow this but do not prove it. If it were shown to have separated earlier, that would count against the author's view (section 11).
 
 ### 7.3 Living people and the other branches
 
-About 1 to 2 per cent of the DNA of people outside Africa comes from Neanderthals, and some peoples of Oceania have a few per cent from Denisovans (Green et al., 2010; Reich et al., 2010). On the proposed order, this DNA came from branches that had separated before Noah. What this means for descent from Noah is discussed in section 8. On every view, all of these lines meet in Adam and Eve.
+About 1 to 2 per cent of the DNA of people outside Africa comes from Neanderthals, and some peoples of Oceania have a few per cent from Denisovans (Green et al., 2010; Reich et al., 2010). On the proposed order, these branches separated after Noah, so on the author's view this DNA also goes back to him. What this means for descent from Noah is discussed in section 8. On every view, all of these lines meet in Adam and Eve.
 
 ### 7.4 Has the Flood been found?
 
-No. No flood deposit has been shown to be that of Noah, and no layer of a flood over the whole earth is known. The well-known Mesopotamian flood layers are about 5,000 years old (Mallowan, 1964), and the possible flooding of the Black Sea about 9,400 years old (Giosan et al., 2009). Both are far too young for this proposal.
-
-One fact about climate deserves mention. About 400,000 years ago, in a long warm period, the seas rose to about 6 to 13 metres above their present level (Raymo and Mitrovica, 2012). **This is not evidence of Noah's Flood.** The rise was slow, over thousands of years, whereas the Quran describes waves "like mountains" (11:42), water from the sky and springs from the earth (54:11–12).
+No. No flood deposit has been shown to be that of Noah, and no layer of a flood over the whole earth is known, at this date or at any other time when human beings lived. The well-known Mesopotamian flood layers are about 5,000 years old (Mallowan, 1964), and the possible flooding of the Black Sea about 9,400 years old (Giosan et al., 2009). Both are far too young for this proposal. A regional flood of about 2 million years ago might have left no layer that can be recognised today, but that is not evidence that it happened.
 
 ## 8. Do living people also descend from others besides Noah?
 
@@ -362,7 +361,7 @@ Human remains and tools are found in many lands over a very long time:
 What follows depends on the date given to Noah:
 
 - **If Noah lived 5,000 to 10,000 years ago,** people were already living in Africa, Asia, Europe, Australia and America. At Oakhurst the same population continued through that period. The tree rings of central Europe form an unbroken yearly record of more than 12,000 years (Friedrich et al., 2004), with no sign of a flood that destroyed the forests. Other people then certainly lived outside Noah's family and continued after him.
-- **If Noah lived 300,000 to 400,000 years ago,** nearly all the evidence in the table is later than he was. It could come from his descendants. Archaeology alone cannot then say who descended from him.
+- **If Noah lived 1.9 to 2 million years ago,** all the evidence in the table is much later than he was. It could come from his descendants. Only a few finds, such as those of Drimolen and Shangchen (section 7.1), are as old as he was or older. Archaeology alone cannot say who descended from him.
 
 Bones and tools do not show whose children people were. For that we must turn to DNA.
 
@@ -370,12 +369,12 @@ Bones and tools do not show whose children people were. For that we must turn to
 
 | Evidence | Finding | Bearing on the question |
 |---|---|---|
-| Size of the ancestral population | Usually estimated at around ten thousand breeding persons, never a few (Li and Durbin, 2011) | Against A |
-| Two ancestral populations | Separated about 1.5 million years ago and joined about 300,000 years ago, about 80 to 20 (Cousins et al., 2025) | Against A |
-| Connected populations in Africa | Two or more, exchanging people for hundreds of thousands of years (Ragsdale et al., 2023) | Against A |
-| Neanderthal DNA | About 1 to 2 per cent outside Africa; smaller traces in every population studied (Green et al., 2010; Chen et al., 2020) | Against A |
-| Denisovan DNA | A few per cent in some peoples of Oceania (Reich et al., 2010) | Against A |
-| Unknown older population in West Africa | 2 to 19 per cent of ancestry (Durvasula and Sankararaman, 2020); an earlier study found about 2 per cent in three African peoples (Hammer et al., 2011) | Against A, but disputed |
+| Size of the ancestral population | Usually estimated at around ten thousand breeding persons, never a few (Li and Durbin, 2011) | Against A, if Noah lived in the last 500,000 years or so; unclear before that |
+| Two ancestral populations | Separated about 1.5 million years ago and joined about 300,000 years ago, about 80 to 20 (Cousins et al., 2025) | Against A, if Noah lived after they separated |
+| Connected populations in Africa | Two or more, exchanging people for hundreds of thousands of years (Ragsdale et al., 2023; Scerri et al., 2018) | Against A, if Noah lived after they separated |
+| Neanderthal DNA | About 1 to 2 per cent outside Africa; smaller traces in every population studied (Green et al., 2010; Chen et al., 2020) | Against A, if Noah lived after they separated |
+| Denisovan DNA | A few per cent in some peoples of Oceania (Reich et al., 2010) | Against A, if Noah lived after they separated |
+| Unknown older population in West Africa | 2 to 19 per cent of ancestry (Durvasula and Sankararaman, 2020); an earlier study found about 2 per cent in three African peoples (Hammer et al., 2011) | Against A, if Noah lived after it separated; disputed |
 | Oldest division among living peoples | 260,000 to 350,000 years ago (Schlebusch et al., 2017), or only 120,000 to 135,000 (Ragsdale et al., 2023) | Leaves B and C open |
 | The father's line | One man, usually dated between 120,000 and 340,000 years ago (section 5.2) | Allows A or B |
 | The mother's line | One woman, usually dated between 100,000 and 200,000 years ago | Tells us nothing about Noah |
@@ -383,8 +382,8 @@ Bones and tools do not show whose children people were. For that we must turn to
 Four explanations are needed:
 
 - **The size is an "effective" size.** It is a figure calculated from genetic variety, not a count of heads. The real population may have been larger.
-- **The West African finding is disputed.** Ragsdale and colleagues explain the same pattern by long contact between similar populations in Africa, without an unknown archaic people. On either explanation, the ancestors were more than one family.
-- **A great fall in numbers has been claimed,** to about 1,280 breeding persons between 930,000 and 813,000 years ago (Hu et al., 2023). Other researchers consider it a statistical error (Deng, Nielsen and Song, 2025). Even if it is real, it is much earlier than the proposed Noah and far larger than one household.
+- **The West African finding is disputed.** Ragsdale and colleagues explain the same pattern by long contact between similar populations in Africa, without an unknown archaic people. On either explanation, the ancestors of that later time were more than one family.
+- **A great fall in numbers has been claimed,** to about 1,280 breeding persons between 930,000 and 813,000 years ago (Hu et al., 2023). Other researchers consider it a statistical error (Deng, Nielsen and Song, 2025). Even if it is real, it is about a million years later than the proposed Noah and far larger than one household.
 - **One common father does not mean one family.** All living men share one ancestor in the line of fathers, but that man had many contemporaries who are also our ancestors through other lines.
 
 ### 8.6 Could everyone come from the Ark alone?
@@ -393,9 +392,9 @@ Consider the strictest form of claim A: Noah, his wife, three sons and their thr
 
 Such an event would leave a mark. Much of the older variety would be lost, and a very large share of our lines of descent would meet at that one time. No such mark is seen in the last several hundred thousand years.
 
-Honesty requires a limit to this argument. The further back we go, the weaker the evidence becomes. In the discussion of whether humankind could once have been reduced to a single couple, the limit is usually put at about 500,000 years ago; earlier than that, the present genetic evidence does not clearly exclude it (Swamidass, 2019). The date proposed for Noah is later than this limit, but not by very much.
+Honesty requires a limit to this argument. The further back we go, the weaker the evidence becomes. In the discussion of whether humankind could once have been reduced to a single couple, the limit is usually put at about 500,000 years ago; earlier than that, the present genetic evidence does not clearly exclude it (Swamidass, 2019). The date proposed for Noah is about four times as old as this limit. **At that date genetics neither clearly excludes claim A nor supports it.**
 
-A second point does not depend on that limit. The Neanderthals and Denisovans gave DNA to our ancestors long *after* the proposed date. On the proposed order they were not of Noah's line by origin. On that order, their DNA would be a contribution from outside his family. This is a difficulty for claim A. Those who hold claim A may answer by placing Noah before that separation (section 10), or by questioning the genetic conclusions.
+The DNA of the Neanderthals and Denisovans is not a difficulty for claim A at this date, because their lines separated after Noah. Homo Rotto remains a question. If its line separated before Noah, its DNA came from outside his family. The author holds that it separated after him (section 7.2). One study also estimates the effective size of that population at 20,000 to 50,000 (Rogers et al., 2020). This is an average over a long time, so it does not exclude a small beginning, but it gives no sign of one.
 
 ### 8.7 Is anyone living not a descendant of Noah?
 
@@ -411,16 +410,17 @@ This is claim C. Three facts bear on it:
 
 | Claim | What supports it | What stands against it |
 |---|---|---|
-| A. Noah alone | The plain reading of 37:77; the view of most commentators | The estimated size of the ancestral population; signs of several ancestral populations; Neanderthal and Denisovan DNA |
-| B. Noah and others | The same genetic evidence; 17:3 and 11:48, as some scholars read them | The view of most commentators; no verse plainly says that people elsewhere survived |
+| A. Noah alone | The plain reading of 37:77; the view of most commentators | The genetic evidence, if Noah lived in the last 500,000 years or so; for an earlier date it is unclear |
+| B. Noah and others | The same genetic evidence, if Noah was that late; 17:3 and 11:48, as some scholars read them | The view of most commentators; no verse plainly says that people elsewhere survived |
 | C. Some without Noah | The long isolation of some peoples, if Noah was recent | The plain reading of 37:77; the view of most commentators; the quick spread of lines of descent, if Noah was ancient |
 
 Much depends on the date given to Noah:
 
+- **If he lived 1.9 to 2 million years ago,** the genetic evidence does not decide between claims A and B, and makes claim C very unlikely today.
 - **If he lived 300,000 to 400,000 years ago,** the genetic evidence raises difficulties for claim A, agrees with claim B, and makes claim C very unlikely today.
 - **If he lived 5,000 to 10,000 years ago,** archaeology and genetics are both against claim A. Claims B and C are then possible, claim C at least until recent centuries.
 
-This paper does not choose between the three claims. The answer depends on how a reader understands 37:77, what date is given to Noah, and how much weight is given to the genetic evidence, which may change with new research. The proposal in section 1.2 concerns Noah's place in the order. It does not decide between the claims.
+**The author holds claim A: all living people descend from Noah alone.** There are three reasons: the plain reading of 37:77, the view of most commentators, and the proposed date, at which all the later branches can descend from him. This is a conclusion from the Quran and not a result of genetics, which at this date neither clearly excludes claim A nor supports it. Claim B has been held by some scholars. A reader who gives Noah a much later date will find claim A harder to hold.
 
 On all three claims, every human being is a child of Adam and Eve. None of them gives any people a higher or a lower rank.
 
@@ -434,58 +434,59 @@ On all three claims, every human being is a child of Adam and Eve. None of them 
 
 **Genetics gives the best supported candidate, but it is a population and not a person.** It is the smaller of the two ancestral populations in section 8.5. It separated from the main line about 1.5 million years ago and joined it again about 300,000 years ago. All living people received about 20 per cent of their ancestry from it (Cousins et al., 2025). In Figure 1 it is called the "fourth ancestor".
 
-Four limits must be stated:
+Five limits must be stated:
 
 - It has no name, and no fossil has been matched to it.
 - It is inferred from the DNA of living people by means of a model. Later work may change the figures.
-- Nothing connects it with Noah. Its place in the tree as a branch of *Homo erectus* is the author's view.
-- The order of events matters. If it joined our line after Noah, it was a line of ancestors beside his sons, as Figure 1 shows. If it joined before him, Noah and his family would already have carried its share. The dates are too rough to decide.
+- Nothing connects it with Noah. Its place in the tree, as a branch that came after the three sons, is the author's view.
+- **It was not living beside the three sons.** It separated about 400,000 years or more after the proposed date of Noah. On this order it was a later branch, and on the author's view it descends from one or more of them.
+- If people elsewhere had also survived the Flood and left offspring, it could have come from them instead. The author does not hold this, but the evidence cannot exclude it.
 
-This passage therefore does not choose between the three claims.
+At the proposed date, then, no fourth ancestor beside the three sons is known from history or from genetics. This agrees with claim A but does not prove it.
 
 ## 9. What stands against the proposal
 
 ### 9.1 The ten *qurun*
 
-This is the most serious difficulty from the texts. If Adam came down 2.1 to 2.3 million years ago and Noah lived 300,000 to 400,000 years ago, about 1.7 to 2 million years lie between them. Ten *qurun* would then be about 170,000 to 200,000 years each.
+This is the most serious difficulty from the texts. If Adam came down 2.1 to 2.3 million years ago and Noah lived 1.9 to 2 million years ago, about 100,000 to 400,000 years lie between them. Ten *qurun* would then be about 10,000 to 40,000 years each.
 
-- If *qarn* means a century, the interval is a thousand years, and the proposal is excluded.
-- If it means a generation, even of men who lived as long as Noah, the interval is about ten thousand years. The proposal is still excluded.
+- If *qarn* means a century, the interval is a thousand years, and the proposed dates do not fit.
+- If it means a generation, even of men who lived as long as Noah, the interval is about ten thousand years. The proposed dates still do not fit.
 - If it means an age of unstated length, the proposal is possible. But such long ages are not an ordinary meaning of the word.
 
 The author takes the third meaning and admits that it is stretched. A reader who finds it too stretched has good reason to reject the proposal, or to move the date of Adam, of Noah, or of both.
 
 ### 9.2 The view of the majority
 
-Most commentators held that no one but Noah's descendants continued after the Flood. The proposal departs from this. It rests on a minority reading, and on a wider form of it than the older scholars had in mind.
+Most commentators held that no one but Noah's descendants continued after the Flood. The author holds the same. One difference remains: the older scholars did not think of ages of this length, so they cannot be quoted in support of the date.
 
 ### 9.3 The life of Noah's people
 
-The texts describe a people with idols, images, an oven (*tannur*, on one explanation of 11:40), gardens (71:12) and a great ship of planks. No remains of such a life are known from 300,000 to 400,000 years ago. Farming, large boats and metal nails all appear much later in the known record.
+This is the most serious difficulty from archaeology. The texts describe a people with idols, images, an oven (*tannur*, on one explanation of 11:40), gardens (71:12) and a great ship of planks. From about 2 million years ago only simple stone tools are known. The oldest secure traces of fire in a cave used by human beings are about 1 million years old (Berna et al., 2012). Farming, large boats and metal nails all appear very much later. The brain of the first *Homo erectus* was also clearly smaller than ours, and many researchers doubt that they had full speech. The author holds that they were children of Adam, but the bones do not prove it.
 
-Something can be said in reply, but not much. At Kalambo Falls in Zambia, two logs joined by a cut notch are at least 476,000 years old (Barham et al., 2023), so shaped and fitted wood is older than was once thought. Wood of that age is rarely preserved. But this is very far from a ship, and missing evidence is not evidence.
+Little can be said in reply. At Kalambo Falls in Zambia, two logs joined by a cut notch are at least 476,000 years old (Barham et al., 2023), so shaped and fitted wood is older than was once thought. But that is still about 1.5 million years after the proposed date. Wood and most other remains of such an age are rarely preserved. Missing evidence, however, is not evidence.
 
 ### 9.4 The place
 
-The Quran places the Ark on al-Judi, traditionally in Western Asia. The oldest known *Homo sapiens* fossils are in Africa. In Western Asia the oldest that is widely accepted is a jaw from Misliya Cave, about 177,000 to 194,000 years old (Hershkovitz et al., 2018). The proposal must suppose either that Noah's people were in Western Asia earlier than the fossils show and that his descendants returned to Africa, or that al-Judi was somewhere else. Neither has support at present.
+The Quran places the Ark on al-Judi, traditionally in the upper Tigris region. The oldest known fossil of *Homo erectus* is from South Africa. The nearest early finds are those of Dmanisi in Georgia, some hundreds of kilometres north of that region, and they are about 1.8 million years old (Ferring et al., 2011). This is close to the proposed place and somewhat later than the proposed date. It would suit descendants of Noah who spread from there, but it does not show that they were such. No human remains of 1.9 to 2 million years ago are known from the region of al-Judi itself.
 
 ### 9.5 The genetic evidence is not specific
 
-Genetics allows a common male ancestor at the proposed date. It does not point to a prophet, a flood or a family of three brothers. It also shows no sharp fall in the population at that time.
+Genetics allows a common male ancestor at the proposed date. It does not point to a prophet, a flood or a family of three brothers. For so early a time it can neither show nor exclude a sharp fall in the population.
 
 ### 9.6 Summary
 
 | Test | Result |
 |---|---|
-| All living people descend from Noah | Possible; left open in section 8 |
-| Ancestors from outside Noah's family | Discussed in section 8; left open |
-| Age of the common father's line | Agrees on most estimates |
-| 37:77, for people living today | Agrees, if they all descend from Noah |
-| 37:77, as most commentators read it | Does not agree |
+| All living people descend from Noah | Held by the author, on the ground of 37:77 |
+| Ancestors from outside Noah's family | Not accepted by the author; genetics cannot exclude them |
+| Age of the common father's line | Agrees on all the estimates given; so would any earlier date |
+| 37:77, for people living today | Agrees |
+| 37:77, as most commentators read it | Agrees |
 | Ten *qurun* | Agrees only with an unusual meaning |
-| Survival of Neanderthals, Denisovans and *Homo erectus* | Agrees only if the Flood was regional |
+| Neanderthals, Denisovans and *Homo sapiens* | Agrees; they came after the Flood |
 | Life and tools of Noah's people | No evidence at this date |
-| Al-Judi and the oldest *Homo sapiens* | Not in agreement at present |
+| Al-Judi and the oldest *Homo erectus* | Not settled; the finds in Georgia are fairly near but somewhat later |
 | A flood deposit of this date | None identified |
 
 ## 10. Other possible places for Noah
@@ -495,23 +496,24 @@ The proposal should be compared with its rivals:
 | Noah's date | What supports it | What stands against it |
 |---|---|---|
 | About 5,000 to 9,400 years ago | Fits boats, farming, idols and known floods in the region; closest to the Bible's figures; Noah could still be an ancestor of all living people | Living men could not all carry his Y chromosome; the Flood must be regional, and other people must have continued |
-| **About 300,000 to 400,000 years ago (the proposal)** | Fits the father's line; places Noah at the head of *Homo sapiens* | The difficulties of section 9; the Flood must be regional |
-| Before about 550,000 to 765,000 years ago | Noah could be an ancestor of Neanderthals and Denisovans as well as of living people, closer to the majority reading of 37:77 | Still further from any evidence of such a life; *Homo erectus* in Java remains unexplained |
+| About 300,000 to 400,000 years ago | Fits the father's line on most estimates; places Noah next to the first *Homo sapiens* | Neanderthals, Denisovans and *Homo erectus* lived on, so the Flood must be regional; the genetic evidence raises difficulties for claim A; a longer interval from Adam |
+| About 800,000 to 1.5 million years ago | Noah could be an ancestor of Neanderthals and Denisovans as well as of living people | Homo Rotto separated before him; no evidence of such a life |
+| **About 1.9 to 2 million years ago (the proposal)** | All the later branches could descend from him; closest to the majority reading of 37:77; the shortest interval from Adam | The difficulties of section 9; furthest from any evidence of such a life |
 | No date | Says no more than the texts say | Leaves the question unanswered |
 
-The first possibility agrees best with what the texts say about the *life* of Noah's people. The second agrees better with the claim about the *father's line*. The third agrees better with the *majority reading* of 37:77. No date satisfies all three. The author prefers the second because it allows a common father's line and gives a clear place in the order of human groups, but the choice is a judgement.
+The first possibility agrees best with what the texts say about the *life* of Noah's people. The second gives him a place next to the first *Homo sapiens*. The proposal agrees best with the *majority reading* of 37:77. No date satisfies all of these. The author prefers the proposal because it lets every later branch descend from Noah and does not need any of them to have survived the Flood, but the choice is a judgement.
 
 ## 11. How the proposal could be tested
 
 The proposal would be weakened by any of the following:
 
-- A firm date for "Y-chromosomal Adam" well before 400,000 years ago, for example through a still older lineage. Noah at the proposed date could then not be on the father's line of all men.
+- Evidence that Homo Rotto, or another branch from which living people have DNA, separated clearly before 2 million years ago. That branch could then not descend from Noah, and the view that all living people descend from him alone could not stand at this date.
 - A flood deposit shown on good grounds to be that of Noah, with a different date.
-- *Homo sapiens* fossils clearly older than 400,000 years.
+- A new dating by which the oldest *Homo erectus* is clearly younger than 1.9 million years.
 
 It would be strengthened by:
 
-- Remains of an early *Homo sapiens* population in Western Asia about 300,000 to 400,000 years old.
+- Remains of *Homo erectus* in Western Asia about 1.9 to 2 million years old.
 - Evidence of a sudden and very large flood there at that time.
 - Signs of settled life, worked planks or images of that age.
 
@@ -526,11 +528,11 @@ Nothing in this paper ranks one people above another. The three sons were brothe
 ## 13. Conclusion
 
 1. The Quran gives no date for Noah. It says that his descendants "remained" (37:77), and most commentators understand that all later people descend from him.
-2. The author proposes the order: Adam and Eve, *Homo erectus*, Homo Rotto, the Neanderthals and Denisovans, Noah and his sons, *Homo sapiens*.
-3. This puts Noah at about 300,000 to 400,000 years ago. The figure follows from the order and is not a measured date.
-4. On this proposal the Neanderthals and Denisovans came from Adam by an earlier branch. Some of them may have become descendants of Noah through later mixing.
-5. Whether all living people descend from Noah, and whether other people of his time are also their ancestors, is left open. The paper sets out three claims and does not choose between them. The plain reading of 37:77 and most commentators support the first; the genetic evidence raises difficulties for it. No DNA test can show that any person does not descend from Noah.
-6. The proposal needs a regional Flood and a very long meaning of *qarn*. It has no support from archaeology, and it differs from the majority of commentators.
+2. The author proposes the order: Adam and Eve, the first *Homo erectus*, Noah and his sons, and then the later branches: Homo Rotto, the Neanderthals and Denisovans, *Homo sapiens*.
+3. This puts Noah at about 1.9 to 2 million years ago. The figure follows from the order and is not a measured date.
+4. On the author's view the Neanderthals, the Denisovans and *Homo sapiens* came long after Noah and all descend from him. The dates make this less certain for Homo Rotto.
+5. The author holds that all living people descend from Noah alone. The plain reading of 37:77 and most commentators support this. The genetic evidence raises difficulties for it if Noah was recent, but at the proposed date it does not decide. Two other claims are set out in section 8, so that the reader can judge. No DNA test can show that any person does not descend from Noah.
+6. The proposal needs a very long meaning of *qarn*, and it has no support from archaeology. It does not depend on whether the Flood was regional or universal, but it does require that no line from outside Noah's family remains.
 7. It is therefore offered as a possible arrangement, open to correction. That Noah was a true prophet, and that all human beings are the children of Adam and Eve, does not depend on it.
 
 And Allah knows best.
@@ -564,44 +566,47 @@ And Allah knows best.
 
 18. Barham, L., et al. (2023). Evidence for the earliest structural use of wood at least 476,000 years ago. *Nature* 622, 107–111.
 19. Bennett, M. R., et al. (2021). Evidence of humans in North America during the Last Glacial Maximum. *Science* 373, 1528–1531.
-20. Clarkson, C., et al. (2017). Human occupation of northern Australia by 65,000 years ago. *Nature* 547, 306–310.
-21. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science* 359, 456–459.
-22. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature* 546, 289–292.
-23. Pigati, J. S., et al. (2023). Independent age estimates resolve the controversy of ancient human footprints at White Sands. *Science* 382, 73–75.
-24. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. *Nature* 546, 293–296.
-25. Rizal, Y., et al. (2020). Last appearance of *Homo erectus* at Ngandong, Java, 117,000–108,000 years ago. *Nature* 577, 381–385.
-26. Scerri, E. M. L., et al. (2018). Did our species evolve in subdivided populations across Africa, and why does it matter? *Trends in Ecology and Evolution* 33, 582–594.
-27. Vidal, C. M., et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature* 601, 579–583.
+20. Berna, F., et al. (2012). Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern Cape province, South Africa. *Proceedings of the National Academy of Sciences* 109, E1215–E1220.
+21. Clarkson, C., et al. (2017). Human occupation of northern Australia by 65,000 years ago. *Nature* 547, 306–310.
+22. Ferring, R., et al. (2011). Earliest human occupations at Dmanisi (Georgian Caucasus) dated to 1.85–1.78 Ma. *Proceedings of the National Academy of Sciences* 108, 10432–10436.
+23. Herries, A. I. R., et al. (2020). Contemporaneity of *Australopithecus*, *Paranthropus*, and early *Homo erectus* in South Africa. *Science* 368, eaaw7293.
+24. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science* 359, 456–459.
+25. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature* 546, 289–292.
+26. Pigati, J. S., et al. (2023). Independent age estimates resolve the controversy of ancient human footprints at White Sands. *Science* 382, 73–75.
+27. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. *Nature* 546, 293–296.
+28. Rizal, Y., et al. (2020). Last appearance of *Homo erectus* at Ngandong, Java, 117,000–108,000 years ago. *Nature* 577, 381–385.
+29. Scerri, E. M. L., et al. (2018). Did our species evolve in subdivided populations across Africa, and why does it matter? *Trends in Ecology and Evolution* 33, 582–594.
+30. Vidal, C. M., et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature* 601, 579–583.
+31. Zhu, Z., et al. (2018). Hominin occupation of the Chinese Loess Plateau since about 2.1 million years ago. *Nature* 559, 608–612.
 
 ### Genetics
 
-28. Chen, L., et al. (2020). Identifying and interpreting apparent Neanderthal ancestry in African individuals. *Cell* 180, 677–687.
-29. Cousins, T., Scally, A., and Durbin, R. (2025). A structured coalescent model reveals deep ancestral structure shared by all modern humans. *Nature Genetics* 57, 856–864.
-30. Deng, Y., Nielsen, R., and Song, Y. S. (2025). A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact. *Genetics* 229(1), iyae192.
-31. Durvasula, A., and Sankararaman, S. (2020). Recovering signals of ghost archaic introgression in African populations. *Science Advances* 6, eaax5097.
-32. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-33. Gretzinger, J., et al. (2024). 9,000 years of genetic continuity in southernmost Africa demonstrated at Oakhurst rockshelter. *Nature Ecology and Evolution* 8, 2121–2134.
-34. Hammer, M. F., et al. (2011). Genetic evidence for archaic admixture in Africa. *Proceedings of the National Academy of Sciences* 108, 15123–15128.
-35. Hu, W., et al. (2023). Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition. *Science* 381, 979–984.
-36. Karmin, M., et al. (2015). A recent bottleneck of Y chromosome diversity coincides with a global change in culture. *Genome Research* 25, 459–466.
-37. Li, H., and Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature* 475, 493–496.
-38. Li, L., et al. (2024). Recurrent gene flow between Neanderthals and modern humans over the past 200,000 years. *Science* 385, eadi1768.
-39. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-40. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
-41. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-42. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-43. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-44. Ragsdale, A. P., et al. (2023). A weakly structured stem for human origins in Africa. *Nature* 617, 755–763.
-45. Ralph, P., and Coop, G. (2013). The geography of recent genetic ancestry across Europe. *PLoS Biology* 11, e1001555.
-46. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-47. Rogers, A. R., Harris, N. S., and Achenbach, A. A. (2020). Neanderthal-Denisovan ancestors interbred with a distantly related hominin. *Science Advances* 6, eaay5483.
-48. Rohde, D. L. T., Olson, S., and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature* 431, 562–566.
-49. Schlebusch, C. M., et al. (2017). Southern African ancient genomes estimate modern human divergence to 350,000 to 260,000 years ago. *Science* 358, 652–655.
-50. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: InterVarsity Press.
+32. Chen, L., et al. (2020). Identifying and interpreting apparent Neanderthal ancestry in African individuals. *Cell* 180, 677–687.
+33. Cousins, T., Scally, A., and Durbin, R. (2025). A structured coalescent model reveals deep ancestral structure shared by all modern humans. *Nature Genetics* 57, 856–864.
+34. Deng, Y., Nielsen, R., and Song, Y. S. (2025). A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact. *Genetics* 229(1), iyae192.
+35. Durvasula, A., and Sankararaman, S. (2020). Recovering signals of ghost archaic introgression in African populations. *Science Advances* 6, eaax5097.
+36. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+37. Gretzinger, J., et al. (2024). 9,000 years of genetic continuity in southernmost Africa demonstrated at Oakhurst rockshelter. *Nature Ecology and Evolution* 8, 2121–2134.
+38. Hammer, M. F., et al. (2011). Genetic evidence for archaic admixture in Africa. *Proceedings of the National Academy of Sciences* 108, 15123–15128.
+39. Hu, W., et al. (2023). Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition. *Science* 381, 979–984.
+40. Karmin, M., et al. (2015). A recent bottleneck of Y chromosome diversity coincides with a global change in culture. *Genome Research* 25, 459–466.
+41. Li, H., and Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature* 475, 493–496.
+42. Li, L., et al. (2024). Recurrent gene flow between Neanderthals and modern humans over the past 200,000 years. *Science* 385, eadi1768.
+43. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+44. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+45. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+46. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+47. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+48. Ragsdale, A. P., et al. (2023). A weakly structured stem for human origins in Africa. *Nature* 617, 755–763.
+49. Ralph, P., and Coop, G. (2013). The geography of recent genetic ancestry across Europe. *PLoS Biology* 11, e1001555.
+50. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+51. Rogers, A. R., Harris, N. S., and Achenbach, A. A. (2020). Neanderthal-Denisovan ancestors interbred with a distantly related hominin. *Science Advances* 6, eaay5483.
+52. Rohde, D. L. T., Olson, S., and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature* 431, 562–566.
+53. Schlebusch, C. M., et al. (2017). Southern African ancient genomes estimate modern human divergence to 350,000 to 260,000 years ago. *Science* 358, 652–655.
+54. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: InterVarsity Press.
 
 ### Floods and climate
 
-51. Friedrich, M., et al. (2004). The 12,460-year Hohenheim oak and pine tree-ring chronology from central Europe. *Radiocarbon* 46, 1111–1122.
-52. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
-53. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
-54. Raymo, M. E., and Mitrovica, J. X. (2012). Collapse of polar ice sheets during the stage 11 interglacial. *Nature* 483, 453–456.
+55. Friedrich, M., et al. (2004). The 12,460-year Hohenheim oak and pine tree-ring chronology from central Europe. *Radiocarbon* 46, 1111–1122.
+56. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea catastrophically flooded in the early Holocene? *Quaternary Science Reviews* 28, 1–6.
+57. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. *Iraq* 26, 62–82.
