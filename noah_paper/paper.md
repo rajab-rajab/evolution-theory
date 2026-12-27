@@ -147,6 +147,8 @@ Ibn 'Abbas said that the idols of 71:23 were first the names of righteous men am
 
 ## 4. Noah in the Bible
 
+### 4.1 The Flood and the sons
+
 Genesis 6 to 9 tells of the Flood, and Genesis 10 of the nations. Three verses matter here:
 
 - "And all flesh died that moved upon the earth ... and every man" (Genesis 7:21).
@@ -164,6 +166,28 @@ The genealogies of Genesis, added up as complete lists, put the Flood only a few
 | The sons | Not named; one was drowned | Sam, Ham, Yafith | Shem, Ham, Japheth |
 | After the Flood | His descendants "remained"; "nations from those with you" | The three sons | "Of them was the whole earth overspread" |
 | Resting place | Al-Judi | — | "The mountains of Ararat" |
+
+### 4.2 Sheith and Noah's forefathers
+
+**The Quran does not name Noah's forefathers.** It mentions "the two sons of Adam" (5:27), also without names. What follows comes from the Bible and from Muslim tradition.
+
+| Source | What it says of Sheith (Seth) | Strength |
+|---|---|---|
+| Quran | Nothing | — |
+| Bible | Born to Adam and Eve after Abel's death, when Adam was 130; lived 912 years (Genesis 4:25; 5:3–8) | Plain in the text |
+| Hadith | A long report from Abu Dharr says that fifty scrolls were sent down to him (Ibn Hibban 361) | Chain judged very weak |
+| Muslim historians | His name means "gift of God"; Adam left his charge to him | Tradition |
+
+Genesis 5 and the Muslim historians give the same line: Adam, Sheith, Anush, Qaynan, Mahla'il, Yarid, Akhnukh, Matushalakh, Lamak, Noah. Akhnukh is often identified with Idris, whom the Quran names (19:56–57), but the Quran does not place Idris in this line.
+
+**His place in the proposed order.** As Adam's own son, Sheith belongs to Adam's time, about 2.1 to 2.3 million years ago on the author's view. He is the first link between Adam and Noah. If all living people descend from Noah alone, and Noah from Sheith, then all living people descend from Sheith too. Ibn Kathir reports a saying to this effect, that the lines of Adam's other children have died out, but only with the words "it is said" and "God knows best" (*Al-Bidaya wa al-Nihaya*).
+
+**The difficulty.** In the usual Hebrew text of Genesis 5, the years from Adam to the birth of Noah add up to 1,056. Other old versions give different figures, but none comes near the 100,000 years or more that the proposal needs. Two answers can be given:
+
+- The list comes from the Bible and tradition and not from the Quran, so the author's view does not depend on its being complete. This is the main answer.
+- The list may name only the best-known forefathers. Other genealogies do pass over names. But Genesis 5 gives each father's age when his son was born, which leaves little room for gaps.
+
+The author therefore accepts Sheith as Noah's forefather on the word of the Bible and tradition. He does not treat the list as a measure of time, or the report of the fifty scrolls as established.
 
 ## 5. What science can say
 
@@ -547,16 +571,16 @@ And Allah knows best.
 4. al-Bukhari, Muhammad ibn Isma'il. *Sahih al-Bukhari*. Hadith 335, 3340, 4920.
 5. Muslim ibn al-Hajjaj. *Sahih Muslim*. Hadith 194, 521.
 6. al-Tirmidhi, Muhammad ibn 'Isa. *Jami' al-Tirmidhi*. Hadith 3230, 3231.
-7. Ibn Hibban. *Al-Sahih* (*al-Ihsan*). Hadith 6190.
+7. Ibn Hibban. *Al-Sahih* (*al-Ihsan*). Hadith 361 and 6190.
 8. al-Hakim al-Naysaburi. *Al-Mustadrak 'ala al-Sahihayn*.
 
 ### History and the Bible
 
-9. *The Holy Bible*, King James Version (1611). Genesis 6–10.
+9. *The Holy Bible*, King James Version (1611). Genesis 4–10.
 10. al-Tabari, Muhammad ibn Jarir. *Tarikh al-Rusul wa al-Muluk*, vol. 1, on Noah.
 11. al-Biruni, Abu Rayhan. *The Chronology of Ancient Nations*, trans. C. E. Sachau. London, 1879.
 12. Ibn al-Athir, 'Izz al-Din. *Al-Kamil fi al-Tarikh*, vol. 1, on Noah.
-13. Ibn Kathir, Isma'il. *Al-Bidaya wa al-Nihaya*, vol. 1, on Noah.
+13. Ibn Kathir, Isma'il. *Al-Bidaya wa al-Nihaya*, vol. 1, on Adam, Sheith and Noah.
 14. Ibn Khaldun. *The Muqaddimah: An Introduction to History*, trans. F. Rosenthal. Princeton: Princeton University Press, 1958.
 15. Baig, R. (2026). *All Human Beings Are the Children of Adam and Eve*. Sections 2.6, 3.11, 11.2, 12.6–12.8 and 15.7.
 16. Gero, S. (1980). The legend of the fourth son of Noah. *Harvard Theological Review* 73, 321–330.
