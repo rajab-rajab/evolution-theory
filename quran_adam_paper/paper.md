@@ -702,7 +702,7 @@ Putting these verses together, the Quran describes the following stages:
 
 **Science.** Fertilization usually takes place in the outer part of the uterine (Fallopian) tube. The sperm fuses with the egg (ovum), and their nuclei, each carrying 23 chromosomes, combine to form a single cell, the **zygote**, with 46 chromosomes, half from the father and half from the mother (Moore, Persaud and Torchia, 2016). The zygote is literally a "mixed drop": its genetic material is a mixture of both parents. The child resembles its parents because it inherits genes from both, in a mixture that differs for each child. The ancient Greek physicians had already argued about whether the mother contributes "seed": Aristotle held that she provides only the matter, while the Hippocratic writers and Galen held that both parents contribute seed (Musallam, 1983). The Quran's "mixed drop" and the hadith of the two fluids side with the view that both parents contribute, which modern genetics has confirmed in detail.
 
-**Male and female.** The Quran says that God creates the two kinds, male and female, "from a drop of fluid when it is emitted" (53:45–46; also 75:39). In human beings the sex of the child is determined by the sperm: the egg always carries an X chromosome, and the sperm carries either an X or a Y. If the sperm carries a Y chromosome, a gene on it called *SRY* starts the development of testes at about the seventh week, and the embryo develops as a male (Sinclair et al., 1990). The verses link the "two kinds" to the emitted drop, which is consistent with this; the classical commentators did not know the mechanism, and the paper does not claim that the verse was describing chromosomes.
+**Male and female.** The Quran says that God creates the two kinds, male and female, "from a drop of fluid when it is emitted" (53:45–46; also 75:39). In human beings the sex of the child is determined by the sperm: the egg always carries an X chromosome, and the sperm carries either an X or a Y. If the sperm carries a Y chromosome, a gene on it called *SRY* starts the development of testes at about the seventh week, and the embryo develops as a male. The gene was first proposed as a candidate for this role (Sinclair et al., 1990); a year later it was shown that adding it can make genetically female mice develop as males (Koopman et al., 1991). The verses link the "two kinds" to the emitted drop, which is consistent with this; the classical commentators did not know the mechanism, and the paper does not claim that the verse was describing chromosomes.
 
 ### 17.3 The firm lodging (*qarar makin*)
 
@@ -763,7 +763,7 @@ At this stage the embryo contains a large amount of blood for its size, and a mi
 
 **Words and commentary.** In several verses hearing is mentioned before sight: "and gave you hearing, sight and hearts" (16:78; 32:9; 23:78; 67:23); "We made him hearing and seeing" (76:2). Al-Razi and others discussed why hearing comes first. Their reasons included that hearing is the sense through which guidance and knowledge are received, and that hearing works in the dark and from every direction. *Af'ida*, "hearts", means the inner faculty of understanding.
 
-**Science.** The ear begins to form in the fourth week, and the inner ear is largely formed by about the tenth week; the fetus begins to respond to sound from about the 22nd to 25th week, and by the end of pregnancy it can hear and recognise its mother's voice (Hepper and Shahidullah, 1994). The eyes also begin to form in the fourth week, but the eyelids are fused until about the 26th week, and although the fetus may react to bright light late in pregnancy, sight develops mainly after birth, when there is light to see. Hearing therefore works earlier and better than sight before birth. Verse 16:78 says that God brought us out of the wombs "knowing nothing" and gave us hearing, sight and hearts: the newborn child hears well, sees poorly, and its understanding grows with experience.
+**Science.** The ear begins to form in the fourth week, and the inner ear is largely formed by about the tenth week; the fetus first responds to low-pitched sounds at about the 19th week of pregnancy (counted from the last menstrual period), and by the 27th week almost all respond to them (Hepper and Shahidullah, 1994). By the end of pregnancy it can recognise its mother's voice (Kisilevsky et al., 2003). The eyes also begin to form in the fourth week, but the eyelids are fused until about the 26th week, and although the fetus may react to bright light late in pregnancy, sight develops mainly after birth, when there is light to see. Hearing therefore works earlier and better than sight before birth. Verse 16:78 says that God brought us out of the wombs "knowing nothing" and gave us hearing, sight and hearts: the newborn child hears well, sees poorly, and its understanding grows with experience.
 
 ### 17.12 Birth
 
@@ -775,7 +775,7 @@ At this stage the embryo contains a large amount of blood for its size, and a mi
 
 **Words and commentary.** The Quran gives "thirty months" for "his bearing and his weaning" together (46:15), and "two full years" for nursing (2:233; 31:14). From these two verses the Companions deduced that the **shortest possible pregnancy is six months**: thirty months minus twenty-four months of nursing leaves six. Ibn Kathir and al-Qurtubi report that a woman gave birth six months after her marriage and was brought before the caliph 'Uthman, and that 'Ali (in other reports Ibn 'Abbas) used these verses to show that she should not be punished, and 'Uthman accepted it. Muslim jurists of all schools adopted six months as the minimum term of pregnancy for questions of lineage.
 
-**Science.** A full-term pregnancy lasts about 38 weeks from fertilization (40 weeks from the last menstrual period). A child born before 37 weeks is premature. With modern intensive care, babies born at about 24 weeks, and sometimes even 22 or 23 weeks, can survive; before about 22 weeks survival is extremely rare. Six lunar months are about 177 days, about 25 weeks from fertilization; six solar months are about 26 weeks. The minimum deduced by the Companions from the Quran is close to the limit of viability that modern medicine has reached only recently, and for most of history babies born at six months rarely survived. On 13:8, "how much the wombs fall short and how much they increase", the commentators explained it as the shortening and lengthening of pregnancy, miscarriage, and the number of children (al-Tabari); medicine knows that the length of normal pregnancies varies by several weeks.
+**Science.** A full-term pregnancy lasts about 38 weeks from fertilization (40 weeks from the last menstrual period). A child born before 37 weeks is premature. With modern intensive care, babies born at about 24 weeks, and sometimes even 22 or 23 weeks, can survive; before about 22 weeks survival is extremely rare. These weeks are counted from the last menstrual period, about two weeks before fertilization. Six lunar months are about 177 days, about 25 weeks; six solar months are about 26 weeks. Counted from fertilization, they correspond to about 27 and 28 weeks in the medical count. The minimum deduced by the Companions from the Quran is close to the limit of viability that modern medicine has reached only recently, and for most of history babies born at six months rarely survived. On 13:8, "how much the wombs fall short and how much they increase", the commentators explained it as the shortening and lengthening of pregnancy, miscarriage, and the number of children (al-Tabari); medicine knows that the length of normal pregnancies varies by several weeks.
 
 ## 18. THE HADITH ON THE STAGES AND THE FORTY-DAY PERIODS
 
@@ -846,9 +846,9 @@ Taking both sides into account, this paper offers the following assessment:
 | shaping and proportioning | 3:6; 82:7–8 | form, male or female, balance | Muslim 2645 | body axes, symmetry, human form complete | weeks 3–8 |
 | another creation | 23:14 | the breathing of the spirit | Bukhari 3208 (after the stages) | the fetal period begins; growth and maturation | from week 9 |
 | three darknesses | 39:6 | belly, womb, membranes | | abdominal wall, uterine wall, amniotic and chorionic membranes | throughout |
-| hearing, then sight | 16:78; 32:9; 76:2 | hearing the way of guidance | | hearing from about weeks 22–25; sight mainly after birth | later fetal period |
+| hearing, then sight | 16:78; 32:9; 76:2 | hearing the way of guidance | | first responses to sound at about week 19 of pregnancy; sight mainly after birth | later fetal period |
 | birth | 22:5; 40:67; 80:20 | the way made easy | | labour; birth at about 38 weeks | about week 38 |
-| at least six months | 46:15; 2:233 | deduction of 'Ali or Ibn 'Abbas | | viability from about 22–24 weeks | about 25–26 weeks |
+| at least six months | 46:15; 2:233 | deduction of 'Ali or Ibn 'Abbas | | viability from about weeks 22–24 of pregnancy (about 20–22 after fertilization) | about 25–26 weeks |
 
 # PART THREE: ADAM, SCIENCE AND THOUGHT
 
@@ -859,10 +859,10 @@ Taking both sides into account, this paper offers the following assessment:
 The scientific study of human origins finds:
 
 - that **modern humans** (*Homo sapiens*) appeared in Africa about 300,000 years ago (Hublin et al., 2017), after a long series of earlier human-like species (hominins) going back six to seven million years;
-- that human beings share a large part of their DNA with the great apes, about 98.8 per cent of single DNA letters with chimpanzees, as well as shared "broken" genes and viral insertions in the same places;
-- that the genetic variety of present-day humans indicates that the population of our ancestors did not fall to a single couple in the last several hundred thousand years, but numbered at least several thousand individuals at any time (Ayala, 1995);
-- that "mitochondrial Eve" and "Y-chromosome Adam", the most recent common ancestors of all living humans through the female line and the male line, were not a couple; they lived at different times, probably tens of thousands of years apart, among many other people (Cann, Stoneking and Wilson, 1987);
-- that modern humans outside Africa inherited about 2 per cent of their DNA from Neanderthals (Green et al., 2010);
+- that human beings share a large part of their DNA with the great apes, about 98.8 per cent of single DNA letters with chimpanzees (Chimpanzee Sequencing and Analysis Consortium, 2005), as well as shared "broken" genes and viral insertions in the same places;
+- that the genetic variety of present-day humans indicates that the population of our ancestors did not fall to a single couple in the last several hundred thousand years. A study of immune-system genes concluded that it never numbered fewer than several thousand (Ayala et al., 1994). The estimates of its usual effective size differ: about 100,000 or more in one study (Ayala, 1995), and about 10,000 over the last million years in a later study of the same genes (Bergström et al., 1998);
+- that "mitochondrial Eve" and "Y-chromosome Adam", the most recent common ancestors of all living humans through the female line and the male line, were not a couple. They lived among many other people, and they need not have lived at the same time. The first study placed "mitochondrial Eve" about 200,000 years ago (Cann, Stoneking and Wilson, 1987) and a later one about 99,000 to 148,000 years ago; the estimates for "Y-chromosome Adam" range from about 120,000 to more than 300,000 years ago (Poznik et al., 2013; Mendez et al., 2013);
+- that modern humans outside Africa inherited about 1.5 to 2.1 per cent of their DNA from Neanderthals (Prüfer et al., 2014); the first estimate was 1 to 4 per cent (Green et al., 2010);
 - that, because family trees spread so fast, every person alive today shares **genealogical** ancestors who lived only a few thousand years ago (Rohde, Olson and Chang, 2004).
 
 ### 22.2 The Quranic text
@@ -1092,14 +1092,22 @@ The Quran presents its account not as a copy but as a correction and confirmatio
 45. Sadler, T. W. (2018). *Langman's Medical Embryology*, 14th edition. Philadelphia: Wolters Kluwer.
 46. O'Rahilly, R. and Müller, F. (1987). *Developmental Stages in Human Embryos*. Washington: Carnegie Institution of Washington, Publication 637.
 47. Sinclair, A. H. et al. (1990). A gene from the human sex-determining region encodes a protein with homology to a conserved DNA-binding motif. *Nature*, 346, 240–244.
-48. Hepper, P. G. and Shahidullah, B. S. (1994). Development of fetal hearing. *Archives of Disease in Childhood*, 71, F81–F87.
-49. World Health Organization (2021). *WHO Laboratory Manual for the Examination and Processing of Human Semen*, 6th edition. Geneva: WHO.
+48. Koopman, P. et al. (1991). Male development of chromosomally female mice transgenic for *Sry*. *Nature*, 351, 117–121.
+49. Hepper, P. G. and Shahidullah, B. S. (1994). Development of fetal hearing. *Archives of Disease in Childhood*, 71, F81–F87.
+50. Kisilevsky, B. S. et al. (2003). Effects of experience on fetal voice recognition. *Psychological Science*, 14(3), 220–224.
+51. World Health Organization (2021). *WHO Laboratory Manual for the Examination and Processing of Human Semen*, 6th edition. Geneva: WHO.
 
 ### Human origins and genetics
 
-50. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
-51. Cann, R. L., Stoneking, M. and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
-52. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
-53. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-54. Rohde, D. L. T., Olson, S. and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
-55. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
+52. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
+53. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature*, 437, 69–87.
+54. Cann, R. L., Stoneking, M. and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
+55. Poznik, G. D. et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
+56. Mendez, F. L. et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
+57. Ayala, F. J., Escalante, A., O'Huigin, C. and Klein, J. (1994). Molecular genetics of speciation and human origins. *Proceedings of the National Academy of Sciences*, 91(15), 6787–6794.
+58. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
+59. Bergström, T. F. et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. *Nature Genetics*, 18, 237–242.
+60. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
+61. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+62. Rohde, D. L. T., Olson, S. and Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
+63. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
