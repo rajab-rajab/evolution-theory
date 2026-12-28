@@ -97,7 +97,7 @@ function runs(text, opt = {}) {
   while ((m = re.exec(text))) {
     if (m.index > last) push(text.slice(last, m.index));
     const t = m[0];
-    if (t.startsWith("***")) push(t.slice(3, -3), { bold: true, italics: !opt.italics });
+    if (t.startsWith("***") && t.endsWith("***")) push(t.slice(3, -3), { bold: true, italics: !opt.italics });
     else if (t.startsWith("**")) {
       // Bold text may hold *italic* parts, e.g. a species name inside a bold label.
       t.slice(2, -2).split(/(\*[^*]+\*)/).forEach((q) => q && (q.startsWith("*")
