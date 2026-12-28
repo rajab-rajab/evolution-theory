@@ -382,11 +382,12 @@ Three points of time are important for what follows:
     Africa and is about 1.95 to 2.04 million years old (Herries et al., 2020). In Georgia,
     tools and fossils at Dmanisi are about 1.8 million years old (Ferring et al., 2011).
   - The later branches separated after this. Homo Rotto is put at about 1.9 million years
-    ago, but the estimates run from about 1.8 to 2.2 million or more. Genetic studies put
-    the separation of the line of Homo sapiens from the line of the Neanderthals and
-    Denisovans at about 550,000 to 765,000 years ago (Prüfer et al., 2014). DNA from Sima
-    de los Huesos in Spain, about 430,000 years old, already belongs to the Neanderthal
-    side (Meyer et al., 2016).
+    ago (range 1.8 to 2.2 million). If DNA changes more slowly, the same study gets about
+    2.3 million, which its authors think may be too high; if faster, the range begins at
+    about 1.6 million (Rogers et al., 2020). Genetic studies put the separation of the
+    line of Homo sapiens from the line of the Neanderthals and Denisovans at about 550,000
+    to 765,000 years ago (Prüfer et al., 2014). DNA from Sima de los Huesos in Spain,
+    about 430,000 years old, already belongs to the Neanderthal side (Meyer et al., 2016).
   - The oldest known fossils usually placed in Homo sapiens come from Jebel Irhoud in
     Morocco and are about 300,000 years old (Hublin et al., 2017; Richter et al., 2017).
 
@@ -422,11 +423,11 @@ and from other women. It tells us nothing directly about Noah.
 ------------------------------
 
 Genetic variation in living people suggests that their ancestors were never reduced to a
-few persons in the last several hundred thousand years. Estimates of the effective
-population size are usually around ten thousand (Li and Durbin, 2011). One study concludes
-that the ancestors of all living people belonged to two populations, which separated about
-1.5 million years ago and came together again about 300,000 years ago, in a proportion of
-about 80 to 20 (Cousins et al., 2025).
+few persons in the last several hundred thousand years. One study finds an effective size
+that rose and fell between about 1,200 and 16,100 (Li and Durbin, 2011). One study
+concludes that the ancestors of all living people belonged to two populations, which
+separated about 1.5 million years ago and came together again about 300,000 years ago, in
+a proportion of about 80 to 20 (Cousins et al., 2025).
 
 These studies speak mainly of the last million years or so. If Noah lived within that
 time, it is difficult to see the people of the Ark as the only ancestors of living people.
@@ -581,17 +582,21 @@ Later mixing brought the branches together again:
 
 Homo Rotto is less certain, because its line separated at about the same time as the
 proposed date of Noah. The author holds that it separated after him and descends from him.
-The dates allow this but do not prove it. If it were shown to have separated earlier, that
-would count against the author's view (section 11).
+The dates allow this but do not prove it. The slower rate mentioned in section 5.1, which
+gives about 2.3 million years, would place the separation before him. An earlier study
+gave 0.9 to 4 million for the unknown group that mixed with the Denisovans (Prüfer et al.,
+2014). If it were shown to have separated earlier, that would count against the author's
+view (section 11).
 
 7.3 Living people and the other branches
 ----------------------------------------
 
-About 1 to 2 per cent of the DNA of people outside Africa comes from Neanderthals, and
-some peoples of Oceania have a few per cent from Denisovans (Green et al., 2010; Reich et
-al., 2010). On the proposed order, these branches separated after Noah, so on the author's
-view this DNA also goes back to him. What this means for descent from Noah is discussed in
-section 8. On every view, all of these lines meet in Adam and Eve.
+About 1.5 to 2.1 per cent of the DNA of people outside Africa comes from Neanderthals
+(Prüfer et al., 2014); the first estimate was 1 to 4 per cent (Green et al., 2010). Some
+peoples of Oceania have a few per cent from Denisovans (Reich et al., 2010). On the
+proposed order, these branches separated after Noah, so on the author's view this DNA also
+goes back to him. What this means for descent from Noah is discussed in section 8. On
+every view, all of these lines meet in Adam and Eve.
 
 7.4 Has the Flood been found?
 -----------------------------
@@ -599,9 +604,11 @@ section 8. On every view, all of these lines meet in Adam and Eve.
 No. No flood deposit has been shown to be that of Noah, and no layer of a flood over the
 whole earth is known, at this date or at any other time when human beings lived. The
 well-known Mesopotamian flood layers are about 5,000 years old (Mallowan, 1964), and the
-possible flooding of the Black Sea about 9,400 years old (Giosan et al., 2009). Both are
-far too young for this proposal. A regional flood of about 2 million years ago might have
-left no layer that can be recognised today, but that is not evidence that it happened.
+possible flooding of the Black Sea about 9,400 years old. Giosan and colleagues (2009)
+argue that the water there rose by only about 5 to 10 metres, not the 50 to 60 metres once
+proposed. Both are far too young for this proposal. A regional flood of about 2 million
+years ago might have left no layer that can be recognised today, but that is not evidence
+that it happened.
 
 
 ==========================================================================================
@@ -703,9 +710,10 @@ What follows depends on the date given to Noah:
   - If Noah lived 5,000 to 10,000 years ago, people were already living in Africa, Asia,
     Europe, Australia and America. At Oakhurst the same population continued through that
     period. The tree rings of central Europe form an unbroken yearly record of more than
-    12,000 years (Friedrich et al., 2004), with no sign of a flood that destroyed the
-    forests. Other people then certainly lived outside Noah's family and continued after
-    him.
+    12,000 years (Friedrich et al., 2004). The author infers from this unbroken record
+    that no flood destroyed all the forests there in that time; the study itself does not
+    discuss the question. Other people then certainly lived outside Noah's family and
+    continued after him.
   - If Noah lived 1.9 to 2 million years ago, all the evidence in the table is much later
     than he was. It could come from his descendants. Only a few finds, such as those of
     Drimolen and Shangchen (section 7.1), are as old as he was or older. Archaeology alone
@@ -717,17 +725,17 @@ Bones and tools do not show whose children people were. For that we must turn to
 -----------------------
 
   * Evidence | Finding | Bearing on the question
-  * Size of the ancestral population | Usually estimated at around ten thousand breeding
-      persons, never a few (Li and Durbin, 2011) | Against A, if Noah lived in the last
-      500,000 years or so; unclear before that
+  * Size of the ancestral population | Rose and fell between about 1,200 and 16,100
+      breeding persons in one study, never a few (Li and Durbin, 2011) | Against A, if
+      Noah lived in the last 500,000 years or so; unclear before that
   * Two ancestral populations | Separated about 1.5 million years ago and joined about
       300,000 years ago, about 80 to 20 (Cousins et al., 2025) | Against A, if Noah lived
       after they separated
   * Connected populations in Africa | Two or more, exchanging people for hundreds of
       thousands of years (Ragsdale et al., 2023; Scerri et al., 2018) | Against A, if Noah
       lived after they separated
-  * Neanderthal DNA | About 1 to 2 per cent outside Africa; smaller traces in every
-      population studied (Green et al., 2010; Chen et al., 2020) | Against A, if Noah
+  * Neanderthal DNA | About 1.5 to 2.1 per cent outside Africa; smaller traces in every
+      population studied (Prüfer et al., 2014; Chen et al., 2020) | Against A, if Noah
       lived after they separated
   * Denisovan DNA | A few per cent in some peoples of Oceania (Reich et al., 2010) |
       Against A, if Noah lived after they separated
@@ -745,7 +753,10 @@ Bones and tools do not show whose children people were. For that we must turn to
 Four explanations are needed:
 
   - The size is an "effective" size. It is a figure calculated from genetic variety, not a
-    count of heads. The real population may have been larger.
+    count of heads. The real population may have been larger. In the study of seven
+    genomes it peaked at about 13,500 to 16,100 some 100,000 to 150,000 years ago, then
+    fell to about 5,700 in West Africa and about 1,200 in Europe and East Asia (Li and
+    Durbin, 2011).
   - The West African finding is disputed. Ragsdale and colleagues explain the same pattern
     by long contact between similar populations in Africa, without an unknown archaic
     people. On either explanation, the ancestors of that later time were more than one
@@ -774,9 +785,9 @@ the last several hundred thousand years.
 Honesty requires a limit to this argument. The further back we go, the weaker the evidence
 becomes. In the discussion of whether humankind could once have been reduced to a single
 couple, the limit is usually put at about 500,000 years ago; earlier than that, the
-present genetic evidence does not clearly exclude it (Swamidass, 2019). The date proposed
-for Noah is about four times as old as this limit. At that date genetics neither clearly
-excludes claim A nor supports it.
+present genetic evidence does not clearly exclude it (Swamidass, 2018; see also Swamidass,
+2019). The date proposed for Noah is about four times as old as this limit. At that date
+genetics neither clearly excludes claim A nor supports it.
 
 The DNA of the Neanderthals and Denisovans is not a difficulty for claim A at this date,
 because their lines separated after Noah. Homo Rotto remains a question. If its line
@@ -1000,7 +1011,8 @@ The proposal would be weakened by any of the following:
   - Evidence that Homo Rotto, or another branch from which living people have DNA,
     separated clearly before 2 million years ago. That branch could then not descend from
     Noah, and the view that all living people descend from him alone could not stand at
-    this date.
+    this date. One of the estimates for Homo Rotto, about 2.3 million years, already
+    points that way, but it is not settled (section 5.1).
   - A flood deposit shown on good grounds to be that of Noah, with a different date.
   - A new dating by which the oldest Homo erectus is clearly younger than 1.9 million
     years.
@@ -1176,15 +1188,17 @@ Genetics
      ancestry of all living humans. Nature 431, 562–566.
   53. Schlebusch, C. M., et al. (2017). Southern African ancient genomes estimate modern
      human divergence to 350,000 to 260,000 years ago. Science 358, 652–655.
-  54. Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of
+  54. Swamidass, S. J. (2018). Reworking the Science of Adam. Peaceful Science, 22 March
+     2018. https://doi.org/10.54739/qv13
+  55. Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of
      Universal Ancestry. Downers Grove: InterVarsity Press.
 
 Floods and climate
 ------------------
 
-  55. Friedrich, M., et al. (2004). The 12,460-year Hohenheim oak and pine tree-ring
+  56. Friedrich, M., et al. (2004). The 12,460-year Hohenheim oak and pine tree-ring
      chronology from central Europe. Radiocarbon 46, 1111–1122.
-  56. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea
+  57. Giosan, L., Filip, F., and Constantinescu, S. (2009). Was the Black Sea
      catastrophically flooded in the early Holocene? Quaternary Science Reviews 28, 1–6.
-  57. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. Iraq 26, 62–82.
+  58. Mallowan, M. E. L. (1964). Noah's Flood reconsidered. Iraq 26, 62–82.
 
