@@ -600,7 +600,7 @@ Homo sapiens	تقریباً 3,00,000 سے آج تک	افریقہ، پھر پور
 11.3 افریقہ سے باہر، اور دوسروں سے میل جول
 ------------------------------
 
-جینیاتی تحقیق دکھاتی ہے کہ آج افریقہ سے باہر رہنے والے تمام لوگ بنیادی طور پر ایک ایسی آبادی کی نسل ہیں جو تقریباً 70,000 سے 50,000 سال پہلے افریقہ سے نکلی اور ایشیا، آسٹریلیا (تقریباً 50,000 سے 65,000 سال پہلے تک)، یورپ اور آخرکار امریکہ (کم از کم تقریباً 20,000 سال پہلے تک) میں پھیل گئی۔ راستے میں وہ دوسرے ہومینن سے ملے اور کبھی کبھی ان سے اولاد بھی ہوئی۔ جس شخص کا نسب صحرائے اعظم کے جنوبی افریقہ سے باہر کا ہو، اس کے جینوم میں تقریباً 1.5 سے 2.1 فیصد نینڈرتھال DNA ہوتا ہے (Prüfer et al., 2014؛ پہلا اندازہ 1 سے 4 فیصد تھا، Green et al., 2010)، اور پاپوا نیو گنی کے لوگوں اور آسٹریلیا کے اصل باشندوں میں کئی فیصد ڈینیسووان DNA ہے (Reich et al., 2010)۔ تقریباً 40,000 سال پہلے تک نینڈرتھال ختم ہو چکے تھے، اور تقریباً 30,000 سے 50,000 سال پہلے تک Homo sapiens زمین پر باقی رہ جانے والی واحد انسانی نوع تھی (بعض علاقوں میں شاید ڈینیسووان کے سوا)۔
+جینیاتی تحقیق دکھاتی ہے کہ آج افریقہ سے باہر رہنے والے تمام لوگ بنیادی طور پر ایک ایسی آبادی کی نسل ہیں جو تقریباً 70,000 سے 50,000 سال پہلے افریقہ سے نکلی اور ایشیا، آسٹریلیا (تقریباً 50,000 سے 65,000 سال پہلے تک)، یورپ اور آخرکار امریکہ (کم از کم تقریباً 20,000 سال پہلے تک) میں پھیل گئی۔ راستے میں وہ دوسرے ہومینن سے ملے اور کبھی کبھی ان سے اولاد بھی ہوئی۔ جس شخص کا نسب صحرائے اعظم کے جنوبی افریقہ سے باہر کا ہو، اس کے جینوم میں تقریباً 1.5 سے 2.1 فیصد نینڈرتھال DNA ہوتا ہے (Prüfer et al., 2014؛ پہلا اندازہ 1 سے 4 فیصد تھا، Green et al., 2010)، اور پاپوا نیو گنی کے لوگوں (Reich et al., 2010) اور آسٹریلیا کے اصل باشندوں (Reich et al., 2011) میں کئی فیصد ڈینیسووان DNA ہے۔ تقریباً 40,000 سال پہلے تک نینڈرتھال ختم ہو چکے تھے، اور تقریباً 30,000 سے 50,000 سال پہلے تک Homo sapiens زمین پر باقی رہ جانے والی واحد انسانی نوع تھی (بعض علاقوں میں شاید ڈینیسووان کے سوا)۔
 
 11.4 جینیات ہمارے نسب کے بارے میں کیا کہتی ہے
 ------------------------------
@@ -1380,19 +1380,20 @@ Homo sapiens	تقریباً 3,00,000 سے آج تک	افریقہ، پھر پور
   81۔ Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. Science, 328, 710–722.
   82۔ Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. Nature, 505, 43–49.
   83۔ Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468, 1053–1060.
-  84۔ Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. Journal of Human Evolution, 39, 57–106.
-  85۔ Zeder, M. A. (2011). The origins of agriculture in the Near East. Current Anthropology, 52, S221–S235.
+  84۔ Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals into Southeast Asia and Oceania. American Journal of Human Genetics, 89, 516–528.
+  85۔ Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. Journal of Human Evolution, 39, 57–106.
+  86۔ Zeder, M. A. (2011). The origins of agriculture in the Near East. Current Anthropology, 52, S221–S235.
 
 انسانی جینیات اور آدم و حوا
 ------------------------------
 
-  86۔ Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. Nature, 325, 31–36.
-  87۔ Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. Proceedings of the National Academy of Sciences, 91(15), 6787–6794.
-  88۔ Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. Science, 270, 1930–1936.
-  89۔ Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. Nature Genetics, 18, 237–242.
-  90۔ Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. Nature, 475, 493–496.
-  91۔ Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. Science, 341, 562–565.
-  92۔ Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. American Journal of Human Genetics, 92, 454–459.
-  93۔ Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. Nature, 431, 562–566.
-  94۔ Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry. Downers Grove: IVP Academic.
+  87۔ Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. Nature, 325, 31–36.
+  88۔ Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. Proceedings of the National Academy of Sciences, 91(15), 6787–6794.
+  89۔ Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. Science, 270, 1930–1936.
+  90۔ Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. Nature Genetics, 18, 237–242.
+  91۔ Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. Nature, 475, 493–496.
+  92۔ Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. Science, 341, 562–565.
+  93۔ Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. American Journal of Human Genetics, 92, 454–459.
+  94۔ Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. Nature, 431, 562–566.
+  95۔ Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry. Downers Grove: IVP Academic.
 

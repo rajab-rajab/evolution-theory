@@ -469,7 +469,7 @@
 
 ### 11.3 الخروج من أفريقيا والاختلاط بغيرهم
 
-تُظهر الدراسات الوراثية أن كل الناس الذين يعيشون خارج أفريقيا اليوم ينحدرون أساسًا من جماعة خرجت من أفريقيا قبل نحو 70,000 إلى 50,000 سنة، وانتشرت في آسيا، وأستراليا (بحلول نحو 50,000 إلى 65,000 سنة مضت)، وأوروبا، ثم الأمريكتين (بحلول نحو 20,000 سنة مضت على الأقل). وفي الطريق التقوا بأشباه بشر آخرين وأنجبوا منهم أحيانًا. فجينوم كل من كان نسبه خارج أفريقيا جنوب الصحراء يحتوي نحو 1.5 إلى 2.1 في المئة من DNA نياندرتال (Prüfer et al., 2014؛ وكان التقدير الأول 1 إلى 4 في المئة، Green et al., 2010)، ويحمل سكان بابوا غينيا الجديدة والسكان الأصليون في أستراليا بضعة في المئة من DNA دينيسوفا (Reich et al., 2010). وبحلول نحو 40,000 سنة مضت كان إنسان نياندرتال قد اختفى، وبحلول نحو 30,000 إلى 50,000 سنة مضت صار الإنسان العاقل النوع البشري الوحيد الباقي على الأرض (ما عدا ربما إنسان دينيسوفا في بعض المناطق).
+تُظهر الدراسات الوراثية أن كل الناس الذين يعيشون خارج أفريقيا اليوم ينحدرون أساسًا من جماعة خرجت من أفريقيا قبل نحو 70,000 إلى 50,000 سنة، وانتشرت في آسيا، وأستراليا (بحلول نحو 50,000 إلى 65,000 سنة مضت)، وأوروبا، ثم الأمريكتين (بحلول نحو 20,000 سنة مضت على الأقل). وفي الطريق التقوا بأشباه بشر آخرين وأنجبوا منهم أحيانًا. فجينوم كل من كان نسبه خارج أفريقيا جنوب الصحراء يحتوي نحو 1.5 إلى 2.1 في المئة من DNA نياندرتال (Prüfer et al., 2014؛ وكان التقدير الأول 1 إلى 4 في المئة، Green et al., 2010)، ويحمل سكان بابوا غينيا الجديدة (Reich et al., 2010) والسكان الأصليون في أستراليا (Reich et al., 2011) بضعة في المئة من DNA دينيسوفا. وبحلول نحو 40,000 سنة مضت كان إنسان نياندرتال قد اختفى، وبحلول نحو 30,000 إلى 50,000 سنة مضت صار الإنسان العاقل النوع البشري الوحيد الباقي على الأرض (ما عدا ربما إنسان دينيسوفا في بعض المناطق).
 
 ### 11.4 ماذا تقول الوراثة عن نسبنا
 
@@ -1078,17 +1078,18 @@
 81. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
 82. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
 83. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-84. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution*, 39, 57–106.
-85. Zeder, M. A. (2011). The origins of agriculture in the Near East. *Current Anthropology*, 52, S221–S235.
+84. Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals into Southeast Asia and Oceania. *American Journal of Human Genetics*, 89, 516–528.
+85. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution*, 39, 57–106.
+86. Zeder, M. A. (2011). The origins of agriculture in the Near East. *Current Anthropology*, 52, S221–S235.
 
 ### الوراثة البشرية وآدم وحواء
 
-86. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
-87. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. *Proceedings of the National Academy of Sciences*, 91(15), 6787–6794.
-88. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
-89. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. *Nature Genetics*, 18, 237–242.
-90. Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature*, 475, 493–496.
-91. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
-92. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
-93. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
-94. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
+87. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
+88. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. *Proceedings of the National Academy of Sciences*, 91(15), 6787–6794.
+89. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
+90. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. *Nature Genetics*, 18, 237–242.
+91. Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature*, 475, 493–496.
+92. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
+93. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
+94. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
+95. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.

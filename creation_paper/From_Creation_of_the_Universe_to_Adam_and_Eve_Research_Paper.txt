@@ -1061,11 +1061,11 @@ Australia (by about 50,000 to 65,000 years ago), Europe and finally the Americas
 least about 20,000 years ago). On the way, they met and sometimes had children with other
 hominins. The genome of every person whose ancestry is outside sub-Saharan Africa contains
 about 1.5 to 2.1 per cent of Neanderthal DNA (Prüfer et al., 2014; the first estimate was
-1 to 4 per cent, Green et al., 2010), and people of Papua New Guinea and Aboriginal
-Australians carry several per cent of Denisovan DNA (Reich et al., 2010). By about 40,000
-years ago the Neanderthals had disappeared, and by about 30,000 to 50,000 years ago Homo
-sapiens was the only human species left on Earth (apart from possibly the Denisovans in
-some regions).
+1 to 4 per cent, Green et al., 2010), and people of Papua New Guinea (Reich et al., 2010)
+and Aboriginal Australians (Reich et al., 2011) carry several per cent of Denisovan DNA.
+By about 40,000 years ago the Neanderthals had disappeared, and by about 30,000 to 50,000
+years ago Homo sapiens was the only human species left on Earth (apart from possibly the
+Denisovans in some regions).
 
 11.4 What genetics says about our ancestry
 ------------------------------------------
@@ -2388,32 +2388,34 @@ Human origins
      Altai Mountains. Nature, 505, 43–49.
   83. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova
      Cave in Siberia. Nature, 468, 1053–1060.
-  84. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration.
+  84. Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals
+     into Southeast Asia and Oceania. American Journal of Human Genetics, 89, 516–528.
+  85. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration.
      Journal of Human Evolution, 39, 57–106.
-  85. Zeder, M. A. (2011). The origins of agriculture in the Near East. Current
+  86. Zeder, M. A. (2011). The origins of agriculture in the Near East. Current
      Anthropology, 52, S221–S235.
 
 Human genetics and Adam and Eve
 -------------------------------
 
-  86. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human
+  87. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human
      evolution. Nature, 325, 31–36.
-  87. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of
+  88. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of
      speciation and human origins. Proceedings of the National Academy of Sciences,
      91(15), 6787–6794.
-  88. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. Science,
+  89. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. Science,
      270, 1930–1936.
-  89. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications
+  90. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications
      for human evolution. Nature Genetics, 18, 237–242.
-  90. Li, H., & Durbin, R. (2011). Inference of human population history from individual
+  91. Li, H., & Durbin, R. (2011). Inference of human population history from individual
      whole-genome sequences. Nature, 475, 493–496.
-  91. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time
+  92. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time
      to common ancestor of males versus females. Science, 341, 562–565.
-  92. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely
+  93. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely
      ancient root to the human Y chromosome phylogenetic tree. American Journal of Human
      Genetics, 92, 454–459.
-  93. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common
+  94. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common
      ancestry of all living humans. Nature, 431, 562–566.
-  94. Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of
+  95. Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of
      Universal Ancestry. Downers Grove: IVP Academic.
 
