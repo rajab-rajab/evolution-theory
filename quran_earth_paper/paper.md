@@ -266,7 +266,7 @@ Classical commentators read "every living thing from water" in two ways: that ev
 
 ### 8.3 Science: the first life and the long preparation of the Earth
 
-- **Life began in water.** The oldest widely accepted evidence of life is **stromatolites**, layered mounds built by colonies of microbes, about **3.5 billion years** old, in the Pilbara of Western Australia (Allwood et al., 2006). Chemical traces suggest life may be older, perhaps 3.7 billion years or more. All early life lived in water, and every cell today is mostly water: the chemistry of life is water chemistry.
+- **Life began in water.** The oldest widely accepted evidence of life is **stromatolites**, layered mounds built by colonies of microbes, about **3.43 billion years** old, in the Pilbara of Western Australia (Allwood et al., 2006). Chemical traces suggest life may be older, perhaps 3.7 billion years or more. All early life lived in water, and every cell today is mostly water: the chemistry of life is water chemistry.
 - **Oxygen.** For more than a billion years the air had almost no free oxygen. Microbes called **cyanobacteria** used sunlight to split water and released oxygen (photosynthesis). After about **2.4 billion years ago** oxygen began to build up in the air, an event called the **Great Oxidation Event** (Lyons et al., 2014). Oxygen made possible the ozone layer, which shields the land from ultraviolet light, and later the large, active animals that need much energy.
 - **Measured provisions.** Over billions of years the Earth gradually acquired, in measured amounts, the things later life would need: oxygen in the air, nitrogen fixed by microbes, phosphorus and other nutrients washed from rocks, soils built by weathering and later by plants, and stores of energy in coal, oil and gas formed from ancient life. Much of this preparation took place long before animals and humans appeared. The phrase "measured out its provisions in four days", read as four long ages, offers a striking frame for this long, patient preparation, though the Quran does not give the details.
 
@@ -370,7 +370,7 @@ Human beings walk on two legs, one of the forms named in 24:45. In the scientifi
 
 ### 11.3 Science: the Earth's archive
 
-Geology adds a remarkable dimension to this description. The earth has also gathered the remains of creatures that lived and died over hundreds of millions of years, in the form of **fossils** preserved in layers of sedimentary rock. The layers are laid down one on top of another, so lower layers are generally older. From them geologists and palaeontologists have read the history of life described in this paper. The rocks also hold the records of ancient climates, of the reversals of the Earth's magnetic field, and of the asteroid impact that ended the Cretaceous. Read in this light, the earth truly "reports its news" (99:4): it is a container of the living and the dead in a sense that reaches back 3.5 billion years.
+Geology adds a remarkable dimension to this description. The earth has also gathered the remains of creatures that lived and died over hundreds of millions of years, in the form of **fossils** preserved in layers of sedimentary rock. The layers are laid down one on top of another, so lower layers are generally older. From them geologists and palaeontologists have read the history of life described in this paper. The rocks also hold the records of ancient climates, of the reversals of the Earth's magnetic field, and of the asteroid impact that ended the Cretaceous. Read in this light, the earth truly "reports its news" (99:4): it is a container of the living and the dead in a sense that reaches back about 3.43 billion years.
 
 ### 11.4 Significance for life and for human beings
 
@@ -557,7 +557,7 @@ Each position cites the verses above. The words *atwar* (stages), *nabat* (growi
 
 - For more than 95 per cent of their history, *Homo sapiens* lived as foragers, gathering plants and hunting animals, and spreading to every continent except Antarctica by about 15,000 years ago.
 - Soon after the start of the Holocene, about **11,500 years ago**, people in the Fertile Crescent of the Middle East began to cultivate wheat and barley and to keep sheep and goats. Agriculture arose independently in several other regions.
-- One of the earliest farming villages in South Asia is **Mehrgarh** in Balochistan, Pakistan, settled from about 7000 BCE, with wheat, barley, cattle, sheep and goats (Possehl, 2002).
+- One of the earliest farming villages in South Asia is **Mehrgarh** in Balochistan, Pakistan, with wheat, barley, cattle, sheep and goats (Possehl, 2002). It has usually been dated from about 7000 BCE or earlier, but new radiocarbon dates from the teeth of 23 burials place the beginning of its earliest cemetery at about 5200–4900 BCE (Mutin et al., 2025).
 - Cities followed, including the great cities of the **Indus Civilization** (about 2600 to 1900 BCE), such as Mohenjo-daro and Harappa, also in Pakistan.
 
 This is *'imara* in the literal sense: human beings building and cultivating the earth.
@@ -826,7 +826,7 @@ The Quran asks its readers to "travel through the earth and see how He began the
 | 4.54 billion years | the Earth forms | 2 |
 | about 4.5 billion years | the Moon-forming impact | 2 |
 | about 4.4 billion years | oldest zircons; first crust and oceans | 3 |
-| about 3.5 billion years or earlier | first clear evidence of life (stromatolites) | 5 |
+| about 3.43 billion years or earlier | first clear evidence of life (stromatolites) | 5 |
 | about 3 billion years | plate tectonics well established (debated) | 4 |
 | about 2.4 billion years | the Great Oxidation Event | 5 |
 | about 720 to 635 million years | Snowball Earth | 6 |
@@ -841,7 +841,7 @@ The Quran asks its readers to "travel through the earth and see how He began the
 | about 70,000 to 50,000 years | humans spread over the world | 10, 11 |
 | 11,700 years | the Holocene begins | 9 |
 | about 11,500 years | farming begins in the Fertile Crescent | 11 |
-| about 9,000 years | Mehrgarh, Balochistan | 11 |
+| about 7,000 years, or more than 9,000 on the older dating | Mehrgarh, Balochistan | 11 |
 | about 4,600 to 3,900 years | the Indus Civilization | 11 |
 | the last two centuries | industrial human impact | 12 |
 | about 1 billion years in the future | the brightening Sun drives off the oceans | 13 |
@@ -936,8 +936,9 @@ The Quran asks its readers to "travel through the earth and see how He began the
 33. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
 34. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
 35. Possehl, G. L. (2002). *The Indus Civilization: A Contemporary Perspective*. Walnut Creek, California: AltaMira Press.
+36. Mutin, B., Zazzo, A., Bondioli, L. et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports*, 15, 11345.
 
 ### Human impact and the future of the Earth
 
-36. Steffen, W. et al. (2015). Planetary boundaries: guiding human development on a changing planet. *Science*, 347, 1259855.
-37. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth revisited. *Monthly Notices of the Royal Astronomical Society*, 386, 155–163.
+37. Steffen, W. et al. (2015). Planetary boundaries: guiding human development on a changing planet. *Science*, 347, 1259855.
+38. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth revisited. *Monthly Notices of the Royal Astronomical Society*, 386, 155–163.

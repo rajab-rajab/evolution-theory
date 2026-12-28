@@ -459,13 +459,13 @@ The species to which all living people belong is *Homo sapiens*. Its oldest know
 | Madjedbebe | Australia | 50,000–65,000 years | Stone tools, grinding stones (Clarkson et al., 2017) |
 | Grotte Mandrin; Bacho Kiro | France; Bulgaria | about 54,000; about 45,000 years | The earliest modern humans in Europe |
 | White Sands | North America | 21,000–23,000 years | Human footprints (Bennett et al., 2021) |
-| Mehrgarh | Balochistan, Pakistan | from about 7000 BCE on the older dating; its earliest cemetery from 5200–4900 BCE on a newer one | One of the earliest farming villages in South Asia (Jarrige, 2008; Mutin et al., 2025) |
+| Mehrgarh | Balochistan, Pakistan | from before 7000 BCE on the older dating; its earliest cemetery from 5200–4900 BCE on a newer one | One of the earliest farming villages in South Asia (Jarrige, 2008; Mutin et al., 2025) |
 
 The broad picture is that modern human beings are found first in Africa, and from there spread over the whole earth, reaching the Middle East, South Asia, East Asia and Australia, then Europe, then the Americas, and finally the remote islands of the Pacific within the last few thousand years. Archaeologists call this the "Out of Africa" model. Earlier human-like beings had also left Africa long before (section 11.2).
 
 ### 7.2 Farming, cities and writing
 
-For most of their history human beings lived by hunting and gathering. Farming began independently in several regions after the end of the last Ice Age: in the Fertile Crescent of the Middle East about 11,500 years ago (wheat, barley, sheep, goats), in China (rice and millet), in New Guinea, in Mesoamerica (maize) and in the Andes. In South Asia, Mehrgarh at the foot of the Bolan Pass in Balochistan shows early farming of wheat and barley and herding of cattle. It has usually been dated from about 7000 BCE, but new radiocarbon dates from the teeth of 23 burials place the beginning of its earliest cemetery, from the time before pottery, at about 5200–4900 BCE (Mutin et al., 2025). It was one of the forerunners of the Indus civilisation, whose great cities, Harappa and Mohenjo-daro, flourished from about 2600 to 1900 BCE. The first writing appeared in Mesopotamia (the cuneiform script of Uruk) and in Egypt about 3200 BCE. Recorded history therefore covers only about five thousand years of a much longer human story.
+For most of their history human beings lived by hunting and gathering. Farming began independently in several regions after the end of the last Ice Age: in the Fertile Crescent of the Middle East about 11,500 years ago (wheat, barley, sheep, goats), in China (rice and millet), in New Guinea, in Mesoamerica (maize) and in the Andes. In South Asia, Mehrgarh at the foot of the Bolan Pass in Balochistan shows early farming, mainly of barley with a little wheat, and herding of cattle. Its excavators dated its beginning probably before 7000 BCE (Jarrige, 2008), but new radiocarbon dates from the teeth of 23 burials place the beginning of its earliest cemetery, from the time before pottery, at about 5200–4900 BCE (Mutin et al., 2025). It was one of the forerunners of the Indus civilisation, whose great cities, Harappa and Mohenjo-daro, flourished from about 2600 to 1900 BCE. The first writing appeared in Mesopotamia (the cuneiform script of Uruk) and in Egypt about 3200 BCE. Recorded history therefore covers only about five thousand years of a much longer human story.
 
 ### 7.3 The growth of the human population
 
@@ -482,7 +482,7 @@ For most of their history human beings lived by hunting and gathering. Farming b
 | 1987 | 5 billion |
 | 1999 | 6 billion |
 | 2011 | 7 billion |
-| 15 November 2022 | 8 billion (United Nations) |
+| 15 November 2022 | 8 billion (the day projected by the United Nations) |
 | 2026 | about 8.3 billion |
 
 Two simple calculations help to understand these figures:
@@ -551,7 +551,7 @@ It is a striking fact that modern origin-of-life research has given clay a centr
 
 ### 10.3 The first cells
 
-The oldest signs of life on the earth are about 3.5 to 3.7 billion years old (stromatolites and chemical traces). Genetic studies place the last universal common ancestor of all living things (LUCA) about 4.2 billion years ago (Moody et al., 2024). How the first cell arose is not known; it remains one of the great open questions of science (see *Chemical Evolution*, section on open questions). For the believer, the laws by which atoms combine are themselves God's creation, "the way of Allah" (*sunnat Allah*), and the open questions are a reminder of the limits of human knowledge (17:85).
+Among the oldest widely accepted signs of life on the earth are layered mats built by microbes (stromatolites), about 3.43 billion years old (Allwood et al., 2006). Chemical traces suggest that life may be older, perhaps 3.7 billion years. Genetic studies place the last universal common ancestor of all living things (LUCA) about 4.2 billion years ago (Moody et al., 2024). How the first cell arose is not known; it remains one of the great open questions of science (see *Chemical Evolution*, section on open questions). For the believer, the laws by which atoms combine are themselves God's creation, "the way of Allah" (*sunnat Allah*), and the open questions are a reminder of the limits of human knowledge (17:85).
 
 ## 11. Biological and human evolution: the scientific account
 
@@ -635,7 +635,7 @@ Two unrelated people differ at roughly one in every thousand letters of their DN
 
 ### 12.3 Variation lies within groups, not between them
 
-In 1972 Richard Lewontin showed that about 85% of human genetic variation is found *within* any population, and only about 15% *between* populations; later studies found that only 3–5% lies between the major regions of the world (Rosenberg et al., 2002). Two people from the same village may differ more than two people from different continents. There are no sharp genetic boundaries between "races"; variation changes gradually across the map. This is exactly what is expected if all human beings are one family that spread out from one origin: the families have separated too recently and mixed too much to become distinct.
+In 1972 Richard Lewontin showed that about 85% of human genetic variation is found, on average, *within* populations, and only about 15% *between* them (Lewontin, 1972); later studies found that only 3–5% lies between the major regions of the world (Rosenberg et al., 2002). Two people from the same village may differ more than two people from different continents. There are no sharp genetic boundaries between "races"; variation changes gradually across the map. This is exactly what is expected if all human beings are one family that spread out from one origin: the families have separated too recently and mixed too much to become distinct.
 
 ### 12.4 Diversity falls with distance from East Africa
 
@@ -690,7 +690,7 @@ The first reading therefore makes a claim that genetics can test, and on the pre
 
 | Flood | Measured date | What is known of it |
 |---|---|---|
-| Mesopotamia (Kish and Shuruppak) | About 3000 BCE, some 5,000 years ago | A river flood of the plain; the layers in different cities do not all have the same date (Mallowan, 1964; Kramer, 1967) |
+| Mesopotamia (Kish and Shuruppak) | About 3000 BCE, some 5,000 years ago | A great local flood, not a worldwide one; its exact character is not known, and the layers in different cities do not all have the same date (Mallowan, 1964; Kramer, 1967) |
 | Black Sea | About 9,400 years ago | The sea entered a lower lake; the rise is put at 5–10 metres, or much more in earlier studies (Giosan et al., 2009) |
 
 Neither has been shown to be the Flood of Noah, and no layer of a flood covering the whole earth has been found. Three possible dates lead to different results:
@@ -1179,7 +1179,7 @@ The Quran repeatedly calls on its readers to look at the signs (*ayat*) in creat
 - **The womb.** The stages of the embryo (23:12–14; 22:5) are the same in every human being of every people.
 - **Language.** There are about 7,000 languages in the world. Every child of every people can learn any of them, and all of them share deep features of structure. The Quran places the teaching of the names (2:31) at the beginning of human history, and the diversity of languages among the signs (30:22).
 
-- **Human universals.** The anthropologist Donald Brown (1991) listed hundreds of features found in every known human society: language, music, marriage and family, mourning the dead, ideas of right and wrong, generosity, a sense of the sacred, and many more. Every people on the earth shares one human nature, the *fitra* (30:30).
+- **Human universals.** The anthropologist Donald Brown (1991) listed hundreds of features found in every known human society: language, music, marriage and family, mourning the dead, ideas of right and wrong, generosity, belief in the supernatural or religion, and many more. Every people on the earth shares one human nature, the *fitra* (30:30).
 - **The return to the earth.** "From it We created you, and into it We return you, and from it We will bring you out another time" (20:55). The body returns to the elements of the earth from which it was made.
 
 ## 17. The author's view: plants and animals came into being through evolution
@@ -1412,7 +1412,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | 13.8 billion years | Beginning of the universe |
 | 4.54 billion years | Formation of the Earth |
 | about 4.2 billion years | Last universal common ancestor of living things (estimate) |
-| 3.5–3.7 billion years | Oldest signs of life |
+| about 3.43 billion years | Among the oldest widely accepted signs of life |
 | about 7 million years | Oldest proposed hominins |
 | about 3.2 million years | "Lucy" (*Australopithecus afarensis*) |
 | 2.1–2.3 million years | The author's working window for the descent of Adam and Eve (section 15.5) |
@@ -1427,7 +1427,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | 50,000–65,000 years | Human beings in Australia |
 | 21,000–23,000 years | Human footprints in North America |
 | about 11,500 years | Beginning of farming in the Fertile Crescent |
-| about 7,000 years, or 9,000 on the older dating | Mehrgarh, Balochistan |
+| about 7,000 years, or more than 9,000 on the older dating | Mehrgarh, Balochistan |
 | about 5,200 years | Earliest writing |
 | 4,600–3,900 years | The mature Indus civilisation |
 | a few thousand years | Most recent common genealogical ancestor of all living people (estimate) |

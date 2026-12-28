@@ -496,7 +496,7 @@ The Russian botanist Nikolai Vavilov (1926) showed that cultivated plants have "
 
 1. **Every domestic plant and animal has wild ancestors on the earth.** No crop or domestic animal is known that does not have a wild relative from which it was bred. The 'ajwa date is a variety of the date palm; the date palm has wild relatives in the region where it was domesticated (section 4.7).
 2. **Plants and animals change.** Under human selection, wild grasses with small seeds became wheat, rice and maize with large grains, and the wolf became hundreds of breeds of dog. Darwin began *On the Origin of Species* with this "variation under domestication", and took it as a small-scale picture of what nature does over long ages.
-3. **The region of the author's homeland is part of this history.** Mehrgarh, at the foot of the Bolan Pass in Balochistan, is one of the oldest farming villages in South Asia. It has usually been dated from about 7000 BCE, but new radiocarbon dates from the teeth of 23 burials place the beginning of its earliest cemetery at about 5200–4900 BCE (Mutin et al., 2025). Its people grew barley and wheat and kept goats, sheep and zebu cattle, and some of the oldest known cotton was found in one of its Neolithic burials (Moulherat et al., 2002). The dates of the cotton and of the zebu depend on the date of the site, so on the new dating they too are later.
+3. **The region of the author's homeland is part of this history.** Mehrgarh, at the foot of the Bolan Pass in Balochistan, is one of the oldest farming villages in South Asia. It has usually been dated from about 7000 BCE or earlier, but new radiocarbon dates from the teeth of 23 burials place the beginning of its earliest cemetery at about 5200–4900 BCE (Mutin et al., 2025). Its people grew barley and wheat and kept goats, sheep and zebu cattle, and some of the oldest known cotton was found in one of its Neolithic burials (Moulherat et al., 2002). The dates of the cotton and of the zebu depend on the date of the site, so on the new dating they too are later.
 
 Domestication is human beings, as stewards (*khulafa'*) on the earth, taking part in the shaping of the plants and animals that God created on the earth. Its history shows, in the last ten thousand years, the same kind of change that the fossil record shows over hundreds of millions of years.
 
@@ -868,7 +868,7 @@ The author's thesis brings these together: God created the plants, animals and b
 | 50 million years ago | *Pakicetus*, the early whale of Pakistan |
 | 300,000 years ago | The oldest modern human remains |
 | 10,500 years ago | The first farming |
-| About 7,000 years ago, or 9,000 on the older dating | Farming at Mehrgarh, Balochistan |
+| About 7,000 years ago, or more than 9,000 on the older dating | Farming at Mehrgarh, Balochistan |
 | Today | About 374,000 plant species, 6,500 mammal species, 11,000 bird species; an estimated 8.7 million species in all, known and unknown, not counting bacteria and other cells without a nucleus (Mora et al., 2011) |
 
 ## Appendix D: Glossary
