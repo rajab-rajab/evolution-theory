@@ -1617,9 +1617,10 @@ the north of Arabia several times in wetter periods, about 400,000, 300,000, 200
 from Al Wusta in the Nefud desert is at least about 85,000 years old (Groucutt et al.,
 2018). These people are not known to be ancestors of the Arabs. The earliest known mention
 of an Arab by name is in an Assyrian inscription about the battle of Qarqar in 853 BCE,
-which lists Gindibu the Arab with a thousand camels (Eph'al, 1984). Arabic belongs to the
+which lists Gindibu the Arab with a thousand camels (Eph'al, 1982). Arabic belongs to the
 Semitic languages. One study places the common origin of these languages in the Levant
-about 5,750 years ago (Kitchen et al., 2009); the method is debated.
+about 5,750 years ago, with a range of 4,400 to 7,400 years (Kitchen et al., 2009); the
+method is debated.
 
 4. Genetics. The main findings are these:
 
@@ -1627,10 +1628,11 @@ about 5,750 years ago (Kitchen et al., 2009); the method is debated.
     Middle East found no trace in people of today of the earlier movements out of Africa.
     The Arabs come from the same later expansion as other peoples outside Africa (Almarri
     et al., 2021).
-  - Their roots in Arabia are old. A study of 104 people from Qatar concluded that the
-    ancestors of the indigenous Arabs separated very early from other peoples outside
-    Africa (Rodriguez-Flores et al., 2016). The population of Arabia became much smaller
-    about 6,000 years ago, when the land dried (Almarri et al., 2021).
+  - Their roots in Arabia are old. A study of 104 people from Qatar, 56 of them of
+    indigenous Arab ancestry, concluded that the ancestors of the indigenous Arabs
+    separated very early from other peoples outside Africa (Rodriguez-Flores et al.,
+    2016). The population of Arabia became much smaller about 6,000 years ago, when the
+    land dried (Almarri et al., 2021).
   - They carry Neanderthal DNA, but less than Europeans and East Asians do. The reason
     proposed is that part of their ancestry comes from an ancient population that had
     little or no mixing with Neanderthals (Almarri et al., 2021). This makes no one more
@@ -1640,10 +1642,12 @@ about 5,750 years ago (Kitchen et al., 2009); the method is debated.
     years old, and it is most varied in the Zagros and Taurus mountains, north of Arabia
     (Chiaroni et al., 2010). It is therefore older than Islam, and it is also found in
     peoples who are not Arabs. Many Arabs belong to other groups.
-  - Many became Arabs by language and culture. In North Africa, a comparison of Arab and
-    Berber groups found no strong genetic difference between them, although it found
-    mixing that reached a peak about the seventh century CE, when Arabic spread there
-    (Arauna et al., 2017).
+  - Many became Arabs by mixing as well as by language and culture. In North Africa, a
+    comparison of Arab and Berber groups found no strong genetic difference between them.
+    It found mixing that reached a peak about the seventh century CE, when Arabic spread
+    there. The researchers conclude that this spread was mainly a movement of people who
+    mixed with the local population, and not only a change of culture. They add that some
+    Berber groups may also have taken up Arabic in this way (Arauna et al., 2017).
 
 What each kind of evidence can show.
 
@@ -2296,20 +2300,26 @@ chimpanzee. The known differences are finer, in the nucleus and on the surface:
     the Neanderthals in the human family.
   - A possible link with the second rule below. In experiments, female mice without Neu5Gc
     that had been immunised against it were less fertile with males that carried it. The
-    researchers suggest that such a difference could have helped to separate early human
-    populations from others (Ghaderi et al., 2011). This is a hypothesis, tested in mice,
-    in the laboratory and in models, and not shown in ancient populations.
+    researchers suggest that such a difference may have been a barrier to reproduction
+    among populations of australopithecines, before the genus Homo. They add that
+    Neanderthals also lacked this sugar, which could help to explain why they could have
+    children with modern human beings (Ghaderi et al., 2011). This is a hypothesis, tested
+    in mice, in the laboratory and in models, and not shown in ancient populations.
 
 The limits of this evidence. The cell separates plants from animals clearly, but it does
 not by itself separate human beings from animals. It is also not independent of the genes,
 because a cell is built by the instructions in its DNA; the surface difference itself
 comes from one broken gene. The loss of Neu5Gc is not found only in human beings, since a
 few other animals, such as ferrets, also lack it. Its date is estimated at about 2.7–2.8
-million years ago, before the window proposed in section 15.5, so it does not date the
-descent of Adam. And no cell of Homo erectus, Homo habilis or Homo Rotto has been
-preserved for study. The evidence of the cell therefore supports the author's view, but
-does not prove it. What makes a human being remains descent from Adam and Eve and the
-spirit, which no microscope can show.
+million years ago, but the margin is wide: for the first figure it is 1.1 million years
+either way, that is, from about 1.6 to 3.8 million years ago (Chou et al., 2002). This
+range includes the window proposed in section 15.5, but it dates the loss of one gene, not
+the descent of Adam. The same study tested fossils of Homo erectus from Java, but no
+sugars of this kind had survived in them, so this evidence says nothing either way about
+Homo erectus. And no cell of Homo erectus, Homo habilis or Homo Rotto has been preserved
+for study. The evidence of the cell therefore supports the author's view, but does not
+prove it. What makes a human being remains descent from Adam and Eve and the spirit, which
+no microscope can show.
 
 2. Descent as the standard. The author therefore draws the line by descent, and not by a
 number:
@@ -3516,8 +3526,8 @@ Plants, animals and the history of life
      318–329.
   117. Chiaroni, J., et al. (2010). The emergence of Y-chromosome haplogroup J1e among
      Arabic-speaking populations. European Journal of Human Genetics 18, 348–353.
-  118. Eph'al, I. (1984). The Ancient Arabs: Nomads on the Borders of the Fertile
-     Crescent, 9th–5th Centuries B.C. Jerusalem: Magnes Press.
+  118. Eph'al, I. (1982). The Ancient Arabs: Nomads on the Borders of the Fertile
+     Crescent, 9th–5th Centuries B.C. Jerusalem: Magnes Press; Leiden: Brill.
   119. Groucutt, H. S., et al. (2018). Homo sapiens in Arabia by 85,000 years ago. Nature
      Ecology & Evolution 2, 800–809.
   120. Groucutt, H. S., et al. (2021). Multiple hominin dispersals into Southwest Asia
