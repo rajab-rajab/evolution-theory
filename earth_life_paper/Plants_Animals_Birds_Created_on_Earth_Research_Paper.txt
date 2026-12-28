@@ -995,8 +995,9 @@ contradict the Quran.
 
   * Date | Scholar | Discovery
   * 1669 | Nicolas Steno | Layers of rock are laid down in order, the oldest at the bottom
-  * 1735–1758 | Carl Linnaeus | Systema Naturae: the classification and two-part names of
-      plants and animals
+  * 1735–1758 | Carl Linnaeus | The classification of plants and animals, and their
+      two-part names: plants in Species Plantarum (1753), animals in Systema Naturae (10th
+      edition, 1758)
   * 1796 | Georges Cuvier | Species have become extinct: the fossil mammoth is not a
       living elephant
   * 1809 | Jean-Baptiste Lamarck | Philosophie zoologique: species change over time
@@ -1055,9 +1056,11 @@ domestication are found.
       al., 2021)
   * Camel (one-humped) | Arabia | About 3,000 years ago | The wild dromedary, now extinct
 
-The Russian botanist Nikolai Vavilov (1926) showed that each cultivated plant has a
-"centre of origin" on the earth, where the greatest variety of its forms and its wild
-relatives are found. Modern DNA studies have confirmed and refined his centres.
+The Russian botanist Nikolai Vavilov (1926) showed that cultivated plants have "centres of
+origin" on the earth, one or sometimes more for each crop, and looked for them where the
+varieties of the crop are most diverse. He used the wild relatives as further evidence,
+but warned that they often grow over a different area and do not settle the question
+alone. Modern DNA studies have confirmed and refined his centres.
 
 7.2 What domestication shows
 ----------------------------
@@ -1435,13 +1438,15 @@ creatures of the earth's sky, guided by the signs that God placed in the earth.
 13.1 Each land has its own life
 -------------------------------
 
-Alfred Russel Wallace (1876) showed that the earth can be divided into great regions, each
-with its own animals. Between the islands of Bali and Lombok in Indonesia, only about 35
-kilometres apart, runs a line now called the "Wallace Line": to the west the animals are
-Asian (tigers, monkeys, woodpeckers), and to the east they are Australian (marsupials and
-cockatoos). Australia has its kangaroos and other pouched mammals, found almost nowhere
-else; Madagascar has its lemurs; the Galápagos Islands have their own finches and giant
-tortoises, each island with its own forms.
+The earth can be divided into great regions, each with its own animals. Philip Sclater
+proposed six such regions in 1857, from the study of birds, and Alfred Russel Wallace
+(1876) adopted them and showed that they hold for animals in general. Between the islands
+of Bali and Lombok in Indonesia, only about 35 kilometres apart, runs a line now called
+the "Wallace Line": to the west the animals are Asian (tigers, monkeys, woodpeckers), and
+to the east they are Australian (marsupials and cockatoos). Australia has its kangaroos
+and other pouched mammals, found almost nowhere else; Madagascar has its lemurs; the
+Galápagos Islands have their own finches and giant tortoises, each island with its own
+forms.
 
 If all animals had been made in one place, or sent down together from Paradise, and then
 spread over the earth, one would not expect each region and each island to have its own
@@ -1630,21 +1635,28 @@ of the Most Merciful any inconsistency" (67:3).
 ==========================================================================================
 
 Muslim scholars hold several positions on the evolution of living things (Jalajel, 2009;
-Guessoum, 2011; Malik, 2021; see Evolution Theory and the Work of Muslim Scholars):
+Guessoum, 2011; see Evolution Theory and the Work of Muslim Scholars). Malik (2021)
+distinguishes four:
 
   1. No evolution. All living things were created as separate kinds in their present form.
      This is held by many traditional scholars.
-  2. Evolution of plants and animals, but not of Adam. Plants and animals developed by
-     evolution, but Adam and Eve were created directly. Jalajel (2009) argued that the
-     classical sources do not rule out the evolution of plants and animals, and that the
-     texts require only that Adam was created without parents.
-  3. Evolution of all living things, including the human body. This is held by a few
+  2. Evolution of plants and animals, but not of human beings. Plants and animals
+     developed by evolution, but Adam and Eve were created directly, and all human beings
+     are their children.
+  3. Direct creation of Adam, with human-like beings possible before him. Adam and Eve
+     were created directly, but the texts leave open whether human-like beings had
+     developed by evolution before them, and whether Adam's descendants mixed with them.
+     Malik places Jalajel here. Jalajel (2009) argued that the texts neither teach
+     evolution nor contradict it; that they require belief that Adam was created directly,
+     without parents, and is the forefather of all later human beings; and that this can
+     perhaps be reconciled even with the evolution of human-like beings.
+  4. Evolution of all living things, including the human body. This is held by a few
      modern thinkers, and rejected by most scholars because of the texts on Adam.
 
-The author's thesis belongs with position 2. It adds to it: (a) that plants, animals and
-birds were created specifically on the earth, out of its water and soil; (b) that their
-evolution prepared the earth as the dwelling of human beings; and (c) that Adam and Eve,
-in contrast, were formed in Paradise.
+The author's thesis belongs with position 2, not with position 3. It adds to it: (a) that
+plants, animals and birds were created specifically on the earth, out of its water and
+soil; (b) that their evolution prepared the earth as the dwelling of human beings; and (c)
+that Adam and Eve, in contrast, were formed in Paradise.
 
 ==========================================================================================
 
