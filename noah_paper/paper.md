@@ -35,7 +35,7 @@ This is a proposal, offered as an interpretation. The order and the date are not
 
 ### 1.3 Relation to the earlier paper
 
-The author's paper *All Human Beings Are the Children of Adam and Eve* discusses Noah in sections 2.6 and 12.7. There the author held that after the Flood *only* the offspring of Noah's three sons continued, left the date open, and noted that any Neanderthals living after the Flood would then also descend from Noah. The present paper holds the same view. It adds a proposed date and a place in the order of human groups, and it sets out the evidence and the other views at greater length. The proposed order agrees with that view, because it places Noah before the Neanderthal line separated.
+The author's paper *All Human Beings Are the Children of Adam and Eve* discusses Noah in sections 2.6 and 12.7. There the author held that after the Flood *only* the offspring of Noah's three sons continued, gave the date proposed in the present paper as a working date, and noted that any Neanderthals living after the Flood would then also descend from Noah. The present paper holds the same view. It explains the proposed date and the place in the order of human groups, and it sets out the evidence and the other views at greater length. The proposed order agrees with that view, because it places Noah before the Neanderthal line separated.
 
 ### 1.4 Three kinds of statement
 
