@@ -146,18 +146,20 @@ concludes. Appendix A is a timeline and Appendix B a glossary.
     for about 1,400 years.
   - Astronomers of the Islamic world translated, tested and improved the Greek works from
     the 9th century onward:
-
- - al-Battani (about 858 to 929) measured the length of the year and the tilt of the
-Earth's axis with high accuracy. - Abd al-Rahman al-Sufi (903 to 986) wrote the Book of
-Fixed Stars (about 964), with the first known description of the Andromeda galaxy, as a
-"small cloud". - al-Biruni (973 to 1048) measured the radius of the Earth and discussed
-whether the Earth turns on its axis. - Ali ibn Ridwan in Cairo described the supernova of
-1006, the brightest recorded in history. - Nasir al-Din al-Tusi (1201 to 1274) built the
-observatory at Maragha (1259) and devised the "Tusi couple", a geometric device later used
-by Copernicus. - Ibn al-Shatir (1304 to 1375) in Damascus built planetary models without
-Ptolemy's equant, mathematically very similar to those of Copernicus. - Ulugh Beg (1394 to
-1449) built a great observatory at Samarkand and made a new catalogue of about 1,000
-stars.
+      - al-Battani (about 858 to 929) measured the length of the year and the tilt of the
+        Earth's axis with high accuracy.
+      - Abd al-Rahman al-Sufi (903 to 986) wrote the Book of Fixed Stars (about 964), with
+        the first known description of the Andromeda galaxy, as a "small cloud".
+      - al-Biruni (973 to 1048) measured the radius of the Earth and discussed whether the
+        Earth turns on its axis.
+      - Ali ibn Ridwan in Cairo described the supernova of 1006, the brightest recorded in
+        history.
+      - Nasir al-Din al-Tusi (1201 to 1274) built the observatory at Maragha (1259) and
+        devised the "Tusi couple", a geometric device later used by Copernicus.
+      - Ibn al-Shatir (1304 to 1375) in Damascus built planetary models without Ptolemy's
+        equant, mathematically very similar to those of Copernicus.
+      - Ulugh Beg (1394 to 1449) built a great observatory at Samarkand and made a new
+        catalogue of about 1,000 stars.
 
 2.2 The scientific revolution
 -----------------------------
@@ -621,13 +623,13 @@ Massive stars burn their fuel much faster than small stars and live much shorter
     cannot release energy by fusion. The core collapses in less than a second and the star
     explodes as a supernova, which can outshine a whole galaxy for weeks. Historic
     supernovae include:
-
- - 1006, described by Ali ibn Ridwan in Egypt and by Chinese and European observers; -
-1054, recorded by Chinese astronomers and by the Baghdad physician Ibn Butlan; its remnant
-is the Crab Nebula; - 1572 (Tycho Brahe) and 1604 (Johannes Kepler), which showed that the
-heavens can change; - SN 1987A in the Large Magellanic Cloud, on 23 February 1987, whose
-neutrinos were detected on Earth hours before the light (Hirata et al., 1987).
-
+      - 1006, described by Ali ibn Ridwan in Egypt and by Chinese and European observers;
+      - 1054, recorded by Chinese astronomers and by the Baghdad physician Ibn Butlan; its
+        remnant is the Crab Nebula;
+      - 1572 (Tycho Brahe) and 1604 (Johannes Kepler), which showed that the heavens can
+        change;
+      - SN 1987A in the Large Magellanic Cloud, on 23 February 1987, whose neutrinos were
+        detected on Earth hours before the light (Hirata et al., 1987).
   - Neutron stars. The collapsed core of a supernova can become a neutron star, with more
     mass than the Sun packed into a ball about 20 kilometres across. In 1967 Jocelyn Bell
     Burnell, a research student at Cambridge, discovered pulsars, spinning neutron stars

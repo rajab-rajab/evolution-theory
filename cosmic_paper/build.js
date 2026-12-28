@@ -133,6 +133,7 @@ for (let i = 0; i < lines.length; ) {
   }
   if (l.startsWith("> ")) { blocks.push({ k: "quote", t: l.slice(2) }); i++; continue; }
   if (l.startsWith("- ")) { blocks.push({ k: "bullet", t: l.slice(2) }); i++; continue; }
+  if (l.startsWith("  - ")) { blocks.push({ k: "bullet2", t: l.slice(4) }); i++; continue; }
   const num = l.match(/^(\d+)\. (.*)$/);
   if (num) { blocks.push({ k: "num", n: num[1], t: num[2] }); i++; continue; }
   let t = l; i++;
@@ -174,6 +175,11 @@ for (const b of blocks) {
         spacing: { after: 80, line: L.line },
         children: [new TextRun({ text: "\u2022\t", font: LATIN, size: BODY }), ...runs(b.t)],
         tabStops: [{ type: rtl ? "right" : "left", position: 567 }] })); break;
+    case "bullet2": // a list inside a bullet
+      children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), indent: { start: 1000, hanging: 283 },
+        spacing: { after: 60, line: L.line },
+        children: [new TextRun({ text: "\u25E6\t", font: LATIN, size: BODY }), ...runs(b.t)],
+        tabStops: [{ type: rtl ? "right" : "left", position: 1000 }] })); break;
     case "num":
       children.push(new Paragraph({ bidirectional: rtl, alignment: just(b.t), indent: { start: 567, hanging: 425 },
         spacing: { after: 80, line: L.line },
@@ -251,6 +257,7 @@ for (let bi = 0; bi < blocks.length; bi++) {
     case "p": txt.push(...wrap(t), ""); break;
     case "quote": txt.push(...wrap(t, "      "), ""); break;
     case "bullet": txt.push(...wrap(t, "    ", "  - ")); break;
+    case "bullet2": txt.push(...wrap(t, "        ", "      - ")); break;
     case "num": txt.push(...wrap(t, "     ", ("  " + b.n + (L.rtl ? L.numSep : ".") + " ").padStart(5))); break;
     case "table":
       for (const r of b.rows) {
@@ -260,7 +267,7 @@ for (let bi = 0; bi < blocks.length; bi++) {
       }
       txt.push(""); break;
   }
-  if ((b.k === "bullet" || b.k === "num") && (!nxt || nxt.k !== b.k)) txt.push("");
+  if ((b.k.startsWith("bullet") || b.k === "num") && (!nxt || nxt.k.replace("2", "") !== b.k.replace("2", ""))) txt.push("");
   if (b.k === "sub" && nxt.k !== "sub") txt.push(RULE, "");
 }
 fs.writeFileSync(path.join(ROOT, L.name + ".txt"), (L.rtl ? "\uFEFF" : "") + txt.join("\r\n") + "\r\n", "utf8");
