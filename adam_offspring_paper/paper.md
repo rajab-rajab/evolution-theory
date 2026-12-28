@@ -459,13 +459,13 @@ The species to which all living people belong is *Homo sapiens*. Its oldest know
 | Madjedbebe | Australia | 50,000–65,000 years | Stone tools, grinding stones (Clarkson et al., 2017) |
 | Grotte Mandrin; Bacho Kiro | France; Bulgaria | about 54,000; about 45,000 years | The earliest modern humans in Europe |
 | White Sands | North America | 21,000–23,000 years | Human footprints (Bennett et al., 2021) |
-| Mehrgarh | Balochistan, Pakistan | from about 7000 BCE | One of the earliest farming villages in South Asia |
+| Mehrgarh | Balochistan, Pakistan | from about 7000 BCE on the older dating; its earliest cemetery from 5200–4900 BCE on a newer one | One of the earliest farming villages in South Asia (Jarrige, 2008; Mutin et al., 2025) |
 
 The broad picture is that modern human beings are found first in Africa, and from there spread over the whole earth, reaching the Middle East, South Asia, East Asia and Australia, then Europe, then the Americas, and finally the remote islands of the Pacific within the last few thousand years. Archaeologists call this the "Out of Africa" model. Earlier human-like beings had also left Africa long before (section 11.2).
 
 ### 7.2 Farming, cities and writing
 
-For most of their history human beings lived by hunting and gathering. Farming began independently in several regions after the end of the last Ice Age: in the Fertile Crescent of the Middle East about 11,500 years ago (wheat, barley, sheep, goats), in China (rice and millet), in New Guinea, in Mesoamerica (maize) and in the Andes. In South Asia, Mehrgarh at the foot of the Bolan Pass in Balochistan shows farming of wheat and barley and herding of cattle from about 7000 BCE, and it was one of the forerunners of the Indus civilisation, whose great cities, Harappa and Mohenjo-daro, flourished from about 2600 to 1900 BCE. The first writing appeared in Mesopotamia (the cuneiform script of Uruk) and in Egypt about 3200 BCE. Recorded history therefore covers only about five thousand years of a much longer human story.
+For most of their history human beings lived by hunting and gathering. Farming began independently in several regions after the end of the last Ice Age: in the Fertile Crescent of the Middle East about 11,500 years ago (wheat, barley, sheep, goats), in China (rice and millet), in New Guinea, in Mesoamerica (maize) and in the Andes. In South Asia, Mehrgarh at the foot of the Bolan Pass in Balochistan shows early farming of wheat and barley and herding of cattle. It has usually been dated from about 7000 BCE, but new radiocarbon dates from the teeth of 23 burials place the beginning of its earliest cemetery, from the time before pottery, at about 5200–4900 BCE (Mutin et al., 2025). It was one of the forerunners of the Indus civilisation, whose great cities, Harappa and Mohenjo-daro, flourished from about 2600 to 1900 BCE. The first writing appeared in Mesopotamia (the cuneiform script of Uruk) and in Egypt about 3200 BCE. Recorded history therefore covers only about five thousand years of a much longer human story.
 
 ### 7.3 The growth of the human population
 
@@ -496,7 +496,7 @@ History does not reach back to the first human beings; writing is only about fiv
 
 ## 8. The scriptural chronologies and the evidence of history
 
-The genealogies of Genesis, read as complete and added up, give about 1,656 years from Adam to the Flood in the Hebrew text and about 2,242 years in the Greek Septuagint, and put Adam roughly six to seven and a half thousand years ago. Archaeology shows continuous human settlement, farming and art far older than this: cave paintings in Sulawesi at least 51,000 years old, and the farming villages of the Fertile Crescent and Mehrgarh more than nine thousand years old. Christian scholars have answered in various ways: that the genealogies are selective, naming only notable ancestors, as is common in ancient genealogies; that the early chapters of Genesis are not meant as chronology; or that the evidence of science should be doubted.
+The genealogies of Genesis, read as complete and added up, give about 1,656 years from Adam to the Flood in the Hebrew text and about 2,242 years in the Greek Septuagint, and put Adam roughly six to seven and a half thousand years ago. Archaeology shows continuous human settlement, farming and art far older than this: cave paintings in Sulawesi at least 51,000 years old, and the farming villages of the Fertile Crescent more than nine thousand years old. Christian scholars have answered in various ways: that the genealogies are selective, naming only notable ancestors, as is common in ancient genealogies; that the early chapters of Genesis are not meant as chronology; or that the evidence of science should be doubted.
 
 For a Muslim, the problem does not arise in the same form. The Quran gives no genealogy of the generations before Noah and no date, and says that the generations between are known only to God (14:9; 25:38). The hadith give "ten centuries" between Adam and Noah, where *qarn* may mean a generation of unknown length. The figures of the historians come from the People of the Book. **Nothing in the Quran or authentic hadith fixes the date of Adam's descent**, and so nothing in them conflicts with any date that the evidence may require.
 
@@ -615,7 +615,7 @@ Most biologists interpret all these groups as branches of a family tree from whi
 
 ### 11.3 Mixing with other human forms
 
-Since 2010 the sequencing of ancient genomes has shown that the ancestors of modern people mixed with other human forms. People outside Africa carry about 1–2% Neanderthal DNA (Green et al., 2010; Prüfer et al., 2014), and people of Papua New Guinea and Aboriginal Australians carry several per cent Denisovan DNA (Reich et al., 2010). The main mixing with Neanderthals took place roughly 45,000–50,000 years ago. Some genes received in this way help with immunity or with life at high altitude (the Tibetan *EPAS1* gene from Denisovans).
+Since 2010 the sequencing of ancient genomes has shown that the ancestors of modern people mixed with other human forms. People outside Africa carry about 1.5–2.1% Neanderthal DNA (Prüfer et al., 2014); the first estimate was 1–4% (Green et al., 2010). People of Papua New Guinea (Reich et al., 2010) and Aboriginal Australians (Reich et al., 2011) carry several per cent Denisovan DNA. The main mixing with Neanderthals took place roughly 45,000–50,000 years ago. Some genes received in this way help with immunity or with life at high altitude (the Tibetan *EPAS1* gene from Denisovans).
 
 ### 11.4 The size of the ancestral population
 
@@ -647,7 +647,7 @@ The visible differences between peoples, such as skin colour, hair, the shape of
 
 ### 12.6 "Mitochondrial Eve" and "Y-chromosomal Adam"
 
-The mitochondrial DNA of every living person traces back, mother to mother, to one woman, who lived in Africa about 150,000–200,000 years ago, called "mitochondrial Eve" (Cann et al., 1987). The Y chromosome of every living man traces back, father to son, to one man, called "Y-chromosomal Adam", with estimates from about 120,000 to more than 300,000 years ago (Poznik et al., 2013; Mendez et al., 2013). These findings show that the maternal and paternal lines of all humanity converge on one woman and one man. But geneticists stress that they are **not** the scriptural Adam and Eve: each is the latest common ancestor along one line only, they need not have lived at the same time, and they lived among other people from whom we have inherited the rest of our DNA (see *The Creation of Eve in the Holy Quran*, section 12.5). They do not prove the scriptural pair, and they do not disprove it.
+The mitochondrial DNA of every living person traces back, mother to mother, to one woman, who probably lived in Africa, called "mitochondrial Eve". The first study placed her about 200,000 years ago (Cann et al., 1987); a later one gives about 99,000–148,000 years (Poznik et al., 2013). The Y chromosome of every living man traces back, father to son, to one man, called "Y-chromosomal Adam", with estimates from about 120,000 to more than 300,000 years ago (Poznik et al., 2013; Mendez et al., 2013). These findings show that the maternal and paternal lines of all humanity converge on one woman and one man. But geneticists stress that they are **not** the scriptural Adam and Eve: each is the latest common ancestor along one line only, they need not have lived at the same time, and they lived among other people from whom we have inherited the rest of our DNA (see *The Creation of Eve in the Holy Quran*, section 12.5). They do not prove the scriptural pair, and they do not disprove it.
 
 ### 12.7 Noah, his three sons and the two lines
 
@@ -668,8 +668,8 @@ The mitochondria of later people would come from the women on the Ark, chiefly t
 
 **What this reading requires.** Its firm consequence concerns the date of Noah; the order of the two meeting points is left open.
 
-- *Noah would be at least as old as Y-chromosomal Adam*, who lived about 120,000 to more than 300,000 years ago (section 12.6). A Noah of only a few thousand years ago, where the genealogies of Genesis would place him (section 8), cannot be the father of every living man: the Y chromosomes of all men would then differ at only a few dozen positions, whereas men of the deepest lineages, among them the A00 lineage found in Cameroon, differ from other men at thousands (Mendez et al., 2013).
-- *No fixed order between the two.* Since either meeting point may fall after the Ark, this reading does not require mitochondrial Eve to be older or younger than Y-chromosomal Adam. The present estimates, which place the two at broadly similar dates (Poznik et al., 2013; Mendez et al., 2013), therefore neither support nor weaken it.
+- *Noah would be at least as old as Y-chromosomal Adam*, who lived about 120,000 to more than 300,000 years ago (section 12.6). A Noah of only a few thousand years ago, where the genealogies of Genesis would place him (section 8), cannot be the father of every living man: the Y chromosomes of all men would then differ at only a few dozen positions, whereas the deepest lineage known, the A00 lineage found in Cameroon, separated from the others about 338,000 years ago (Mendez et al., 2013), which by calculation implies differences at thousands of positions.
+- *No fixed order between the two.* Since either meeting point may fall after the Ark, this reading does not require mitochondrial Eve to be older or younger than Y-chromosomal Adam. The present estimates differ. One study places the two at broadly similar dates (Poznik et al., 2013). Another, which includes the A00 lineage, dates the meeting of the father-lines to about 338,000 years ago, earlier than the estimates for the mother-lines (Mendez et al., 2013). Neither result supports or weakens this reading.
 
 The Quran gives no date for the Flood, so a very ancient Noah is not excluded by the Quran itself. But the hadith of "ten centuries" between Adam and Noah (section 3.11) would then place Adam in the same remote period, and that meets the question of section 11.4: the genetic variation of living people suggests that in that period the whole human population was never reduced to the few people of the Ark, or to a single pair shortly before them.
 
@@ -958,7 +958,7 @@ If the human-like beings of the past were creatures of the earth, and Adam and E
 | Group | Likeness to living people |
 |---|---|
 | Living people, to one another | About 99.9% |
-| Neanderthals | About 99.7% (Green et al., 2010) |
+| Neanderthals | About 99.7% (National Human Genome Research Institute, 2010) |
 | Denisovans | Close to the Neanderthal figure |
 | Homo Rotto (point 5 below) | Not measured: it is known only from traces in other genomes |
 | *Homo erectus* | Unknown: no DNA has been recovered |
@@ -972,13 +972,13 @@ If the human-like beings of the past were creatures of the earth, and Adam and E
 
 | Who carries the DNA | From whom | How much |
 |---|---|---|
-| People outside Africa | Neanderthals | About 1–2% (Prüfer et al., 2014) |
-| People of Papua New Guinea and Aboriginal Australians | Denisovans | Several per cent (Reich et al., 2010) |
+| People outside Africa | Neanderthals | About 1.5–2.1% (Prüfer et al., 2014) |
+| People of Papua New Guinea and Aboriginal Australians | Denisovans | Several per cent (Reich et al., 2010, 2011) |
 | Denisovans | Homo Rotto | About 1% (Hubisz et al., 2020) |
 | Some living people | Homo Rotto, through the Denisovans | A very small amount (Hubisz et al., 2020) |
 | Any group | *Homo erectus* | Not proven: it has no DNA to compare |
 
-The two kinds do not conflict. Neanderthals are about 99.7% like living people, and yet only about 1–2% of the DNA of people outside Africa came from them. Two copies of a book may agree in almost every letter, although only a few pages of one were taken from the other.
+The two kinds do not conflict. Neanderthals are about 99.7% like living people, and yet only about 2% of the DNA of people outside Africa came from them. Two copies of a book may agree in almost every letter, although only a few pages of one were taken from the other.
 
 The two kinds also have different uses here:
 
@@ -1264,7 +1264,7 @@ The history of life on the earth, as geology and palaeontology have reconstructe
 | Approximate date | Event |
 |---|---|
 | 4.5 billion years ago | The earth forms |
-| At least 3.5 billion years ago | The oldest widely accepted traces of life: layered mats built by microbes (stromatolites) in shallow seas (Allwood et al., 2006) |
+| About 3.43 billion years ago | Among the oldest widely accepted traces of life: layered mats built by microbes (stromatolites) in shallow seas (Allwood et al., 2006) |
 | About 2.4 billion years ago | Oxygen builds up in the air, produced by microbes that use sunlight (the "Great Oxidation Event") |
 | About 1.6 billion years ago | Complex cells with a nucleus (eukaryotes) are well established |
 | About 575 million years ago | The first large many-celled organisms (the Ediacaran life forms) |
@@ -1422,12 +1422,12 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | 813,000–930,000 years | Proposed narrowing of the ancestral population (Hu et al., 2023) |
 | 550,000–765,000 years | Separation of the Neanderthal and modern human lines (genetic estimate) |
 | about 300,000 years | Oldest *Homo sapiens* (Jebel Irhoud) |
-| 150,000–200,000 years | "Mitochondrial Eve" (estimate) |
+| about 100,000–200,000 years | "Mitochondrial Eve" (estimates) |
 | 45,000–50,000 years | Main mixing with Neanderthals |
 | 50,000–65,000 years | Human beings in Australia |
 | 21,000–23,000 years | Human footprints in North America |
 | about 11,500 years | Beginning of farming in the Fertile Crescent |
-| about 9,000 years | Mehrgarh, Balochistan |
+| about 7,000 years, or 9,000 on the older dating | Mehrgarh, Balochistan |
 | about 5,200 years | Earliest writing |
 | 4,600–3,900 years | The mature Indus civilisation |
 | a few thousand years | Most recent common genealogical ancestor of all living people (estimate) |
@@ -1561,7 +1561,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 80. Feng, X., et al. (2025). The phylogenetic position of the Yunxian cranium elucidates the origin of *Homo longi* and the Denisovans. *Science* 389, 1320–1324.
 81. Hubisz, M. J., Williams, A. L., and Siepel, A. (2020). Mapping gene flow between ancient hominins through demography-aware inference of the ancestral recombination graph. *PLoS Genetics* 16, e1008895.
 82. Herries, A. I. R., et al. (2020). Contemporaneity of *Australopithecus*, *Paranthropus*, and early *Homo erectus* in South Africa. *Science* 368, eaaw7293.
-83. Fu, Q., et al. (2026). Enamel proteins from six *Homo erectus* specimens across China. *Nature*, doi:10.1038/s41586-026-10478-8.
+83. Fu, Q., et al. (2026). Enamel proteins from six *Homo erectus* specimens across China. *Nature* 655, 141–147.
 84. Tu, H., et al. (2026). The oldest in situ *Homo erectus* crania in eastern Asia: the Yunxian site dates to ~1.77 Ma. *Science Advances* 12, eady2270.
 85. Joordens, J. C. A., et al. (2015). *Homo erectus* at Trinil on Java used shells for tool production and engraving. *Nature* 518, 228–231.
 86. Asfaw, B., et al. (2002). Remains of *Homo erectus* from Bouri, Middle Awash, Ethiopia. *Nature* 416, 317–320.
@@ -1606,3 +1606,6 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 122. Rodriguez-Flores, J. L., et al. (2016). Indigenous Arabs are descendants of the earliest split from ancient Eurasian populations. *Genome Research* 26, 151–162.
 123. Ibn Hazm, 'Ali ibn Ahmad. *Jamharat Ansab al-'Arab*, ed. 'Abd al-Salam Muhammad Harun. Cairo: Dar al-Ma'arif, 1962, pp. 7–9.
 124. Ibn 'Abd al-Barr, Yusuf ibn 'Abd Allah. *Al-Inbah 'ala Qaba'il al-Ruwat*, ed. Ibrahim al-Abyari. Beirut: Dar al-Kitab al-'Arabi, 1985, pp. 17 and 28.
+125. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports* 15, 11345.
+126. National Human Genome Research Institute (2010). Complete Neanderthal genome sequenced. News release. Bethesda: National Institutes of Health.
+127. Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals into Southeast Asia and Oceania. *American Journal of Human Genetics* 89, 516–528.
