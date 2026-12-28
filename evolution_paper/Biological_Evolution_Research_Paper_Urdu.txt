@@ -637,7 +637,7 @@ Homo sapiens	~0.3–آج	جبل ارحود، مراکش (تقریباً 0.3)؛ �
 
 زندہ لوگوں اور فوسلوں کا DNA دکھاتا ہے کہ Homo sapiens نے افریقہ میں ارتقاء کیا اور تمام غیر افریقیوں کے آباء تقریباً 70,000 سے 50,000 سال پہلے ایک بڑی لہر میں افریقہ سے نکلے۔ راستے میں انہوں نے دوسرے انسانوں سے ملاپ کیا:
 
-  - غیر افریقی نسل کے تمام لوگ تقریباً 1 سے 2% نیئنڈرتھال DNA رکھتے ہیں (Green et al., 2010)۔
+  - غیر افریقی نسل کے تمام لوگ تقریباً 1.5 سے 2.1% نیئنڈرتھال DNA رکھتے ہیں (Prüfer et al., 2014)؛ پہلا اندازہ 1 سے 4% تھا (Green et al., 2010)۔
   - میلانیشیا کے لوگ اور آسٹریلیا کے قدیم باشندے کئی فیصد ڈینیسووان DNA رکھتے ہیں۔
 
 سویڈش ماہرِ جینیات سوانتے پابو کو نیئنڈرتھال جینوم پڑھنے اور ڈینیسووان دریافت کرنے پر 2022 میں فزیالوجی یا طب کا نوبل انعام ملا۔
@@ -998,8 +998,9 @@ LUCA	تمام جانداروں کا آخری عالمگیر مشترک جدِ ا
   81۔ Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546, 289–292.
   82۔ Vidal, C. M. et al. (2022). Age of the oldest known Homo sapiens from eastern Africa. Nature, 601, 579–583.
   83۔ Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. Science, 328, 710–722.
-  84۔ Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468, 1053–1060.
-  85۔ Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. Nature, 512, 194–197.
-  86۔ Dart, R. A. (1925). Australopithecus africanus: the man-ape of South Africa. Nature, 115, 195–199.
-  87۔ Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. Nature Genetics, 39, 31–40.
+  84۔ Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. Nature, 505, 43–49.
+  85۔ Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468, 1053–1060.
+  86۔ Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. Nature, 512, 194–197.
+  87۔ Dart, R. A. (1925). Australopithecus africanus: the man-ape of South Africa. Nature, 115, 195–199.
+  88۔ Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. Nature Genetics, 39, 31–40.
 

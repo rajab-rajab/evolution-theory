@@ -515,14 +515,14 @@ LUCA اس درخت کی جڑ پر ہے، بیکٹیریا اور آرکیا کے
 
 ### 11.3 افریقہ سے باہر، اور دوسروں سے میل جول
 
-جینیاتی تحقیق دکھاتی ہے کہ آج افریقہ سے باہر رہنے والے تمام لوگ بنیادی طور پر ایک ایسی آبادی کی نسل ہیں جو تقریباً 70,000 سے 50,000 سال پہلے افریقہ سے نکلی اور ایشیا، آسٹریلیا (تقریباً 50,000 سے 65,000 سال پہلے تک)، یورپ اور آخرکار امریکہ (کم از کم تقریباً 20,000 سال پہلے تک) میں پھیل گئی۔ راستے میں وہ دوسرے ہومینن سے ملے اور کبھی کبھی ان سے اولاد بھی ہوئی۔ جس شخص کا نسب صحرائے اعظم کے جنوبی افریقہ سے باہر کا ہو، اس کے جینوم میں تقریباً 1 سے 2 فیصد نینڈرتھال DNA ہوتا ہے (Green et al., 2010)، اور پاپوا نیو گنی کے لوگوں اور آسٹریلیا کے اصل باشندوں میں کئی فیصد ڈینیسووان DNA ہے (Reich et al., 2010)۔ تقریباً 40,000 سال پہلے تک نینڈرتھال ختم ہو چکے تھے، اور تقریباً 30,000 سے 50,000 سال پہلے تک *Homo sapiens* زمین پر باقی رہ جانے والی واحد انسانی نوع تھی (بعض علاقوں میں شاید ڈینیسووان کے سوا)۔
+جینیاتی تحقیق دکھاتی ہے کہ آج افریقہ سے باہر رہنے والے تمام لوگ بنیادی طور پر ایک ایسی آبادی کی نسل ہیں جو تقریباً 70,000 سے 50,000 سال پہلے افریقہ سے نکلی اور ایشیا، آسٹریلیا (تقریباً 50,000 سے 65,000 سال پہلے تک)، یورپ اور آخرکار امریکہ (کم از کم تقریباً 20,000 سال پہلے تک) میں پھیل گئی۔ راستے میں وہ دوسرے ہومینن سے ملے اور کبھی کبھی ان سے اولاد بھی ہوئی۔ جس شخص کا نسب صحرائے اعظم کے جنوبی افریقہ سے باہر کا ہو، اس کے جینوم میں تقریباً 1.5 سے 2.1 فیصد نینڈرتھال DNA ہوتا ہے (Prüfer et al., 2014؛ پہلا اندازہ 1 سے 4 فیصد تھا، Green et al., 2010)، اور پاپوا نیو گنی کے لوگوں اور آسٹریلیا کے اصل باشندوں میں کئی فیصد ڈینیسووان DNA ہے (Reich et al., 2010)۔ تقریباً 40,000 سال پہلے تک نینڈرتھال ختم ہو چکے تھے، اور تقریباً 30,000 سے 50,000 سال پہلے تک *Homo sapiens* زمین پر باقی رہ جانے والی واحد انسانی نوع تھی (بعض علاقوں میں شاید ڈینیسووان کے سوا)۔
 
 ### 11.4 جینیات ہمارے نسب کے بارے میں کیا کہتی ہے
 
 انسانی جینیات کے تین نتائج آدم و حوا کی کہانی سے براہِ راست متعلق ہیں، اور انہیں احتیاط سے بیان کرنا ضروری ہے:
 
-1. **"مائٹوکونڈریائی حوا" اور "Y-کروموسوم آدم"۔** تمام زندہ لوگوں نے اپنا مائٹوکونڈریائی DNA (جو صرف ماں سے بچے کو ملتا ہے) ایک عورت سے پایا جو تقریباً 1,50,000 سے 2,00,000 سال پہلے رہتی تھی (Cann, Stoneking & Wilson, 1987)، اور اپنا Y کروموسوم (جو صرف باپ سے بیٹے کو ملتا ہے) ایک مرد سے جو تقریباً 1,20,000 سے 3,00,000 سال پہلے رہتا تھا (Poznik et al., 2013; Mendez et al., 2013)۔ یہ دونوں افراد میاں بیوی **نہیں** تھے اور اپنے زمانے کے واحد انسان **نہیں** تھے؛ یہ صرف وہ لوگ ہیں جن پر وراثت کی یہ دو خاص لکیریں جا ملتی ہیں۔ یہ صحیفوں والے آدم و حوا نہیں ہیں، اور یہ عرفی نام گمراہ کن ہیں۔
-2. **آبادی کا حجم۔** زندہ انسانوں میں جینیاتی تنوع کی مقدار بتاتی ہے کہ *Homo sapiens* کی جدّی آبادی کم از کم پچھلے کئی لاکھ سالوں میں کبھی صرف دو افراد کی "تنگ گزرگاہ" (bottleneck) سے نہیں گزری؛ مؤثر آبادی عموماً دس ہزار یا اس سے زیادہ تھی (Ayala, 1995; Li & Durbin, 2011)۔ کچھ محققین کہتے ہیں کہ اس سے بہت پہلے، تقریباً 5,00,000 سال سے زیادہ پرانے زمانے میں، ایک جوڑے کی تنگ گزرگاہ کو جینیاتی ڈیٹا ابھی رد نہیں کر سکتا، مگر یہ ایک اقلیتی تکنیکی بحث ہے، اور ایسی تاریخ جدید انسانوں سے کہیں پرانی ہے۔
+1. **"مائٹوکونڈریائی حوا" اور "Y-کروموسوم آدم"۔** تمام زندہ لوگوں نے اپنا مائٹوکونڈریائی DNA (جو صرف ماں سے بچے کو ملتا ہے) ایک عورت سے پایا۔ پہلی تحقیق نے اسے تقریباً 2,00,000 سال پہلے، غالباً افریقہ میں، رکھا (Cann, Stoneking & Wilson, 1987)؛ بعد کی ایک تحقیق تقریباً 99,000 سے 1,48,000 سال پہلے کا زمانہ دیتی ہے (Poznik et al., 2013)۔ تمام زندہ مردوں نے اپنا Y کروموسوم (جو صرف باپ سے بیٹے کو ملتا ہے) ایک مرد سے پایا، جس کے زمانے کے اندازے تقریباً 1,20,000 سے 3,00,000 سال سے زیادہ تک ہیں (Poznik et al., 2013; Mendez et al., 2013)۔ یہ دونوں افراد میاں بیوی **نہیں** تھے، ضروری نہیں کہ ایک ہی زمانے میں رہتے ہوں، اور اپنے زمانے کے واحد انسان **نہیں** تھے؛ یہ صرف وہ لوگ ہیں جن پر وراثت کی یہ دو خاص لکیریں جا ملتی ہیں۔ یہ صحیفوں والے آدم و حوا نہیں ہیں، اور یہ عرفی نام گمراہ کن ہیں۔
+2. **آبادی کا حجم۔** زندہ انسانوں میں جینیاتی تنوع کی مقدار بتاتی ہے کہ *Homo sapiens* کی جدّی آبادی کم از کم پچھلے کئی لاکھ سالوں میں کبھی صرف دو افراد کی "تنگ گزرگاہ" (bottleneck) سے نہیں گزری؛ مدافعتی نظام کے جینز کی ایک تحقیق نے نتیجہ نکالا کہ یہ آبادی کبھی کئی ہزار افراد سے کم نہیں رہی (Ayala et al., 1994)۔ اس کے عام مؤثر حجم کے اندازے مختلف ہیں: ایک تحقیق میں تقریباً ایک لاکھ یا اس سے زیادہ (Ayala, 1995)، اور انہی جینز کی ایک بعد کی تحقیق میں پچھلے دس لاکھ سال کے لیے تقریباً دس ہزار (Bergström et al., 1998)۔ مکمل جینوموں کی ایک تحقیق کے مطابق یہ تقریباً 1,200 اور 16,100 کے درمیان گھٹتا بڑھتا رہا (Li & Durbin, 2011)۔ مؤثر حجم جینیاتی تنوع سے نکالا جاتا ہے؛ یہ سروں کی گنتی نہیں، اور اصل آبادی اس سے بڑی ہو سکتی ہے۔ کچھ محققین کہتے ہیں کہ اس سے بہت پہلے، تقریباً 5,00,000 سال سے زیادہ پرانے زمانے میں، ایک جوڑے کی تنگ گزرگاہ کو جینیاتی ڈیٹا ابھی رد نہیں کر سکتا، مگر یہ ایک اقلیتی تکنیکی بحث ہے، اور ایسی تاریخ جدید انسانوں سے کہیں پرانی ہے۔
 3. **نسب نامے والے اجداد۔** جینیاتی نسب اور نسب نامے والا نسب (ماں باپ اور دادا دادی کی کسی بھی لکیر سے کسی کا جد ہونا) مختلف چیزیں ہیں۔ ریاضیاتی ماڈل دکھاتے ہیں کہ چونکہ خاندانی درخت بہت تیزی سے پھیلتے اور ایک دوسرے میں گھس جاتے ہیں، اس لیے جو شخص چند ہزار سال سے زیادہ پہلے رہا اور جس کی نسل آج زندہ ہے، وہ غالباً آج کے *ہر* زندہ انسان کا نسب نامے والا جد ہے (Rohde, Olson & Chang, 2004)۔ یہی نتیجہ "نسب نامے والے آدم" کی تجویز کی بنیاد ہے جس پر حصہ 14 میں بحث کی گئی ہے۔
 
 یہ نتائج دینی سوال کا فیصلہ نہیں کرتے، لیکن آدم و حوا کے بارے میں کوئی بھی مسلم موقف جو سائنس سے دیانت داری سے معاملہ کرنا چاہے، اسے ان کا لحاظ رکھنا ہوگا۔
@@ -1226,16 +1226,19 @@ LUCA اس درخت کی جڑ پر ہے، بیکٹیریا اور آرکیا کے
 79. Henshilwood, C. S., et al. (2002). Emergence of modern human behavior: Middle Stone Age engravings from South Africa. *Science*, 295, 1278–1280.
 80. Oktaviana, A. A., et al. (2024). Narrative cave art in Indonesia by 51,200 years ago. *Nature*, 631, 814–818.
 81. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-82. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-83. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution*, 39, 57–106.
-84. Zeder, M. A. (2011). The origins of agriculture in the Near East. *Current Anthropology*, 52, S221–S235.
+82. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+83. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
+84. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution*, 39, 57–106.
+85. Zeder, M. A. (2011). The origins of agriculture in the Near East. *Current Anthropology*, 52, S221–S235.
 
 ### انسانی جینیات اور آدم و حوا
 
-85. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
-86. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
-87. Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature*, 475, 493–496.
-88. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
-89. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
-90. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
-91. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
+86. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
+87. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. *Proceedings of the National Academy of Sciences*, 91(15), 6787–6794.
+88. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
+89. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. *Nature Genetics*, 18, 237–242.
+90. Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature*, 475, 493–496.
+91. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
+92. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
+93. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
+94. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.

@@ -546,7 +546,7 @@
 
 يبيّن DNA الأحياء والأحافير أن *Homo sapiens* تطور في **أفريقيا**، وأن أسلاف كل غير الأفارقة خرجوا من أفريقيا في موجة كبرى قبل نحو **70,000 إلى 50,000 سنة**. وتزاوجوا في طريقهم مع بشر آخرين:
 
-- يحمل كل الناس من أصل غير أفريقي نحو **1 إلى 2% من DNA إنسان نياندرتال** (Green et al., 2010).
+- يحمل كل الناس من أصل غير أفريقي نحو **1.5 إلى 2.1% من DNA إنسان نياندرتال** (Prüfer et al., 2014)، وكان التقدير الأول 1 إلى 4% (Green et al., 2010).
 - يحمل سكان ميلانيزيا والسكان الأصليون في أستراليا بضعة في المئة من **DNA إنسان دينيسوفا**.
 
 ونال عالم الوراثة السويدي سفانته بابو جائزة نوبل في الفسيولوجيا أو الطب سنة **2022** لقراءته جينوم إنسان نياندرتال واكتشافه إنسان دينيسوفا.
@@ -868,7 +868,8 @@
 81. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
 82. Vidal, C. M. et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature*, 601, 579–583.
 83. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-84. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-85. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
-86. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
-87. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.
+84. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+85. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
+86. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
+87. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
+88. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.

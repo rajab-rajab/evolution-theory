@@ -554,15 +554,15 @@ Homo sapiens	نحو 300,000 إلى اليوم	أفريقيا ثم العالم �
 11.3 الخروج من أفريقيا والاختلاط بغيرهم
 ------------------------------
 
-تُظهر الدراسات الوراثية أن كل الناس الذين يعيشون خارج أفريقيا اليوم ينحدرون أساسًا من جماعة خرجت من أفريقيا قبل نحو 70,000 إلى 50,000 سنة، وانتشرت في آسيا، وأستراليا (بحلول نحو 50,000 إلى 65,000 سنة مضت)، وأوروبا، ثم الأمريكتين (بحلول نحو 20,000 سنة مضت على الأقل). وفي الطريق التقوا بأشباه بشر آخرين وأنجبوا منهم أحيانًا. فجينوم كل من كان نسبه خارج أفريقيا جنوب الصحراء يحتوي نحو 1 إلى 2 في المئة من DNA نياندرتال (Green et al., 2010)، ويحمل سكان بابوا غينيا الجديدة والسكان الأصليون في أستراليا بضعة في المئة من DNA دينيسوفا (Reich et al., 2010). وبحلول نحو 40,000 سنة مضت كان إنسان نياندرتال قد اختفى، وبحلول نحو 30,000 إلى 50,000 سنة مضت صار الإنسان العاقل النوع البشري الوحيد الباقي على الأرض (ما عدا ربما إنسان دينيسوفا في بعض المناطق).
+تُظهر الدراسات الوراثية أن كل الناس الذين يعيشون خارج أفريقيا اليوم ينحدرون أساسًا من جماعة خرجت من أفريقيا قبل نحو 70,000 إلى 50,000 سنة، وانتشرت في آسيا، وأستراليا (بحلول نحو 50,000 إلى 65,000 سنة مضت)، وأوروبا، ثم الأمريكتين (بحلول نحو 20,000 سنة مضت على الأقل). وفي الطريق التقوا بأشباه بشر آخرين وأنجبوا منهم أحيانًا. فجينوم كل من كان نسبه خارج أفريقيا جنوب الصحراء يحتوي نحو 1.5 إلى 2.1 في المئة من DNA نياندرتال (Prüfer et al., 2014؛ وكان التقدير الأول 1 إلى 4 في المئة، Green et al., 2010)، ويحمل سكان بابوا غينيا الجديدة والسكان الأصليون في أستراليا بضعة في المئة من DNA دينيسوفا (Reich et al., 2010). وبحلول نحو 40,000 سنة مضت كان إنسان نياندرتال قد اختفى، وبحلول نحو 30,000 إلى 50,000 سنة مضت صار الإنسان العاقل النوع البشري الوحيد الباقي على الأرض (ما عدا ربما إنسان دينيسوفا في بعض المناطق).
 
 11.4 ماذا تقول الوراثة عن نسبنا
 ------------------------------
 
 ثلاث نتائج من علم الوراثة البشرية تتصل مباشرة بقصة آدم وحواء، ويجب أن تُعرض بعناية:
 
-  1- "حواء الميتوكوندريا" و"آدم الكروموسوم Y". ورث كل الأحياء اليوم DNA الميتوكوندريا (الذي ينتقل من الأم إلى الولد فقط) من امرأة واحدة عاشت قبل نحو 150,000 إلى 200,000 سنة (Cann, Stoneking & Wilson, 1987)، وورثوا الكروموسوم Y (الذي ينتقل من الأب إلى الابن فقط) من رجل واحد عاش قبل نحو 120,000 إلى 300,000 سنة (Poznik et al., 2013; Mendez et al., 2013). ولم يكن هذان الشخصان زوجين، ولا كانا وحدهما من البشر في زمانهما؛ إنما هما الشخصان اللذان يلتقي عندهما هذان الخطان الخاصان من الوراثة. فليسا آدم وحواء المذكورين في الوحي، وهذه التسميات مضللة.
-  2- حجم الجماعة. يدل مقدار التنوع الوراثي في البشر الأحياء على أن الجماعة السلفية للإنسان العاقل لم تمر، خلال بضع مئات الآلاف الأخيرة من السنين على الأقل، بـ"عنق زجاجة" من فردين فقط؛ بل كان الحجم الفعّال للجماعة عادة نحو عشرة آلاف أو أكثر (Ayala, 1995; Li & Durbin, 2011). ويرى بعض الباحثين أن عنق زجاجة من زوج واحد في زمن أبعد بكثير، قبل أكثر من نحو 500,000 سنة، لا يمكن للبيانات الوراثية استبعاده بعد، لكن هذا نقاش تقني لأقلية، وتاريخ كهذا أقدم بكثير من الإنسان الحديث.
+  1- "حواء الميتوكوندريا" و"آدم الكروموسوم Y". ورث كل الأحياء اليوم DNA الميتوكوندريا (الذي ينتقل من الأم إلى الولد فقط) من امرأة واحدة. ووضعتها الدراسة الأولى قبل نحو 200,000 سنة، في أفريقيا على الأرجح (Cann, Stoneking & Wilson, 1987)، وتعطي دراسة لاحقة نحو 99,000 إلى 148,000 سنة مضت (Poznik et al., 2013). وورث كل الرجال الأحياء الكروموسوم Y (الذي ينتقل من الأب إلى الابن فقط) من رجل واحد، وتتراوح تقديرات زمنه بين نحو 120,000 سنة وأكثر من 300,000 سنة (Poznik et al., 2013; Mendez et al., 2013). ولم يكن هذان الشخصان زوجين، ولا يلزم أن يكونا قد عاشا في زمن واحد، ولا كانا وحدهما من البشر في زمانهما؛ إنما هما الشخصان اللذان يلتقي عندهما هذان الخطان الخاصان من الوراثة. فليسا آدم وحواء المذكورين في الوحي، وهذه التسميات مضللة.
+  2- حجم الجماعة. يدل مقدار التنوع الوراثي في البشر الأحياء على أن الجماعة السلفية للإنسان العاقل لم تمر، خلال بضع مئات الآلاف الأخيرة من السنين على الأقل، بـ"عنق زجاجة" من فردين فقط؛ وخلصت دراسة لجينات جهاز المناعة إلى أن عددها لم يقل قط عن بضعة آلاف (Ayala et al., 1994). وتختلف تقديرات حجمها الفعّال المعتاد: نحو مئة ألف أو أكثر في دراسة (Ayala, 1995)، ونحو عشرة آلاف في المليون سنة الأخيرة في دراسة لاحقة للجينات نفسها (Bergström et al., 1998). ووجدت دراسة لجينومات كاملة أنه زاد ونقص بين نحو 1,200 و16,100 (Li & Durbin, 2011). والحجم الفعّال يُحسب من التنوع الوراثي، وليس عدًّا للرؤوس، وقد يكون العدد الحقيقي أكبر. ويرى بعض الباحثين أن عنق زجاجة من زوج واحد في زمن أبعد بكثير، قبل أكثر من نحو 500,000 سنة، لا يمكن للبيانات الوراثية استبعاده بعد، لكن هذا نقاش تقني لأقلية، وتاريخ كهذا أقدم بكثير من الإنسان الحديث.
   3- الأسلاف في سلاسل النسب. النسب الوراثي غير النسب الشجري (أن يكون المرء سلفًا لغيره عبر أي خط من الآباء والأجداد). وتُظهر النماذج الرياضية أن أشجار العائلات تتفرع وتتداخل بسرعة كبيرة، فأي شخص عاش قبل أكثر من بضعة آلاف من السنين وله ذرية حية اليوم هو على الأرجح سلفٌ في النسب لـكل إنسان حي الآن (Rohde, Olson & Chang, 2004). وهذه النتيجة أساس مقترح "آدم السلف الجامع في النسب" الذي يناقشه القسم 14.
 
 هذه النتائج لا تحسم المسألة العقدية، لكن أي موقف إسلامي في آدم وحواء يريد أن يتعامل مع العلم بأمانة لا بد أن يأخذها في الحسبان.
@@ -1228,18 +1228,21 @@ LUCA	السلف المشترك العام الأخير لكل الأحياء
   79- Henshilwood, C. S., et al. (2002). Emergence of modern human behavior: Middle Stone Age engravings from South Africa. Science, 295, 1278–1280.
   80- Oktaviana, A. A., et al. (2024). Narrative cave art in Indonesia by 51,200 years ago. Nature, 631, 814–818.
   81- Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. Science, 328, 710–722.
-  82- Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468, 1053–1060.
-  83- Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. Journal of Human Evolution, 39, 57–106.
-  84- Zeder, M. A. (2011). The origins of agriculture in the Near East. Current Anthropology, 52, S221–S235.
+  82- Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. Nature, 505, 43–49.
+  83- Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468, 1053–1060.
+  84- Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. Journal of Human Evolution, 39, 57–106.
+  85- Zeder, M. A. (2011). The origins of agriculture in the Near East. Current Anthropology, 52, S221–S235.
 
 الوراثة البشرية وآدم وحواء
 ------------------------------
 
-  85- Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. Nature, 325, 31–36.
-  86- Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. Science, 270, 1930–1936.
-  87- Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. Nature, 475, 493–496.
-  88- Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. Science, 341, 562–565.
-  89- Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. American Journal of Human Genetics, 92, 454–459.
-  90- Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. Nature, 431, 562–566.
-  91- Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry. Downers Grove: IVP Academic.
+  86- Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. Nature, 325, 31–36.
+  87- Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. Proceedings of the National Academy of Sciences, 91(15), 6787–6794.
+  88- Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. Science, 270, 1930–1936.
+  89- Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. Nature Genetics, 18, 237–242.
+  90- Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. Nature, 475, 493–496.
+  91- Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. Science, 341, 562–565.
+  92- Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. American Journal of Human Genetics, 92, 454–459.
+  93- Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. Nature, 431, 562–566.
+  94- Swamidass, S. J. (2019). The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry. Downers Grove: IVP Academic.
 

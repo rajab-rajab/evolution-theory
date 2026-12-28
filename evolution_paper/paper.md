@@ -546,7 +546,7 @@ The first Neanderthal fossil was recognised in 1856, three years before the *Ori
 
 DNA from living people and fossils shows that *Homo sapiens* evolved in **Africa** and that the ancestors of all non-Africans left Africa in a main wave about **70,000 to 50,000 years ago**. On the way, they interbred with other humans:
 
-- All people of non-African ancestry carry about **1 to 2% Neanderthal DNA** (Green et al., 2010).
+- All people of non-African ancestry carry about **1.5 to 2.1% Neanderthal DNA** (Prüfer et al., 2014); the first estimate was 1 to 4% (Green et al., 2010).
 - People in Melanesia and Aboriginal Australians carry several percent **Denisovan DNA**.
 
 The Swedish geneticist Svante Pääbo received the Nobel Prize in Physiology or Medicine in **2022** for sequencing the Neanderthal genome and discovering the Denisovans.
@@ -866,7 +866,8 @@ Science explains how living things have changed and are still changing. The deep
 81. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
 82. Vidal, C. M. et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature*, 601, 579–583.
 83. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-84. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-85. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
-86. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
-87. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.
+84. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+85. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
+86. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
+87. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
+88. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.
