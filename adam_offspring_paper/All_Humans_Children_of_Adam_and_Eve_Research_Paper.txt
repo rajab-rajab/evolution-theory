@@ -1598,10 +1598,14 @@ a non-Arab except by righteousness (section 3; Ahmad 23489).
 
 2. The Arab genealogists. They spoke of ancient peoples that had perished, such as 'Ad and
 Thamud, and of two great branches that remained: Qahtan, connected with the south of
-Arabia, and 'Adnan, connected with the north and descended from Ishmael. This is
-tradition. The names between 'Adnan and Ishmael are not reliably known, and some
-genealogists connected Qahtan too with Ishmael. The caution of Ibn 'Abbas and Ibn Mas'ud
-about long genealogies applies here (section 6.3).
+Arabia, and 'Adnan, connected with the north and descended from Ishmael. Ibn Hazm (d.
+456/1064) adds a third, Quda'a, whose origin was disputed. He holds that 'Adnan was
+without doubt a descendant of Ishmael, but that the names between them are entirely
+unknown (Jamharat Ansab al-'Arab). On Qahtan the scholars differed. Ibn Hazm rejects the
+view that he too descended from Ishmael, while Ibn 'Abd al-Barr (d. 463/1071) says that a
+hadith supports it (al-Inbah). Ibn 'Abd al-Barr also quotes a saying of 'A'isha that what
+lies beyond Qahtan is known only by guesswork. All this is tradition, and the caution of
+Ibn 'Abbas and Ibn Mas'ud about long genealogies applies here (section 6.3).
 
 3. Archaeology, inscriptions and language. Stone tools show that human-like beings entered
 the north of Arabia several times in wetter periods, about 400,000, 300,000, 200,000,
@@ -3518,4 +3522,8 @@ Plants, animals and the history of life
      Semitic in the Near East. Proceedings of the Royal Society B 276, 2703–2710.
   122. Rodriguez-Flores, J. L., et al. (2016). Indigenous Arabs are descendants of the
      earliest split from ancient Eurasian populations. Genome Research 26, 151–162.
+  123. Ibn Hazm, 'Ali ibn Ahmad. Jamharat Ansab al-'Arab, the opening chapter on the
+     division of the Arabs.
+  124. Ibn 'Abd al-Barr, Yusuf ibn 'Abd Allah. Al-Inbah 'ala Qaba'il al-Ruwat, on the
+     lineage of 'Adnan and Qahtan.
 
