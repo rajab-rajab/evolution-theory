@@ -721,7 +721,7 @@ The Arabs are a good example of how scripture, tradition, history and genetics e
 
 "Our Lord, I have settled some of my offspring in a valley without cultivation, by Your sacred House."
 
-In the long report of Ibn 'Abbas, Ishmael grew up there among the tribe of Jurhum, learned Arabic from them and married among them (Sahih al-Bukhari 3364). Arabic was therefore spoken before him, and he became an Arab by language and marriage. The Prophet ﷺ called men of the tribe of Aslam "children of Ishmael" (Bukhari 3507), and said that Allah chose Kinana from the children of Ishmael, Quraysh from Kinana, and the family of Hashim from Quraysh (Sahih Muslim 2276). This honours the line of a prophet. It does not make one people better than another by birth, for he also said that an Arab has no superiority over a non-Arab except by righteousness (section 3; Ahmad 23489).
+In the long report of Ibn 'Abbas, Ishmael grew up there among the tribe of Jurhum, learned Arabic from them and married among them (Sahih al-Bukhari 3364). Arabic was therefore spoken before him, and he became an Arab by language and marriage. Other reports call Ishmael the first to speak Arabic. Ibn Hajar reconciles them: he learned Arabic from the Jurhum, and then God gave him the clear and eloquent form of it (*Fath al-Bari*, on hadith 3364). The Prophet ﷺ called men of the tribe of Aslam "children of Ishmael" (Bukhari 3507), and said that Allah chose Kinana from the children of Ishmael, Quraysh from Kinana, and the family of Hashim from Quraysh (Sahih Muslim 2276). This honours the line of a prophet. It does not make one people better than another by birth, for he also said that an Arab has no superiority over a non-Arab except by righteousness (section 3; Ahmad 23489).
 
 **2. The Arab genealogists.** They spoke of ancient peoples that had perished, such as 'Ad and Thamud, and of two great branches that remained: Qahtan, connected with the south of Arabia, and 'Adnan, connected with the north and descended from Ishmael. Ibn Hazm (d. 456/1064) adds a third, Quda'a, whose origin was disputed. He holds that 'Adnan was without doubt a descendant of Ishmael, but that the names between them are entirely unknown (*Jamharat Ansab al-'Arab*). On Qahtan the scholars differed. Ibn Hazm rejects the view that he too descended from Ishmael, while Ibn 'Abd al-Barr (d. 463/1071) says that a hadith supports it (*al-Inbah*). Ibn 'Abd al-Barr also quotes a saying of 'A'isha that what lies beyond Qahtan is known only by guesswork. All this is tradition, and the caution of Ibn 'Abbas and Ibn Mas'ud about long genealogies applies here (section 6.3).
 
@@ -1477,7 +1477,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 14. Ibn Hibban. *Al-Sahih* (*al-Ihsan*). Hadith 6190.
 15. al-Hakim al-Naysaburi. *Al-Mustadrak 'ala al-Sahihayn*.
 16. Malik ibn Anas. *Al-Muwatta'*, Book of Divine Decree.
-17. Ibn Hajar al-'Asqalani. *Fath al-Bari bi-Sharh Sahih al-Bukhari*, on hadith 3326.
+17. Ibn Hajar al-'Asqalani. *Fath al-Bari bi-Sharh Sahih al-Bukhari*, on hadith 3326 and 3364.
 18. al-Nawawi. *Sharh Sahih Muslim*, on hadith 2611 and 2841.
 
 ### History
