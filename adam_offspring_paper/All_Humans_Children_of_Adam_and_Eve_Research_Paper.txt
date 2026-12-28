@@ -1570,8 +1570,92 @@ beings come from this one pair alone (section 15.2, option (a)). Most population
 geneticists dispute a single first pair (sections 11.4 and 15.5), and the author holds to
 it as a matter of faith.
 
-12.9 Summary: what science says about the unity of humankind
-------------------------------------------------------------
+12.9 The Arabs: an example of one people
+----------------------------------------
+
+The Arabs are a good example of how scripture, tradition, history and genetics each speak
+about one people. The four kinds of evidence answer different questions, and must not be
+confused.
+
+1. The Quran and hadith. The hadith quoted in section 3.11 calls Sam the father of the
+Arabs; its chain is disputed. The Quran tells how Abraham settled some of his offspring in
+the valley of Makkah:
+
+      ﴿رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ
+      الْمُحَرَّمِ﴾ (14:37)
+
+"Our Lord, I have settled some of my offspring in a valley without cultivation, by Your
+sacred House."
+
+In the long report of Ibn 'Abbas, Ishmael grew up there among the tribe of Jurhum, learned
+Arabic from them and married among them (Sahih al-Bukhari 3364). Arabic was therefore
+spoken before him, and he became an Arab by language and marriage. The Prophet ﷺ called
+men of the tribe of Aslam "children of Ishmael" (Bukhari 3507), and said that Allah chose
+Kinana from the children of Ishmael, Quraysh from Kinana, and the family of Hashim from
+Quraysh (Sahih Muslim 2276). This honours the line of a prophet. It does not make one
+people better than another by birth, for he also said that an Arab has no superiority over
+a non-Arab except by righteousness (section 3; Ahmad 23489).
+
+2. The Arab genealogists. They spoke of ancient peoples that had perished, such as 'Ad and
+Thamud, and of two great branches that remained: Qahtan, connected with the south of
+Arabia, and 'Adnan, connected with the north and descended from Ishmael. This is
+tradition. The names between 'Adnan and Ishmael are not reliably known, and some
+genealogists connected Qahtan too with Ishmael. The caution of Ibn 'Abbas and Ibn Mas'ud
+about long genealogies applies here (section 6.3).
+
+3. Archaeology, inscriptions and language. Stone tools show that human-like beings entered
+the north of Arabia several times in wetter periods, about 400,000, 300,000, 200,000,
+130,000–75,000 and 55,000 years ago (Groucutt et al., 2021). A finger bone of Homo sapiens
+from Al Wusta in the Nefud desert is at least about 85,000 years old (Groucutt et al.,
+2018). These people are not known to be ancestors of the Arabs. The earliest known mention
+of an Arab by name is in an Assyrian inscription about the battle of Qarqar in 853 BCE,
+which lists Gindibu the Arab with a thousand camels (Eph'al, 1984). Arabic belongs to the
+Semitic languages. One study places the common origin of these languages in the Levant
+about 5,750 years ago (Kitchen et al., 2009); the method is debated.
+
+4. Genetics. The main findings are these:
+
+  - The Arabs share the common origin of living people. A study of 137 genomes from the
+    Middle East found no trace in people of today of the earlier movements out of Africa.
+    The Arabs come from the same later expansion as other peoples outside Africa (Almarri
+    et al., 2021).
+  - Their roots in Arabia are old. A study of 104 people from Qatar concluded that the
+    ancestors of the indigenous Arabs separated very early from other peoples outside
+    Africa (Rodriguez-Flores et al., 2016). The population of Arabia became much smaller
+    about 6,000 years ago, when the land dried (Almarri et al., 2021).
+  - They carry Neanderthal DNA, but less than Europeans and East Asians do. The reason
+    proposed is that part of their ancestry comes from an ancient population that had
+    little or no mixing with Neanderthals (Almarri et al., 2021). This makes no one more
+    or less human: by the rule in section 15.7, all are children of Adam.
+  - One father-line is common, but it is not a mark of being an Arab. The Y-chromosome
+    group J1 is frequent in Arabia. One of its main branches is estimated at about 10,000
+    years old, and it is most varied in the Zagros and Taurus mountains, north of Arabia
+    (Chiaroni et al., 2010). It is therefore older than Islam, and it is also found in
+    peoples who are not Arabs. Many Arabs belong to other groups.
+  - Many became Arabs by language and culture. In North Africa, a comparison of Arab and
+    Berber groups found no strong genetic difference between them, although it found
+    mixing that reached a peak about the seventh century CE, when Arabic spread there
+    (Arauna et al., 2017).
+
+What each kind of evidence can show.
+
+  * Question | What answers it | What can be said
+  * Are the Arabs children of Adam? | Quran and hadith | Yes, like all people
+  * Do they descend from Sam? | Hadith and tradition | The author accepts it; DNA cannot
+      test it
+  * Do some descend from Ishmael? | Hadith and tradition | Yes; no DNA marker of Ishmael
+      is known
+  * Are they of one kind with other peoples? | Genetics | Yes, clearly
+  * Who is an Arab today? | Language, culture and family | Not a question that a DNA test
+      can settle
+
+If Sam lived long ago, he would be an ancestor of many other peoples as well as of the
+Arabs, and the Arabs would have other ancestors besides him, because all family trees join
+(section 12.8). The Arabs are thus not a separate race. They are one of the "peoples and
+tribes" of 49:13, made so that people may know one another.
+
+12.10 Summary: what science says about the unity of humankind
+-------------------------------------------------------------
 
   * Finding | What it shows
   * One interfertile species; 46 chromosomes; one set of genes | All people are one kind
@@ -3045,6 +3129,7 @@ Appendix A: Verses cited
   * 7:189; 39:6 | A single soul and its mate
   * 11:61; 20:55 | Produced from the earth; returned to it
   * 14:9; 25:38 | Generations known only to Allah
+  * 14:37 | Abraham settles some of his offspring by the sacred House
   * 15:26–29 | Ringing clay, altered mud, proportioned, the spirit
   * 16:8; 35:1 | He creates what you do not know; He increases in creation what He wills
   * 17:70; 36:60 | The children of Adam honoured, and warned
@@ -3182,10 +3267,10 @@ Hadith and commentaries on hadith
 ---------------------------------
 
   9. al-Bukhari, Muhammad ibn Isma'il. Sahih al-Bukhari. Hadith 3208, 3326, 3327, 3330,
-     3331, 3335, 4476, 5186, 6227, 6614, 6867, 7321, 7410. English translation by M.
-     Muhsin Khan, Riyadh: Darussalam, 1997.
-  10. Muslim ibn al-Hajjaj. Sahih Muslim. Hadith 193, 195, 854, 1468, 1470, 1677, 2278,
-     2611, 2652, 2789, 2834, 2841, 2996.
+     3331, 3335, 3364, 3507, 4476, 5186, 6227, 6614, 6867, 7321, 7410. English translation
+     by M. Muhsin Khan, Riyadh: Darussalam, 1997.
+  10. Muslim ibn al-Hajjaj. Sahih Muslim. Hadith 193, 195, 854, 1468, 1470, 1677, 2276,
+     2278, 2611, 2652, 2789, 2834, 2841, 2996.
   11. Abu Dawud al-Sijistani. Sunan Abi Dawud. Hadith 4673, 4693, 4703, 5116.
   12. al-Tirmidhi, Muhammad ibn 'Isa. Jami' al-Tirmidhi. Hadith 2955, 3075, 3076, 3230,
      3231, 3931, 3270, 3955, 3956.
@@ -3415,4 +3500,22 @@ Plants, animals and the history of life
      A., and Gagneux, P. (2011). Sexual selection by female immunity against paternal
      antigens can fix loss of function alleles. Proceedings of the National Academy of
      Sciences 108, 17743–17748.
+  115. Almarri, M. A., et al. (2021). The genomic history of the Middle East. Cell 184,
+     4612–4625.
+  116. Arauna, L. R., et al. (2017). Recent historical migrations have shaped the gene
+     pool of Arabs and Berbers in North Africa. Molecular Biology and Evolution 34,
+     318–329.
+  117. Chiaroni, J., et al. (2010). The emergence of Y-chromosome haplogroup J1e among
+     Arabic-speaking populations. European Journal of Human Genetics 18, 348–353.
+  118. Eph'al, I. (1984). The Ancient Arabs: Nomads on the Borders of the Fertile
+     Crescent, 9th–5th Centuries B.C. Jerusalem: Magnes Press.
+  119. Groucutt, H. S., et al. (2018). Homo sapiens in Arabia by 85,000 years ago. Nature
+     Ecology & Evolution 2, 800–809.
+  120. Groucutt, H. S., et al. (2021). Multiple hominin dispersals into Southwest Asia
+     over the past 400,000 years. Nature 597, 376–380.
+  121. Kitchen, A., Ehret, C., Assefa, S., and Mulligan, C. J. (2009). Bayesian
+     phylogenetic analysis of Semitic languages identifies an Early Bronze Age origin of
+     Semitic in the Near East. Proceedings of the Royal Society B 276, 2703–2710.
+  122. Rodriguez-Flores, J. L., et al. (2016). Indigenous Arabs are descendants of the
+     earliest split from ancient Eurasian populations. Genome Research 26, 151–162.
 
