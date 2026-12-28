@@ -544,7 +544,7 @@ The rocks of the earth are laid down in layers, the oldest at the bottom (Steno,
 |---|---|
 | 4.54 billion years ago | The earth forms |
 | About 4.2 billion years ago | The last universal common ancestor of all living things (estimate; Moody et al., 2024) |
-| At least 3.5 billion years ago | The oldest widely accepted traces of life: microbial mats (stromatolites) in shallow seas (Allwood et al., 2006) |
+| About 3.43 billion years ago | Among the oldest widely accepted traces of life: microbial mats (stromatolites) in shallow seas (Allwood et al., 2006) |
 | About 2.4 billion years ago | Oxygen builds up in the air (the "Great Oxidation Event") |
 | About 1.6 billion years ago | Complex cells with a nucleus are well established |
 | About 1 billion years ago | The first many-celled algae |
@@ -855,7 +855,7 @@ The author's thesis brings these together: God created the plants, animals and b
 |---|---|
 | 4.54 billion years ago | The earth forms |
 | 4.2 billion years ago | The last universal common ancestor (estimate) |
-| 3.5 billion years ago | The oldest widely accepted traces of life |
+| About 3.43 billion years ago | Among the oldest widely accepted traces of life |
 | 2.4 billion years ago | Oxygen builds up in the air |
 | 538 million years ago | The Cambrian explosion |
 | 470 million years ago | The first land plants |
