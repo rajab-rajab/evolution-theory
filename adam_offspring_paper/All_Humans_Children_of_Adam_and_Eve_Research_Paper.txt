@@ -2165,6 +2165,60 @@ The two kinds also have different uses here:
 
 A percentage describes the living species well. It does not define a human being.
 
+The evidence of the cell. The author sees the cell as a stronger sign than a percentage of
+genes. A percentage is a calculation, but the structure of a cell can be seen under a
+microscope, and it shows at once whether a living thing is a plant or an animal. The
+comparison has three levels.
+
+First, what all three share. The cells of plants, animals and human beings all have a
+nucleus that holds the DNA, mitochondria that release energy, ribosomes that make
+proteins, and an outer membrane. On the author's view this is the mark of one Creator who
+made them from one earth; most biologists read it as a sign of common descent.
+
+Second, what separates plants from animals. A plant cell has a stiff wall of cellulose,
+which lets a plant stand without bones. Its green parts have chloroplasts, which make food
+from sunlight. It usually has one large vacuole, which stores water and keeps the cell
+firm. An animal cell has none of these. It is soft and can change its shape, and so
+animals can have muscles and nerves, and must eat to live.
+
+Third, what separates human beings from other animals. Here the general structure gives no
+line. In biology a human cell is an animal cell, with the same parts as the cell of a
+chimpanzee. The known differences are finer, in the nucleus and on the surface:
+
+  * Feature | Plant cell | Animal cell | Human cell
+  * Nucleus, mitochondria, ribosomes | Yes | Yes | Yes
+  * Cellulose wall | Yes | No | No
+  * Chloroplasts | Yes, in green parts | No | No
+  * Large central vacuole | Usually | No | No
+  * Chromosomes in a body cell | Differs by species | Differs by species; chimpanzee 48 |
+      46
+  * The sugar Neu5Gc on the surface | No | Yes in most mammals, including the chimpanzee |
+      No: the body cannot make it
+
+  - In the nucleus. Human body cells have 46 chromosomes, and those of the great apes have
+    48, because human chromosome 2 is fused (section 11.2).
+  - On the surface. The cells of most mammals carry a sugar called Neu5Gc. The human body
+    cannot make it, because the gene for it (CMAH) is broken. Two Neanderthal fossils that
+    were tested had the related sugar Neu5Ac but no Neu5Gc, so in this they were like
+    living people and unlike chimpanzees (Chou et al., 2002). This agrees with counting
+    the Neanderthals in the human family.
+  - A possible link with the second rule below. In experiments, female mice without Neu5Gc
+    that had been immunised against it were less fertile with males that carried it. The
+    researchers suggest that such a difference could have helped to separate early human
+    populations from others (Ghaderi et al., 2011). This is a hypothesis, tested in mice,
+    in the laboratory and in models, and not shown in ancient populations.
+
+The limits of this evidence. The cell separates plants from animals clearly, but it does
+not by itself separate human beings from animals. It is also not independent of the genes,
+because a cell is built by the instructions in its DNA; the surface difference itself
+comes from one broken gene. The loss of Neu5Gc is not found only in human beings, since a
+few other animals, such as ferrets, also lack it. Its date is estimated at about 2.7–2.8
+million years ago, before the window proposed in section 15.5, so it does not date the
+descent of Adam. And no cell of Homo erectus, Homo habilis or Homo Rotto has been
+preserved for study. The evidence of the cell therefore supports the author's view, but
+does not prove it. What makes a human being remains descent from Adam and Eve and the
+spirit, which no microscope can show.
+
 2. Descent as the standard. The author therefore draws the line by descent, and not by a
 number:
 
@@ -3353,4 +3407,12 @@ Plants, animals and the history of life
      many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
   112. Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. London:
      John Murray.
+  113. Chou, H. H., Hayakawa, T., Diaz, S., Krings, M., Indriati, E., Leakey, M., Pääbo,
+     S., Satta, Y., Takahata, N., and Varki, A. (2002). Inactivation of
+     CMP-N-acetylneuraminic acid hydroxylase occurred prior to brain expansion during
+     human evolution. Proceedings of the National Academy of Sciences 99, 11736–11741.
+  114. Ghaderi, D., Springer, S. A., Ma, F., Cohen, M., Secrest, P., Taylor, R. E., Varki,
+     A., and Gagneux, P. (2011). Sexual selection by female immunity against paternal
+     antigens can fix loss of function alleles. Proceedings of the National Academy of
+     Sciences 108, 17743–17748.
 
