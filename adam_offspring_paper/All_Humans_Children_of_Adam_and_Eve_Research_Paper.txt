@@ -2140,9 +2140,35 @@ The Neanderthals and Denisovans are included for a clear reason: on the author's
 are later branches of the same family, whose line separated from that of living people
 long after the descent (section 15.5). They also had children with the ancestors of living
 people. That agrees with this view, but does not prove it by itself, because it shows
-closeness and not descent from one pair. The reasons for including Homo erectus are given
-next. The standard agrees with the window of section 15.5, in which the descent came
-shortly before Homo erectus appeared.
+closeness and not descent from one pair. The author's conclusion from it rests on the
+second rule below. The reasons for including Homo erectus are given in point 3. The
+standard agrees with the window of section 15.5, in which the descent came shortly before
+Homo erectus appeared.
+
+A second rule: fertile children. Descent is the standard. The author adds a rule by which
+it can be recognised: the children of Adam and Eve can have fertile children with one
+another, but not with any other kind of being. If two groups had fertile children
+together, both groups therefore have the same standing. There are only two cases:
+
+  - Both are human. Then their children are human too.
+  - Neither is human. If either one of the two is not human, then the other is not human,
+    and their children are not human.
+
+There is no third case, in which a human being and a being that is not human have fertile
+children together.
+
+The rule must start from what is certain. All living people are human beings and children
+of Adam. Their ancestors had fertile children with Neanderthals and Denisovans, so these
+were human. The ancestors of the Neanderthals and Denisovans had fertile children with
+Homo Rotto (point 5 below), so it was human as well. The second case can therefore never
+apply to any living person or people, whatever older DNA they carry. It applies to
+animals: wolves and coyotes can have fertile young together, and neither they nor their
+young are human.
+
+This is a rule of the author's view and not a finding of science. Biologists know separate
+species that can have fertile young together, so for them this does not show descent from
+one pair. Nor does the rule decide the place of Homo erectus or Homo habilis, because no
+DNA of either has been recovered.
 
 3. Homo erectus among the first children of Adam. The author holds that life developed
 from a last universal common ancestor (LUCA) through a long evolution (section 17), and
@@ -2160,8 +2186,9 @@ Homo erectus is counted among their early children for three reasons:
 
 One more point is consistent with this view, but is not a reason for it. Homo erectus may
 have had children with the ancestors of the Denisovans, as some evidence suggests (point 5
-below). If so, the two groups were close enough to have children together. That would fit
-one family, but it would not prove descent from one pair.
+below). If so, the two groups were close enough to have children together. By the second
+rule above, Homo erectus would then belong to the family. But the evidence is thin, and
+the author does not rest the case on it.
 
 The author also holds that Homo erectus stands in the direct line of the family: the later
 branches, that is, the Neanderthals, the Denisovans and modern human beings, descended
@@ -2283,26 +2310,32 @@ protein, and at least one researcher argues that the teeth may themselves be Den
 
 The author's answer has two parts:
 
-  - The older population, Homo Rotto, was probably also of Adam's family. Its separation
-    is dated to about 1.9 million years ago (range 1.8–2.2 million), or about 2.3 million
-    if DNA is assumed to change more slowly, while a faster rate brings the lower end of
-    the range to about 1.6 million (Rogers et al., 2020). The author places the descent
-    between 2.1 and 2.3 million years ago (section 15.5), before the middle estimate and,
-    at its early end, not later than the oldest. The author holds that Homo Rotto was a
-    branch of Homo erectus, as Figure 1 shows (section 15.8); this has not been
-    established. On this view it was an early branch of the children of Adam and Eve, and
-    the mixing took place within one human family, not between human beings and animals.
-    The dates allow this only in part. The middle estimate, about 1.9 million years ago,
-    fits a branch of Homo erectus, whose oldest known skull is about 1.95–2.04 million
-    years old (Herries et al., 2020). The oldest estimate, about 2.3 million, does not
-    fit, unless Homo erectus is older than the fossils now known.
-  - If it was not, the offspring were still human. They descended from Adam and Eve, and
-    the spirit is not carried in DNA: the hadith says that it is breathed into each child
-    in the womb (Bukhari 3208). A trace of other ancestry in the genome therefore does not
-    make a person less human. In that case, however, Adam and Eve would be ancestors of
-    all human beings without being their only ancestors in that remote age, which some
-    will find hard to reconcile with 4:1. For this reason the author prefers the first
-    answer.
+  - The older population, Homo Rotto, was probably also of Adam's family. It had fertile
+    children with the ancestors of the Neanderthals and Denisovans, and so by the second
+    rule (point 2) it belongs to the family. Its separation is dated to about 1.9 million
+    years ago (range 1.8–2.2 million), or about 2.3 million if DNA is assumed to change
+    more slowly, while a faster rate brings the lower end of the range to about 1.6
+    million (Rogers et al., 2020). The author places the descent between 2.1 and 2.3
+    million years ago (section 15.5), before the middle estimate and, at its early end,
+    not later than the oldest. The author holds that Homo Rotto was a branch of Homo
+    erectus, as Figure 1 shows (section 15.8); this has not been established. On this view
+    it was an early branch of the children of Adam and Eve, and the mixing took place
+    within one human family, not between human beings and animals. The dates allow this
+    only in part. The middle estimate, about 1.9 million years ago, fits a branch of Homo
+    erectus, whose oldest known skull is about 1.95–2.04 million years old (Herries et
+    al., 2020). The oldest estimate, about 2.3 million, does not fit, unless Homo erectus
+    is older than the fossils now known.
+  - It could not have been otherwise, by the second rule. If Homo Rotto was not human,
+    then the ancestors of the Neanderthals and Denisovans, who had fertile children with
+    it, were not human either. Nor would living people be human, since their ancestors had
+    fertile children with Neanderthals and Denisovans. But living people are children of
+    Adam, and so the author concludes that all of these groups were human. A reader who
+    does not accept the rule may answer in another way: the offspring were still human,
+    because they descended from Adam and Eve, and the spirit is not carried in DNA, for
+    the hadith says that it is breathed into each child in the womb (Bukhari 3208). In
+    that case, however, Adam and Eve would be ancestors of all human beings without being
+    their only ancestors in that remote age, which some will find hard to reconcile with
+    4:1. The author does not take this answer.
 
 The first answer agrees with the place given to Homo erectus above. Rogers et al. suggest
 that the older population may descend from the first settlers of Eurasia, such as those of
@@ -2317,11 +2350,11 @@ matter. Its full truth is known to Allah.
 
 6. What is science and what is faith. That living things share a common origin, that
 human-like beings lived before us, and that Neanderthals mixed with our ancestors are
-findings of science. Where the line between animal and human is drawn, who had the spirit,
-and that Adam and Eve were created in Paradise are matters of interpretation and faith.
-Science does not show the special creation of Adam and Eve, and the genetic evidence by
-itself favours continuity. The author holds to it on the basis of the texts in section
-14.2.
+findings of science. Where the line between animal and human is drawn, the rule of fertile
+children, who had the spirit, and that Adam and Eve were created in Paradise are matters
+of interpretation and faith. Science does not show the special creation of Adam and Eve,
+and the genetic evidence by itself favours continuity. The author holds to it on the basis
+of the texts in section 14.2.
 
 15.8 Could one pair have become today's population?
 ---------------------------------------------------
