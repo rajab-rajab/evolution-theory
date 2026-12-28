@@ -156,7 +156,7 @@ The Earth grew to nearly its full size within a few tens of millions of years, a
 
 - **Melting and layering.** The heat of collisions and of radioactive elements melted much of the young Earth. Heavy iron and nickel sank to the centre to form the **core**, and lighter rock formed the **mantle** above it. The surface was a **magma ocean**. Geologists call this first eon the **Hadean**, after Hades, because of its heat.
 - **The Moon-forming impact.** About 4.5 billion years ago a body about the size of Mars, often called **Theia**, struck the young Earth. Debris thrown into orbit gathered to form the **Moon** (Canup and Asphaug, 2001).
-- **The magnetic field.** The liquid iron of the outer core, stirred by the Earth's heat and rotation, produces the Earth's **magnetic field**, which has existed for at least 3.5 billion years (Tarduno et al., 2010).
+- **The magnetic field.** The liquid iron of the outer core, stirred by the Earth's heat and rotation, produces the Earth's **magnetic field**, which has existed for at least 3.4 billion years (Tarduno et al., 2010).
 
 ### 5.4 Significance for life and for human beings
 
