@@ -113,7 +113,7 @@ Dobzhansky later summed it up in the title of a 1973 essay: "Nothing in biology 
 - **1967:** Lynn Margulis (then Lynn Sagan) revived and supported the theory of **endosymbiosis**: mitochondria and chloroplasts were once free-living bacteria.
 - **1968:** Motoo Kimura proposed the **neutral theory**: most changes in DNA are neither helpful nor harmful and spread by chance (genetic drift).
 - **1972:** Niles Eldredge and Stephen Jay Gould proposed **punctuated equilibrium**: many species change little for long periods, with change concentrated around the formation of new species.
-- **1977:** Carl Woese and George Fox, comparing ribosomal RNA, discovered the **Archaea**, a third domain of life alongside Bacteria and Eukarya.
+- **1977:** Carl Woese and George Fox, comparing ribosomal RNA, discovered the **Archaea**, a third line of descent alongside Bacteria and Eukarya (Woese and Fox, 1977). In 1990 Woese and his colleagues named the three **domains** (Woese, Kandler and Wheelis, 1990).
 - **1980s–1990s:** the discovery of **Hox genes** and other "toolkit" genes shared by almost all animals founded **evolutionary developmental biology** ("evo-devo"). Edward Lewis, Christiane Nüsslein-Volhard and Eric Wieschaus received the Nobel Prize in 1995 for work on these genes.
 - **2001–2010:** the human genome (2001), the chimpanzee genome (2005) and the Neanderthal genome (2010) were sequenced, allowing evolution to be read directly in DNA.
 
@@ -272,7 +272,7 @@ Molecular biology provides the strongest and most precise evidence, because DNA 
 
 **Nested patterns of similarity.** When species are compared gene by gene, they fall into **nested groups** that match the groups built from anatomy and fossils. Humans and chimpanzees differ in about 1.2% of the DNA letters that can be aligned (about 4% including insertions and deletions); humans and mice differ much more; humans and yeast still share hundreds of genes that can replace one another.
 
-**Shared "broken" genes (pseudogenes).** Humans cannot make **vitamin C** and must get it from food. The gene for the last step in making it, *GULO*, is still present in our DNA but is broken. Other apes and monkeys (the haplorhine primates) carry the same broken gene, with shared disabling mutations, while most other mammals have a working copy (Nishikimi et al., 1994). Shared descent from an ancestor in which the gene broke explains this; there is no functional reason for unrelated species to share the same defect.
+**Shared "broken" genes (pseudogenes).** Humans cannot make **vitamin C** and must get it from food. The gene for the last step in making it, *GULO*, is still present in our DNA but is broken (Nishikimi et al., 1994). Other apes and monkeys (the haplorhine primates) carry the same broken gene, with shared disabling mutations, while most other mammals have a working copy; one part of the gene has been compared in humans, chimpanzees, orangutans and macaques (Ohta and Nishikimi, 1999). Shared descent from an ancestor in which the gene broke explains this; there is no functional reason for unrelated species to share the same defect.
 
 **Shared viral DNA.** Retroviruses insert their DNA into the chromosomes of the cells they infect. If they infect an egg or sperm cell, the insertion is inherited. About **8% of the human genome** consists of such **endogenous retroviruses**. Thousands of them sit at **exactly the same positions** in the chromosomes of humans and chimpanzees, with fewer shared with gorillas and fewer still with orangutans, matching the branching order of the family tree. Each insertion happens at an essentially random place, so the same insertion in the same place in two species is very strong evidence that they inherited it from a common ancestor.
 
@@ -294,7 +294,7 @@ The peppered moth (*Biston betularia*) is normally pale with dark speckles, camo
 
 ### 7.2 Darwin's finches (Galápagos, 1973 to the present)
 
-Peter and Rosemary Grant studied the finches of the small island of **Daphne Major** every year from 1973, measuring and tagging nearly every bird. In the **drought of 1977**, small soft seeds ran out and about 85% of the medium ground finches (*Geospiza fortis*) died. Birds with deeper beaks, able to crack large hard seeds, survived better. In the next generation, average beak depth was about 4% greater: evolution measured in a single generation (Boag and Grant, 1981). After heavy rains in 1983 brought more small seeds, selection reversed. In **2004–2005**, after a larger competing species had settled on the island, the medium ground finches evolved smaller beaks (Grant and Grant, 2006). The Grants also recorded the founding of a new lineage (section 8.5).
+Peter and Rosemary Grant studied the finches of the small island of **Daphne Major** every year from 1973, measuring and tagging nearly every bird. In the **drought of 1977**, small soft seeds ran out and about 85% of the medium ground finches (*Geospiza fortis*) died. Birds with deeper beaks, able to crack large hard seeds, survived better (Boag and Grant, 1981). The change was passed on to the following generation: evolution measured within a few years (Grant and Grant, 2002). After heavy rains in 1983 brought more small seeds, selection reversed. In **2004–2005**, after a larger competing species had settled on the island, the medium ground finches evolved smaller beaks (Grant and Grant, 2006). The Grants also recorded the founding of a new lineage (section 8.5).
 
 ### 7.3 The long-term evolution experiment (*E. coli*, 1988 to the present)
 
@@ -348,7 +348,7 @@ The most widely used definition is Mayr's **biological species concept** (1942):
 
 ### 8.3 The ways new species form
 
-- **Allopatric speciation (geographic separation):** a barrier splits a population and the parts diverge. When the **Isthmus of Panama** closed about 3 million years ago, it split marine populations into Pacific and Caribbean halves. Knowlton and colleagues (1993) studied seven pairs of snapping shrimp separated by the isthmus; when paired across the divide, most pairs snapped aggressively instead of mating.
+- **Allopatric speciation (geographic separation):** a barrier splits a population and the parts diverge. When the **Isthmus of Panama** closed about 3 to 3.5 million years ago, it split marine populations into Pacific and Caribbean halves. Knowlton and colleagues (1993) studied seven pairs of snapping shrimp separated by the isthmus. They found that the separation was staggered: three of the pairs had parted several million years before the land barrier was complete. When paired across the divide, most pairs snapped aggressively instead of mating.
 - **Peripatric speciation:** a small group colonises a new place, such as an island, and changes rapidly. The 18 or so species of Darwin's finches descend from a single ancestral species that reached the Galápagos within the last few million years (Lamichhaney et al., 2015). The more than 50 species of Hawaiian honeycreepers descend from one finch-like ancestor that arrived about 5 to 7 million years ago.
 - **Parapatric speciation:** populations along an environmental gradient diverge despite some contact. Grasses growing on toxic mine waste in Wales have evolved tolerance to heavy metals and flower at a different time from neighbouring plants on normal soil a few metres away.
 - **Sympatric speciation (without geographic separation):** splitting within one area, through different food plants, habitats or mate preferences. Cichlid fish in the African Great Lakes are the most famous case: **Lake Victoria**, which dried out completely about 15,000 years ago, now has (or had, before many were lost to introduced Nile perch) more than 500 cichlid species, partly separated by females' preference for male colours (Seehausen et al., 2008).
@@ -363,7 +363,7 @@ The most widely used definition is Mayr's **biological species concept** (1942):
 
 ### 8.5 A new lineage founded before observers' eyes
 
-In **1981** a single large male cactus finch (*Geospiza conirostris*) arrived on Daphne Major from Española, about 100 km away. He bred with local medium ground finches. Because his descendants had a different song and a larger beak, they mated only among themselves. After six generations, the "Big Bird" lineage behaved as a separate, reproductively isolated population (Lamichhaney et al., 2018). The Grants recorded every step.
+In **1981** a single large male cactus finch (*Geospiza conirostris*) arrived on Daphne Major from Española, about 100 km away. He bred with local medium ground finches. Because his descendants had a different song and a larger beak, they mated only among themselves from the second generation onward. The "Big Bird" lineage thus became a separate, reproductively isolated population in only three generations (Lamichhaney et al., 2018). The Grants recorded every step.
 
 ### 8.6 Ring species
 
@@ -373,7 +373,7 @@ A **ring species** is a chain of populations around a barrier: each population i
 
 ### 9.1 LUCA
 
-All living things share the universal genetic code, ribosomes, ATP and hundreds of genes. These were inherited from the **last universal common ancestor (LUCA)**. A 2024 study combining gene families and fossil calibrations estimated that LUCA lived about **4.2 billion years ago** and was already a fairly complex, bacterium-like cell with about 2,600 protein families and perhaps an early immune system against viruses (Moody et al., 2024). LUCA was not the first life; it was one population among others, whose descendants alone survived.
+All living things share the universal genetic code, ribosomes, ATP and hundreds of genes. These were inherited from the **last universal common ancestor (LUCA)**. A 2024 study combining gene families and fossil calibrations estimated that LUCA lived about **4.2 billion years ago** and was already a fairly complex, bacterium-like cell with about 2,600 proteins and perhaps an early immune system against viruses (Moody et al., 2024). LUCA was not the first life; it was one population among others, whose descendants alone survived.
 
 ### 9.2 The time scale
 
@@ -483,7 +483,7 @@ Whales are mammals: they breathe air, nurse their young, and have hair at some s
 | Fossil | Age (million years ago) | Where | Features |
 |---|---|---|---|
 | *Indohyus* | ~48 | India | Small deer-like land animal with a thickened ear bone like whales'; lived near water |
-| *Pakicetus* | ~50 | Pakistan | Wolf-sized land animal with a whale-type ear region (Gingerich et al., 1983) |
+| *Pakicetus* | ~50 | Pakistan | Wolf-sized land animal (Thewissen et al., 2001); its skull and teeth link it to whales, but its ear was not yet adapted for directional hearing under water (Gingerich et al., 1983) |
 | *Ambulocetus* ("walking whale") | ~49 | Pakistan | Crocodile-like, with large feet for swimming and walking (Thewissen et al., 1994) |
 | *Rodhocetus* | ~47 | Pakistan | Shorter legs, more aquatic; ankle bones like those of hippos and pigs (Gingerich et al., 2001) |
 | *Basilosaurus* and *Dorudon* | ~40–34 | Egypt (Wadi Al-Hitan) | Fully aquatic, with tiny hind legs and knees that could not support the body on land |
@@ -560,7 +560,7 @@ Over 7 million years, the main trends were:
 3. **Brain size**, which roughly tripled, from about 400 ml in *Australopithecus* to about 1,350 ml in modern humans, mostly in the last 2 million years.
 4. **Smaller teeth and jaws**, linked to tools and cooking.
 5. **Long childhood**, allowing learning and culture.
-6. **Language and symbolic thought**: pigments, engravings and shell beads appear in Africa from at least 100,000 years ago (for example, Blombos Cave, South Africa, about 75,000–100,000 years ago).
+6. **Language and symbolic thought**: pigments, engravings and shell beads appear in Africa from at least 100,000 years ago (for example, at Blombos Cave, South Africa, an ochre workshop about 100,000 years old and engraved ochre about 77,000 years old; Henshilwood et al., 2002, 2011).
 
 ### 12.5 Human evolution continues
 
@@ -655,7 +655,7 @@ Evolutionary biology is a living science, and many questions remain open:
 4. **The Cambrian explosion:** the relative importance of oxygen, ecology and genetics.
 5. **The origin of sex**, which halves the number of genes a parent passes on, and why it is so common.
 6. **The human story:** the identity of the earliest hominins, the relationships among species of *Homo*, and the origin of language.
-7. **The number of species:** about 2 million species have been named, out of an estimated 8.7 million eukaryotic species (Mora et al., 2011), and perhaps far more microbes.
+7. **The number of species:** about 1.2 million species had been catalogued by 2011, out of an estimated 8.7 million eukaryotic species (Mora et al., 2011), and perhaps far more microbes.
 8. **Predicting evolution:** how far evolution is repeatable, a question tested by experiments such as Lenski's.
 
 ## 17. CONCLUSION
@@ -801,73 +801,79 @@ Science explains how living things have changed and are still changing. The deep
 28. Hillier, L. W. et al. (2005). Generation and annotation of the DNA sequences of human chromosomes 2 and 4. *Nature*, 434, 724–731.
 29. IJdo, J. W. et al. (1991). Origin of human chromosome 2: an ancestral telomere-telomere fusion. *PNAS*, 88, 9051–9055.
 30. Nishikimi, M. et al. (1994). Cloning and chromosomal mapping of the human nonfunctional gene for L-gulono-gamma-lactone oxidase. *Journal of Biological Chemistry*, 269, 13685–13688.
-31. Hinchliff, C. E. et al. (2015). Synthesis of phylogeny and taxonomy into a comprehensive tree of life. *PNAS*, 112, 12764–12769.
-32. Hug, L. A. et al. (2016). A new view of the tree of life. *Nature Microbiology*, 1, 16048.
-33. Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
-34. Woese, C. R. and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *PNAS*, 74, 5088–5090.
-35. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 225–274.
-36. Mora, C. et al. (2011). How many species are there on Earth and in the ocean? *PLoS Biology*, 9, e1001127.
+31. Ohta, Y. and Nishikimi, M. (1999). Random nucleotide substitutions in primate nonfunctional gene for L-gulono-γ-lactone oxidase, the missing enzyme in L-ascorbic acid biosynthesis. *Biochimica et Biophysica Acta*, 1472, 408–411.
+32. Hinchliff, C. E. et al. (2015). Synthesis of phylogeny and taxonomy into a comprehensive tree of life. *PNAS*, 112, 12764–12769.
+33. Hug, L. A. et al. (2016). A new view of the tree of life. *Nature Microbiology*, 1, 16048.
+34. Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
+35. Woese, C. R. and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *PNAS*, 74, 5088–5090.
+36. Woese, C. R., Kandler, O. and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *PNAS*, 87, 4576–4579.
+37. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
+38. Mora, C. et al. (2011). How many species are there on Earth and in the ocean? *PLoS Biology*, 9, e1001127.
 
 ### Evolution observed
 
-37. Blount, Z. D., Borland, C. Z. and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *PNAS*, 105, 7899–7906.
-38. Boag, P. T. and Grant, P. R. (1981). Intense natural selection in a population of Darwin's finches (Geospizinae) in the Galápagos. *Science*, 214, 82–85.
-39. Grant, P. R. and Grant, B. R. (2006). Evolution of character displacement in Darwin's finches. *Science*, 313, 224–226.
-40. Lamichhaney, S. et al. (2015). Evolution of Darwin's finches and their beaks revealed by genome sequencing. *Nature*, 518, 371–375.
-41. Lamichhaney, S. et al. (2018). Rapid hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
-42. Cook, L. M. et al. (2012). Selective bird predation on the peppered moth: the last experiment of Michael Majerus. *Biology Letters*, 8, 609–612.
-43. van't Hof, A. E. et al. (2016). The industrial melanism mutation in British peppered moths is a transposable element. *Nature*, 534, 102–105.
-44. Herrel, A. et al. (2008). Rapid large-scale evolutionary divergence in morphology and performance associated with exploitation of a different dietary resource. *PNAS*, 105, 4792–4795.
-45. Reznick, D. N. et al. (1997). Evaluation of the rate of evolution in natural populations of guppies (*Poecilia reticulata*). *Science*, 275, 1934–1937.
-46. Phillips, B. L. et al. (2006). Invasion and the evolution of speed in toads. *Nature*, 439, 803.
-47. Colosimo, P. F. et al. (2005). Widespread parallel evolution in sticklebacks by repeated fixation of Ectodysplasin alleles. *Science*, 307, 1928–1933.
-48. Campbell-Staton, S. C. et al. (2021). Ivory poaching and the rapid evolution of tusklessness in African elephants. *Science*, 374, 483–487.
-49. Carroll, S. P. and Boyd, C. (1992). Host race radiation in the soapberry bug: natural history with the history. *Evolution*, 46, 1052–1069.
-50. Kinoshita, S. et al. (1975). Utilization of a cyclic dimer and linear oligomers of ε-aminocaproic acid by *Achromobacter guttatus* KI 72. *Agricultural and Biological Chemistry*, 39, 1219–1223.
-51. Matsuoka, Y. et al. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *PNAS*, 99, 6080–6084.
-52. Trut, L. N. (1999). Early canid domestication: the farm-fox experiment. *American Scientist*, 87, 160–169.
-53. Fenner, F. and Ratcliffe, F. N. (1965). *Myxomatosis*. Cambridge: Cambridge University Press.
-54. Johnson, W. E. et al. (2010). Genetic restoration of the Florida panther. *Science*, 329, 1641–1645.
+39. Blount, Z. D., Borland, C. Z. and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *PNAS*, 105, 7899–7906.
+40. Boag, P. T. and Grant, P. R. (1981). Intense natural selection in a population of Darwin's finches (Geospizinae) in the Galápagos. *Science*, 214, 82–85.
+41. Grant, P. R. and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science*, 296, 707–711.
+42. Grant, P. R. and Grant, B. R. (2006). Evolution of character displacement in Darwin's finches. *Science*, 313, 224–226.
+43. Lamichhaney, S. et al. (2015). Evolution of Darwin's finches and their beaks revealed by genome sequencing. *Nature*, 518, 371–375.
+44. Lamichhaney, S. et al. (2018). Rapid hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
+45. Cook, L. M. et al. (2012). Selective bird predation on the peppered moth: the last experiment of Michael Majerus. *Biology Letters*, 8, 609–612.
+46. van't Hof, A. E. et al. (2016). The industrial melanism mutation in British peppered moths is a transposable element. *Nature*, 534, 102–105.
+47. Herrel, A. et al. (2008). Rapid large-scale evolutionary divergence in morphology and performance associated with exploitation of a different dietary resource. *PNAS*, 105, 4792–4795.
+48. Reznick, D. N. et al. (1997). Evaluation of the rate of evolution in natural populations of guppies (*Poecilia reticulata*). *Science*, 275, 1934–1937.
+49. Phillips, B. L. et al. (2006). Invasion and the evolution of speed in toads. *Nature*, 439, 803.
+50. Colosimo, P. F. et al. (2005). Widespread parallel evolution in sticklebacks by repeated fixation of Ectodysplasin alleles. *Science*, 307, 1928–1933.
+51. Campbell-Staton, S. C. et al. (2021). Ivory poaching and the rapid evolution of tusklessness in African elephants. *Science*, 374, 483–487.
+52. Carroll, S. P. and Boyd, C. (1992). Host race radiation in the soapberry bug: natural history with the history. *Evolution*, 46, 1052–1069.
+53. Kinoshita, S. et al. (1975). Utilization of a cyclic dimer and linear oligomers of ε-aminocaproic acid by *Achromobacter guttatus* KI 72. *Agricultural and Biological Chemistry*, 39, 1219–1223.
+54. Matsuoka, Y. et al. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *PNAS*, 99, 6080–6084.
+55. Trut, L. N. (1999). Early canid domestication: the farm-fox experiment. *American Scientist*, 87, 160–169.
+56. Fenner, F. and Ratcliffe, F. N. (1965). *Myxomatosis*. Cambridge: Cambridge University Press.
+57. Johnson, W. E. et al. (2010). Genetic restoration of the Florida panther. *Science*, 329, 1641–1645.
 
 ### Speciation
 
-55. Feder, J. L., Chilcote, C. A. and Bush, G. L. (1988). Genetic differentiation between sympatric host races of the apple maggot fly *Rhagoletis pomonella*. *Nature*, 336, 61–64.
-56. Knowlton, N. et al. (1993). Divergence in proteins, mitochondrial DNA, and reproductive compatibility across the Isthmus of Panama. *Science*, 260, 1629–1632.
-57. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany*, 37, 487–499.
-58. Dodd, D. M. B. (1989). Reproductive isolation as a consequence of adaptive divergence in *Drosophila pseudoobscura*. *Evolution*, 43, 1308–1311.
-59. Seehausen, O. et al. (2008). Speciation through sensory drive in cichlid fish. *Nature*, 455, 620–626.
-60. Wood, T. E. et al. (2009). The frequency of polyploid speciation in vascular plants. *PNAS*, 106, 13875–13879.
-61. Alcaide, M. et al. (2014). Genomic divergence in a ring species complex. *Nature*, 511, 83–85.
+58. Feder, J. L., Chilcote, C. A. and Bush, G. L. (1988). Genetic differentiation between sympatric host races of the apple maggot fly *Rhagoletis pomonella*. *Nature*, 336, 61–64.
+59. Knowlton, N. et al. (1993). Divergence in proteins, mitochondrial DNA, and reproductive compatibility across the Isthmus of Panama. *Science*, 260, 1629–1632.
+60. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany*, 37, 487–499.
+61. Dodd, D. M. B. (1989). Reproductive isolation as a consequence of adaptive divergence in *Drosophila pseudoobscura*. *Evolution*, 43, 1308–1311.
+62. Seehausen, O. et al. (2008). Speciation through sensory drive in cichlid fish. *Nature*, 455, 620–626.
+63. Wood, T. E. et al. (2009). The frequency of polyploid speciation in vascular plants. *PNAS*, 106, 13875–13879.
+64. Alcaide, M. et al. (2014). Genomic divergence in a ring species complex. *Nature*, 511, 83–85.
 
 ### Fossils and the history of life
 
-62. Alvarez, L. W. et al. (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. *Science*, 208, 1095–1108.
-63. Bobrovskiy, I. et al. (2018). Ancient steroids establish the Ediacaran fossil *Dickinsonia* as one of the earliest animals. *Science*, 361, 1246–1249.
-64. Daeschler, E. B., Shubin, N. H. and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, 440, 757–763.
-65. Niedźwiedzki, G. et al. (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature*, 463, 43–48.
-66. Gibson, T. M. et al. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology*, 46, 135–138.
-67. Gingerich, P. D. et al. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science*, 220, 403–406.
-68. Thewissen, J. G. M., Hussain, S. T. and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science*, 263, 210–212.
-69. Gingerich, P. D. et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. *Science*, 293, 2239–2242.
-70. Thewissen, J. G. M. et al. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature*, 450, 1190–1194.
-71. Ostrom, J. H. (1969). Osteology of *Deinonychus antirrhopus*. *Bulletin of the Peabody Museum of Natural History*, 30, 1–165.
-72. Chen, P.-J., Dong, Z.-M. and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature*, 391, 147–152.
-73. Luo, Z.-X. et al. (2007). A new eutriconodont mammal and evolutionary development in early mammals. *Nature*, 446, 288–293.
-74. MacFadden, B. J. (2005). Fossil horses: evidence for evolution. *Science*, 307, 1728–1730.
-75. Shubin, N. (2008). *Your Inner Fish*. New York: Pantheon.
-76. Prothero, D. R. (2017). *Evolution: What the Fossils Say and Why It Matters* (2nd ed.). New York: Columbia University Press.
+65. Alvarez, L. W. et al. (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. *Science*, 208, 1095–1108.
+66. Bobrovskiy, I. et al. (2018). Ancient steroids establish the Ediacaran fossil *Dickinsonia* as one of the earliest animals. *Science*, 361, 1246–1249.
+67. Daeschler, E. B., Shubin, N. H. and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, 440, 757–763.
+68. Niedźwiedzki, G. et al. (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature*, 463, 43–48.
+69. Gibson, T. M. et al. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology*, 46, 135–138.
+70. Gingerich, P. D. et al. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science*, 220, 403–406.
+71. Thewissen, J. G. M., Hussain, S. T. and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science*, 263, 210–212.
+72. Thewissen, J. G. M. et al. (2001). Skeletons of terrestrial cetaceans and the relationship of whales to artiodactyls. *Nature*, 413, 277–281.
+73. Gingerich, P. D. et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. *Science*, 293, 2239–2242.
+74. Thewissen, J. G. M. et al. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature*, 450, 1190–1194.
+75. Ostrom, J. H. (1969). Osteology of *Deinonychus antirrhopus*. *Bulletin of the Peabody Museum of Natural History*, 30, 1–165.
+76. Chen, P.-J., Dong, Z.-M. and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature*, 391, 147–152.
+77. Luo, Z.-X. et al. (2007). A new eutriconodont mammal and evolutionary development in early mammals. *Nature*, 446, 288–293.
+78. MacFadden, B. J. (2005). Fossil horses: evidence for evolution. *Science*, 307, 1728–1730.
+79. Shubin, N. (2008). *Your Inner Fish*. New York: Pantheon.
+80. Prothero, D. R. (2017). *Evolution: What the Fossils Say and Why It Matters* (2nd ed.). New York: Columbia University Press.
 
 ### Human evolution
 
-77. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
-78. White, T. D. et al. (2009). *Ardipithecus ramidus* and the paleobiology of early hominids. *Science*, 326, 64, 75–86.
-79. Harmand, S. et al. (2015). 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. *Nature*, 521, 310–315.
-80. Villmoare, B. et al. (2015). Early *Homo* at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia. *Science*, 347, 1352–1355.
-81. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
-82. Vidal, C. M. et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature*, 601, 579–583.
-83. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-84. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
-85. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-86. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
-87. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
-88. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.
+81. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
+82. White, T. D. et al. (2009). *Ardipithecus ramidus* and the paleobiology of early hominids. *Science*, 326, 64, 75–86.
+83. Harmand, S. et al. (2015). 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. *Nature*, 521, 310–315.
+84. Villmoare, B. et al. (2015). Early *Homo* at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia. *Science*, 347, 1352–1355.
+85. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
+86. Vidal, C. M. et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature*, 601, 579–583.
+87. Henshilwood, C. S. et al. (2002). Emergence of modern human behavior: Middle Stone Age engravings from South Africa. *Science*, 295, 1278–1280.
+88. Henshilwood, C. S. et al. (2011). A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa. *Science*, 334, 219–222.
+89. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
+90. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+91. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
+92. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
+93. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
+94. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.

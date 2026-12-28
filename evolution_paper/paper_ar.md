@@ -113,7 +113,7 @@
 - **1967:** أحيت لين مارغوليس (لين ساغان آنذاك) نظرية **التكافل الداخلي** ودعمتها: الميتوكوندريا والبلاستيدات الخضراء كانت يومًا بكتيريا حرة.
 - **1968:** اقترح موتو كيمورا **النظرية المحايدة**: أكثر تغيرات DNA ليست نافعة ولا ضارة، وتنتشر بالصدفة (الانجراف الوراثي).
 - **1972:** اقترح نايلز إلدريدج وستيفن جاي غولد **التوازن المتقطع**: كثير من الأنواع لا يتغير إلا قليلًا مدة طويلة، ويتركز التغير حول نشوء الأنواع الجديدة.
-- **1977:** اكتشف كارل ووز وجورج فوكس، بمقارنة الحمض النووي الريبي الريباسي، **العتائق** (Archaea)، وهي نطاق ثالث للحياة إلى جانب البكتيريا وحقيقيات النوى.
+- **1977:** اكتشف كارل ووز وجورج فوكس، بمقارنة الحمض النووي الريبي الريباسي، **العتائق** (Archaea)، وهي خط نسب ثالث إلى جانب البكتيريا وحقيقيات النوى (Woese and Fox, 1977). وفي 1990 سمّى ووز وزملاؤه الثلاثة **نطاقات** (Woese, Kandler and Wheelis, 1990).
 - **الثمانينيات والتسعينيات:** أدى اكتشاف **جينات Hox** وغيرها من جينات "عُدّة الأدوات" المشتركة بين جميع الحيوانات تقريبًا إلى نشوء **علم الأحياء التطوري النمائي** ("evo-devo"). ونال إدوارد لويس وكريستيانه نوسلاين-فولهارد وإريك فيشاوس جائزة نوبل سنة 1995 لعملهم على هذه الجينات.
 - **2001 إلى 2010:** قُرئ الجينوم البشري (2001)، وجينوم الشمبانزي (2005)، وجينوم إنسان نياندرتال (2010)، فأمكن قراءة التطور مباشرة في DNA.
 
@@ -272,7 +272,7 @@
 
 **أنماط التشابه المتداخلة.** حين تُقارن الأنواع جينًا جينًا تنتظم في **مجموعات متداخلة** توافق المجموعات المبنية من التشريح والأحافير. فالإنسان والشمبانزي يختلفان في نحو 1.2% من أحرف DNA القابلة للمحاذاة (ونحو 4% بحساب الإضافات والحذوف)؛ والإنسان والفأر يختلفان أكثر بكثير؛ والإنسان والخميرة ما زالا يشتركان في مئات الجينات التي يمكن أن يحل بعضها محل بعض.
 
-**الجينات "المعطلة" المشتركة (الجينات الكاذبة).** لا يستطيع الإنسان صنع **فيتامين C** وعليه أن يأخذه من الغذاء. والجين المسؤول عن الخطوة الأخيرة في صنعه، *GULO*، ما زال موجودًا في DNA لكنه معطل. وتحمل القردة العليا والقردة الأخرى (الرئيسات الهابلورينية) الجين المعطل نفسه، بطفرات تعطيل مشتركة، بينما لدى أكثر الثدييات الأخرى نسخة عاملة (Nishikimi et al., 1994). ويفسر ذلك الانحدارُ المشترك من سلف تعطل فيه الجين؛ ولا سبب وظيفيًا لاشتراك أنواع غير متقاربة في العيب نفسه.
+**الجينات "المعطلة" المشتركة (الجينات الكاذبة).** لا يستطيع الإنسان صنع **فيتامين C** وعليه أن يأخذه من الغذاء. والجين المسؤول عن الخطوة الأخيرة في صنعه، *GULO*، ما زال موجودًا في DNA لكنه معطل (Nishikimi et al., 1994). وتحمل القردة العليا والقردة الأخرى (الرئيسات الهابلورينية) الجين المعطل نفسه، بطفرات تعطيل مشتركة، بينما لدى أكثر الثدييات الأخرى نسخة عاملة؛ وقد قورن جزء من هذا الجين في الإنسان والشمبانزي وإنسان الغاب وقرد المكاك (Ohta and Nishikimi, 1999). ويفسر ذلك الانحدارُ المشترك من سلف تعطل فيه الجين؛ ولا سبب وظيفيًا لاشتراك أنواع غير متقاربة في العيب نفسه.
 
 **الحمض النووي الفيروسي المشترك.** تُدخل الفيروسات القهقرية DNA الخاص بها في صبغيات الخلايا التي تصيبها. فإن أصابت خلية بويضة أو حيوان منوي صار الإدخال موروثًا. ونحو **8% من الجينوم البشري** مكوّن من هذه **الفيروسات القهقرية الداخلية**. وآلاف منها تقع في **المواضع نفسها تمامًا** في صبغيات الإنسان والشمبانزي، ويقل المشترك منها مع الغوريلا، ويقل أكثر مع إنسان الغاب، موافقًا ترتيب تفرع شجرة النسب. ولأن كل إدخال يقع في موضع عشوائي أساسًا، فإن وجود الإدخال نفسه في الموضع نفسه في نوعين دليل قوي جدًا على أنهما ورثاه من سلف مشترك.
 
@@ -294,7 +294,7 @@
 
 ### 7.2 عصافير داروين (غالاباغوس، من 1973 إلى اليوم)
 
-درس بيتر وروزماري غرانت عصافير جزيرة **دافني الكبرى** الصغيرة كل عام منذ 1973، فقاسا ووسما كل طائر تقريبًا. وفي **جفاف 1977** نفدت البذور الصغيرة اللينة ومات نحو 85% من العصافير الأرضية المتوسطة (*Geospiza fortis*). وبقيت الطيور ذات المناقير الأعمق، القادرة على كسر البذور الكبيرة الصلبة، بنسبة أعلى. وفي الجيل التالي كان متوسط عمق المنقار أكبر بنحو 4%: تطور مقيس في جيل واحد (Boag and Grant, 1981). وبعد أمطار غزيرة في 1983 كثرت البذور الصغيرة فانعكس الانتقاء. وفي **2004 إلى 2005**، بعد أن استقر في الجزيرة نوع منافس أكبر، تطورت مناقير العصافير الأرضية المتوسطة إلى الأصغر (Grant and Grant, 2006). وسجّل الزوجان غرانت أيضًا تأسيس سلالة جديدة (القسم 8.5).
+درس بيتر وروزماري غرانت عصافير جزيرة **دافني الكبرى** الصغيرة كل عام منذ 1973، فقاسا ووسما كل طائر تقريبًا. وفي **جفاف 1977** نفدت البذور الصغيرة اللينة ومات نحو 85% من العصافير الأرضية المتوسطة (*Geospiza fortis*). وبقيت الطيور ذات المناقير الأعمق، القادرة على كسر البذور الكبيرة الصلبة، بنسبة أعلى (Boag and Grant, 1981). وانتقل التغير إلى الجيل التالي: تطور مقيس في سنوات قليلة (Grant and Grant, 2002). وبعد أمطار غزيرة في 1983 كثرت البذور الصغيرة فانعكس الانتقاء. وفي **2004 إلى 2005**، بعد أن استقر في الجزيرة نوع منافس أكبر، تطورت مناقير العصافير الأرضية المتوسطة إلى الأصغر (Grant and Grant, 2006). وسجّل الزوجان غرانت أيضًا تأسيس سلالة جديدة (القسم 8.5).
 
 ### 7.3 تجربة التطور طويلة الأمد (*E. coli*، من 1988 إلى اليوم)
 
@@ -348,7 +348,7 @@
 
 ### 8.3 طرق نشوء الأنواع الجديدة
 
-- **النشوء التباعدي الجغرافي (allopatric):** يقسم حاجز جماعة فتتباعد أجزاؤها. فحين انغلق **برزخ بنما** قبل نحو 3 ملايين سنة قسم الجماعات البحرية إلى نصف في المحيط الهادئ ونصف في الكاريبي. ودرس نولتون وزملاؤه (1993) سبعة أزواج من الروبيان الطقّاق فصلها البرزخ؛ وحين جُمع أفراد من جانبين متقابلين طقطق أكثر الأزواج عدوانيًا بدل التزاوج.
+- **النشوء التباعدي الجغرافي (allopatric):** يقسم حاجز جماعة فتتباعد أجزاؤها. فحين انغلق **برزخ بنما** قبل نحو 3 إلى 3.5 ملايين سنة قسم الجماعات البحرية إلى نصف في المحيط الهادئ ونصف في الكاريبي. ودرس نولتون وزملاؤه (1993) سبعة أزواج من الروبيان الطقّاق فصلها البرزخ. ووجدوا أن الانفصال لم يحدث دفعة واحدة: فقد افترقت ثلاثة أزواج منها قبل اكتمال الحاجز البري بعدة ملايين من السنين. وحين جُمع أفراد من جانبين متقابلين طقطق أكثر الأزواج عدوانيًا بدل التزاوج.
 - **النشوء الطرفي (peripatric):** تستعمر مجموعة صغيرة مكانًا جديدًا، كجزيرة، وتتغير بسرعة. فعصافير داروين، نحو 18 نوعًا، تنحدر من نوع سلفي واحد وصل إلى غالاباغوس في الملايين القليلة الأخيرة من السنين (Lamichhaney et al., 2015). وأكثر من 50 نوعًا من طيور العسل الهاوايية تنحدر من سلف شبيه بالعصفور وصل قبل نحو 5 إلى 7 ملايين سنة.
 - **النشوء المتجاور (parapatric):** تتباعد جماعات على امتداد تدرج بيئي رغم بعض الاتصال. فالأعشاب النامية على نفايات المناجم السامة في ويلز طوّرت تحمّلًا للمعادن الثقيلة، وتزهر في وقت يختلف عن النباتات المجاورة على التربة العادية على بعد أمتار.
 - **النشوء التماكني (sympatric):** انقسام في منطقة واحدة عبر نباتات غذاء أو مواطن أو تفضيلات تزاوج مختلفة. وأشهر أمثلته أسماك البلطي (السيكليد) في البحيرات الأفريقية الكبرى: فـ**بحيرة فيكتوريا**، التي جفّت تمامًا قبل نحو 15,000 سنة، فيها الآن (أو كان فيها قبل أن يقضي سمك فرخ النيل المُدخَل على كثير منها) أكثر من 500 نوع من السيكليد، فصل بينها جزئيًا تفضيل الإناث لألوان الذكور (Seehausen et al., 2008).
@@ -363,7 +363,7 @@
 
 ### 8.5 سلالة جديدة تنشأ أمام أعين الراصدين
 
-في **1981** وصل ذكر كبير من عصفور الصبار (*Geospiza conirostris*) إلى دافني الكبرى من جزيرة إسبانيولا على بعد نحو 100 كم. وتزاوج مع عصافير أرضية متوسطة محلية. ولأن ذريته كان لها تغريد مختلف ومنقار أكبر، فقد تزاوجت فيما بينها فقط. وبعد ستة أجيال صارت سلالة "الطائر الكبير" (Big Bird) تسلك سلوك جماعة منفصلة معزولة تكاثريًا (Lamichhaney et al., 2018). وسجّل الزوجان غرانت كل خطوة.
+في **1981** وصل ذكر كبير من عصفور الصبار (*Geospiza conirostris*) إلى دافني الكبرى من جزيرة إسبانيولا على بعد نحو 100 كم. وتزاوج مع عصافير أرضية متوسطة محلية. ولأن ذريته كان لها تغريد مختلف ومنقار أكبر، فقد تزاوجت فيما بينها فقط منذ الجيل الثاني. وهكذا صارت سلالة "الطائر الكبير" (Big Bird) جماعة منفصلة معزولة تكاثريًا في ثلاثة أجيال فقط (Lamichhaney et al., 2018). وسجّل الزوجان غرانت كل خطوة.
 
 ### 8.6 الأنواع الحلقية
 
@@ -373,7 +373,7 @@
 
 ### 9.1 LUCA
 
-تشترك الكائنات الحية كلها في الشفرة الوراثية العامة والريبوسومات وATP ومئات الجينات. وقد ورثتها من **السلف المشترك العام الأخير (LUCA)**. وقدّرت دراسة سنة 2024، جمعت بين عائلات الجينات ومعايرات الأحافير، أن LUCA عاش قبل نحو **4.2 مليار سنة**، وأنه كان بالفعل خلية معقدة إلى حد ما شبيهة بالبكتيريا، فيها نحو 2,600 عائلة بروتينية، وربما جهاز مناعي بدائي ضد الفيروسات (Moody et al., 2024). ولم يكن LUCA أول حياة؛ بل كان واحدًا من جماعات كثيرة لم يبقَ إلا نسله.
+تشترك الكائنات الحية كلها في الشفرة الوراثية العامة والريبوسومات وATP ومئات الجينات. وقد ورثتها من **السلف المشترك العام الأخير (LUCA)**. وقدّرت دراسة سنة 2024، جمعت بين عائلات الجينات ومعايرات الأحافير، أن LUCA عاش قبل نحو **4.2 مليار سنة**، وأنه كان بالفعل خلية معقدة إلى حد ما شبيهة بالبكتيريا، فيها نحو 2,600 بروتين، وربما جهاز مناعي بدائي ضد الفيروسات (Moody et al., 2024). ولم يكن LUCA أول حياة؛ بل كان واحدًا من جماعات كثيرة لم يبقَ إلا نسله.
 
 ### 9.2 المقياس الزمني
 
@@ -483,7 +483,7 @@
 | الأحفورة | العمر (مليون سنة مضت) | أين | الصفات |
 |---|---|---|---|
 | *Indohyus* | ~48 | الهند | حيوان بري صغير شبيه بالأيل، عظم أذنه سميك كعظم الحيتان؛ عاش قرب الماء |
-| *Pakicetus* | ~50 | باكستان | حيوان بري بحجم الذئب، منطقة أذنه كمنطقة أذن الحيتان (Gingerich et al., 1983) |
+| *Pakicetus* | ~50 | باكستان | حيوان بري بحجم الذئب (Thewissen et al., 2001)؛ تربطه جمجمته وأسنانه بالحيتان، لكن أذنه لم تكن قد تكيفت بعد لتحديد جهة الصوت تحت الماء (Gingerich et al., 1983) |
 | *Ambulocetus* ("الحوت الماشي") | ~49 | باكستان | شبيه بالتمساح، أقدام كبيرة للسباحة والمشي (Thewissen et al., 1994) |
 | *Rodhocetus* | ~47 | باكستان | أرجل أقصر، أكثر مائية؛ عظام كاحل كعظام فرس النهر والخنزير (Gingerich et al., 2001) |
 | *Basilosaurus* و*Dorudon* | ~40 إلى 34 | مصر (وادي الحيتان) | مائية تمامًا، بأرجل خلفية صغيرة وركب لا تحمل الجسم على اليابسة |
@@ -560,7 +560,7 @@
 3. **حجم الدماغ**، الذي تضاعف نحو ثلاث مرات، من نحو 400 مل في *Australopithecus* إلى نحو 1,350 مل في الإنسان الحديث، ومعظم ذلك في المليوني سنة الأخيرة.
 4. **أسنان وفكوك أصغر**، مرتبطة بالأدوات والطهي.
 5. **طفولة أطول**، أتاحت التعلم والثقافة.
-6. **اللغة والتفكير الرمزي**: توجد الأصباغ والنقوش وخرز الأصداف في أفريقيا منذ 100,000 سنة على الأقل (مثل كهف بلومبوس في جنوب أفريقيا، نحو 75,000 إلى 100,000 سنة مضت).
+6. **اللغة والتفكير الرمزي**: توجد الأصباغ والنقوش وخرز الأصداف في أفريقيا منذ 100,000 سنة على الأقل (مثل كهف بلومبوس في جنوب أفريقيا، وفيه ورشة مغرة عمرها نحو 100,000 سنة ومغرة منقوشة عمرها نحو 77,000 سنة؛ Henshilwood et al., 2002, 2011).
 
 ### 12.5 تطور الإنسان مستمر
 
@@ -655,7 +655,7 @@
 4. **الانفجار الكمبري:** الأهمية النسبية للأكسجين والبيئة والوراثة.
 5. **نشأة التكاثر الجنسي**، الذي يُنصّف الجينات التي ينقلها كل والد، ولماذا هو شائع إلى هذا الحد.
 6. **القصة البشرية:** هوية أقدم أشباه البشر، والعلاقات بين أنواع *Homo*، ونشأة اللغة.
-7. **عدد الأنواع:** سُمّي نحو مليوني نوع، بينما يُقدّر عدد أنواع حقيقيات النوى بـ8.7 مليون (Mora et al., 2011)، والميكروبات ربما أكثر من ذلك بكثير.
+7. **عدد الأنواع:** كان نحو 1.2 مليون نوع مسجلًا في الفهارس حتى 2011، بينما يُقدّر عدد أنواع حقيقيات النوى بـ8.7 مليون (Mora et al., 2011)، والميكروبات ربما أكثر من ذلك بكثير.
 8. **التنبؤ بالتطور:** إلى أي حد يتكرر التطور، وهو سؤال تختبره تجارب مثل تجربة لينسكي.
 
 ## 17- الخاتمة
@@ -803,73 +803,79 @@
 28. Hillier, L. W. et al. (2005). Generation and annotation of the DNA sequences of human chromosomes 2 and 4. *Nature*, 434, 724–731.
 29. IJdo, J. W. et al. (1991). Origin of human chromosome 2: an ancestral telomere-telomere fusion. *PNAS*, 88, 9051–9055.
 30. Nishikimi, M. et al. (1994). Cloning and chromosomal mapping of the human nonfunctional gene for L-gulono-gamma-lactone oxidase. *Journal of Biological Chemistry*, 269, 13685–13688.
-31. Hinchliff, C. E. et al. (2015). Synthesis of phylogeny and taxonomy into a comprehensive tree of life. *PNAS*, 112, 12764–12769.
-32. Hug, L. A. et al. (2016). A new view of the tree of life. *Nature Microbiology*, 1, 16048.
-33. Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
-34. Woese, C. R. and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *PNAS*, 74, 5088–5090.
-35. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 225–274.
-36. Mora, C. et al. (2011). How many species are there on Earth and in the ocean? *PLoS Biology*, 9, e1001127.
+31. Ohta, Y. and Nishikimi, M. (1999). Random nucleotide substitutions in primate nonfunctional gene for L-gulono-γ-lactone oxidase, the missing enzyme in L-ascorbic acid biosynthesis. *Biochimica et Biophysica Acta*, 1472, 408–411.
+32. Hinchliff, C. E. et al. (2015). Synthesis of phylogeny and taxonomy into a comprehensive tree of life. *PNAS*, 112, 12764–12769.
+33. Hug, L. A. et al. (2016). A new view of the tree of life. *Nature Microbiology*, 1, 16048.
+34. Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
+35. Woese, C. R. and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *PNAS*, 74, 5088–5090.
+36. Woese, C. R., Kandler, O. and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *PNAS*, 87, 4576–4579.
+37. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
+38. Mora, C. et al. (2011). How many species are there on Earth and in the ocean? *PLoS Biology*, 9, e1001127.
 
 ### التطور المرصود
 
-37. Blount, Z. D., Borland, C. Z. and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *PNAS*, 105, 7899–7906.
-38. Boag, P. T. and Grant, P. R. (1981). Intense natural selection in a population of Darwin's finches (Geospizinae) in the Galápagos. *Science*, 214, 82–85.
-39. Grant, P. R. and Grant, B. R. (2006). Evolution of character displacement in Darwin's finches. *Science*, 313, 224–226.
-40. Lamichhaney, S. et al. (2015). Evolution of Darwin's finches and their beaks revealed by genome sequencing. *Nature*, 518, 371–375.
-41. Lamichhaney, S. et al. (2018). Rapid hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
-42. Cook, L. M. et al. (2012). Selective bird predation on the peppered moth: the last experiment of Michael Majerus. *Biology Letters*, 8, 609–612.
-43. van't Hof, A. E. et al. (2016). The industrial melanism mutation in British peppered moths is a transposable element. *Nature*, 534, 102–105.
-44. Herrel, A. et al. (2008). Rapid large-scale evolutionary divergence in morphology and performance associated with exploitation of a different dietary resource. *PNAS*, 105, 4792–4795.
-45. Reznick, D. N. et al. (1997). Evaluation of the rate of evolution in natural populations of guppies (*Poecilia reticulata*). *Science*, 275, 1934–1937.
-46. Phillips, B. L. et al. (2006). Invasion and the evolution of speed in toads. *Nature*, 439, 803.
-47. Colosimo, P. F. et al. (2005). Widespread parallel evolution in sticklebacks by repeated fixation of Ectodysplasin alleles. *Science*, 307, 1928–1933.
-48. Campbell-Staton, S. C. et al. (2021). Ivory poaching and the rapid evolution of tusklessness in African elephants. *Science*, 374, 483–487.
-49. Carroll, S. P. and Boyd, C. (1992). Host race radiation in the soapberry bug: natural history with the history. *Evolution*, 46, 1052–1069.
-50. Kinoshita, S. et al. (1975). Utilization of a cyclic dimer and linear oligomers of ε-aminocaproic acid by *Achromobacter guttatus* KI 72. *Agricultural and Biological Chemistry*, 39, 1219–1223.
-51. Matsuoka, Y. et al. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *PNAS*, 99, 6080–6084.
-52. Trut, L. N. (1999). Early canid domestication: the farm-fox experiment. *American Scientist*, 87, 160–169.
-53. Fenner, F. and Ratcliffe, F. N. (1965). *Myxomatosis*. Cambridge: Cambridge University Press.
-54. Johnson, W. E. et al. (2010). Genetic restoration of the Florida panther. *Science*, 329, 1641–1645.
+39. Blount, Z. D., Borland, C. Z. and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *PNAS*, 105, 7899–7906.
+40. Boag, P. T. and Grant, P. R. (1981). Intense natural selection in a population of Darwin's finches (Geospizinae) in the Galápagos. *Science*, 214, 82–85.
+41. Grant, P. R. and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science*, 296, 707–711.
+42. Grant, P. R. and Grant, B. R. (2006). Evolution of character displacement in Darwin's finches. *Science*, 313, 224–226.
+43. Lamichhaney, S. et al. (2015). Evolution of Darwin's finches and their beaks revealed by genome sequencing. *Nature*, 518, 371–375.
+44. Lamichhaney, S. et al. (2018). Rapid hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
+45. Cook, L. M. et al. (2012). Selective bird predation on the peppered moth: the last experiment of Michael Majerus. *Biology Letters*, 8, 609–612.
+46. van't Hof, A. E. et al. (2016). The industrial melanism mutation in British peppered moths is a transposable element. *Nature*, 534, 102–105.
+47. Herrel, A. et al. (2008). Rapid large-scale evolutionary divergence in morphology and performance associated with exploitation of a different dietary resource. *PNAS*, 105, 4792–4795.
+48. Reznick, D. N. et al. (1997). Evaluation of the rate of evolution in natural populations of guppies (*Poecilia reticulata*). *Science*, 275, 1934–1937.
+49. Phillips, B. L. et al. (2006). Invasion and the evolution of speed in toads. *Nature*, 439, 803.
+50. Colosimo, P. F. et al. (2005). Widespread parallel evolution in sticklebacks by repeated fixation of Ectodysplasin alleles. *Science*, 307, 1928–1933.
+51. Campbell-Staton, S. C. et al. (2021). Ivory poaching and the rapid evolution of tusklessness in African elephants. *Science*, 374, 483–487.
+52. Carroll, S. P. and Boyd, C. (1992). Host race radiation in the soapberry bug: natural history with the history. *Evolution*, 46, 1052–1069.
+53. Kinoshita, S. et al. (1975). Utilization of a cyclic dimer and linear oligomers of ε-aminocaproic acid by *Achromobacter guttatus* KI 72. *Agricultural and Biological Chemistry*, 39, 1219–1223.
+54. Matsuoka, Y. et al. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *PNAS*, 99, 6080–6084.
+55. Trut, L. N. (1999). Early canid domestication: the farm-fox experiment. *American Scientist*, 87, 160–169.
+56. Fenner, F. and Ratcliffe, F. N. (1965). *Myxomatosis*. Cambridge: Cambridge University Press.
+57. Johnson, W. E. et al. (2010). Genetic restoration of the Florida panther. *Science*, 329, 1641–1645.
 
 ### نشوء الأنواع
 
-55. Feder, J. L., Chilcote, C. A. and Bush, G. L. (1988). Genetic differentiation between sympatric host races of the apple maggot fly *Rhagoletis pomonella*. *Nature*, 336, 61–64.
-56. Knowlton, N. et al. (1993). Divergence in proteins, mitochondrial DNA, and reproductive compatibility across the Isthmus of Panama. *Science*, 260, 1629–1632.
-57. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany*, 37, 487–499.
-58. Dodd, D. M. B. (1989). Reproductive isolation as a consequence of adaptive divergence in *Drosophila pseudoobscura*. *Evolution*, 43, 1308–1311.
-59. Seehausen, O. et al. (2008). Speciation through sensory drive in cichlid fish. *Nature*, 455, 620–626.
-60. Wood, T. E. et al. (2009). The frequency of polyploid speciation in vascular plants. *PNAS*, 106, 13875–13879.
-61. Alcaide, M. et al. (2014). Genomic divergence in a ring species complex. *Nature*, 511, 83–85.
+58. Feder, J. L., Chilcote, C. A. and Bush, G. L. (1988). Genetic differentiation between sympatric host races of the apple maggot fly *Rhagoletis pomonella*. *Nature*, 336, 61–64.
+59. Knowlton, N. et al. (1993). Divergence in proteins, mitochondrial DNA, and reproductive compatibility across the Isthmus of Panama. *Science*, 260, 1629–1632.
+60. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany*, 37, 487–499.
+61. Dodd, D. M. B. (1989). Reproductive isolation as a consequence of adaptive divergence in *Drosophila pseudoobscura*. *Evolution*, 43, 1308–1311.
+62. Seehausen, O. et al. (2008). Speciation through sensory drive in cichlid fish. *Nature*, 455, 620–626.
+63. Wood, T. E. et al. (2009). The frequency of polyploid speciation in vascular plants. *PNAS*, 106, 13875–13879.
+64. Alcaide, M. et al. (2014). Genomic divergence in a ring species complex. *Nature*, 511, 83–85.
 
 ### الأحافير وتاريخ الحياة
 
-62. Alvarez, L. W. et al. (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. *Science*, 208, 1095–1108.
-63. Bobrovskiy, I. et al. (2018). Ancient steroids establish the Ediacaran fossil *Dickinsonia* as one of the earliest animals. *Science*, 361, 1246–1249.
-64. Daeschler, E. B., Shubin, N. H. and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, 440, 757–763.
-65. Niedźwiedzki, G. et al. (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature*, 463, 43–48.
-66. Gibson, T. M. et al. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology*, 46, 135–138.
-67. Gingerich, P. D. et al. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science*, 220, 403–406.
-68. Thewissen, J. G. M., Hussain, S. T. and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science*, 263, 210–212.
-69. Gingerich, P. D. et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. *Science*, 293, 2239–2242.
-70. Thewissen, J. G. M. et al. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature*, 450, 1190–1194.
-71. Ostrom, J. H. (1969). Osteology of *Deinonychus antirrhopus*. *Bulletin of the Peabody Museum of Natural History*, 30, 1–165.
-72. Chen, P.-J., Dong, Z.-M. and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature*, 391, 147–152.
-73. Luo, Z.-X. et al. (2007). A new eutriconodont mammal and evolutionary development in early mammals. *Nature*, 446, 288–293.
-74. MacFadden, B. J. (2005). Fossil horses: evidence for evolution. *Science*, 307, 1728–1730.
-75. Shubin, N. (2008). *Your Inner Fish*. New York: Pantheon.
-76. Prothero, D. R. (2017). *Evolution: What the Fossils Say and Why It Matters* (2nd ed.). New York: Columbia University Press.
+65. Alvarez, L. W. et al. (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. *Science*, 208, 1095–1108.
+66. Bobrovskiy, I. et al. (2018). Ancient steroids establish the Ediacaran fossil *Dickinsonia* as one of the earliest animals. *Science*, 361, 1246–1249.
+67. Daeschler, E. B., Shubin, N. H. and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, 440, 757–763.
+68. Niedźwiedzki, G. et al. (2010). Tetrapod trackways from the early Middle Devonian period of Poland. *Nature*, 463, 43–48.
+69. Gibson, T. M. et al. (2018). Precise age of *Bangiomorpha pubescens* dates the origin of eukaryotic photosynthesis. *Geology*, 46, 135–138.
+70. Gingerich, P. D. et al. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science*, 220, 403–406.
+71. Thewissen, J. G. M., Hussain, S. T. and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science*, 263, 210–212.
+72. Thewissen, J. G. M. et al. (2001). Skeletons of terrestrial cetaceans and the relationship of whales to artiodactyls. *Nature*, 413, 277–281.
+73. Gingerich, P. D. et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. *Science*, 293, 2239–2242.
+74. Thewissen, J. G. M. et al. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature*, 450, 1190–1194.
+75. Ostrom, J. H. (1969). Osteology of *Deinonychus antirrhopus*. *Bulletin of the Peabody Museum of Natural History*, 30, 1–165.
+76. Chen, P.-J., Dong, Z.-M. and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature*, 391, 147–152.
+77. Luo, Z.-X. et al. (2007). A new eutriconodont mammal and evolutionary development in early mammals. *Nature*, 446, 288–293.
+78. MacFadden, B. J. (2005). Fossil horses: evidence for evolution. *Science*, 307, 1728–1730.
+79. Shubin, N. (2008). *Your Inner Fish*. New York: Pantheon.
+80. Prothero, D. R. (2017). *Evolution: What the Fossils Say and Why It Matters* (2nd ed.). New York: Columbia University Press.
 
 ### التطور البشري
 
-77. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
-78. White, T. D. et al. (2009). *Ardipithecus ramidus* and the paleobiology of early hominids. *Science*, 326, 64, 75–86.
-79. Harmand, S. et al. (2015). 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. *Nature*, 521, 310–315.
-80. Villmoare, B. et al. (2015). Early *Homo* at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia. *Science*, 347, 1352–1355.
-81. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
-82. Vidal, C. M. et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature*, 601, 579–583.
-83. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-84. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
-85. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-86. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
-87. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
-88. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.
+81. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
+82. White, T. D. et al. (2009). *Ardipithecus ramidus* and the paleobiology of early hominids. *Science*, 326, 64, 75–86.
+83. Harmand, S. et al. (2015). 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. *Nature*, 521, 310–315.
+84. Villmoare, B. et al. (2015). Early *Homo* at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia. *Science*, 347, 1352–1355.
+85. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
+86. Vidal, C. M. et al. (2022). Age of the oldest known *Homo sapiens* from eastern Africa. *Nature*, 601, 579–583.
+87. Henshilwood, C. S. et al. (2002). Emergence of modern human behavior: Middle Stone Age engravings from South Africa. *Science*, 295, 1278–1280.
+88. Henshilwood, C. S. et al. (2011). A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa. *Science*, 334, 219–222.
+89. Green, R. E. et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
+90. Prüfer, K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+91. Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
+92. Huerta-Sánchez, E. et al. (2014). Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. *Nature*, 512, 194–197.
+93. Dart, R. A. (1925). *Australopithecus africanus*: the man-ape of South Africa. *Nature*, 115, 195–199.
+94. Tishkoff, S. A. et al. (2007). Convergent adaptation of human lactase persistence in Africa and Europe. *Nature Genetics*, 39, 31–40.
