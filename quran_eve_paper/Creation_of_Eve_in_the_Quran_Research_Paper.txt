@@ -803,11 +803,13 @@ Human beings normally have twelve pairs of ribs, in women and men alike. The ide
 have one rib fewer than women, because a rib was taken from Adam, was widely believed in
 medieval Europe. The Flemish anatomist Andreas Vesalius showed in his De humani corporis
 fabrica (1543) that men and women have the same number of ribs, and was criticised for it.
-Variations exist in both sexes: about one person in a hundred or two hundred has an extra
-"cervical rib" above the first, and some have an extra or a missing lower rib, but these
-have nothing to do with sex (Standring, 2020). The Quran and the authentic hadith make no
-claim about the number of ribs; the belief came from a literal reading of Genesis. Even on
-the majority reading that Eve was created from Adam's rib, there is no reason to think the
+Variations exist in both sexes: some people have an extra or a missing lower rib
+(Standring, 2020), and a few have an extra "cervical rib" above the first. Two studies
+found the cervical rib in about 0.7 and 2 per cent of people, about twice as often in
+women as in men (Brewin, Hill and Ellis, 2009; Viertel et al., 2012). The normal number is
+still twelve pairs in both sexes. The Quran and the authentic hadith make no claim about
+the number of ribs; the belief came from a literal reading of Genesis. Even on the
+majority reading that Eve was created from Adam's rib, there is no reason to think the
 descendants of Adam inherited a missing rib, any more than the children of a man who loses
 a finger are born without one.
 
@@ -819,11 +821,12 @@ membrane, the periosteum, is left in place, the rib can regrow, often substantia
 months. Surgeons have long used this. The rib is one of the bones most often taken for
 grafts, to rebuild a jaw or a skull or to make cartilage for a nose or an ear, in part
 because the donor site can heal and regrow (Standring, 2020). Experiments in mice have
-shown large-scale regeneration of rib bone and cartilage after removal, with the
-periosteum as the source of new tissue (Srour et al., 2015). Some writers have noted this
-as a reflection on the hadith of the rib: of all the bones, the rib is one that can be
-taken and restored. This is a reflection, not an interpretation that the commentators
-gave, and the paper offers it as such.
+shown the same on a large scale. Removed rib cartilage grew back within one to two months,
+but only where its own covering, the perichondrium, was left in place (Srour et al.,
+2015). Rib bone also grew back, guided by cells of the periosteum (Kuwahara et al., 2019).
+Some writers have noted this as a reflection on the hadith of the rib: of all the bones,
+the rib is one that can be taken and restored. This is a reflection, not an interpretation
+that the commentators gave, and the paper offers it as such.
 
 12.3 The sexes: X and Y
 -----------------------
@@ -832,16 +835,18 @@ In human beings, a person's sex is set at fertilisation by the chromosomes from 
 father's sperm (see the paper on Adam, section 17.2). A woman has two X chromosomes; a man
 has one X and one Y. The X is a large chromosome, about 156 million DNA letters long,
 carrying some 800 protein-coding genes, many of them needed by everyone, male or female;
-the Y is much smaller, about 57 million letters, with only some 60–70 protein-coding genes
-(Ross et al., 2005; Skaletsky et al., 2003). Every man receives his X from his mother;
-every woman receives one X from each parent.
+the Y is much smaller (Ross et al., 2005; Skaletsky et al., 2003). The first complete
+sequence of a human Y has about 62.5 million letters and 106 protein-coding genes, many of
+them copies of a single gene (Rhie et al., 2023). Every man receives his X from his
+mother; every woman receives one X from each parent.
 
 The X and Y were once an ordinary matching pair of chromosomes. Comparison of their genes
-shows that over the last two to three hundred million years, in the ancestors of mammals,
-the Y lost most of the genes it once shared with the X, in a series of steps that
-geneticists can still read in the chromosomes (Lahn and Page, 1999). In this precise
-biological sense, the Y chromosome is "from" the X: the Y is what remains of a chromosome
-that was once its pair.
+shows that the Y has since lost most of the genes it once shared with the X, in a series
+of steps that geneticists can still read in the chromosomes. The first estimate put the
+beginning of this separation at about 240 to 320 million years ago (Lahn and Page, 1999);
+a later study puts it at about 180 million years ago (Cortez et al., 2014). In this
+precise biological sense, the Y chromosome is "from" the X: the Y is what remains of a
+chromosome that was once its pair.
 
 12.4 How an embryo becomes male or female
 -----------------------------------------
@@ -850,14 +855,16 @@ All human embryos begin the same. Until about the sixth week, the embryo has "in
 gonads that could become either testes or ovaries, and two sets of ducts, one that could
 become the male tract and one the female (Moore, Persaud and Torchia, 2016). If the embryo
 has a Y chromosome, a gene on it called SRY switches on in about the seventh week and sets
-the gonads on the path to becoming testes (Sinclair et al., 1990). Without SRY, other
-genes, among them WNT4, RSPO1 and FOXL2, drive the gonads to become ovaries. The
-development of the ovary was long described as the "default", but it is now known to be an
-active process of its own: in adult female mice, switching off FOXL2 can make ovary cells
-turn into testis-like cells (Uhlenhaut et al., 2009). Biology therefore describes the two
-sexes as two active paths from one common beginning, each needing its own genes, and each
-needing the other for reproduction. This agrees well with the Quranic picture of "two
-kinds, male and female" (53:45) made from one origin.
+the gonads on the path to becoming testes. The gene was first proposed as a candidate for
+this role (Sinclair et al., 1990); a year later it was shown that adding it can make
+genetically female mice develop as males (Koopman et al., 1991). Without SRY, other genes,
+among them WNT4, RSPO1 and FOXL2, drive the gonads to become ovaries. The development of
+the ovary was long described as the "default", but it is now known to be an active process
+of its own: in adult female mice, switching off FOXL2 can make ovary cells turn into
+testis-like cells (Uhlenhaut et al., 2009). Biology therefore describes the two sexes as
+two active paths from one common beginning, each needing its own genes, and each needing
+the other for reproduction. This agrees well with the Quranic picture of "two kinds, male
+and female" (53:45) made from one origin.
 
 12.5 Mitochondrial DNA and "mitochondrial Eve"
 ----------------------------------------------
@@ -868,8 +875,9 @@ destroyed after fertilisation. So mitochondrial DNA traces a line from mother to
 mother back through time.
 
 In 1987 Rebecca Cann, Mark Stoneking and Allan Wilson compared the mitochondrial DNA of
-people from around the world and showed that all of it traces back to a single woman who
-lived in Africa, perhaps 150,000–200,000 years ago (Cann, Stoneking and Wilson, 1987).
+people from around the world and concluded that all of it traces back to a single woman
+who lived about 200,000 years ago, probably in Africa (Cann, Stoneking and Wilson, 1987).
+A later study puts her at about 99,000 to 148,000 years ago (Poznik et al., 2013).
 Journalists named her "mitochondrial Eve". In the same way, the Y chromosome traces a line
 from father to son; the most recent man from whom all living men inherited their Y
 chromosome has been called "Y-chromosomal Adam", and estimates of his date range from
@@ -880,7 +888,7 @@ These two are not the Adam and Eve of the Quran, and geneticists stress this:
   - They are the most recent common ancestors along one line each (mother-to-mother,
     father-to-son), not the only ancestors of anyone. They lived among many other people,
     from whom we have inherited the rest of our DNA.
-  - They were not a couple, and on most estimates they did not live at the same time.
+  - They were not a couple, and they need not have lived at the same time.
   - The title passes forward in time as lines die out: the "mitochondrial Eve" of today is
     not the same woman who would have held the title a hundred thousand years ago.
 
@@ -898,11 +906,16 @@ In ordinary biology a mammal cannot be born from one parent. In some animals (ce
 insects, fish and reptiles) females can reproduce without males, but no mammal does so
 naturally, because some genes in mammals work only when inherited from the father and
 others only when inherited from the mother (genomic imprinting), so both parents are
-needed (Kono et al., 2004). A female created from a male alone, or a male from a female
-alone, has no natural mechanism. This is exactly why the classical scholars counted Eve's
-creation (on the majority reading), like Jesus's birth, among God's signs and exceptions
-to the ordinary way (section 11.2). Science describes the ordinary way; it does not claim
-to say what God can do outside it, and the Quran does not ask it to.
+needed. In the laboratory this barrier has been passed in mice: a mouse was produced from
+the egg cells of two mothers, one of them genetically altered (Kono et al., 2004), and
+mice have been born from eggs grown from a male's cells and then fertilised, so that both
+genetic parents were male (Murakami et al., 2023). Both needed human intervention and a
+female to carry the young; neither happens in nature. A female created from a male alone,
+or a male from a female alone, has no natural mechanism. This is exactly why the classical
+scholars counted Eve's creation (on the majority reading), like Jesus's birth, among God's
+signs and exceptions to the ordinary way (section 11.2). Science describes the ordinary
+way; it does not claim to say what God can do outside it, and the Quran does not ask it
+to.
 
 12.7 One nature
 ---------------
@@ -1188,31 +1201,45 @@ Anatomy, genetics and development
   34. Vesalius, A. (1543). De humani corporis fabrica libri septem. Basel: Oporinus.
   35. Standring, S. (ed.) (2020). Gray's Anatomy: The Anatomical Basis of Clinical
      Practice, 42nd edition. London: Elsevier.
-  36. Srour, M. K. et al. (2015). Natural large-scale regeneration of rib cartilage in a
+  36. Brewin, J., Hill, M. and Ellis, H. (2009). The prevalence of cervical ribs in a
+     London population. Clinical Anatomy, 22(3), 331–336.
+  37. Viertel, V. G. et al. (2012). Cervical ribs: a common variant overlooked in CT
+     imaging. American Journal of Neuroradiology, 33(11), 2191–2194.
+  38. Srour, M. K. et al. (2015). Natural large-scale regeneration of rib cartilage in a
      mouse model. Journal of Bone and Mineral Research, 30(2), 297–308.
-  37. Moore, K. L., Persaud, T. V. N. and Torchia, M. G. (2016). The Developing Human:
+  39. Kuwahara, S. T. et al. (2019). Sox9+ messenger cells orchestrate large-scale
+     skeletal regeneration in the mammalian rib. eLife, 8, e40715.
+  40. Moore, K. L., Persaud, T. V. N. and Torchia, M. G. (2016). The Developing Human:
      Clinically Oriented Embryology, 10th edition. Philadelphia: Elsevier.
-  38. Sinclair, A. H. et al. (1990). A gene from the human sex-determining region encodes
+  41. Sinclair, A. H. et al. (1990). A gene from the human sex-determining region encodes
      a protein with homology to a conserved DNA-binding motif. Nature, 346, 240–244.
-  39. Uhlenhaut, N. H. et al. (2009). Somatic sex reprogramming of adult ovaries to testes
+  42. Koopman, P. et al. (1991). Male development of chromosomally female mice transgenic
+     for Sry. Nature, 351, 117–121.
+  43. Uhlenhaut, N. H. et al. (2009). Somatic sex reprogramming of adult ovaries to testes
      by FOXL2 ablation. Cell, 139, 1130–1142.
-  40. Ross, M. T. et al. (2005). The DNA sequence of the human X chromosome. Nature, 434,
+  44. Ross, M. T. et al. (2005). The DNA sequence of the human X chromosome. Nature, 434,
      325–337.
-  41. Skaletsky, H. et al. (2003). The male-specific region of the human Y chromosome is a
+  45. Skaletsky, H. et al. (2003). The male-specific region of the human Y chromosome is a
      mosaic of discrete sequence classes. Nature, 423, 825–837.
-  42. Lahn, B. T. and Page, D. C. (1999). Four evolutionary strata on the human X
+  46. Rhie, A. et al. (2023). The complete sequence of a human Y chromosome. Nature, 621,
+     344–354.
+  47. Lahn, B. T. and Page, D. C. (1999). Four evolutionary strata on the human X
      chromosome. Science, 286, 964–967.
-  43. Kono, T. et al. (2004). Birth of parthenogenetic mice that can develop to adulthood.
+  48. Cortez, D. et al. (2014). Origins and functional evolution of Y chromosomes across
+     mammals. Nature, 508, 488–493.
+  49. Kono, T. et al. (2004). Birth of parthenogenetic mice that can develop to adulthood.
      Nature, 428, 860–864.
+  50. Murakami, K. et al. (2023). Generation of functional oocytes from male mice in
+     vitro. Nature, 615, 900–906.
 
 Human origins
 -------------
 
-  44. Cann, R. L., Stoneking, M. and Wilson, A. C. (1987). Mitochondrial DNA and human
+  51. Cann, R. L., Stoneking, M. and Wilson, A. C. (1987). Mitochondrial DNA and human
      evolution. Nature, 325, 31–36.
-  45. Poznik, G. D. et al. (2013). Sequencing Y chromosomes resolves discrepancy in time
+  52. Poznik, G. D. et al. (2013). Sequencing Y chromosomes resolves discrepancy in time
      to common ancestor of males versus females. Science, 341, 562–565.
-  46. Mendez, F. L. et al. (2013). An African American paternal lineage adds an extremely
+  53. Mendez, F. L. et al. (2013). An African American paternal lineage adds an extremely
      ancient root to the human Y chromosome phylogenetic tree. American Journal of Human
      Genetics, 92, 454–459.
 
