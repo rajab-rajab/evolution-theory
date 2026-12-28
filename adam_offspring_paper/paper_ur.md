@@ -1605,5 +1605,5 @@
 120. Groucutt, H. S., et al. (2021). Multiple hominin dispersals into Southwest Asia over the past 400,000 years. *Nature* 597, 376–380.
 121. Kitchen, A., Ehret, C., Assefa, S., and Mulligan, C. J. (2009). Bayesian phylogenetic analysis of Semitic languages identifies an Early Bronze Age origin of Semitic in the Near East. *Proceedings of the Royal Society B* 276, 2703–2710.
 122. Rodriguez-Flores, J. L., et al. (2016). Indigenous Arabs are descendants of the earliest split from ancient Eurasian populations. *Genome Research* 26, 151–162.
-123. ابنِ حزم، علی بن احمد۔ *جمہرۃ انساب العرب*، عربوں کی تقسیم پر ابتدائی باب۔
+123. ابنِ حزم، علی بن احمد۔ *جمہرۃ انساب العرب*، تحقیق عبد السلام محمد ہارون۔ قاہرہ: دار المعارف، 1962ء، ص 7 تا 9۔
 124. ابنِ عبد البر، یوسف بن عبد اللہ۔ *الانباہ علیٰ قبائل الرواۃ*، تحقیق ابراہیم الابیاری۔ بیروت: دار الکتاب العربی، 1985ء، ص 17 اور 28۔

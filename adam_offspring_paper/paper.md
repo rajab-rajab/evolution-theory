@@ -1604,5 +1604,5 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 120. Groucutt, H. S., et al. (2021). Multiple hominin dispersals into Southwest Asia over the past 400,000 years. *Nature* 597, 376–380.
 121. Kitchen, A., Ehret, C., Assefa, S., and Mulligan, C. J. (2009). Bayesian phylogenetic analysis of Semitic languages identifies an Early Bronze Age origin of Semitic in the Near East. *Proceedings of the Royal Society B* 276, 2703–2710.
 122. Rodriguez-Flores, J. L., et al. (2016). Indigenous Arabs are descendants of the earliest split from ancient Eurasian populations. *Genome Research* 26, 151–162.
-123. Ibn Hazm, 'Ali ibn Ahmad. *Jamharat Ansab al-'Arab*, the opening chapter on the division of the Arabs.
+123. Ibn Hazm, 'Ali ibn Ahmad. *Jamharat Ansab al-'Arab*, ed. 'Abd al-Salam Muhammad Harun. Cairo: Dar al-Ma'arif, 1962, pp. 7–9.
 124. Ibn 'Abd al-Barr, Yusuf ibn 'Abd Allah. *Al-Inbah 'ala Qaba'il al-Ruwat*, ed. Ibrahim al-Abyari. Beirut: Dar al-Kitab al-'Arabi, 1985, pp. 17 and 28.
