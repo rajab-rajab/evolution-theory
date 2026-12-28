@@ -18,7 +18,7 @@ The paper concludes that plant, animal and human cells share a common basic desi
 
 ### 1.1 What a cell is
 
-A **cell** is a tiny, enclosed compartment of living matter, surrounded by a thin membrane, containing water, proteins, DNA and many other molecules, and able to keep itself alive and reproduce. Most cells are far too small to see with the naked eye. A typical human cell is about 10 to 20 micrometres across (a micrometre is one-thousandth of a millimetre), so about 50 to 100 of them would fit side by side across the full stop at the end of this sentence.
+A **cell** is a tiny, enclosed compartment of living matter, surrounded by a thin membrane, containing water, proteins, DNA and many other molecules, and able to keep itself alive and reproduce. Most cells are far too small to see with the naked eye. A typical human cell is about 10 to 20 micrometres across (a micrometre is one-thousandth of a millimetre), so about 20 to 50 of them would fit side by side across the full stop at the end of this sentence.
 
 ### 1.2 The cell theory
 
@@ -51,7 +51,7 @@ This paper covers the history of cell biology (Section 2), the chemistry of cell
 
 ### 2.1 Lenses and the first microscopes
 
-The study of cells depended on lenses. The Arab scientist **Ibn al-Haytham** (about 965 to 1040), in his *Kitab al-Manazir* (Book of Optics), studied how light is bent by curved glass and laid foundations for the science of optics (Sabra, 1989). Spectacles were in use in Europe by the late 13th century, and around 1600 Dutch spectacle-makers combined lenses to make the first telescopes and compound microscopes.
+The study of cells depended on lenses. The Arab scientist **Ibn al-Haytham** (about 965 to 1040), in his *Kitab al-Manazir* (Book of Optics), studied light and vision (Sabra, 1989) and, in its seventh book, how light bends as it passes into glass and water (Smith, 2010), and laid foundations for the science of optics. Spectacles were in use in Europe by the late 13th century, and around 1600 Dutch spectacle-makers combined lenses to make the first telescopes and compound microscopes.
 
 ### 2.2 Hooke and Leeuwenhoek
 
@@ -140,7 +140,7 @@ When water enters the vacuole, it presses the cell against its wall, producing *
 - Most plant cells have **no centrioles**; they organise their microtubules in other ways.
 - When a plant cell divides, a new wall called the **cell plate** grows across the middle of the cell from the inside outwards.
 - Plants store energy as **starch**, not glycogen.
-- Many plant cells remain able to divide and even to grow into a whole new plant. In 1958 **Frederick Steward** grew complete carrot plants from single root cells (Steward et al., 1958). This ability is called **totipotency**, and it is the basis of plant tissue culture.
+- Many plant cells remain able to divide and even to grow into a whole new plant. In 1958 **Frederick Steward** grew complete carrot plants from cultured root cells floating freely in liquid (Steward et al., 1958), and in 1965 whole tobacco plants were raised from single, isolated cells (Vasil and Hildebrandt, 1965). This ability is called **totipotency**, and it is the basis of plant tissue culture.
 
 ### 5.5 Types of plant cell
 
@@ -201,7 +201,7 @@ Human cells are animal cells. They have the same organelles and work in the same
 
 ### 7.2 How many cells?
 
-An adult human body contains about **30 trillion** (3 × 10^13) human cells (Sender et al., 2016; Bianconi et al., 2013). By number, about 84 percent of them are **red blood cells**. The body also carries about **38 trillion bacteria**, mostly in the large intestine, roughly as many as its own cells, not ten times as many, as was once claimed (Sender et al., 2016). Every day the body replaces about **330 billion** cells, mostly red blood cells and cells lining the gut (Sender and Milo, 2021).
+An adult human body contains about **30 trillion** (3 × 10^13) human cells (Sender et al., 2016); an earlier estimate was about 37 trillion (Bianconi et al., 2013). By number, about 84 percent of them are **red blood cells**. The body also carries about **38 trillion bacteria**, mostly in the large intestine, roughly as many as its own cells, not ten times as many, as was once claimed (Sender et al., 2016). Every day the body replaces about **330 billion** cells, mostly red blood cells and cells lining the gut (Sender and Milo, 2021).
 
 ### 7.3 More than 200 types
 
@@ -224,7 +224,7 @@ All the cells of a person come from a single fertilised egg, yet they develop in
 
 ### 7.4 The human genome in each cell
 
-Almost every human cell with a nucleus contains a full copy of the **human genome**: about **3.1 billion** base pairs of DNA, divided into **46 chromosomes** (23 pairs), with about **20,000** genes that code for proteins (International Human Genome Sequencing Consortium, 2001; Nurk et al., 2022). Stretched out, the DNA in one cell would be about **2 metres** long, yet it is folded into a nucleus about 6 micrometres across. Each mitochondrion also contains a small circle of its own DNA, 16,569 base pairs long, inherited only from the mother (Anderson et al., 1981).
+Almost every human cell with a nucleus contains two copies of the **human genome**, one from each parent, carried on **46 chromosomes** (23 pairs). Each copy has about **3.1 billion** base pairs of DNA, with about **20,000** genes that code for proteins (International Human Genome Sequencing Consortium, 2001; Nurk et al., 2022). Stretched out, the DNA in one cell would be about **2 metres** long, yet it is folded into a nucleus about 6 micrometres across. Each mitochondrion also contains a small circle of its own DNA, 16,569 base pairs long (Anderson et al., 1981), inherited only from the mother.
 
 The brain contains about **86 billion** neurons (Azevedo et al., 2009), and roughly as many supporting cells. Each neuron may connect to thousands of others, which allows the brain to process information.
 
@@ -286,7 +286,7 @@ Cells reproduce by dividing. A dividing cell passes through a regular **cell cyc
 
 ### 10.4 Limits on division
 
-Human cells grown in the laboratory divide only about 40 to 60 times before they stop, the **Hayflick limit** (Hayflick and Moorhead, 1961). One reason is that the protective caps at the ends of chromosomes, called **telomeres**, become shorter with each division. The enzyme **telomerase**, which rebuilds them, is active in stem cells and in most cancer cells (Greider and Blackburn, 1985). Many plant cells, in growing tips called **meristems**, keep dividing throughout the life of the plant, which is why some trees live for thousands of years.
+Human cells grown in the laboratory divide only about 40 to 60 times before they stop, the **Hayflick limit** (Hayflick and Moorhead, 1961). One reason is that the protective caps at the ends of chromosomes, called **telomeres**, become shorter with each division. The enzyme **telomerase**, which rebuilds them, was discovered in a single-celled organism, *Tetrahymena* (Greider and Blackburn, 1985). In humans it is active in embryonic stem cells (Thomson et al., 1998) and in most cancers, but not in most ordinary body tissues (Kim et al., 1994). Many plant cells, in growing tips called **meristems**, keep dividing throughout the life of the plant, which is why some trees live for thousands of years.
 
 ## 11. FROM DNA TO SPECIALISED CELLS
 
@@ -296,7 +296,7 @@ The structure of DNA as a double helix was discovered in 1953 (Watson and Crick,
 
 ### 11.2 Can specialised cells go back?
 
-Experiments showed that specialisation does not destroy genes. In 1962 **John Gurdon** transferred the nucleus of a frog's gut cell into an egg whose own nucleus had been removed, and obtained tadpoles (Gurdon, 1962). In 1996 the sheep **Dolly** was cloned in the same way from an adult cell (Wilmut et al., 1997). Plant cells can do this much more easily, as Steward's carrots showed.
+Experiments showed that specialisation does not destroy genes. In 1962 **John Gurdon** transferred the nucleus of a tadpole's gut cell into a frog's egg whose own nucleus had been removed, and obtained tadpoles (Gurdon, 1962). In 1996 the sheep **Dolly** was cloned in the same way from an adult cell (Wilmut et al., 1997). Plant cells can do this much more easily, as Steward's carrots showed.
 
 ### 11.3 Stem cells
 
@@ -323,7 +323,7 @@ Virchow taught that disease is cell disease, and modern medicine has confirmed i
 
 - **Cancer** occurs when cells escape the controls on growth and division, usually because of mutations in several genes. Cancer cells divide without limit, avoid apoptosis, attract a blood supply and can invade other tissues; these "hallmarks of cancer" were set out by Hanahan and Weinberg (2000, 2011).
 - **Sickle cell anaemia** is caused by a change in a single letter of the gene for haemoglobin. In 1949 **Linus Pauling** and colleagues showed that the haemoglobin of patients was chemically different, making it the first disease explained at the level of a molecule (Pauling et al., 1949). The red cells become curved and stiff and block small blood vessels.
-- **Thalassaemia** is a group of inherited disorders in which the body makes too little haemoglobin. Beta-thalassaemia is common in Pakistan, where about 5 to 7 percent of people are estimated to carry a thalassaemia gene. When two carriers have children, each child has a one-in-four chance of having the severe form. Screening before marriage helps families make informed decisions.
+- **Thalassaemia** is a group of inherited disorders in which the body makes too little haemoglobin. Beta-thalassaemia is common in Pakistan, where about 5 to 7 percent of people are estimated to carry a thalassaemia gene; a small study of 181 people found 5.5 percent (Ali et al., 2012). When two carriers have children, each child has a one-in-four chance of having the severe form. Screening before marriage helps families make informed decisions.
 - **Mitochondrial diseases** arise from faults in the DNA of mitochondria or in nuclear genes needed by them, and often affect energy-hungry organs such as the brain and muscles.
 - **Viruses** are not cells. They cannot reproduce by themselves, but they enter cells and use the cell's machinery to make copies of themselves.
 
@@ -427,9 +427,9 @@ The differences between plant, animal and human cells are real, but they are var
 | 1949 | Sickle cell anaemia shown to be a molecular disease |
 | 1951 | HeLa cells grown from Henrietta Lacks |
 | 1953 | The double helix structure of DNA |
-| 1958 | Steward grows carrot plants from single cells |
+| 1958 | Steward grows carrot plants from cultured cells |
 | 1961 | The Hayflick limit; Mitchell's chemiosmotic theory |
-| 1962 | Gurdon clones frogs from specialised cells |
+| 1962 | Gurdon raises tadpoles from the nuclei of gut cells |
 | 1967 | Margulis develops the endosymbiosis theory |
 | 1972 | The fluid mosaic model of membranes; apoptosis named |
 | 1974 | Nobel Prize for Claude, de Duve and Palade |
@@ -473,79 +473,83 @@ The differences between plant, animal and human cells are real, but they are var
 ### History of cell biology
 
 1. Sabra, A. I. (trans.) (1989). *The Optics of Ibn al-Haytham, Books I–III: On Direct Vision*. London: Warburg Institute.
-2. Hooke, R. (1665). *Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses*. London: Royal Society.
-3. Dobell, C. (1932). *Antony van Leeuwenhoek and His "Little Animals"*. London: John Bale, Sons and Danielsson.
-4. Brown, R. (1833). On the organs and mode of fecundation in Orchideae and Asclepiadeae. *Transactions of the Linnean Society of London*, 16, 685–745.
-5. Schleiden, M. J. (1838). Beiträge zur Phytogenesis. *Archiv für Anatomie, Physiologie und wissenschaftliche Medicin*, 137–176.
-6. Schwann, T. (1839). *Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen*. Berlin: Sander.
-7. Virchow, R. (1858). *Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre*. Berlin: Hirschwald.
-8. Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: Vogel.
-9. Harris, H. (1999). *The Birth of the Cell*. New Haven: Yale University Press.
+2. Smith, A. M. (2010). *Alhacen on Refraction: A Critical Edition, with English Translation and Commentary, of Book 7 of Alhacen's De Aspectibus*. Philadelphia: American Philosophical Society.
+3. Hooke, R. (1665). *Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses*. London: Royal Society.
+4. Dobell, C. (1932). *Antony van Leeuwenhoek and His "Little Animals"*. London: John Bale, Sons and Danielsson.
+5. Brown, R. (1833). On the organs and mode of fecundation in Orchideae and Asclepiadeae. *Transactions of the Linnean Society of London*, 16, 685–745.
+6. Schleiden, M. J. (1838). Beiträge zur Phytogenesis. *Archiv für Anatomie, Physiologie und wissenschaftliche Medicin*, 137–176.
+7. Schwann, T. (1839). *Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen*. Berlin: Sander.
+8. Virchow, R. (1858). *Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre*. Berlin: Hirschwald.
+9. Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: Vogel.
+10. Harris, H. (1999). *The Birth of the Cell*. New Haven: Yale University Press.
 
 ### Cell structure and function
 
-10. Singer, S. J. and Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. *Science*, 175, 720–731.
-11. Palade, G. (1975). Intracellular aspects of the process of protein synthesis. *Science*, 189, 347–358.
-12. de Duve, C. (1975). Exploring cells with a centrifuge. *Science*, 189, 186–194.
-13. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
-14. Alberts, B. et al. (2022). *Molecular Biology of the Cell*. 7th edition. New York: W. W. Norton.
-15. Lodish, H. et al. (2021). *Molecular Cell Biology*. 9th edition. New York: W. H. Freeman.
+11. Singer, S. J. and Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. *Science*, 175, 720–731.
+12. Palade, G. (1975). Intracellular aspects of the process of protein secretion. *Science*, 189, 347–358. (Title corrected in *Science*, 189, 867.)
+13. de Duve, C. (1975). Exploring cells with a centrifuge. *Science*, 189, 186–194.
+14. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
+15. Alberts, B. et al. (2022). *Molecular Biology of the Cell*. 7th edition. New York: W. W. Norton.
+16. Lodish, H. et al. (2021). *Molecular Cell Biology*. 9th edition. New York: W. H. Freeman.
 
 ### Plant cells
 
-16. Taiz, L., Zeiger, E., Møller, I. M. and Murphy, A. (2015). *Plant Physiology and Development*. 6th edition. Sunderland: Sinauer.
-17. Buchanan, B. B., Gruissem, W. and Jones, R. L. (eds.) (2015). *Biochemistry and Molecular Biology of Plants*. 2nd edition. Chichester: Wiley-Blackwell.
-18. Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. II. Organization in cultures grown from freely suspended cells. *American Journal of Botany*, 45, 705–708.
-19. Cosgrove, D. J. (2005). Growth of the plant cell wall. *Nature Reviews Molecular Cell Biology*, 6, 850–861.
-20. Lucas, W. J. and Lee, J.-Y. (2004). Plasmodesmata as a supracellular control network in plants. *Nature Reviews Molecular Cell Biology*, 5, 712–726.
+17. Taiz, L., Zeiger, E., Møller, I. M. and Murphy, A. (2015). *Plant Physiology and Development*. 6th edition. Sunderland: Sinauer.
+18. Buchanan, B. B., Gruissem, W. and Jones, R. L. (eds.) (2015). *Biochemistry and Molecular Biology of Plants*. 2nd edition. Chichester: Wiley-Blackwell.
+19. Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. II. Organization in cultures grown from freely suspended cells. *American Journal of Botany*, 45, 705–708.
+20. Vasil, V. and Hildebrandt, A. C. (1965). Differentiation of tobacco plants from single, isolated cells in microcultures. *Science*, 150, 889–892.
+21. Cosgrove, D. J. (2005). Growth of the plant cell wall. *Nature Reviews Molecular Cell Biology*, 6, 850–861.
+22. Lucas, W. J. and Lee, J.-Y. (2004). Plasmodesmata as a supracellular control network in plants. *Nature Reviews Molecular Cell Biology*, 5, 712–726.
 
 ### Human cells
 
-21. Bianconi, E. et al. (2013). An estimation of the number of cells in the human body. *Annals of Human Biology*, 40, 463–471.
-22. Sender, R., Fuchs, S. and Milo, R. (2016). Revised estimates for the number of human and bacteria cells in the body. *PLoS Biology*, 14, e1002533.
-23. Sender, R. and Milo, R. (2021). The distribution of cellular turnover in the human body. *Nature Medicine*, 27, 45–48.
-24. Regev, A. et al. (2017). The Human Cell Atlas. *eLife*, 6, e27041.
-25. Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. *Journal of Comparative Neurology*, 513, 532–541.
-26. International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. *Nature*, 409, 860–921.
-27. Nurk, S. et al. (2022). The complete sequence of a human genome. *Science*, 376, 44–53.
-28. Anderson, S. et al. (1981). Sequence and organization of the human mitochondrial genome. *Nature*, 290, 457–465.
+23. Bianconi, E. et al. (2013). An estimation of the number of cells in the human body. *Annals of Human Biology*, 40, 463–471.
+24. Sender, R., Fuchs, S. and Milo, R. (2016). Revised estimates for the number of human and bacteria cells in the body. *PLoS Biology*, 14, e1002533.
+25. Sender, R. and Milo, R. (2021). The distribution of cellular turnover in the human body. *Nature Medicine*, 27, 45–48.
+26. Regev, A. et al. (2017). The Human Cell Atlas. *eLife*, 6, e27041.
+27. Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. *Journal of Comparative Neurology*, 513, 532–541.
+28. International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. *Nature*, 409, 860–921.
+29. Nurk, S. et al. (2022). The complete sequence of a human genome. *Science*, 376, 44–53.
+30. Anderson, S. et al. (1981). Sequence and organization of the human mitochondrial genome. *Nature*, 290, 457–465.
 
 ### DNA, division and specialisation
 
-29. Watson, J. D. and Crick, F. H. C. (1953). Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. *Nature*, 171, 737–738.
-30. Crick, F. (1970). Central dogma of molecular biology. *Nature*, 227, 561–563.
-31. Hayflick, L. and Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
-32. Greider, C. W. and Blackburn, E. H. (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. *Cell*, 43, 405–413.
-33. Nurse, P. (2000). A long twentieth century of the cell cycle and beyond. *Cell*, 100, 71–78.
-34. Gurdon, J. B. (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. *Journal of Embryology and Experimental Morphology*, 10, 622–640.
-35. Wilmut, I. et al. (1997). Viable offspring derived from fetal and adult mammalian cells. *Nature*, 385, 810–813.
-36. Thomson, J. A. et al. (1998). Embryonic stem cell lines derived from human blastocysts. *Science*, 282, 1145–1147.
-37. Takahashi, K. and Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126, 663–676.
-38. Takahashi, K. et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. *Cell*, 131, 861–872.
+31. Watson, J. D. and Crick, F. H. C. (1953). Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. *Nature*, 171, 737–738.
+32. Crick, F. (1970). Central dogma of molecular biology. *Nature*, 227, 561–563.
+33. Hayflick, L. and Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
+34. Greider, C. W. and Blackburn, E. H. (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. *Cell*, 43, 405–413.
+35. Kim, N. W. et al. (1994). Specific association of human telomerase activity with immortal cells and cancer. *Science*, 266, 2011–2015.
+36. Nurse, P. (2000). A long twentieth century of the cell cycle and beyond. *Cell*, 100, 71–78.
+37. Gurdon, J. B. (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. *Journal of Embryology and Experimental Morphology*, 10, 622–640.
+38. Wilmut, I. et al. (1997). Viable offspring derived from fetal and adult mammalian cells. *Nature*, 385, 810–813.
+39. Thomson, J. A. et al. (1998). Embryonic stem cell lines derived from human blastocysts. *Science*, 282, 1145–1147.
+40. Takahashi, K. and Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126, 663–676.
+41. Takahashi, K. et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. *Cell*, 131, 861–872.
 
 ### Cell death and disease
 
-39. Kerr, J. F. R., Wyllie, A. H. and Currie, A. R. (1972). Apoptosis: A basic biological phenomenon with wide-ranging implications in tissue kinetics. *British Journal of Cancer*, 26, 239–257.
-40. Pauling, L., Itano, H. A., Singer, S. J. and Wells, I. C. (1949). Sickle cell anemia, a molecular disease. *Science*, 110, 543–548.
-41. Hanahan, D. and Weinberg, R. A. (2000). The hallmarks of cancer. *Cell*, 100, 57–70.
-42. Hanahan, D. and Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell*, 144, 646–674.
-43. Weatherall, D. J. and Clegg, J. B. (2001). *The Thalassaemia Syndromes*. 4th edition. Oxford: Blackwell Science.
-44. Skloot, R. (2010). *The Immortal Life of Henrietta Lacks*. New York: Crown.
+42. Kerr, J. F. R., Wyllie, A. H. and Currie, A. R. (1972). Apoptosis: A basic biological phenomenon with wide-ranging implications in tissue kinetics. *British Journal of Cancer*, 26, 239–257.
+43. Pauling, L., Itano, H. A., Singer, S. J. and Wells, I. C. (1949). Sickle cell anemia, a molecular disease. *Science*, 110, 543–548.
+44. Hanahan, D. and Weinberg, R. A. (2000). The hallmarks of cancer. *Cell*, 100, 57–70.
+45. Hanahan, D. and Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell*, 144, 646–674.
+46. Weatherall, D. J. and Clegg, J. B. (2001). *The Thalassaemia Syndromes*. 4th edition. Oxford: Blackwell Science.
+47. Ali, N. et al. (2012). Carrier detection for beta-thalassemia trait in general Pakistani population: a way forward. *Hematology*, 17, 237–240.
+48. Skloot, R. (2010). *The Immortal Life of Henrietta Lacks*. New York: Crown.
 
 ### Evolution of cells
 
-45. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
-46. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
-47. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
-48. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.
+49. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
+50. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
+51. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
+52. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.
 
 ### Methods
 
-49. Chalfie, M. et al. (1994). Green fluorescent protein as a marker for gene expression. *Science*, 263, 802–805.
-50. Ruska, E. (1987). The development of the electron microscope and of electron microscopy (Nobel lecture). *Reviews of Modern Physics*, 59, 627–638.
+53. Chalfie, M. et al. (1994). Green fluorescent protein as a marker for gene expression. *Science*, 263, 802–805.
+54. Ruska, E. (1987). The development of the electron microscope and of electron microscopy (Nobel lecture). *Reviews of Modern Physics*, 59, 627–638.
 
 ### Books
 
-51. Lane, N. (2015). *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. New York: W. W. Norton.
-52. Mukherjee, S. (2022). *The Song of the Cell: An Exploration of Medicine and the New Human*. New York: Scribner.
-53. Nurse, P. (2020). *What Is Life? Understand Biology in Five Steps*. Oxford: David Fickling Books.
+55. Lane, N. (2015). *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. New York: W. W. Norton.
+56. Mukherjee, S. (2022). *The Song of the Cell: An Exploration of Medicine and the New Human*. New York: Scribner.
+57. Nurse, P. (2020). *What Is Life? Understand Biology in Five Steps*. Oxford: David Fickling Books.

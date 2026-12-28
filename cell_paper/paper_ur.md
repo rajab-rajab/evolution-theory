@@ -18,7 +18,7 @@
 
 ### 1.1 خلیہ کیا ہے
 
-**خلیہ** زندہ مادے کا ایک ننھا، بند خانہ ہے، جو ایک پتلی جھلی سے گھرا ہوتا ہے، جس میں پانی، پروٹین، ڈی این اے اور بہت سے دوسرے سالمات ہوتے ہیں، اور جو خود کو زندہ رکھنے اور اپنی نسل بڑھانے کے قابل ہوتا ہے۔ زیادہ تر خلیے آنکھ سے دیکھنے کے لیے بہت چھوٹے ہیں۔ ایک عام انسانی خلیہ تقریباً 10 سے 20 مائیکرومیٹر چوڑا ہوتا ہے (ایک مائیکرومیٹر ملی میٹر کا ہزارواں حصہ ہے)، اس لیے اس جملے کے آخر میں لگے نقطے کے پار ان میں سے تقریباً 50 سے 100 ساتھ ساتھ سما جائیں گے۔
+**خلیہ** زندہ مادے کا ایک ننھا، بند خانہ ہے، جو ایک پتلی جھلی سے گھرا ہوتا ہے، جس میں پانی، پروٹین، ڈی این اے اور بہت سے دوسرے سالمات ہوتے ہیں، اور جو خود کو زندہ رکھنے اور اپنی نسل بڑھانے کے قابل ہوتا ہے۔ زیادہ تر خلیے آنکھ سے دیکھنے کے لیے بہت چھوٹے ہیں۔ ایک عام انسانی خلیہ تقریباً 10 سے 20 مائیکرومیٹر چوڑا ہوتا ہے (ایک مائیکرومیٹر ملی میٹر کا ہزارواں حصہ ہے)، اس لیے اس جملے کے آخر میں لگے نقطے کے پار ان میں سے تقریباً 20 سے 50 ساتھ ساتھ سما جائیں گے۔
 
 ### 1.2 خلوی نظریہ
 
@@ -51,7 +51,7 @@
 
 ### 2.1 عدسے اور پہلی خوردبینیں
 
-خلیوں کا مطالعہ عدسوں پر منحصر تھا۔ عرب سائنسدان **ابن الہیثم** (تقریباً 965 تا 1040) نے اپنی *کتاب المناظر* میں مطالعہ کیا کہ خمیدہ شیشہ روشنی کو کیسے موڑتا ہے، اور علمِ بصریات کی بنیادیں رکھیں (Sabra, 1989)۔ تیرہویں صدی کے آخر تک یورپ میں عینکیں استعمال ہو رہی تھیں، اور 1600 کے لگ بھگ ہالینڈ کے عینک سازوں نے عدسوں کو ملا کر پہلی دوربینیں اور مرکب خوردبینیں بنائیں۔
+خلیوں کا مطالعہ عدسوں پر منحصر تھا۔ عرب سائنسدان **ابن الہیثم** (تقریباً 965 تا 1040) نے اپنی *کتاب المناظر* میں روشنی اور بصارت کا مطالعہ کیا (Sabra, 1989)، اور اس کی ساتویں کتاب میں یہ کہ شیشے اور پانی میں داخل ہوتے ہوئے روشنی کیسے مڑتی ہے (Smith, 2010)، اور یوں علمِ بصریات کی بنیادیں رکھیں۔ تیرہویں صدی کے آخر تک یورپ میں عینکیں استعمال ہو رہی تھیں، اور 1600 کے لگ بھگ ہالینڈ کے عینک سازوں نے عدسوں کو ملا کر پہلی دوربینیں اور مرکب خوردبینیں بنائیں۔
 
 ### 2.2 ہُک اور لیوون ہُک
 
@@ -140,7 +140,7 @@
 - زیادہ تر نباتی خلیوں میں **سینٹریول نہیں** ہوتے؛ وہ اپنی خرد نالیوں کو دوسرے طریقوں سے منظم کرتے ہیں۔
 - جب نباتی خلیہ تقسیم ہوتا ہے تو **خلوی پلیٹ** نامی ایک نئی دیوار خلیے کے بیچ میں اندر سے باہر کی طرف بنتی ہے۔
 - پودے توانائی **نشاستے** کی صورت ذخیرہ کرتے ہیں، گلائیکوجن کی صورت نہیں۔
-- بہت سے نباتی خلیے تقسیم ہونے اور حتیٰ کہ پورا نیا پودا بننے کی صلاحیت رکھتے ہیں۔ 1958 میں **فریڈرک اسٹیورڈ** نے جڑ کے اکیلے خلیوں سے گاجر کے مکمل پودے اگائے (Steward et al., 1958)۔ اس صلاحیت کو **کُل قوتی** (totipotency) کہتے ہیں، اور یہ نباتی بافتی پرورش (tissue culture) کی بنیاد ہے۔
+- بہت سے نباتی خلیے تقسیم ہونے اور حتیٰ کہ پورا نیا پودا بننے کی صلاحیت رکھتے ہیں۔ 1958 میں **فریڈرک اسٹیورڈ** نے مائع میں آزاد تیرتے ہوئے جڑ کے پرورش یافتہ خلیوں سے گاجر کے مکمل پودے اگائے (Steward et al., 1958)، اور 1965 میں ایک ایک الگ کیے گئے خلیے سے تمباکو کے پورے پودے اگائے گئے (Vasil and Hildebrandt, 1965)۔ اس صلاحیت کو **کُل قوتی** (totipotency) کہتے ہیں، اور یہ نباتی بافتی پرورش (tissue culture) کی بنیاد ہے۔
 
 ### 5.5 نباتی خلیوں کی اقسام
 
@@ -201,7 +201,7 @@
 
 ### 7.2 کتنے خلیے؟
 
-ایک بالغ انسانی جسم میں تقریباً **30 ٹریلین** (یعنی 300 کھرب) انسانی خلیے ہیں (Sender et al., 2016; Bianconi et al., 2013)۔ تعداد کے لحاظ سے ان میں سے تقریباً 84 فیصد **خون کے سرخ خلیے** ہیں۔ جسم میں تقریباً **38 ٹریلین بیکٹیریا** بھی ہیں، زیادہ تر بڑی آنت میں، یعنی تقریباً اتنے ہی جتنے اس کے اپنے خلیے، دس گنا نہیں جیسا کہ کبھی دعویٰ کیا جاتا تھا (Sender et al., 2016)۔ جسم ہر روز تقریباً **330 ارب** خلیے بدلتا ہے، زیادہ تر خون کے سرخ خلیے اور آنت کی اندرونی سطح کے خلیے (Sender and Milo, 2021)۔
+ایک بالغ انسانی جسم میں تقریباً **30 ٹریلین** (یعنی 300 کھرب) انسانی خلیے ہیں (Sender et al., 2016)؛ اس سے پہلے کا ایک اندازہ تقریباً 37 ٹریلین تھا (Bianconi et al., 2013)۔ تعداد کے لحاظ سے ان میں سے تقریباً 84 فیصد **خون کے سرخ خلیے** ہیں۔ جسم میں تقریباً **38 ٹریلین بیکٹیریا** بھی ہیں، زیادہ تر بڑی آنت میں، یعنی تقریباً اتنے ہی جتنے اس کے اپنے خلیے، دس گنا نہیں جیسا کہ کبھی دعویٰ کیا جاتا تھا (Sender et al., 2016)۔ جسم ہر روز تقریباً **330 ارب** خلیے بدلتا ہے، زیادہ تر خون کے سرخ خلیے اور آنت کی اندرونی سطح کے خلیے (Sender and Milo, 2021)۔
 
 ### 7.3 200 سے زیادہ اقسام
 
@@ -224,7 +224,7 @@
 
 ### 7.4 ہر خلیے میں انسانی جینوم
 
-مرکزے والے تقریباً ہر انسانی خلیے میں **انسانی جینوم** کی ایک مکمل نقل ہوتی ہے: ڈی این اے کے تقریباً **3.1 ارب** بیس جوڑے، **46 کروموسوم** (23 جوڑوں) میں تقسیم، اور تقریباً **20,000** جین جو پروٹین بناتے ہیں (International Human Genome Sequencing Consortium, 2001; Nurk et al., 2022)۔ پھیلا دیا جائے تو ایک خلیے کا ڈی این اے تقریباً **2 میٹر** لمبا ہو گا، پھر بھی یہ تقریباً 6 مائیکرومیٹر چوڑے مرکزے میں تہہ کیا ہوا ہوتا ہے۔ ہر مائٹوکونڈریا میں بھی اپنے ڈی این اے کا ایک چھوٹا دائرہ ہوتا ہے، جو 16,569 بیس جوڑے لمبا ہے اور صرف ماں سے وراثت میں ملتا ہے (Anderson et al., 1981)۔
+مرکزے والے تقریباً ہر انسانی خلیے میں **انسانی جینوم** کی دو نقلیں ہوتی ہیں، ایک ماں سے اور ایک باپ سے، جو **46 کروموسوم** (23 جوڑوں) پر ہوتی ہیں۔ ہر نقل میں ڈی این اے کے تقریباً **3.1 ارب** بیس جوڑے ہوتے ہیں، اور تقریباً **20,000** جین جو پروٹین بناتے ہیں (International Human Genome Sequencing Consortium, 2001; Nurk et al., 2022)۔ پھیلا دیا جائے تو ایک خلیے کا ڈی این اے تقریباً **2 میٹر** لمبا ہو گا، پھر بھی یہ تقریباً 6 مائیکرومیٹر چوڑے مرکزے میں تہہ کیا ہوا ہوتا ہے۔ ہر مائٹوکونڈریا میں بھی اپنے ڈی این اے کا ایک چھوٹا دائرہ ہوتا ہے، جو 16,569 بیس جوڑے لمبا ہے (Anderson et al., 1981) اور صرف ماں سے وراثت میں ملتا ہے۔
 
 دماغ میں تقریباً **86 ارب** نیورون ہیں (Azevedo et al., 2009)، اور تقریباً اتنے ہی معاون خلیے۔ ہر نیورون ہزاروں دوسرے نیورونز سے جڑ سکتا ہے، جس سے دماغ معلومات پر عمل کر پاتا ہے۔
 
@@ -286,7 +286,7 @@
 
 ### 10.4 تقسیم کی حدیں
 
-تجربہ گاہ میں پرورش پانے والے انسانی خلیے رکنے سے پہلے صرف تقریباً 40 سے 60 بار تقسیم ہوتے ہیں، جسے **ہیفلک حد** کہتے ہیں (Hayflick and Moorhead, 1961)۔ ایک وجہ یہ ہے کہ کروموسوم کے سروں پر لگے حفاظتی ڈھکن، جنہیں **ٹیلومیر** کہتے ہیں، ہر تقسیم کے ساتھ چھوٹے ہوتے جاتے ہیں۔ **ٹیلومیریز** نامی خامرہ، جو انہیں دوبارہ بناتا ہے، تنے خلیوں اور زیادہ تر سرطانی خلیوں میں فعال ہوتا ہے (Greider and Blackburn, 1985)۔ بہت سے نباتی خلیے، بڑھتے ہوئے سروں میں جنہیں **مولّد بافت** (meristems) کہتے ہیں، پودے کی پوری زندگی تقسیم ہوتے رہتے ہیں، اسی لیے کچھ درخت ہزاروں سال جیتے ہیں۔
+تجربہ گاہ میں پرورش پانے والے انسانی خلیے رکنے سے پہلے صرف تقریباً 40 سے 60 بار تقسیم ہوتے ہیں، جسے **ہیفلک حد** کہتے ہیں (Hayflick and Moorhead, 1961)۔ ایک وجہ یہ ہے کہ کروموسوم کے سروں پر لگے حفاظتی ڈھکن، جنہیں **ٹیلومیر** کہتے ہیں، ہر تقسیم کے ساتھ چھوٹے ہوتے جاتے ہیں۔ **ٹیلومیریز** نامی خامرہ، جو انہیں دوبارہ بناتا ہے، ایک یک خلوی جاندار *Tetrahymena* میں دریافت ہوا (Greider and Blackburn, 1985)۔ انسانوں میں یہ جنینی تنے خلیوں (Thomson et al., 1998) اور زیادہ تر سرطانوں میں فعال ہوتا ہے، مگر جسم کی زیادہ تر عام بافتوں میں نہیں (Kim et al., 1994)۔ بہت سے نباتی خلیے، بڑھتے ہوئے سروں میں جنہیں **مولّد بافت** (meristems) کہتے ہیں، پودے کی پوری زندگی تقسیم ہوتے رہتے ہیں، اسی لیے کچھ درخت ہزاروں سال جیتے ہیں۔
 
 ## 11۔ ڈی این اے سے مخصوص خلیوں تک
 
@@ -296,7 +296,7 @@
 
 ### 11.2 کیا مخصوص خلیے واپس جا سکتے ہیں؟
 
-تجربات نے دکھایا کہ تخصص جینز کو تباہ نہیں کرتا۔ 1962 میں **جان گرڈن** نے مینڈک کی آنت کے ایک خلیے کا مرکزہ ایک ایسے بیضے میں منتقل کیا جس کا اپنا مرکزہ نکال دیا گیا تھا، اور اس سے بچے (ٹیڈپول) حاصل کیے (Gurdon, 1962)۔ 1996 میں بھیڑ **ڈولی** کو اسی طرح ایک بالغ خلیے سے کلون کیا گیا (Wilmut et al., 1997)۔ نباتی خلیے یہ کام کہیں زیادہ آسانی سے کر سکتے ہیں، جیسا کہ اسٹیورڈ کی گاجروں نے دکھایا۔
+تجربات نے دکھایا کہ تخصص جینز کو تباہ نہیں کرتا۔ 1962 میں **جان گرڈن** نے ٹیڈپول کی آنت کے ایک خلیے کا مرکزہ مینڈک کے ایک ایسے بیضے میں منتقل کیا جس کا اپنا مرکزہ نکال دیا گیا تھا، اور اس سے بچے (ٹیڈپول) حاصل کیے (Gurdon, 1962)۔ 1996 میں بھیڑ **ڈولی** کو اسی طرح ایک بالغ خلیے سے کلون کیا گیا (Wilmut et al., 1997)۔ نباتی خلیے یہ کام کہیں زیادہ آسانی سے کر سکتے ہیں، جیسا کہ اسٹیورڈ کی گاجروں نے دکھایا۔
 
 ### 11.3 تنے خلیے
 
@@ -323,7 +323,7 @@
 
 - **سرطان** (کینسر) اس وقت ہوتا ہے جب خلیے نشوونما اور تقسیم کے ضوابط سے نکل جاتے ہیں، عموماً کئی جینز میں تغیرات کی وجہ سے۔ سرطانی خلیے بلا حد تقسیم ہوتے، اپوپٹوسس سے بچتے، خون کی فراہمی اپنی طرف کھینچتے اور دوسری بافتوں پر حملہ کر سکتے ہیں؛ "سرطان کی یہ پہچانیں" ہناہن اور وائن برگ نے بیان کیں (Hanahan and Weinberg, 2000, 2011)۔
 - **سکل سیل انیمیا** ہیموگلوبن کے جین میں صرف ایک حرف کی تبدیلی سے ہوتا ہے۔ 1949 میں **لائنس پالنگ** اور ساتھیوں نے دکھایا کہ مریضوں کا ہیموگلوبن کیمیائی طور پر مختلف ہے، اور یوں یہ پہلی بیماری بنی جس کی وضاحت ایک سالمے کی سطح پر ہوئی (Pauling et al., 1949)۔ سرخ خلیے خمیدہ اور سخت ہو کر چھوٹی خون کی نالیوں کو بند کر دیتے ہیں۔
-- **تھیلیسیمیا** موروثی خرابیوں کا ایک گروہ ہے جس میں جسم بہت کم ہیموگلوبن بناتا ہے۔ بیٹا تھیلیسیمیا پاکستان میں عام ہے، جہاں اندازاً 5 سے 7 فیصد لوگ تھیلیسیمیا کا جین رکھتے ہیں۔ جب دو حامل افراد کے بچے ہوں تو ہر بچے کو شدید قسم ہونے کا امکان چار میں سے ایک ہوتا ہے۔ شادی سے پہلے جانچ خاندانوں کو باخبر فیصلے کرنے میں مدد دیتی ہے۔
+- **تھیلیسیمیا** موروثی خرابیوں کا ایک گروہ ہے جس میں جسم بہت کم ہیموگلوبن بناتا ہے۔ بیٹا تھیلیسیمیا پاکستان میں عام ہے، جہاں اندازاً 5 سے 7 فیصد لوگ تھیلیسیمیا کا جین رکھتے ہیں؛ 181 افراد کے ایک چھوٹے مطالعے میں یہ شرح 5.5 فیصد نکلی (Ali et al., 2012)۔ جب دو حامل افراد کے بچے ہوں تو ہر بچے کو شدید قسم ہونے کا امکان چار میں سے ایک ہوتا ہے۔ شادی سے پہلے جانچ خاندانوں کو باخبر فیصلے کرنے میں مدد دیتی ہے۔
 - **مائٹوکونڈریائی بیماریاں** مائٹوکونڈریا کے ڈی این اے میں یا ان کے لیے ضروری مرکزی جینز میں خرابی سے پیدا ہوتی ہیں، اور اکثر دماغ اور عضلات جیسے زیادہ توانائی مانگنے والے اعضاء کو متاثر کرتی ہیں۔
 - **وائرس** خلیے نہیں ہیں۔ یہ خود سے نسل نہیں بڑھا سکتے، بلکہ خلیوں میں داخل ہو کر خلیے کی مشینری سے اپنی نقلیں بناتے ہیں۔
 
@@ -427,9 +427,9 @@
 | 1949 | سکل سیل انیمیا ایک سالماتی بیماری ثابت ہوتی ہے |
 | 1951 | ہینریٹا لیکس سے ہیلا خلیے پروان چڑھائے جاتے ہیں |
 | 1953 | ڈی این اے کی دوہرے پیچ دار ساخت |
-| 1958 | اسٹیورڈ اکیلے خلیوں سے گاجر کے پودے اگاتا ہے |
+| 1958 | اسٹیورڈ پرورش یافتہ خلیوں سے گاجر کے پودے اگاتا ہے |
 | 1961 | ہیفلک حد؛ مچل کا کیمیائی نفوذی نظریہ |
-| 1962 | گرڈن مخصوص خلیوں سے مینڈک کلون کرتا ہے |
+| 1962 | گرڈن آنت کے خلیوں کے مرکزوں سے ٹیڈپول حاصل کرتا ہے |
 | 1967 | مارگولس داخلی ہم زیستی کا نظریہ پیش کرتی ہیں |
 | 1972 | جھلیوں کا سیال موزائیک ماڈل؛ اپوپٹوسس کا نام رکھا جاتا ہے |
 | 1974 | کلاڈ، ڈی ڈوو اور پیلاڈ کو نوبل انعام |
@@ -475,79 +475,83 @@
 ### خلوی حیاتیات کی تاریخ
 
 1. Sabra, A. I. (trans.) (1989). *The Optics of Ibn al-Haytham, Books I–III: On Direct Vision*. London: Warburg Institute.
-2. Hooke, R. (1665). *Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses*. London: Royal Society.
-3. Dobell, C. (1932). *Antony van Leeuwenhoek and His "Little Animals"*. London: John Bale, Sons and Danielsson.
-4. Brown, R. (1833). On the organs and mode of fecundation in Orchideae and Asclepiadeae. *Transactions of the Linnean Society of London*, 16, 685–745.
-5. Schleiden, M. J. (1838). Beiträge zur Phytogenesis. *Archiv für Anatomie, Physiologie und wissenschaftliche Medicin*, 137–176.
-6. Schwann, T. (1839). *Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen*. Berlin: Sander.
-7. Virchow, R. (1858). *Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre*. Berlin: Hirschwald.
-8. Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: Vogel.
-9. Harris, H. (1999). *The Birth of the Cell*. New Haven: Yale University Press.
+2. Smith, A. M. (2010). *Alhacen on Refraction: A Critical Edition, with English Translation and Commentary, of Book 7 of Alhacen's De Aspectibus*. Philadelphia: American Philosophical Society.
+3. Hooke, R. (1665). *Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses*. London: Royal Society.
+4. Dobell, C. (1932). *Antony van Leeuwenhoek and His "Little Animals"*. London: John Bale, Sons and Danielsson.
+5. Brown, R. (1833). On the organs and mode of fecundation in Orchideae and Asclepiadeae. *Transactions of the Linnean Society of London*, 16, 685–745.
+6. Schleiden, M. J. (1838). Beiträge zur Phytogenesis. *Archiv für Anatomie, Physiologie und wissenschaftliche Medicin*, 137–176.
+7. Schwann, T. (1839). *Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen*. Berlin: Sander.
+8. Virchow, R. (1858). *Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre*. Berlin: Hirschwald.
+9. Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: Vogel.
+10. Harris, H. (1999). *The Birth of the Cell*. New Haven: Yale University Press.
 
 ### خلیے کی ساخت اور افعال
 
-10. Singer, S. J. and Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. *Science*, 175, 720–731.
-11. Palade, G. (1975). Intracellular aspects of the process of protein synthesis. *Science*, 189, 347–358.
-12. de Duve, C. (1975). Exploring cells with a centrifuge. *Science*, 189, 186–194.
-13. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
-14. Alberts, B. et al. (2022). *Molecular Biology of the Cell*. 7th edition. New York: W. W. Norton.
-15. Lodish, H. et al. (2021). *Molecular Cell Biology*. 9th edition. New York: W. H. Freeman.
+11. Singer, S. J. and Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. *Science*, 175, 720–731.
+12. Palade, G. (1975). Intracellular aspects of the process of protein secretion. *Science*, 189, 347–358. (Title corrected in *Science*, 189, 867.)
+13. de Duve, C. (1975). Exploring cells with a centrifuge. *Science*, 189, 186–194.
+14. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
+15. Alberts, B. et al. (2022). *Molecular Biology of the Cell*. 7th edition. New York: W. W. Norton.
+16. Lodish, H. et al. (2021). *Molecular Cell Biology*. 9th edition. New York: W. H. Freeman.
 
 ### نباتی خلیے
 
-16. Taiz, L., Zeiger, E., Møller, I. M. and Murphy, A. (2015). *Plant Physiology and Development*. 6th edition. Sunderland: Sinauer.
-17. Buchanan, B. B., Gruissem, W. and Jones, R. L. (eds.) (2015). *Biochemistry and Molecular Biology of Plants*. 2nd edition. Chichester: Wiley-Blackwell.
-18. Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. II. Organization in cultures grown from freely suspended cells. *American Journal of Botany*, 45, 705–708.
-19. Cosgrove, D. J. (2005). Growth of the plant cell wall. *Nature Reviews Molecular Cell Biology*, 6, 850–861.
-20. Lucas, W. J. and Lee, J.-Y. (2004). Plasmodesmata as a supracellular control network in plants. *Nature Reviews Molecular Cell Biology*, 5, 712–726.
+17. Taiz, L., Zeiger, E., Møller, I. M. and Murphy, A. (2015). *Plant Physiology and Development*. 6th edition. Sunderland: Sinauer.
+18. Buchanan, B. B., Gruissem, W. and Jones, R. L. (eds.) (2015). *Biochemistry and Molecular Biology of Plants*. 2nd edition. Chichester: Wiley-Blackwell.
+19. Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. II. Organization in cultures grown from freely suspended cells. *American Journal of Botany*, 45, 705–708.
+20. Vasil, V. and Hildebrandt, A. C. (1965). Differentiation of tobacco plants from single, isolated cells in microcultures. *Science*, 150, 889–892.
+21. Cosgrove, D. J. (2005). Growth of the plant cell wall. *Nature Reviews Molecular Cell Biology*, 6, 850–861.
+22. Lucas, W. J. and Lee, J.-Y. (2004). Plasmodesmata as a supracellular control network in plants. *Nature Reviews Molecular Cell Biology*, 5, 712–726.
 
 ### انسانی خلیے
 
-21. Bianconi, E. et al. (2013). An estimation of the number of cells in the human body. *Annals of Human Biology*, 40, 463–471.
-22. Sender, R., Fuchs, S. and Milo, R. (2016). Revised estimates for the number of human and bacteria cells in the body. *PLoS Biology*, 14, e1002533.
-23. Sender, R. and Milo, R. (2021). The distribution of cellular turnover in the human body. *Nature Medicine*, 27, 45–48.
-24. Regev, A. et al. (2017). The Human Cell Atlas. *eLife*, 6, e27041.
-25. Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. *Journal of Comparative Neurology*, 513, 532–541.
-26. International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. *Nature*, 409, 860–921.
-27. Nurk, S. et al. (2022). The complete sequence of a human genome. *Science*, 376, 44–53.
-28. Anderson, S. et al. (1981). Sequence and organization of the human mitochondrial genome. *Nature*, 290, 457–465.
+23. Bianconi, E. et al. (2013). An estimation of the number of cells in the human body. *Annals of Human Biology*, 40, 463–471.
+24. Sender, R., Fuchs, S. and Milo, R. (2016). Revised estimates for the number of human and bacteria cells in the body. *PLoS Biology*, 14, e1002533.
+25. Sender, R. and Milo, R. (2021). The distribution of cellular turnover in the human body. *Nature Medicine*, 27, 45–48.
+26. Regev, A. et al. (2017). The Human Cell Atlas. *eLife*, 6, e27041.
+27. Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. *Journal of Comparative Neurology*, 513, 532–541.
+28. International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. *Nature*, 409, 860–921.
+29. Nurk, S. et al. (2022). The complete sequence of a human genome. *Science*, 376, 44–53.
+30. Anderson, S. et al. (1981). Sequence and organization of the human mitochondrial genome. *Nature*, 290, 457–465.
 
 ### ڈی این اے، تقسیم اور تخصص
 
-29. Watson, J. D. and Crick, F. H. C. (1953). Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. *Nature*, 171, 737–738.
-30. Crick, F. (1970). Central dogma of molecular biology. *Nature*, 227, 561–563.
-31. Hayflick, L. and Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
-32. Greider, C. W. and Blackburn, E. H. (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. *Cell*, 43, 405–413.
-33. Nurse, P. (2000). A long twentieth century of the cell cycle and beyond. *Cell*, 100, 71–78.
-34. Gurdon, J. B. (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. *Journal of Embryology and Experimental Morphology*, 10, 622–640.
-35. Wilmut, I. et al. (1997). Viable offspring derived from fetal and adult mammalian cells. *Nature*, 385, 810–813.
-36. Thomson, J. A. et al. (1998). Embryonic stem cell lines derived from human blastocysts. *Science*, 282, 1145–1147.
-37. Takahashi, K. and Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126, 663–676.
-38. Takahashi, K. et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. *Cell*, 131, 861–872.
+31. Watson, J. D. and Crick, F. H. C. (1953). Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. *Nature*, 171, 737–738.
+32. Crick, F. (1970). Central dogma of molecular biology. *Nature*, 227, 561–563.
+33. Hayflick, L. and Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
+34. Greider, C. W. and Blackburn, E. H. (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. *Cell*, 43, 405–413.
+35. Kim, N. W. et al. (1994). Specific association of human telomerase activity with immortal cells and cancer. *Science*, 266, 2011–2015.
+36. Nurse, P. (2000). A long twentieth century of the cell cycle and beyond. *Cell*, 100, 71–78.
+37. Gurdon, J. B. (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. *Journal of Embryology and Experimental Morphology*, 10, 622–640.
+38. Wilmut, I. et al. (1997). Viable offspring derived from fetal and adult mammalian cells. *Nature*, 385, 810–813.
+39. Thomson, J. A. et al. (1998). Embryonic stem cell lines derived from human blastocysts. *Science*, 282, 1145–1147.
+40. Takahashi, K. and Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126, 663–676.
+41. Takahashi, K. et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. *Cell*, 131, 861–872.
 
 ### خلوی موت اور بیماری
 
-39. Kerr, J. F. R., Wyllie, A. H. and Currie, A. R. (1972). Apoptosis: A basic biological phenomenon with wide-ranging implications in tissue kinetics. *British Journal of Cancer*, 26, 239–257.
-40. Pauling, L., Itano, H. A., Singer, S. J. and Wells, I. C. (1949). Sickle cell anemia, a molecular disease. *Science*, 110, 543–548.
-41. Hanahan, D. and Weinberg, R. A. (2000). The hallmarks of cancer. *Cell*, 100, 57–70.
-42. Hanahan, D. and Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell*, 144, 646–674.
-43. Weatherall, D. J. and Clegg, J. B. (2001). *The Thalassaemia Syndromes*. 4th edition. Oxford: Blackwell Science.
-44. Skloot, R. (2010). *The Immortal Life of Henrietta Lacks*. New York: Crown.
+42. Kerr, J. F. R., Wyllie, A. H. and Currie, A. R. (1972). Apoptosis: A basic biological phenomenon with wide-ranging implications in tissue kinetics. *British Journal of Cancer*, 26, 239–257.
+43. Pauling, L., Itano, H. A., Singer, S. J. and Wells, I. C. (1949). Sickle cell anemia, a molecular disease. *Science*, 110, 543–548.
+44. Hanahan, D. and Weinberg, R. A. (2000). The hallmarks of cancer. *Cell*, 100, 57–70.
+45. Hanahan, D. and Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell*, 144, 646–674.
+46. Weatherall, D. J. and Clegg, J. B. (2001). *The Thalassaemia Syndromes*. 4th edition. Oxford: Blackwell Science.
+47. Ali, N. et al. (2012). Carrier detection for beta-thalassemia trait in general Pakistani population: a way forward. *Hematology*, 17, 237–240.
+48. Skloot, R. (2010). *The Immortal Life of Henrietta Lacks*. New York: Crown.
 
 ### خلیوں کا ارتقاء
 
-45. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
-46. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
-47. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
-48. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.
+49. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
+50. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
+51. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
+52. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.
 
 ### طریقے
 
-49. Chalfie, M. et al. (1994). Green fluorescent protein as a marker for gene expression. *Science*, 263, 802–805.
-50. Ruska, E. (1987). The development of the electron microscope and of electron microscopy (Nobel lecture). *Reviews of Modern Physics*, 59, 627–638.
+53. Chalfie, M. et al. (1994). Green fluorescent protein as a marker for gene expression. *Science*, 263, 802–805.
+54. Ruska, E. (1987). The development of the electron microscope and of electron microscopy (Nobel lecture). *Reviews of Modern Physics*, 59, 627–638.
 
 ### کتابیں
 
-51. Lane, N. (2015). *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. New York: W. W. Norton.
-52. Mukherjee, S. (2022). *The Song of the Cell: An Exploration of Medicine and the New Human*. New York: Scribner.
-53. Nurse, P. (2020). *What Is Life? Understand Biology in Five Steps*. Oxford: David Fickling Books.
+55. Lane, N. (2015). *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. New York: W. W. Norton.
+56. Mukherjee, S. (2022). *The Song of the Cell: An Exploration of Medicine and the New Human*. New York: Scribner.
+57. Nurse, P. (2020). *What Is Life? Understand Biology in Five Steps*. Oxford: David Fickling Books.

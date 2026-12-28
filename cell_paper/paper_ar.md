@@ -18,7 +18,7 @@
 
 ### 1.1 ما الخلية
 
-**الخلية** حيّز صغير مغلق من المادة الحية، يحيط به غشاء رقيق، ويحوي الماء والبروتينات والحمض النووي وجزيئات أخرى كثيرة، وهو قادر على إبقاء نفسه حياً والتكاثر. ومعظم الخلايا أصغر من أن تُرى بالعين المجردة. فالخلية البشرية النموذجية عرضها نحو 10 إلى 20 ميكرومتراً (والميكرومتر جزء من ألف من المليمتر)، فيتسع لنحو 50 إلى 100 منها جنباً إلى جنب عرضُ النقطة في آخر هذه الجملة.
+**الخلية** حيّز صغير مغلق من المادة الحية، يحيط به غشاء رقيق، ويحوي الماء والبروتينات والحمض النووي وجزيئات أخرى كثيرة، وهو قادر على إبقاء نفسه حياً والتكاثر. ومعظم الخلايا أصغر من أن تُرى بالعين المجردة. فالخلية البشرية النموذجية عرضها نحو 10 إلى 20 ميكرومتراً (والميكرومتر جزء من ألف من المليمتر)، فيتسع لنحو 20 إلى 50 منها جنباً إلى جنب عرضُ النقطة في آخر هذه الجملة.
 
 ### 1.2 النظرية الخلوية
 
@@ -51,7 +51,7 @@
 
 ### 2.1 العدسات وأولى المجاهر
 
-اعتمدت دراسة الخلايا على العدسات. فقد درس العالم العربي **ابن الهيثم** (نحو 965 إلى 1040) في *كتاب المناظر* كيف ينكسر الضوء في الزجاج المنحني، ووضع أسس علم البصريات (Sabra, 1989). وكانت النظارات مستعملة في أوروبا بحلول أواخر القرن الثالث عشر، ونحو عام 1600 جمع صانعو النظارات في هولندا العدسات فصنعوا أولى المقاريب والمجاهر المركّبة.
+اعتمدت دراسة الخلايا على العدسات. فقد درس العالم العربي **ابن الهيثم** (نحو 965 إلى 1040) في *كتاب المناظر* الضوء والإبصار (Sabra, 1989)، ودرس في مقالته السابعة كيف ينكسر الضوء عند دخوله الزجاج والماء (Smith, 2010)، ووضع أسس علم البصريات. وكانت النظارات مستعملة في أوروبا بحلول أواخر القرن الثالث عشر، ونحو عام 1600 جمع صانعو النظارات في هولندا العدسات فصنعوا أولى المقاريب والمجاهر المركّبة.
 
 ### 2.2 هوك وليفينهوك
 
@@ -140,7 +140,7 @@
 - **لا مريكزات** في معظم الخلايا النباتية؛ فهي تنظّم أنيبيباتها الدقيقة بطرق أخرى.
 - حين تنقسم الخلية النباتية ينمو جدار جديد يسمّى **الصفيحة الخلوية** عبر وسط الخلية من الداخل إلى الخارج.
 - تخزّن النباتات الطاقة في صورة **نشا**، لا غلايكوجين.
-- تبقى خلايا نباتية كثيرة قادرة على الانقسام، بل على النمو إلى نبات جديد كامل. ففي عام 1958 أنبت **فريدريك ستيوارد** نباتات جزر كاملة من خلايا جذرية مفردة (Steward et al., 1958). وتسمّى هذه القدرة **القدرة الكلية** (totipotency)، وهي أساس زراعة الأنسجة النباتية.
+- تبقى خلايا نباتية كثيرة قادرة على الانقسام، بل على النمو إلى نبات جديد كامل. ففي عام 1958 أنبت **فريدريك ستيوارد** نباتات جزر كاملة من خلايا جذور مزروعة طافية في سائل (Steward et al., 1958)، وفي عام 1965 أُنبتت نباتات تبغ كاملة من خلايا مفردة معزولة (Vasil and Hildebrandt, 1965). وتسمّى هذه القدرة **القدرة الكلية** (totipotency)، وهي أساس زراعة الأنسجة النباتية.
 
 ### 5.5 أنواع الخلايا النباتية
 
@@ -201,7 +201,7 @@
 
 ### 7.2 كم خلية؟
 
-يحوي جسم الإنسان البالغ نحو **30 تريليون** خلية بشرية (Sender et al., 2016; Bianconi et al., 2013). ونحو 84 في المئة منها عدداً **خلايا دم حمراء**. ويحمل الجسم أيضاً نحو **38 تريليون بكتيريا**، معظمها في الأمعاء الغليظة، أي ما يقارب عدد خلاياه، لا عشرة أضعافها كما كان يقال (Sender et al., 2016). ويستبدل الجسم كل يوم نحو **330 مليار** خلية، معظمها خلايا دم حمراء وخلايا مبطّنة للأمعاء (Sender and Milo, 2021).
+يحوي جسم الإنسان البالغ نحو **30 تريليون** خلية بشرية (Sender et al., 2016)، وكان تقدير سابق نحو 37 تريليوناً (Bianconi et al., 2013). ونحو 84 في المئة منها عدداً **خلايا دم حمراء**. ويحمل الجسم أيضاً نحو **38 تريليون بكتيريا**، معظمها في الأمعاء الغليظة، أي ما يقارب عدد خلاياه، لا عشرة أضعافها كما كان يقال (Sender et al., 2016). ويستبدل الجسم كل يوم نحو **330 مليار** خلية، معظمها خلايا دم حمراء وخلايا مبطّنة للأمعاء (Sender and Milo, 2021).
 
 ### 7.3 أكثر من 200 نوع
 
@@ -224,7 +224,7 @@
 
 ### 7.4 الجينوم البشري في كل خلية
 
-تحوي كل خلية بشرية ذات نواة تقريباً نسخة كاملة من **الجينوم البشري**: نحو **3.1 مليار** زوج قاعدي من الحمض النووي، موزعة على **46 صبغياً** (23 زوجاً)، فيها نحو **20,000** جين ترمّز البروتينات (International Human Genome Sequencing Consortium, 2001; Nurk et al., 2022). ولو مُدّ الحمض النووي في خلية واحدة لبلغ طوله نحو **مترين**، ومع ذلك فهو مطوي في نواة عرضها نحو 6 ميكرومترات. ولكل ميتوكوندريون أيضاً دائرة صغيرة من حمضه النووي الخاص، طولها 16,569 زوجاً قاعدياً، تُورث من الأم وحدها (Anderson et al., 1981).
+تحوي كل خلية بشرية ذات نواة تقريباً نسختين من **الجينوم البشري**، واحدة من كل والد، محمولتين على **46 صبغياً** (23 زوجاً). وفي كل نسخة نحو **3.1 مليار** زوج قاعدي من الحمض النووي، فيها نحو **20,000** جين ترمّز البروتينات (International Human Genome Sequencing Consortium, 2001; Nurk et al., 2022). ولو مُدّ الحمض النووي في خلية واحدة لبلغ طوله نحو **مترين**، ومع ذلك فهو مطوي في نواة عرضها نحو 6 ميكرومترات. ولكل ميتوكوندريون أيضاً دائرة صغيرة من حمضه النووي الخاص، طولها 16,569 زوجاً قاعدياً (Anderson et al., 1981)، تُورث من الأم وحدها.
 
 ويحوي الدماغ نحو **86 مليار** عصبون (Azevedo et al., 2009)، ونحو العدد نفسه من الخلايا الداعمة. وقد يتصل كل عصبون بآلاف غيره، وبذلك يعالج الدماغ المعلومات.
 
@@ -286,7 +286,7 @@
 
 ### 10.4 حدود الانقسام
 
-لا تنقسم الخلايا البشرية المزروعة في المختبر إلا نحو 40 إلى 60 مرة ثم تتوقف، وهذا هو **حد هايفليك** (Hayflick and Moorhead, 1961). ومن أسباب ذلك أن الأغطية الواقية في أطراف الصبغيات، المسمّاة **القُسَيمات الطرفية** (التيلوميرات)، تقصر مع كل انقسام. وإنزيم **التيلوميراز**، الذي يعيد بناءها، نشط في الخلايا الجذعية وفي معظم الخلايا السرطانية (Greider and Blackburn, 1985). وتظل خلايا نباتية كثيرة، في القمم النامية المسمّاة **الأنسجة المرستيمية**، تنقسم طوال حياة النبات، ولذلك تعيش بعض الأشجار آلاف السنين.
+لا تنقسم الخلايا البشرية المزروعة في المختبر إلا نحو 40 إلى 60 مرة ثم تتوقف، وهذا هو **حد هايفليك** (Hayflick and Moorhead, 1961). ومن أسباب ذلك أن الأغطية الواقية في أطراف الصبغيات، المسمّاة **القُسَيمات الطرفية** (التيلوميرات)، تقصر مع كل انقسام. وإنزيم **التيلوميراز**، الذي يعيد بناءها، اكتُشف في كائن وحيد الخلية هو *Tetrahymena* عام 1985 (Greider and Blackburn, 1985). وهو في الإنسان نشط في الخلايا الجذعية الجنينية (Thomson et al., 1998) وفي معظم السرطانات، لا في معظم أنسجة الجسم العادية (Kim et al., 1994). وتظل خلايا نباتية كثيرة، في القمم النامية المسمّاة **الأنسجة المرستيمية**، تنقسم طوال حياة النبات، ولذلك تعيش بعض الأشجار آلاف السنين.
 
 ## 11- من الحمض النووي إلى الخلايا المتخصصة
 
@@ -296,7 +296,7 @@
 
 ### 11.2 هل تستطيع الخلايا المتخصصة أن تعود؟
 
-بيّنت التجارب أن التخصص لا يدمّر الجينات. ففي عام 1962 نقل **جون غوردون** نواة خلية من أمعاء ضفدع إلى بيضة نُزعت نواتها، فحصل على شراغيف (Gurdon, 1962). وفي عام 1996 استُنسخت النعجة **دوللي** بالطريقة نفسها من خلية بالغة (Wilmut et al., 1997). والخلايا النباتية تفعل ذلك بسهولة أكبر بكثير، كما بيّنت جزرات ستيوارد.
+بيّنت التجارب أن التخصص لا يدمّر الجينات. ففي عام 1962 نقل **جون غوردون** نواة خلية من أمعاء شرغوف إلى بيضة ضفدع نُزعت نواتها، فحصل على شراغيف (Gurdon, 1962). وفي عام 1996 استُنسخت النعجة **دوللي** بالطريقة نفسها من خلية بالغة (Wilmut et al., 1997). والخلايا النباتية تفعل ذلك بسهولة أكبر بكثير، كما بيّنت جزرات ستيوارد.
 
 ### 11.3 الخلايا الجذعية
 
@@ -323,7 +323,7 @@
 
 - **السرطان** يحدث حين تفلت الخلايا من ضوابط النمو والانقسام، عادة بسبب طفرات في عدة جينات. فالخلايا السرطانية تنقسم بلا حد، وتتجنب الاستماتة، وتجتذب إمداداً دموياً، وقد تغزو أنسجة أخرى؛ وقد عرض هاناهان ووينبرغ هذه "السمات المميزة للسرطان" (Hanahan and Weinberg, 2000, 2011).
 - **فقر الدم المنجلي** ينتج عن تغيّر حرف واحد في جين الهيموغلوبين. وفي عام 1949 بيّن **لينوس باولنغ** وزملاؤه أن هيموغلوبين المرضى مختلف كيميائياً، فكان أول مرض يُفسَّر على مستوى الجزيء (Pauling et al., 1949). فتصبح الخلايا الحمراء منحنية صلبة وتسدّ الأوعية الدموية الصغيرة.
-- **الثلاسيميا** مجموعة من الاضطرابات الوراثية يصنع فيها الجسم قليلاً جداً من الهيموغلوبين. والثلاسيميا بيتا شائعة في باكستان، حيث يُقدَّر أن 5 إلى 7 في المئة من الناس يحملون جيناً للثلاسيميا. وحين يُنجب حاملان أطفالاً يكون لكل طفل احتمال واحد من أربعة أن يصاب بالشكل الشديد. ويساعد الفحص قبل الزواج الأسر على اتخاذ قرارات واعية.
+- **الثلاسيميا** مجموعة من الاضطرابات الوراثية يصنع فيها الجسم قليلاً جداً من الهيموغلوبين. والثلاسيميا بيتا شائعة في باكستان، حيث يُقدَّر أن 5 إلى 7 في المئة من الناس يحملون جيناً للثلاسيميا؛ ووجدت دراسة صغيرة شملت 181 شخصاً أن النسبة 5.5 في المئة (Ali et al., 2012). وحين يُنجب حاملان أطفالاً يكون لكل طفل احتمال واحد من أربعة أن يصاب بالشكل الشديد. ويساعد الفحص قبل الزواج الأسر على اتخاذ قرارات واعية.
 - **أمراض الميتوكوندريا** تنشأ عن خلل في الحمض النووي للميتوكوندريا أو في جينات نووية تحتاجها، وكثيراً ما تصيب الأعضاء الشرهة للطاقة كالدماغ والعضلات.
 - **الفيروسات** ليست خلايا. فهي لا تستطيع التكاثر بنفسها، بل تدخل الخلايا وتستعمل آلية الخلية لصنع نسخ منها.
 
@@ -427,9 +427,9 @@
 | 1949 | إثبات أن فقر الدم المنجلي مرض جزيئي |
 | 1951 | زراعة خلايا هيلا المأخوذة من هنرييتا لاكس |
 | 1953 | بنية الحمض النووي الحلزونية المزدوجة |
-| 1958 | ستيوارد ينبت نباتات جزر من خلايا مفردة |
+| 1958 | ستيوارد ينبت نباتات جزر من خلايا مزروعة |
 | 1961 | حد هايفليك؛ نظرية ميتشل الكيميائية التناضحية |
-| 1962 | غوردون يستنسخ ضفادع من خلايا متخصصة |
+| 1962 | غوردون يحصل على شراغيف من أنوية خلايا الأمعاء |
 | 1967 | مارغوليس تطوّر نظرية التعايش الداخلي |
 | 1972 | نموذج الفسيفساء المائع للأغشية؛ تسمية الاستماتة |
 | 1974 | جائزة نوبل لكلود ودو دوف وبالاد |
@@ -475,79 +475,83 @@
 ### تاريخ علم الخلية
 
 1. Sabra, A. I. (trans.) (1989). *The Optics of Ibn al-Haytham, Books I–III: On Direct Vision*. London: Warburg Institute.
-2. Hooke, R. (1665). *Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses*. London: Royal Society.
-3. Dobell, C. (1932). *Antony van Leeuwenhoek and His "Little Animals"*. London: John Bale, Sons and Danielsson.
-4. Brown, R. (1833). On the organs and mode of fecundation in Orchideae and Asclepiadeae. *Transactions of the Linnean Society of London*, 16, 685–745.
-5. Schleiden, M. J. (1838). Beiträge zur Phytogenesis. *Archiv für Anatomie, Physiologie und wissenschaftliche Medicin*, 137–176.
-6. Schwann, T. (1839). *Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen*. Berlin: Sander.
-7. Virchow, R. (1858). *Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre*. Berlin: Hirschwald.
-8. Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: Vogel.
-9. Harris, H. (1999). *The Birth of the Cell*. New Haven: Yale University Press.
+2. Smith, A. M. (2010). *Alhacen on Refraction: A Critical Edition, with English Translation and Commentary, of Book 7 of Alhacen's De Aspectibus*. Philadelphia: American Philosophical Society.
+3. Hooke, R. (1665). *Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses*. London: Royal Society.
+4. Dobell, C. (1932). *Antony van Leeuwenhoek and His "Little Animals"*. London: John Bale, Sons and Danielsson.
+5. Brown, R. (1833). On the organs and mode of fecundation in Orchideae and Asclepiadeae. *Transactions of the Linnean Society of London*, 16, 685–745.
+6. Schleiden, M. J. (1838). Beiträge zur Phytogenesis. *Archiv für Anatomie, Physiologie und wissenschaftliche Medicin*, 137–176.
+7. Schwann, T. (1839). *Mikroskopische Untersuchungen über die Übereinstimmung in der Struktur und dem Wachsthum der Thiere und Pflanzen*. Berlin: Sander.
+8. Virchow, R. (1858). *Die Cellularpathologie in ihrer Begründung auf physiologische und pathologische Gewebelehre*. Berlin: Hirschwald.
+9. Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: Vogel.
+10. Harris, H. (1999). *The Birth of the Cell*. New Haven: Yale University Press.
 
 ### بنية الخلية ووظائفها
 
-10. Singer, S. J. and Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. *Science*, 175, 720–731.
-11. Palade, G. (1975). Intracellular aspects of the process of protein synthesis. *Science*, 189, 347–358.
-12. de Duve, C. (1975). Exploring cells with a centrifuge. *Science*, 189, 186–194.
-13. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
-14. Alberts, B. et al. (2022). *Molecular Biology of the Cell*. 7th edition. New York: W. W. Norton.
-15. Lodish, H. et al. (2021). *Molecular Cell Biology*. 9th edition. New York: W. H. Freeman.
+11. Singer, S. J. and Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. *Science*, 175, 720–731.
+12. Palade, G. (1975). Intracellular aspects of the process of protein secretion. *Science*, 189, 347–358. (Title corrected in *Science*, 189, 867.)
+13. de Duve, C. (1975). Exploring cells with a centrifuge. *Science*, 189, 186–194.
+14. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
+15. Alberts, B. et al. (2022). *Molecular Biology of the Cell*. 7th edition. New York: W. W. Norton.
+16. Lodish, H. et al. (2021). *Molecular Cell Biology*. 9th edition. New York: W. H. Freeman.
 
 ### الخلايا النباتية
 
-16. Taiz, L., Zeiger, E., Møller, I. M. and Murphy, A. (2015). *Plant Physiology and Development*. 6th edition. Sunderland: Sinauer.
-17. Buchanan, B. B., Gruissem, W. and Jones, R. L. (eds.) (2015). *Biochemistry and Molecular Biology of Plants*. 2nd edition. Chichester: Wiley-Blackwell.
-18. Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. II. Organization in cultures grown from freely suspended cells. *American Journal of Botany*, 45, 705–708.
-19. Cosgrove, D. J. (2005). Growth of the plant cell wall. *Nature Reviews Molecular Cell Biology*, 6, 850–861.
-20. Lucas, W. J. and Lee, J.-Y. (2004). Plasmodesmata as a supracellular control network in plants. *Nature Reviews Molecular Cell Biology*, 5, 712–726.
+17. Taiz, L., Zeiger, E., Møller, I. M. and Murphy, A. (2015). *Plant Physiology and Development*. 6th edition. Sunderland: Sinauer.
+18. Buchanan, B. B., Gruissem, W. and Jones, R. L. (eds.) (2015). *Biochemistry and Molecular Biology of Plants*. 2nd edition. Chichester: Wiley-Blackwell.
+19. Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. II. Organization in cultures grown from freely suspended cells. *American Journal of Botany*, 45, 705–708.
+20. Vasil, V. and Hildebrandt, A. C. (1965). Differentiation of tobacco plants from single, isolated cells in microcultures. *Science*, 150, 889–892.
+21. Cosgrove, D. J. (2005). Growth of the plant cell wall. *Nature Reviews Molecular Cell Biology*, 6, 850–861.
+22. Lucas, W. J. and Lee, J.-Y. (2004). Plasmodesmata as a supracellular control network in plants. *Nature Reviews Molecular Cell Biology*, 5, 712–726.
 
 ### الخلايا البشرية
 
-21. Bianconi, E. et al. (2013). An estimation of the number of cells in the human body. *Annals of Human Biology*, 40, 463–471.
-22. Sender, R., Fuchs, S. and Milo, R. (2016). Revised estimates for the number of human and bacteria cells in the body. *PLoS Biology*, 14, e1002533.
-23. Sender, R. and Milo, R. (2021). The distribution of cellular turnover in the human body. *Nature Medicine*, 27, 45–48.
-24. Regev, A. et al. (2017). The Human Cell Atlas. *eLife*, 6, e27041.
-25. Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. *Journal of Comparative Neurology*, 513, 532–541.
-26. International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. *Nature*, 409, 860–921.
-27. Nurk, S. et al. (2022). The complete sequence of a human genome. *Science*, 376, 44–53.
-28. Anderson, S. et al. (1981). Sequence and organization of the human mitochondrial genome. *Nature*, 290, 457–465.
+23. Bianconi, E. et al. (2013). An estimation of the number of cells in the human body. *Annals of Human Biology*, 40, 463–471.
+24. Sender, R., Fuchs, S. and Milo, R. (2016). Revised estimates for the number of human and bacteria cells in the body. *PLoS Biology*, 14, e1002533.
+25. Sender, R. and Milo, R. (2021). The distribution of cellular turnover in the human body. *Nature Medicine*, 27, 45–48.
+26. Regev, A. et al. (2017). The Human Cell Atlas. *eLife*, 6, e27041.
+27. Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. *Journal of Comparative Neurology*, 513, 532–541.
+28. International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. *Nature*, 409, 860–921.
+29. Nurk, S. et al. (2022). The complete sequence of a human genome. *Science*, 376, 44–53.
+30. Anderson, S. et al. (1981). Sequence and organization of the human mitochondrial genome. *Nature*, 290, 457–465.
 
 ### الحمض النووي والانقسام والتخصص
 
-29. Watson, J. D. and Crick, F. H. C. (1953). Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. *Nature*, 171, 737–738.
-30. Crick, F. (1970). Central dogma of molecular biology. *Nature*, 227, 561–563.
-31. Hayflick, L. and Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
-32. Greider, C. W. and Blackburn, E. H. (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. *Cell*, 43, 405–413.
-33. Nurse, P. (2000). A long twentieth century of the cell cycle and beyond. *Cell*, 100, 71–78.
-34. Gurdon, J. B. (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. *Journal of Embryology and Experimental Morphology*, 10, 622–640.
-35. Wilmut, I. et al. (1997). Viable offspring derived from fetal and adult mammalian cells. *Nature*, 385, 810–813.
-36. Thomson, J. A. et al. (1998). Embryonic stem cell lines derived from human blastocysts. *Science*, 282, 1145–1147.
-37. Takahashi, K. and Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126, 663–676.
-38. Takahashi, K. et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. *Cell*, 131, 861–872.
+31. Watson, J. D. and Crick, F. H. C. (1953). Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. *Nature*, 171, 737–738.
+32. Crick, F. (1970). Central dogma of molecular biology. *Nature*, 227, 561–563.
+33. Hayflick, L. and Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
+34. Greider, C. W. and Blackburn, E. H. (1985). Identification of a specific telomere terminal transferase activity in Tetrahymena extracts. *Cell*, 43, 405–413.
+35. Kim, N. W. et al. (1994). Specific association of human telomerase activity with immortal cells and cancer. *Science*, 266, 2011–2015.
+36. Nurse, P. (2000). A long twentieth century of the cell cycle and beyond. *Cell*, 100, 71–78.
+37. Gurdon, J. B. (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. *Journal of Embryology and Experimental Morphology*, 10, 622–640.
+38. Wilmut, I. et al. (1997). Viable offspring derived from fetal and adult mammalian cells. *Nature*, 385, 810–813.
+39. Thomson, J. A. et al. (1998). Embryonic stem cell lines derived from human blastocysts. *Science*, 282, 1145–1147.
+40. Takahashi, K. and Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126, 663–676.
+41. Takahashi, K. et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. *Cell*, 131, 861–872.
 
 ### موت الخلية والمرض
 
-39. Kerr, J. F. R., Wyllie, A. H. and Currie, A. R. (1972). Apoptosis: A basic biological phenomenon with wide-ranging implications in tissue kinetics. *British Journal of Cancer*, 26, 239–257.
-40. Pauling, L., Itano, H. A., Singer, S. J. and Wells, I. C. (1949). Sickle cell anemia, a molecular disease. *Science*, 110, 543–548.
-41. Hanahan, D. and Weinberg, R. A. (2000). The hallmarks of cancer. *Cell*, 100, 57–70.
-42. Hanahan, D. and Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell*, 144, 646–674.
-43. Weatherall, D. J. and Clegg, J. B. (2001). *The Thalassaemia Syndromes*. 4th edition. Oxford: Blackwell Science.
-44. Skloot, R. (2010). *The Immortal Life of Henrietta Lacks*. New York: Crown.
+42. Kerr, J. F. R., Wyllie, A. H. and Currie, A. R. (1972). Apoptosis: A basic biological phenomenon with wide-ranging implications in tissue kinetics. *British Journal of Cancer*, 26, 239–257.
+43. Pauling, L., Itano, H. A., Singer, S. J. and Wells, I. C. (1949). Sickle cell anemia, a molecular disease. *Science*, 110, 543–548.
+44. Hanahan, D. and Weinberg, R. A. (2000). The hallmarks of cancer. *Cell*, 100, 57–70.
+45. Hanahan, D. and Weinberg, R. A. (2011). Hallmarks of cancer: The next generation. *Cell*, 144, 646–674.
+46. Weatherall, D. J. and Clegg, J. B. (2001). *The Thalassaemia Syndromes*. 4th edition. Oxford: Blackwell Science.
+47. Ali, N. et al. (2012). Carrier detection for beta-thalassemia trait in general Pakistani population: a way forward. *Hematology*, 17, 237–240.
+48. Skloot, R. (2010). *The Immortal Life of Henrietta Lacks*. New York: Crown.
 
 ### تطور الخلايا
 
-45. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
-46. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
-47. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
-48. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.
+49. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
+50. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
+51. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
+52. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.
 
 ### طرق البحث
 
-49. Chalfie, M. et al. (1994). Green fluorescent protein as a marker for gene expression. *Science*, 263, 802–805.
-50. Ruska, E. (1987). The development of the electron microscope and of electron microscopy (Nobel lecture). *Reviews of Modern Physics*, 59, 627–638.
+53. Chalfie, M. et al. (1994). Green fluorescent protein as a marker for gene expression. *Science*, 263, 802–805.
+54. Ruska, E. (1987). The development of the electron microscope and of electron microscopy (Nobel lecture). *Reviews of Modern Physics*, 59, 627–638.
 
 ### كتب
 
-51. Lane, N. (2015). *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. New York: W. W. Norton.
-52. Mukherjee, S. (2022). *The Song of the Cell: An Exploration of Medicine and the New Human*. New York: Scribner.
-53. Nurse, P. (2020). *What Is Life? Understand Biology in Five Steps*. Oxford: David Fickling Books.
+55. Lane, N. (2015). *The Vital Question: Energy, Evolution, and the Origins of Complex Life*. New York: W. W. Norton.
+56. Mukherjee, S. (2022). *The Song of the Cell: An Exploration of Medicine and the New Human*. New York: Scribner.
+57. Nurse, P. (2020). *What Is Life? Understand Biology in Five Steps*. Oxford: David Fickling Books.
