@@ -76,7 +76,7 @@
 - في **1755** اقترح الفيلسوف **إيمانويل كانط** أن المجموعة الشمسية تكوّنت من سحابة دوّارة، وأن بعض "السدم" الباهتة قد تكون "أكواناً جزيرية" بعيدة مثل درب التبانة.
 - في **1796** طوّر **بيير سيمون لابلاس** **الفرضية السديمية** لتكوّن المجموعة الشمسية، وهي سلف النظرية الحديثة (القسم 10).
 - فهرس **وليام هيرشل** (1738 إلى 1822) وأخته **كارولين هيرشل** آلاف السدم، ورسما أول خريطة لشكل درب التبانة.
-- في **1925** بيّنت **سيسيليا باين** في أطروحتها للدكتوراه أن النجوم مكوّنة في معظمها من **الهيدروجين والهيليوم**، خلافاً للاعتقاد السائد آنذاك بأن تركيبها كتركيب الأرض.
+- في **1925** بيّنت **سيسيليا باين** في أطروحتها للدكتوراه أن النجوم مكوّنة في معظمها من **الهيدروجين والهيليوم**، خلافاً للاعتقاد السائد آنذاك بأن تركيبها كتركيب الأرض. وبدت النتيجة مستبعدة إلى حد أنها كتبت في كتابها أنها "تكاد تكون يقيناً غير حقيقية" (Payne, 1925)، لكنها تأكدت بعد قليل.
 
 ### 2.4 اكتشاف الكون المتمدد
 
@@ -89,28 +89,28 @@
 - في **1922** بيّن الرياضي الروسي **ألكسندر فريدمان** أن معادلات أينشتاين تسمح بكون **يتمدد** أو ينكمش.
 - في **1924** وجد **إدوين هابل**، بالتلسكوب الجديد ذي المرآة 2.5 متر على جبل ويلسون، نجوماً قيفاوية في سديم المرأة المسلسلة، وبيّن أنه يقع بعيداً خارج درب التبانة. إنه **مجرة**، واحدة من مليارات.
 - في **1927** استنتج القس والفيزيائي البلجيكي **جورج لوميتر** على نحو مستقل كوناً متمدداً من معادلات أينشتاين، واستخدم سرعات سليفر ومسافات هابل ليبيّن أن المجرات تبتعد بسرعات تتناسب مع بُعدها (Lemaître, 1927).
-- في **1929** نشر هابل العلاقة نفسها ببياناته: كلما بعدت المجرة، ابتعدت أسرع (Hubble, 1929). وفي 2018 أوصى الاتحاد الفلكي الدولي بتسميتها **قانون هابل-لوميتر**.
+- في **1929** نشر هابل العلاقة نفسها، مستخدماً مسافاته هو وسرعاتٍ قاس سليفر معظمها: كلما بعدت المجرة، ابتعدت أسرع (Hubble, 1929). وفي 2018 أوصى الاتحاد الفلكي الدولي بتسميتها **قانون هابل-لوميتر**.
 
 الكون **يتمدد**: لا تطير المجرات عبر الفضاء، بل الفضاء نفسه يتمدد حاملاً المجرات بعيداً بعضها عن بعض. ووصف أينشتاين لاحقاً ثابته الكوني بأنه "أكبر خطأ" ارتكبه، مع أن صورة منه عادت بوصفها الطاقة المظلمة (القسم 5.3).
 
 ### 2.5 الانفجار العظيم أم الحالة الثابتة؟
 
-إن كان الكون يتمدد، فلا بد أنه كان في الماضي أصغر وأكثف وأسخن. وفي **1931** اقترح لوميتر أنه بدأ من "**ذرة أولية**" (Lemaître, 1931). وفي **1948** حسب **رالف ألفر** و**جورج غاموف** كيف يمكن أن يكون الهيدروجين والهيليوم قد تكوّنا في الكون المبكر الحار (Alpher, Bethe and Gamow, 1948)، وتنبأ ألفر و**روبرت هيرمان** بأن حرارة ذلك العصر لا بد أنها لا تزال تملأ الكون إشعاعاً عند نحو **5 درجات فوق الصفر المطلق** (Alpher and Herman, 1948).
+إن كان الكون يتمدد، فلا بد أنه كان في الماضي أصغر وأكثف وأسخن. وفي **1931** اقترح لوميتر أنه بدأ من "**ذرة أولية**" (Lemaître, 1931). وفي **1948** اقترح **رالف ألفر** و**جورج غاموف** أن العناصر الكيميائية تكوّنت في الكون المبكر الحار (Alpher, Bethe and Gamow, 1948)؛ والمعروف اليوم أن هذا لا يصح إلا على أخف العناصر، وأهمها الهيدروجين والهيليوم. وفي العام نفسه تنبأ ألفر و**روبرت هيرمان** بأن حرارة ذلك العصر لا بد أنها لا تزال تملأ الكون إشعاعاً عند نحو **5 درجات فوق الصفر المطلق** (Alpher and Herman, 1948).
 
 وفي العام نفسه اقترح **هيرمان بوندي وتوماس غولد** و**فريد هويل** **نظرية الحالة الثابتة**: الكون يتمدد لكن لا بداية له، وتُخلق مادة جديدة باستمرار لتبقى كثافته ثابتة. وفي إذاعة بي بي سي يوم **28 مارس 1949** سمّى هويل الفكرة المنافسة "**الانفجار العظيم**" (Big Bang)، فثبت الاسم.
 
 ظل للنظريتين أنصار نحو 15 سنة. ثم حسمت ثلاثة اكتشافات المسألة:
 
 1. في **الخمسينيات والستينيات** وجد فلكيو الراديو أن مصادر الراديو البعيدة و**الكوازارات** (التي عرّفها أولاً **مارتن شميت** عام 1963) كانت أكثر شيوعاً في الماضي، فالكون إذن **يتغيّر** مع الزمن، خلافاً لنظرية الحالة الثابتة.
-2. في **1965** وجد **أرنو بنزياس** و**روبرت ويلسون** في مختبرات بِل ضجيجاً ميكروياً خافتاً يأتي بالتساوي من جميع الاتجاهات، عند نحو 3 درجات فوق الصفر المطلق. وفسّره فريق في برينستون بقيادة **روبرت ديكي** و**جيمس بيبلز**، كان يستعد للبحث عنه، بأنه الحرارة المتبقية من الانفجار العظيم (Penzias and Wilson, 1965; Dicke et al., 1965). ونال بنزياس وويلسون جائزة نوبل في الفيزياء لعام 1978.
+2. في **1965** وجد **أرنو بنزياس** و**روبرت ويلسون** في مختبرات بِل ضجيجاً ميكروياً خافتاً يأتي بالتساوي من جميع الاتجاهات، عند نحو 3.5 درجات فوق الصفر المطلق (وتُقاس اليوم بنحو 2.7). وفسّره فريق في برينستون بقيادة **روبرت ديكي** و**جيمس بيبلز**، كان يستعد للبحث عنه، بأنه الحرارة المتبقية من الانفجار العظيم (Penzias and Wilson, 1965; Dicke et al., 1965). ونال بنزياس وويلسون جائزة نوبل في الفيزياء لعام 1978.
 3. وافقت كميةُ **الهيليوم** المقيسة في الكون، نحو ربع كتلة المادة العادية كلها، تنبؤَ الانفجار العظيم.
 
 ### 2.6 علم الكون الدقيق
 
-- **1989 إلى 1993:** بيّن القمر الصناعي **COBE** التابع لناسا أن لإشعاع الخلفية الكونية الميكروي طيفَ "جسم أسود" تاماً عند **2.725 K** (Mather et al., 1994)، ووجد فروقاً ضئيلة في درجة حرارته عبر السماء، نحو **جزء من 100,000**، هي بذور كل البنى اللاحقة (Smoot et al., 1992). ونال **جون ماذر** و**جورج سموت** جائزة نوبل في الفيزياء لعام 2006.
+- **1989 إلى 1993:** بيّن القمر الصناعي **COBE** التابع لناسا أن لإشعاع الخلفية الكونية الميكروي طيفَ "جسم أسود" تاماً (Mather et al., 1994)، ودرجة حرارته **2.725 K** بحسب قياس أحدث (Fixsen, 2009)، ووجد فروقاً ضئيلة في درجة حرارته عبر السماء، نحو **جزء من 100,000**، هي بذور كل البنى اللاحقة (Smoot et al., 1992). ونال **جون ماذر** و**جورج سموت** جائزة نوبل في الفيزياء لعام 2006.
 - **1998:** وجد فريقان يقيسان نجوماً متفجرة بعيدة أن تمدد الكون **يتسارع** (Riess et al., 1998; Perlmutter et al., 1999). ونال **سول بيرلماتر وبرايان شميت** و**آدم ريس** جائزة نوبل في الفيزياء لعام 2011.
 - **2001 إلى 2010:** رسم القمر الصناعي **WMAP** التابع لناسا، ثم القمر الأوروبي **Planck** من **2009 إلى 2013**، خريطة الخلفية بتفصيل كبير، فحُدد عمر الكون بـ**13.8 مليار سنة** ومكوناته بدقة نحو 1% (Planck Collaboration, 2020).
-- **2005:** رصد **مسح سلون الرقمي للسماء** و**مسح 2dF** نمطاً خافتاً في تباعد المجرات، هو **التذبذبات الصوتية الباريونية**، خلّفته موجات صوتية في الكون المبكر (Eisenstein et al., 2005).
+- **2005:** رصد **مسح سلون الرقمي للسماء** و**مسح 2dF** نمطاً خافتاً في تباعد المجرات، هو **التذبذبات الصوتية الباريونية**، خلّفته موجات صوتية في الكون المبكر (Eisenstein et al., 2005; Cole et al., 2005).
 - **2015:** سجّلت كواشف **LIGO** **موجات جاذبية** من اندماج ثقبين أسودين، ففُتح سبيل جديد لرصد الكون (Abbott et al., 2016).
 - **2021:** أُطلق **تلسكوب جيمس ويب الفضائي** في 25 ديسمبر 2021، وبدأ رصد المجرات الأولى عام 2022.
 
@@ -162,7 +162,7 @@
 
 خلّفت نظرية الانفجار العظيم البسيطة ألغازاً عدة. لماذا يكاد إشعاع الخلفية يكون بالدرجة نفسها تماماً في كل الاتجاهات، حتى في مناطق لم يكن ممكناً أن تتبادل الحرارة أبداً؟ ولماذا الفضاء مسطّح تقريباً؟ ومن أين جاءت التذبذبات الضئيلة؟
 
-في **1980** اقترح **آلان غوث** نظرية **التضخم الكوني**، وطوّرها **أندريه ليندِه** و**أليكسي ستاروبينسكي** وآخرون (Guth, 1981; Linde, 1982). ففي الجزء الأول الضئيل من الثانية تمدد الفضاء بسرعة هائلة، بعامل لا يقل عن 10^26. ولو حدث ذلك لمدّ منطقةً صغيرة منتظمة إلى حجم أكبر من الكون المرصود كله، ولجعل الفضاء مسطحاً، ولحوّل التذبذبات الكمومية المجهرية إلى بذور المجرات. وتتفق تنبؤات التضخم لنمط إشعاع الخلفية اتفاقاً جيداً مع قياسات WMAP وPlanck. لكن تنبؤاً رئيساً، هو نمط ملتوٍ خافت في استقطاب الخلفية تسببه موجات الجاذبية الناشئة عن التضخم ("**أنماط B**")، لم يُرصد بعد. وفي **2014** أعلن فريق BICEP2 عن إشارة كهذه، لكن تبيّن لاحقاً أنها صادرة عن غبار درب التبانة (BICEP2/Keck and Planck Collaborations, 2015). فالتضخم إذن مقبول على نطاق واسع لكنه غير مُثبت.
+في **1980** اقترح **أليكسي ستاروبينسكي** في موسكو و**آلان غوث** في الولايات المتحدة، كلٌّ على حدة، أن الكون بدأ بدفعة من التمدد السريع جداً. وسمّاها غوث **التضخم الكوني**، وحسّن **أندريه ليندِه** وآخرون النظرية (Starobinsky, 1980; Guth, 1981; Linde, 1982). ففي الجزء الأول الضئيل من الثانية تمدد الفضاء بسرعة هائلة، بعامل لا يقل عن 10^26. ولو حدث ذلك لمدّ منطقةً صغيرة منتظمة إلى حجم أكبر من الكون المرصود كله، ولجعل الفضاء مسطحاً، ولحوّل التذبذبات الكمومية المجهرية إلى بذور المجرات. وتتفق تنبؤات التضخم لنمط إشعاع الخلفية اتفاقاً جيداً مع قياسات WMAP وPlanck. لكن تنبؤاً رئيساً، هو نمط ملتوٍ خافت في استقطاب الخلفية تسببه موجات الجاذبية الناشئة عن التضخم ("**أنماط B**")، لم يُرصد بعد. وفي **2014** أعلن فريق BICEP2 عن إشارة كهذه، لكن تبيّن لاحقاً أنها صادرة عن غبار درب التبانة (BICEP2/Keck and Planck Collaborations, 2015). فالتضخم إذن مقبول على نطاق واسع لكنه غير مُثبت.
 
 ### 4.3 المادة والمادة المضادة
 
@@ -180,12 +180,12 @@
 | المادة المظلمة | نحو 27% | نوع مجهول من المادة له جاذبية لكنه لا يُصدر الضوء ولا يمتصه |
 | الطاقة المظلمة | نحو 68% | طاقة مجهولة للفضاء نفسه تجعل التمدد يتسارع |
 
-ولا يوجد في النجوم إلا نحو عُشر المادة العادية؛ ومعظمها غاز رقيق حار بين المجرات. فكل ما يمكن رؤيته بالتلسكوبات إذن أقل من 1% من الكون.
+ولا يوجد في المجرات إلا نحو 7% من المادة العادية؛ ومعظمها غاز رقيق بينها (Shull et al., 2012). فكل ما يمكن رؤيته بالتلسكوبات إذن أقل من 1% من الكون.
 
 ### 5.2 المادة المظلمة
 
 - في **1933** وجد الفلكي السويسري **فريتز زفيكي** أن مجرات **عنقود الهلبة** (كوما) تتحرك بسرعة تجعل العنقود يتفكك، ما لم يحتوِ كتلة تفوق المرئي بكثير. وسمّى الكتلة المفقودة *dunkle Materie*، أي "المادة المظلمة" (Zwicky, 1933).
-- في **السبعينيات** قاست **فيرا روبين** و**كنت فورد** سرعة دوران النجوم والغاز في المجرات الحلزونية. وبعيداً عن المركز، حيث لا يُرى إلا قليل من الضوء، تبقى سرعتها كسرعتها قرب المركز: فلا بد أن تحيط بالمجرات **هالات** كبيرة من كتلة غير مرئية (Rubin and Ford, 1970).
+- في **1970** قاست **فيرا روبين** و**كنت فورد** سرعة دوران سحب الغاز في مجرة المرأة المسلسلة (Rubin and Ford, 1970)، وبحلول **1980** كانا قد قاسا مع نوربرت ثونارد 21 مجرة حلزونية أخرى. وبعيداً عن المركز، حيث لا يُرى إلا قليل من الضوء، تبقى سرعتها كسرعتها قرب المركز: فلا بد أن تحيط بالمجرات **هالات** كبيرة من كتلة غير مرئية (Rubin et al., 1980).
 - يُظهر **التعدّس الجذبي**، أي انحناء الضوء بفعل الكتلة الذي تنبأ به أينشتاين، الكتلةَ الخفية نفسها حول المجرات والعناقيد.
 - في **2006** بيّنت أرصاد **عنقود الرصاصة**، وهو عنقودان تصادما، أن معظم الكتلة، المرسومة بالتعدّس، عبر مباشرة، بينما تباطأ الغاز الحار، الذي يحوي معظم المادة العادية، وتخلّف وراءه. فالكتلة والمادة العادية في مكانين مختلفين (Clowe et al., 2006).
 - يتطلب نمط إشعاع الخلفية، على نحو مستقل، مادة مظلمة تبلغ نحو خمسة أضعاف المادة العادية.
@@ -194,7 +194,7 @@
 
 ### 5.3 الطاقة المظلمة
 
-في **1998** قاس فريقان سطوع **مستعرات عظمى من النوع Ia** بعيدة، وهي أقزام بيضاء متفجرة تبلغ كلها السطوع الأقصى نفسه تقريباً، فيمكن استخدامها علاماتٍ للمسافة. فكانت المستعرات البعيدة أخفت، أي أبعد، مما كان متوقعاً: فتمدد الكون **يتسارع** منذ نحو 5 مليارات سنة (Riess et al., 1998; Perlmutter et al., 1999). ويُسمّى السبب **الطاقة المظلمة**. وأبسط تفسير هو ثابت أينشتاين الكوني، أي طاقة تخص الفضاء نفسه وتبقى ثابتة حين يتمدد. وفي **2024 و2025** وجدت **أداة التحليل الطيفي للطاقة المظلمة** (DESI)، وهي ترسم خريطة لملايين المجرات، تلميحات إلى أن الطاقة المظلمة ربما **تضعف مع الزمن** (DESI Collaboration, 2025). وإن تأكد ذلك فسيغيّر صورتنا عن مستقبل الكون (القسم 12).
+في **1998** قاس فريقان سطوع **مستعرات عظمى من النوع Ia** بعيدة، وهي أقزام بيضاء متفجرة تبلغ كلها السطوع الأقصى نفسه تقريباً، فيمكن استخدامها علاماتٍ للمسافة. فكانت المستعرات البعيدة أخفت، أي أبعد، مما كان متوقعاً: فتمدد الكون **يتسارع** منذ نحو 5 إلى 6 مليارات سنة (Riess et al., 1998; Perlmutter et al., 1999). ويُسمّى السبب **الطاقة المظلمة**. وأبسط تفسير هو ثابت أينشتاين الكوني، أي طاقة تخص الفضاء نفسه وتبقى ثابتة حين يتمدد. وفي **2024 و2025** وجدت **أداة التحليل الطيفي للطاقة المظلمة** (DESI)، وهي ترسم خريطة لملايين المجرات، تلميحات إلى أن الطاقة المظلمة ربما **تضعف مع الزمن** (DESI Collaboration, 2025). وإن تأكد ذلك فسيغيّر صورتنا عن مستقبل الكون (القسم 12).
 
 ## 6- الفجر الكوني: النجوم والمجرات الأولى
 
@@ -214,7 +214,7 @@
 
 يرصد **تلسكوب جيمس ويب الفضائي** (JWST)، بمرآته ذات 6.5 متر، بالأشعة تحت الحمراء، مما يمكّنه من رؤية مجرات تمدد ضوؤها بفعل التمدد الكوني (Gardner et al., 2023).
 
-- في **2024** أكّد فريق JADES المجرة **JADES-GS-z14-0** عند انزياح نحو الأحمر قدره 14.3، فنراها كما كانت بعد نحو **290 مليون سنة من الانفجار العظيم** (Carniani et al., 2024). وهي مدهشة السطوع والحجم، وتحتوي أكسجيناً، أي إن أجيالاً سابقة من النجوم كانت قد عاشت وماتت.
+- في **2024** أكّد فريق JADES المجرة **JADES-GS-z14-0** التي نراها كما كانت بعد نحو **300 مليون سنة من الانفجار العظيم** (Carniani et al., 2024). وهي مدهشة السطوع والحجم. ثم وجد تلسكوب ALMA الراديوي فيها أكسجيناً وحدد انزياحها نحو الأحمر بـ14.18، أي إن نجوماً سابقة كانت قد عاشت وماتت (Carniani et al., 2025). وثمة مجرة تأكدت لاحقاً، هي **MoM-z14**، انزياحها نحو الأحمر 14.44، نراها بعد نحو 280 مليون سنة من الانفجار العظيم (Naidu et al., 2026).
 - وجد JWST في المليار سنة الأولى مجرات ساطعة ضخمة أكثر مما تنبأت به نماذج كثيرة (Labbé et al., 2023). ويعمل الفلكيون الآن على معرفة هل كوّنت المجرات المبكرة نجوماً بكفاءة أعلى من المتوقع، أم إن بعض تقديرات كتلها كانت مبالغاً فيها. ولا يناقض هذا الانفجار العظيم، لكنه يغيّر الأفكار عن سرعة نمو المجرات الأولى.
 
 ## 7- نمو المجرات
@@ -227,7 +227,7 @@
 
 ### 7.2 أنواع المجرات
 
-في **1926** صنّف إدوين هابل المجرات بحسب شكلها (Hubble, 1926):
+في **1926** صنّف إدوين هابل المجرات بحسب شكلها إلى حلزونية وإهليلجية وغير منتظمة (Hubble, 1926)، ثم أضاف الفئة العدسية عام 1936:
 
 | النوع | الشكل | النجوم | مثال |
 |---|---|---|---|
@@ -250,7 +250,7 @@
 - درب التبانة مجرة **حلزونية ذات قضيب**، يبلغ قطرها نحو **100,000 سنة ضوئية**، وتحوي نحو **100 إلى 400 مليار نجم**.
 - تقع الشمس على بعد نحو **26,000 سنة ضوئية** من المركز، وتستغرق نحو **230 مليون سنة** لتدور حوله دورة واحدة.
 - في مركزها **Sagittarius A∗**، ثقب أسود كتلته نحو **4 ملايين** كتلة شمسية. وأثبت **راينهارد غنزل** و**أندريا غيز** وجوده بتتبع النجوم الدائرة حوله عقوداً (Ghez et al., 2008; Genzel et al., 2010)، وتقاسما مع روجر بنروز جائزة نوبل في الفيزياء لعام 2020.
-- قاس القمر الصناعي الأوروبي **Gaia**، الذي أُطلق عام 2013، مواقع نحو ملياري نجم وحركاتها (Gaia Collaboration, 2016). وفي **2018** بيّنت بيانات Gaia أن درب التبانة ابتلعت قبل نحو **10 مليارات سنة** مجرة أصغر، تُسمى الآن **Gaia-Enceladus**، لا تزال نجومها تتحرك على نحو مختلف عن البقية (Helmi et al., 2018).
+- سجّل القمر الصناعي الأوروبي **Gaia**، الذي أُطلق عام 2013 (Gaia Collaboration, 2016)، نحو 1.8 مليار جرم، كلها تقريباً نجوم، وقاس مسافات نحو 1.5 مليار منها وحركاتها (Gaia Collaboration, 2023). وفي **2018** بيّنت بيانات Gaia أن درب التبانة ابتلعت قبل نحو **10 مليارات سنة** مجرة أصغر، تُسمى الآن **Gaia-Enceladus**، لا تزال نجومها تتحرك على نحو مختلف عن البقية (Helmi et al., 2018).
 - تنتمي درب التبانة إلى **المجموعة المحلية**، مع المرأة المسلسلة ومجرة المثلث وعشرات المجرات الصغيرة.
 
 ## 8- حياة النجوم
@@ -259,7 +259,7 @@
 
 - في **1911 و1913** رسم **إينار هيرتزسبرونغ** و**هنري نوريس راسل**، كلٌّ على حدة، النجومَ بحسب سطوعها ولونها. فتقع معظم النجوم على شريط هو **النسق الأساسي**، فيما يُسمى الآن **مخطط هيرتزسبرونغ-راسل** (Russell, 1914).
 - في **1920** اقترح **آرثر إدينغتون** أن النجوم تستمد طاقتها من تحويل الهيدروجين إلى هيليوم (Eddington, 1920).
-- في **1939** بيّن **هانز بيته** الطريقين اللذين يحدث بهما ذلك: **سلسلة بروتون-بروتون** التي تمد الشمس بالطاقة، و**دورة الكربون-النيتروجين-الأكسجين** التي تمد النجوم الأثقل (Bethe, 1939). ونال جائزة نوبل في الفيزياء لعام 1967.
+- في **1938 و1939** بيّن **هانز بيته** الطريقين اللذين يحدث بهما ذلك: **سلسلة بروتون-بروتون** مع تشارلز كريتشفيلد (Bethe and Critchfield, 1938)، و**دورة الكربون-النيتروجين-الأكسجين** (Bethe, 1939). وظن بيته أن الدورة هي التي تمد الشمس بالطاقة؛ والمعروف اليوم أن السلسلة تمد الشمس وأن الدورة تمد النجوم الأثقل. ونال جائزة نوبل في الفيزياء لعام 1967.
 
 في قلب الشمس، عند نحو **15 مليون درجة**، يتحول كل ثانية نحو 600 مليون طن من الهيدروجين إلى هيليوم، ويتحول نحو 4 ملايين طن من الكتلة إلى طاقة، وفق معادلة أينشتاين E = mc².
 
@@ -281,7 +281,7 @@
 
 ### 8.4 موت النجوم
 
-- **الأقزام البيضاء.** حين ينفد الهيدروجين في قلب نجم كالشمس ينتفخ فيصير **عملاقاً أحمر**، ويدمج الهيليوم في كربون وأكسجين، ثم ينفث طبقاته الخارجية **سديماً كوكبياً** متوهجاً. ويبقى قلبه **قزماً أبيض**، جرماً بحجم الأرض كتلته نحو نصف كتلة الشمس. وفي **1930 إلى 1931** بيّن الفيزيائي الهندي الشاب **سوبرامانيان تشاندراسيخار** أن القزم الأبيض لا يمكن أن تزيد كتلته على نحو **1.4 كتلة شمسية** (Chandrasekhar, 1931). ونال جائزة نوبل في الفيزياء لعام 1983.
+- **الأقزام البيضاء.** حين ينفد الهيدروجين في قلب نجم كالشمس ينتفخ فيصير **عملاقاً أحمر**، ويدمج الهيليوم في كربون وأكسجين، ثم ينفث طبقاته الخارجية **سديماً كوكبياً** متوهجاً. ويبقى قلبه **قزماً أبيض**، جرماً بحجم الأرض كتلته نحو نصف كتلة الشمس. وفي **1930 إلى 1931** بيّن الفيزيائي الهندي الشاب **سوبرامانيان تشاندراسيخار** أن القزم الأبيض لا يمكن أن تزيد كتلته على حد معيّن. وكان رقمه الأول 0.91 كتلة شمسية (Chandrasekhar, 1931)؛ أما بالتركيب الصحيح فالحد نحو **1.4 كتلة شمسية** (Chandrasekhar, 1935). ونال جائزة نوبل في الفيزياء لعام 1983.
 - **المستعرات العظمى.** النجم الذي تزيد كتلته على نحو 8 كتل شمسية يبني قلباً من الحديد لا يستطيع إطلاق الطاقة بالاندماج. فينهار القلب في أقل من ثانية وينفجر النجم **مستعراً أعظم** قد يفوق سطوعه سطوع مجرة كاملة أسابيع. ومن المستعرات العظمى التاريخية:
   - **1006**، الذي وصفه علي بن رضوان في مصر ومراقبون صينيون وأوروبيون؛
   - **1054**، الذي سجّله الفلكيون الصينيون والطبيب البغدادي ابن بطلان؛ وبقاياه **سديم السرطان**؛
@@ -300,8 +300,8 @@
 | العملية | أين | العناصر المتكوّنة |
 |---|---|---|
 | التخليق النووي في الانفجار العظيم | الكون كله، الدقائق الأولى | الهيدروجين والهيليوم وآثار من الليثيوم |
-| الاندماج في النجوم العادية | قلوب النجوم الشبيهة بالشمس والعمالقة الحمر | الهيليوم والكربون والنيتروجين والأكسجين |
-| الاندماج في النجوم الضخمة | قلوب النجوم الضخمة | النيون والمغنيسيوم والسيليكون والكبريت حتى الحديد |
+| الاندماج في النجوم العادية | قلوب النجوم الشبيهة بالشمس والعمالقة الحمر | الهيليوم والنيتروجين وجزء من الكربون |
+| الاندماج في النجوم الضخمة | قلوب النجوم الضخمة | الأكسجين وجزء من الكربون والنيون والمغنيسيوم والسيليكون والكبريت حتى الحديد |
 | الأسر النيوتروني البطيء (s-process) | العمالقة الحمر القديمة | نحو نصف العناصر الأثقل من الحديد، كالباريوم والرصاص |
 | الأسر النيوتروني السريع (r-process) | اندماج النجوم النيوترونية وبعض المستعرات العظمى | النصف الآخر، ومنه الذهب والبلاتين واليورانيوم |
 | المستعرات العظمى للأقزام البيضاء | الأقزام البيضاء المتفجرة | كثير من الحديد |
@@ -309,11 +309,11 @@
 
 ### 9.2 الكربون و"حالة هويل"
 
-يتطلب صنع الكربون اتحاد ثلاث أنوية من الهيليوم، وهو ما بدا شبه مستحيل. وفي **1953** تنبأ فريد هويل بأن للكربون-12 مستوى طاقة عند نحو 7.65 MeV يجعل التفاعل أسرع بكثير. ووجده فريق وليام فاولر في معهد كاليفورنيا للتقنية بعد قليل (Hoyle, 1954). وكثيراً ما تُذكر "حالة هويل" هذه مثالاً على اعتماد شروط الحياة على القيم الدقيقة لثوابت الفيزياء.
+يتطلب صنع الكربون اتحاد ثلاث أنوية من الهيليوم، وهو ما بدا شبه مستحيل. وفي **1953** تنبأ فريد هويل بأن للكربون-12 مستوى طاقة عند نحو 7.65 MeV يجعل التفاعل أسرع بكثير. وأكده بعد قليل فريق في معهد كاليفورنيا للتقنية بقيادة **وارد ويلينغ** (Dunbar et al., 1953; Hoyle, 1954). وكثيراً ما تُذكر "حالة هويل" هذه مثالاً على اعتماد شروط الحياة على القيم الدقيقة لثوابت الفيزياء.
 
 ### 9.3 الذهب من النجوم المتصادمة
 
-يوم **17 أغسطس 2017** سجّل LIGO وVirgo موجات جاذبية من اندماج **نجمين نيوترونيين** على بعد 130 مليون سنة ضوئية (Abbott et al., 2017). ثم رأت التلسكوبات حول العالم الانفجار، وهو **مستعر كيلوي** (kilonova)، ورصدت ضوء عناصر ثقيلة حديثة التكوّن. فتأكد أن اندماج النجوم النيوترونية مصدر رئيس **للذهب والبلاتين وغيرهما من العناصر الثقيلة**.
+يوم **17 أغسطس 2017** سجّل LIGO وVirgo موجات جاذبية من اندماج **نجمين نيوترونيين** على بعد 130 مليون سنة ضوئية (Abbott et al., 2017). ثم رأت التلسكوبات حول العالم الانفجار، وهو **مستعر كيلوي** (kilonova)، وكان ضوؤه مطابقاً للتوهج المتوقع من عناصر ثقيلة حديثة التكوّن. وتدل كمية المادة المقذوفة على أن اندماج النجوم النيوترونية مصدر رئيس لأثقل العناصر، ومنها **الذهب والبلاتين** (Kasen et al., 2017).
 
 ### 9.4 أجيال النجوم
 
@@ -340,14 +340,14 @@
 
 - في **1992** وجد **ألكسندر فولشتشان** و**ديل فرايل** أول كواكب خارج المجموعة الشمسية، حول نابض (Wolszczan and Frail, 1992).
 - في **1995** وجد **ميشيل مايور** و**ديدييه كيلوز** الكوكب **51 Pegasi b**، أول كوكب حول نجم شبيه بالشمس: كوكب عملاق يدور حول نجمه في 4 أيام فقط (Mayor and Queloz, 1995). وتقاسما جائزة نوبل في الفيزياء لعام 2019.
-- راقب تلسكوب **Kepler** التابع لناسا (2009 إلى 2018) نحو 150,000 نجم بحثاً عن الخفوت الضئيل الذي تسببه الكواكب العابرة، فوجد الآلاف (Borucki et al., 2010).
+- راقب تلسكوب **Kepler** التابع لناسا (2009 إلى 2018) نحو 150,000 نجم بحثاً عن الخفوت الضئيل الذي تسببه الكواكب العابرة. وتضمنت نتائجه الأولى خمسة كواكب جديدة (Borucki et al., 2010)، ثم وجد الآلاف.
 - بحلول **2025** تأكد وجود أكثر من **6,000 كوكب خارجي**. ومنها "المشتريات الحارة" و"الأرضون الفائقة" و"النبتونات الصغيرة"، وهي أنواع من الكواكب لا توجد في المجموعة الشمسية، وكواكب صخرية في **النطاق الصالح للحياة** حول نجومها، حيث يمكن أن يبقى الماء سائلاً. وتشير الإحصاءات إلى أن لمعظم النجوم كواكب.
 
 ## 11- الأرض والقمر
 
 - نمت **الأرض** من الكويكبات الأولية في غضون بضع عشرات من ملايين السنين، ويُقدَّر عمرها بنحو **4.54 مليار سنة**. وقد سخنت بالتصادمات والنشاط الإشعاعي، فغاص الحديد مكوّناً **اللب**، وبقي **الوشاح** الصخري و**القشرة**.
 - تكوّن **القمر** على الأرجح حين صدم جرمٌ بحجم المريخ، يُسمى **ثيا**، الأرضَ الفتية قبل نحو **4.5 مليار سنة**؛ فتجمّع الحطام وصار القمر (Canup and Asphaug, 2001). وتدعم ذلك الصخورُ التي جلبتها بعثات أبولو (1969 إلى 1972).
-- تكوّنت **المحيطات** من الماء المنبعث من البراكين ومن الماء الذي جلبته الكويكبات. وتُظهر بلورات الزركون أن الماء السائل كان موجوداً قبل **4.4 مليار سنة**.
+- تكوّنت **المحيطات** من الماء المنبعث من البراكين ومن الماء الذي جلبته الكويكبات. وتشير بلورات الزركون إلى أن الماء السائل كان موجوداً قبل **4.4 مليار سنة** (Wilde et al., 2001).
 - يحمي **المجال المغناطيسي** للأرض، الذي يتولد في لبها الحديدي السائل، سطحَها من الرياح الشمسية، وتعيد **الصفائح التكتونية** تدوير قشرتها وتنظم مناخها على مدى فترات طويلة.
 
 وعلى هذه الأرض الفتية بدأ التطور الكيميائي، كما يصفه البحث المرافق *Chemical Evolution: From Atoms to the First Living Cells*.
@@ -356,11 +356,11 @@
 
 ### 12.1 الشمس والأرض
 
-الشمس في منتصف عمرها تقريباً. وهي تزداد سطوعاً ببطء، بنحو 10% كل مليار سنة. وبعد نحو **مليار سنة** ستبلغ من السطوع ما يكفي لتبخير محيطات الأرض. وبعد نحو **5 مليارات سنة** سينفد الهيدروجين في قلبها فتنتفخ **عملاقاً أحمر**، ربما يبلغ من الكبر أن يبتلع عطارد والزهرة وربما الأرض. ثم تنفث طبقاتها الخارجية وتنتهي **قزماً أبيض** (Sackmann et al., 1993).
+الشمس في منتصف عمرها تقريباً. وهي تزداد سطوعاً ببطء، بنحو 10% كل مليار سنة. وبعد نحو **مليار سنة** ستبلغ من السطوع ما يجعل الأرض تبدأ في فقد محيطاتها. وبعد نحو **5 مليارات سنة** سينفد الهيدروجين في قلبها فتنتفخ **عملاقاً أحمر** يكاد يبلغ مدار الأرض الحالي (Sackmann et al., 1993). ووجدت دراسة لاحقة أنها ستبلغ أكبر حجم لها بعد نحو 7.6 مليار سنة من الآن، وأنها ستبتلع الأرض على الأرجح (Schröder and Smith, 2008). ثم تنفث طبقاتها الخارجية وتنتهي **قزماً أبيض**.
 
 ### 12.2 درب التبانة والمرأة المسلسلة
 
-تقترب مجرة المرأة المسلسلة من درب التبانة بنحو 110 كيلومترات في الثانية. وتنبأت دراسة عام **2012** باستخدام تلسكوب هابل بأنهما ستتصادمان بعد نحو **4 إلى 5 مليارات سنة** وتندمجان في مجرة إهليلجية واحدة (van der Marel et al., 2012). أما دراسة عام **2025**، التي أخذت في الحسبان مجرات أكثر وقياسات جديدة من Gaia وهابل، فوجدت أن احتمال الاندماج في السنوات العشرة مليارات القادمة نحو **50%** فقط (Sawala et al., 2025). وحتى لو تصادمتا، فإن النجوم متباعدة بحيث لا يكاد يصطدم أي منها بآخر.
+تقترب مجرة المرأة المسلسلة من درب التبانة بنحو 110 كيلومترات في الثانية. وتنبأت دراسة عام **2012** باستخدام تلسكوب هابل بأن إحداهما ستمر قرب الأخرى أول مرة بعد نحو **4 مليارات سنة** وأنهما ستندمجان بعد نحو **6 مليارات سنة** (van der Marel et al., 2012). أما دراسة عام **2025**، التي أخذت في الحسبان مجرات أكثر وقياسات جديدة من Gaia وهابل، فوجدت أن احتمال الاندماج في السنوات العشرة مليارات القادمة نحو **50%** فقط (Sawala et al., 2025). وحتى لو تصادمتا، فإن النجوم متباعدة بحيث لا يكاد يصطدم أي منها بآخر.
 
 ### 12.3 مصير الكون
 
@@ -443,10 +443,10 @@
 | 3 إلى 20 دقيقة | تتكوّن أنوية الهيدروجين والهيليوم والليثيوم |
 | 380,000 سنة | تتكوّن الذرات؛ ينطلق إشعاع الخلفية الكونية الميكروي |
 | نحو 100 إلى 200 مليون سنة | النجوم الأولى (الفجر الكوني) |
-| نحو 290 مليون سنة | المجرة JADES-GS-z14-0 التي رصدها JWST |
+| نحو 300 مليون سنة | المجرة JADES-GS-z14-0 التي رصدها JWST |
 | نحو مليار سنة | اكتمال إعادة التأين |
 | قبل نحو 10 مليارات سنة | درب التبانة تبتلع Gaia-Enceladus |
-| قبل نحو 5 مليارات سنة | يبدأ التمدد بالتسارع |
+| قبل نحو 5 إلى 6 مليارات سنة | يبدأ التمدد بالتسارع |
 | قبل 4.57 مليار سنة | تتكوّن الشمس والمجموعة الشمسية |
 | قبل 4.54 مليار سنة | تتكوّن الأرض |
 | قبل نحو 4.5 مليار سنة | يتكوّن القمر بعد اصطدام عظيم |
@@ -471,7 +471,7 @@
 | 1925 | باين تبيّن أن النجوم هيدروجين وهيليوم في معظمها |
 | 1927 | الكون المتمدد عند لوميتر |
 | 1929 | قانون هابل |
-| 1931 | ذرة لوميتر الأولية؛ حد تشاندراسيخار |
+| 1931 | ذرة لوميتر الأولية؛ تشاندراسيخار يجد أن للأقزام البيضاء كتلة قصوى |
 | 1933 | المادة المظلمة عند زفيكي |
 | 1939 | بيته يفسر كيف تتوهج النجوم |
 | 1948 | ألفر وغاموف وهيرمان: التخليق النووي في الانفجار العظيم والتنبؤ بإشعاع الخلفية؛ نظرية الحالة الثابتة |
@@ -560,83 +560,97 @@
 
 23. Smoot, G. F. et al. (1992). Structure in the COBE differential microwave radiometer first-year maps. *Astrophysical Journal*, 396, L1–L5.
 24. Mather, J. C. et al. (1994). Measurement of the cosmic microwave background spectrum by the COBE FIRAS instrument. *Astrophysical Journal*, 420, 439–444.
-25. Guth, A. H. (1981). Inflationary universe: A possible solution to the horizon and flatness problems. *Physical Review D*, 23, 347–356.
-26. Linde, A. D. (1982). A new inflationary universe scenario: A possible solution of the horizon, flatness, homogeneity, isotropy and primordial monopole problems. *Physics Letters B*, 108, 389–393.
-27. Riess, A. G. et al. (1998). Observational evidence from supernovae for an accelerating universe and a cosmological constant. *Astronomical Journal*, 116, 1009–1038.
-28. Perlmutter, S. et al. (1999). Measurements of Ω and Λ from 42 high-redshift supernovae. *Astrophysical Journal*, 517, 565–586.
-29. Eisenstein, D. J. et al. (2005). Detection of the baryon acoustic peak in the large-scale correlation function of SDSS luminous red galaxies. *Astrophysical Journal*, 633, 560–574.
-30. BICEP2/Keck and Planck Collaborations (2015). Joint analysis of BICEP2/Keck Array and Planck data. *Physical Review Letters*, 114, 101301.
-31. Cyburt, R. H., Fields, B. D., Olive, K. A. and Yeh, T.-H. (2016). Big bang nucleosynthesis: Present status. *Reviews of Modern Physics*, 88, 015004.
-32. Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy & Astrophysics*, 641, A6.
-33. Riess, A. G. et al. (2022). A comprehensive measurement of the local value of the Hubble constant with 1 km s⁻¹ Mpc⁻¹ uncertainty from the Hubble Space Telescope and the SH0ES team. *Astrophysical Journal Letters*, 934, L7.
-34. DESI Collaboration (2025). DESI DR2 results II: Measurements of baryon acoustic oscillations and cosmological constraints. arXiv:2503.14738.
+25. Fixsen, D. J. (2009). The temperature of the cosmic microwave background. *Astrophysical Journal*, 707, 916–920.
+26. Starobinsky, A. A. (1980). A new type of isotropic cosmological models without singularity. *Physics Letters B*, 91, 99–102.
+27. Guth, A. H. (1981). Inflationary universe: A possible solution to the horizon and flatness problems. *Physical Review D*, 23, 347–356.
+28. Linde, A. D. (1982). A new inflationary universe scenario: A possible solution of the horizon, flatness, homogeneity, isotropy and primordial monopole problems. *Physics Letters B*, 108, 389–393.
+29. Riess, A. G. et al. (1998). Observational evidence from supernovae for an accelerating universe and a cosmological constant. *Astronomical Journal*, 116, 1009–1038.
+30. Perlmutter, S. et al. (1999). Measurements of Ω and Λ from 42 high-redshift supernovae. *Astrophysical Journal*, 517, 565–586.
+31. Eisenstein, D. J. et al. (2005). Detection of the baryon acoustic peak in the large-scale correlation function of SDSS luminous red galaxies. *Astrophysical Journal*, 633, 560–574.
+32. Cole, S. et al. (2005). The 2dF Galaxy Redshift Survey: Power-spectrum analysis of the final data set and cosmological implications. *Monthly Notices of the Royal Astronomical Society*, 362, 505–534.
+33. Shull, J. M., Smith, B. D. and Danforth, C. W. (2012). The baryon census in a multiphase intergalactic medium: 30% of the baryons may still be missing. *Astrophysical Journal*, 759, 23.
+34. BICEP2/Keck and Planck Collaborations (2015). Joint analysis of BICEP2/Keck Array and Planck data. *Physical Review Letters*, 114, 101301.
+35. Cyburt, R. H., Fields, B. D., Olive, K. A. and Yeh, T.-H. (2016). Big bang nucleosynthesis: Present status. *Reviews of Modern Physics*, 88, 015004.
+36. Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy & Astrophysics*, 641, A6.
+37. Riess, A. G. et al. (2022). A comprehensive measurement of the local value of the Hubble constant with 1 km s⁻¹ Mpc⁻¹ uncertainty from the Hubble Space Telescope and the SH0ES team. *Astrophysical Journal Letters*, 934, L7.
+38. DESI Collaboration (2025). DESI DR2 results II: Measurements of baryon acoustic oscillations and cosmological constraints. arXiv:2503.14738.
 
 ### المادة المظلمة
 
-35. Zwicky, F. (1933). Die Rotverschiebung von extragalaktischen Nebeln. *Helvetica Physica Acta*, 6, 110–127.
-36. Rubin, V. C. and Ford, W. K. (1970). Rotation of the Andromeda nebula from a spectroscopic survey of emission regions. *Astrophysical Journal*, 159, 379–403.
-37. Clowe, D. et al. (2006). A direct empirical proof of the existence of dark matter. *Astrophysical Journal*, 648, L109–L113.
+39. Zwicky, F. (1933). Die Rotverschiebung von extragalaktischen Nebeln. *Helvetica Physica Acta*, 6, 110–127.
+40. Rubin, V. C. and Ford, W. K. (1970). Rotation of the Andromeda nebula from a spectroscopic survey of emission regions. *Astrophysical Journal*, 159, 379–403.
+41. Rubin, V. C., Ford, W. K. and Thonnard, N. (1980). Rotational properties of 21 Sc galaxies with a large range of luminosities and radii, from NGC 4605 (R = 4 kpc) to UGC 2885 (R = 122 kpc). *Astrophysical Journal*, 238, 471–487.
+42. Clowe, D. et al. (2006). A direct empirical proof of the existence of dark matter. *Astrophysical Journal*, 648, L109–L113.
 
 ### النجوم والعناصر
 
-38. Russell, H. N. (1914). Relations between the spectra and other characteristics of the stars. *Popular Astronomy*, 22, 275–294.
-39. Eddington, A. S. (1920). The internal constitution of the stars. *Nature*, 106, 14–20.
-40. Payne, C. H. (1925). *Stellar Atmospheres*. Cambridge, MA: Harvard Observatory.
-41. Chandrasekhar, S. (1931). The maximum mass of ideal white dwarfs. *Astrophysical Journal*, 74, 81–82.
-42. Bethe, H. A. (1939). Energy production in stars. *Physical Review*, 55, 434–456.
-43. Hoyle, F. (1954). On nuclear reactions occurring in very hot stars. I. The synthesis of elements from carbon to nickel. *Astrophysical Journal Supplement Series*, 1, 121–146.
-44. Burbidge, E. M., Burbidge, G. R., Fowler, W. A. and Hoyle, F. (1957). Synthesis of the elements in stars. *Reviews of Modern Physics*, 29, 547–650.
-45. Hewish, A., Bell, S. J., Pilkington, J. D. H., Scott, P. F. and Collins, R. A. (1968). Observation of a rapidly pulsating radio source. *Nature*, 217, 709–713.
-46. Hirata, K. et al. (1987). Observation of a neutrino burst from the supernova SN1987A. *Physical Review Letters*, 58, 1490–1493.
-47. Abbott, B. P. et al. (2016). Observation of gravitational waves from a binary black hole merger. *Physical Review Letters*, 116, 061102.
-48. Abbott, B. P. et al. (2017). GW170817: Observation of gravitational waves from a binary neutron star inspiral. *Physical Review Letters*, 119, 161101.
-49. Johnson, J. A. (2019). Populating the periodic table: Nucleosynthesis of the elements. *Science*, 363, 474–478.
+43. Russell, H. N. (1914). Relations between the spectra and other characteristics of the stars. *Popular Astronomy*, 22, 275–294.
+44. Eddington, A. S. (1920). The internal constitution of the stars. *Nature*, 106, 14–20.
+45. Payne, C. H. (1925). *Stellar Atmospheres*. Cambridge, MA: Harvard Observatory.
+46. Chandrasekhar, S. (1931). The maximum mass of ideal white dwarfs. *Astrophysical Journal*, 74, 81–82.
+47. Chandrasekhar, S. (1935). The highly collapsed configurations of a stellar mass (second paper). *Monthly Notices of the Royal Astronomical Society*, 95, 207–225.
+48. Bethe, H. A. and Critchfield, C. L. (1938). The formation of deuterons by proton combination. *Physical Review*, 54, 248–254.
+49. Bethe, H. A. (1939). Energy production in stars. *Physical Review*, 55, 434–456.
+50. Dunbar, D. N. F., Pixley, R. E., Wenzel, W. A. and Whaling, W. (1953). The 7.68-MeV state in C12. *Physical Review*, 92, 649–650.
+51. Hoyle, F. (1954). On nuclear reactions occurring in very hot stars. I. The synthesis of elements from carbon to nickel. *Astrophysical Journal Supplement Series*, 1, 121–146.
+52. Burbidge, E. M., Burbidge, G. R., Fowler, W. A. and Hoyle, F. (1957). Synthesis of the elements in stars. *Reviews of Modern Physics*, 29, 547–650.
+53. Hewish, A., Bell, S. J., Pilkington, J. D. H., Scott, P. F. and Collins, R. A. (1968). Observation of a rapidly pulsating radio source. *Nature*, 217, 709–713.
+54. Hirata, K. et al. (1987). Observation of a neutrino burst from the supernova SN1987A. *Physical Review Letters*, 58, 1490–1493.
+55. Abbott, B. P. et al. (2016). Observation of gravitational waves from a binary black hole merger. *Physical Review Letters*, 116, 061102.
+56. Abbott, B. P. et al. (2017). GW170817: Observation of gravitational waves from a binary neutron star inspiral. *Physical Review Letters*, 119, 161101.
+57. Kasen, D. et al. (2017). Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event. *Nature*, 551, 80–84.
+58. Johnson, J. A. (2019). Populating the periodic table: Nucleosynthesis of the elements. *Science*, 363, 474–478.
 
 ### النجوم والمجرات الأولى
 
-50. Hubble, E. P. (1926). Extragalactic nebulae. *Astrophysical Journal*, 64, 321–369.
-51. Bromm, V. and Larson, R. B. (2004). The first stars. *Annual Review of Astronomy and Astrophysics*, 42, 79–118.
-52. Springel, V. et al. (2005). Simulations of the formation, evolution and clustering of galaxies and quasars. *Nature*, 435, 629–636.
-53. Fan, X. et al. (2006). Constraining the evolution of the ionizing background and the epoch of reionization with z~6 quasars. II. A sample of 19 quasars. *Astronomical Journal*, 132, 117–136.
-54. Conselice, C. J., Wilkinson, A., Duncan, K. and Mortlock, A. (2016). The evolution of galaxy number density at z < 8 and its implications. *Astrophysical Journal*, 830, 83.
-55. Gardner, J. P. et al. (2023). The James Webb Space Telescope mission. *Publications of the Astronomical Society of the Pacific*, 135, 068001.
-56. Labbé, I. et al. (2023). A population of red candidate massive galaxies ~600 Myr after the Big Bang. *Nature*, 616, 266–269.
-57. Carniani, S. et al. (2024). Spectroscopic confirmation of two luminous galaxies at a redshift of 14. *Nature*, 633, 318–322.
+59. Hubble, E. P. (1926). Extragalactic nebulae. *Astrophysical Journal*, 64, 321–369.
+60. Bromm, V. and Larson, R. B. (2004). The first stars. *Annual Review of Astronomy and Astrophysics*, 42, 79–118.
+61. Springel, V. et al. (2005). Simulations of the formation, evolution and clustering of galaxies and quasars. *Nature*, 435, 629–636.
+62. Fan, X. et al. (2006). Constraining the evolution of the ionizing background and the epoch of reionization with z~6 quasars. II. A sample of 19 quasars. *Astronomical Journal*, 132, 117–136.
+63. Conselice, C. J., Wilkinson, A., Duncan, K. and Mortlock, A. (2016). The evolution of galaxy number density at z < 8 and its implications. *Astrophysical Journal*, 830, 83.
+64. Gardner, J. P. et al. (2023). The James Webb Space Telescope mission. *Publications of the Astronomical Society of the Pacific*, 135, 068001.
+65. Labbé, I. et al. (2023). A population of red candidate massive galaxies ~600 Myr after the Big Bang. *Nature*, 616, 266–269.
+66. Carniani, S. et al. (2024). Spectroscopic confirmation of two luminous galaxies at a redshift of 14. *Nature*, 633, 318–322.
+67. Carniani, S. et al. (2025). The eventful life of a luminous galaxy at z = 14: Metal enrichment, feedback, and low gas fraction? *Astronomy & Astrophysics*, 696, A87.
+68. Naidu, R. P. et al. (2026). A cosmic miracle: A remarkably luminous galaxy at z = 14.44 confirmed with JWST. *Open Journal of Astrophysics*. arXiv:2505.11263.
 
 ### الثقوب السوداء ودرب التبانة
 
-58. Ghez, A. M. et al. (2008). Measuring distance and properties of the Milky Way's central supermassive black hole with stellar orbits. *Astrophysical Journal*, 689, 1044–1062.
-59. Genzel, R., Eisenhauer, F. and Gillessen, S. (2010). The Galactic Center massive black hole and nuclear star cluster. *Reviews of Modern Physics*, 82, 3121–3195.
-60. Gaia Collaboration (2016). The Gaia mission. *Astronomy & Astrophysics*, 595, A1.
-61. Helmi, A. et al. (2018). The merger that led to the formation of the Milky Way's inner stellar halo and thick disk. *Nature*, 563, 85–88.
-62. Event Horizon Telescope Collaboration (2019). First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole. *Astrophysical Journal Letters*, 875, L1.
-63. Event Horizon Telescope Collaboration (2022). First Sagittarius A∗ Event Horizon Telescope results. I. The shadow of the supermassive black hole in the center of the Milky Way. *Astrophysical Journal Letters*, 930, L12.
+69. Ghez, A. M. et al. (2008). Measuring distance and properties of the Milky Way's central supermassive black hole with stellar orbits. *Astrophysical Journal*, 689, 1044–1062.
+70. Genzel, R., Eisenhauer, F. and Gillessen, S. (2010). The Galactic Center massive black hole and nuclear star cluster. *Reviews of Modern Physics*, 82, 3121–3195.
+71. Gaia Collaboration (2016). The Gaia mission. *Astronomy & Astrophysics*, 595, A1.
+72. Gaia Collaboration (2023). Gaia Data Release 3: Summary of the content and survey properties. *Astronomy & Astrophysics*, 674, A1.
+73. Helmi, A. et al. (2018). The merger that led to the formation of the Milky Way's inner stellar halo and thick disk. *Nature*, 563, 85–88.
+74. Event Horizon Telescope Collaboration (2019). First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole. *Astrophysical Journal Letters*, 875, L1.
+75. Event Horizon Telescope Collaboration (2022). First Sagittarius A∗ Event Horizon Telescope results. I. The shadow of the supermassive black hole in the center of the Milky Way. *Astrophysical Journal Letters*, 930, L12.
 
 ### المجموعة الشمسية والكواكب الخارجية
 
-64. Canup, R. M. and Asphaug, E. (2001). Origin of the Moon in a giant impact near the end of the Earth's formation. *Nature*, 412, 708–712.
-65. Gomes, R., Levison, H. F., Tsiganis, K. and Morbidelli, A. (2005). Origin of the cataclysmic Late Heavy Bombardment period of the terrestrial planets. *Nature*, 435, 466–469.
-66. Walsh, K. J., Morbidelli, A., Raymond, S. N., O'Brien, D. P. and Mandell, A. M. (2011). A low mass for Mars from Jupiter's early gas-driven migration. *Nature*, 475, 206–209.
-67. Connelly, J. N. et al. (2012). The absolute chronology and thermal processing of solids in the solar protoplanetary disk. *Science*, 338, 651–655.
-68. ALMA Partnership (2015). The 2014 ALMA Long Baseline Campaign: First results from high angular resolution observations toward the HL Tau region. *Astrophysical Journal Letters*, 808, L3.
-69. Wolszczan, A. and Frail, D. A. (1992). A planetary system around the millisecond pulsar PSR1257+12. *Nature*, 355, 145–147.
-70. Mayor, M. and Queloz, D. (1995). A Jupiter-mass companion to a solar-type star. *Nature*, 378, 355–359.
-71. Borucki, W. J. et al. (2010). Kepler planet-detection mission: Introduction and first results. *Science*, 327, 977–980.
+76. Wilde, S. A., Valley, J. W., Peck, W. H. and Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, 409, 175–178.
+77. Canup, R. M. and Asphaug, E. (2001). Origin of the Moon in a giant impact near the end of the Earth's formation. *Nature*, 412, 708–712.
+78. Gomes, R., Levison, H. F., Tsiganis, K. and Morbidelli, A. (2005). Origin of the cataclysmic Late Heavy Bombardment period of the terrestrial planets. *Nature*, 435, 466–469.
+79. Walsh, K. J., Morbidelli, A., Raymond, S. N., O'Brien, D. P. and Mandell, A. M. (2011). A low mass for Mars from Jupiter's early gas-driven migration. *Nature*, 475, 206–209.
+80. Connelly, J. N. et al. (2012). The absolute chronology and thermal processing of solids in the solar protoplanetary disk. *Science*, 338, 651–655.
+81. ALMA Partnership (2015). The 2014 ALMA Long Baseline Campaign: First results from high angular resolution observations toward the HL Tau region. *Astrophysical Journal Letters*, 808, L3.
+82. Wolszczan, A. and Frail, D. A. (1992). A planetary system around the millisecond pulsar PSR1257+12. *Nature*, 355, 145–147.
+83. Mayor, M. and Queloz, D. (1995). A Jupiter-mass companion to a solar-type star. *Nature*, 378, 355–359.
+84. Borucki, W. J. et al. (2010). Kepler planet-detection mission: Introduction and first results. *Science*, 327, 977–980.
 
 ### المستقبل
 
-72. Sackmann, I.-J., Boothroyd, A. I. and Kraemer, K. E. (1993). Our Sun. III. Present and future. *Astrophysical Journal*, 418, 457–468.
-73. Adams, F. C. and Laughlin, G. (1997). A dying universe: The long-term fate and evolution of astrophysical objects. *Reviews of Modern Physics*, 69, 337–372.
-74. Caldwell, R. R., Kamionkowski, M. and Weinberg, N. N. (2003). Phantom energy: Dark energy with w < −1 causes a cosmic doomsday. *Physical Review Letters*, 91, 071301.
-75. van der Marel, R. P. et al. (2012). The M31 velocity vector. III. Future Milky Way M31–M33 orbital evolution, merging, and fate of the Sun. *Astrophysical Journal*, 753, 9.
-76. Sawala, T. et al. (2025). No certainty of a Milky Way–Andromeda collision. *Nature Astronomy*, 9.
+85. Sackmann, I.-J., Boothroyd, A. I. and Kraemer, K. E. (1993). Our Sun. III. Present and future. *Astrophysical Journal*, 418, 457–468.
+86. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth revisited. *Monthly Notices of the Royal Astronomical Society*, 386, 155–163.
+87. Adams, F. C. and Laughlin, G. (1997). A dying universe: The long-term fate and evolution of astrophysical objects. *Reviews of Modern Physics*, 69, 337–372.
+88. Caldwell, R. R., Kamionkowski, M. and Weinberg, N. N. (2003). Phantom energy: Dark energy with w < −1 causes a cosmic doomsday. *Physical Review Letters*, 91, 071301.
+89. van der Marel, R. P. et al. (2012). The M31 velocity vector. III. Future Milky Way M31–M33 orbital evolution, merging, and fate of the Sun. *Astrophysical Journal*, 753, 9.
+90. Sawala, T. et al. (2025). No certainty of a Milky Way–Andromeda collision. *Nature Astronomy*, 9, 1206–1217.
 
 ### كتب
 
-77. Weinberg, S. (1977). *The First Three Minutes: A Modern View of the Origin of the Universe*. New York: Basic Books.
-78. Hawking, S. (1988). *A Brief History of Time*. London: Bantam.
-79. Peebles, P. J. E. (1993). *Principles of Physical Cosmology*. Princeton: Princeton University Press.
-80. Kragh, H. (1996). *Cosmology and Controversy: The Historical Development of Two Theories of the Universe*. Princeton: Princeton University Press.
-81. Rees, M. (1999). *Just Six Numbers: The Deep Forces That Shape the Universe*. London: Weidenfeld & Nicolson.
-82. Chaisson, E. J. (2001). *Cosmic Evolution: The Rise of Complexity in Nature*. Cambridge, MA: Harvard University Press.
-83. Ryden, B. (2017). *Introduction to Cosmology*, 2nd edition. Cambridge: Cambridge University Press.
+91. Weinberg, S. (1977). *The First Three Minutes: A Modern View of the Origin of the Universe*. New York: Basic Books.
+92. Hawking, S. (1988). *A Brief History of Time*. London: Bantam.
+93. Peebles, P. J. E. (1993). *Principles of Physical Cosmology*. Princeton: Princeton University Press.
+94. Kragh, H. (1996). *Cosmology and Controversy: The Historical Development of Two Theories of the Universe*. Princeton: Princeton University Press.
+95. Rees, M. (1999). *Just Six Numbers: The Deep Forces That Shape the Universe*. London: Weidenfeld & Nicolson.
+96. Chaisson, E. J. (2001). *Cosmic Evolution: The Rise of Complexity in Nature*. Cambridge, MA: Harvard University Press.
+97. Ryden, B. (2017). *Introduction to Cosmology*, 2nd edition. Cambridge: Cambridge University Press.
