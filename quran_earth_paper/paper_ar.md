@@ -144,7 +144,7 @@
 
 ### 5.3 العلم: الأرض الفتية تتشكّل
 
-بلغت الأرض قرابة حجمها الكامل في بضع عشرات من ملايين السنين، ويُقدّر عمرها بنحو **4.54 مليار سنة**. ومن أحداث تاريخها المبكر:
+بلغت الأرض قرابة حجمها الكامل في بضع عشرات من ملايين السنين، ويُقدّر عمرها بنحو **4.54 مليار سنة** (Dalrymple, 2001). ومن أحداث تاريخها المبكر:
 
 - **الانصهار وتكوّن الطبقات.** صهرت حرارة الاصطدامات والعناصر المشعة جزءاً كبيراً من الأرض الفتية. فغاص الحديد والنيكل الثقيلان إلى المركز فكوّنا **اللب**، وكوّن الصخر الأخف **الوشاح** فوقه. وكان السطح **محيطاً من الصهارة**. ويسمي الجيولوجيون هذا الدهر الأول **الدهر الجهنمي** (Hadean) لحرارته.
 - **الاصطدام الذي كوّن القمر.** قبل نحو 4.5 مليار سنة اصطدم بالأرض الفتية جرم في حجم المريخ يُسمى غالباً **ثيا** (Theia). فتجمّع الحطام الذي قُذف إلى المدار فكوّن **القمر** (Canup and Asphaug, 2001).
@@ -173,7 +173,7 @@
 وللعرض العلمي الشكل نفسه ذو الخطوتين: تكوّنت الأرض أولاً، ثم هُيّئ سطحها.
 
 - **القشرة الأولى.** حين برد محيط الصهارة تكوّنت قشرة صلبة. وأقدم المعادن المعروفة على الأرض، بلّورات صغيرة من **الزركون** من تلال جاك في غرب أستراليا، عمرها نحو **4.4 مليار سنة** (Wilde et al., 2001).
-- **ماء أُخرج من الباطن.** تُظهر كيمياء هذه البلّورات أنها تكوّنت ملامسةً للماء السائل، فكانت المحيطات موجودة قبل نحو 4.4 إلى 4.3 مليار سنة. وقد خرج كثير من ماء الأرض من باطنها، بخاراً من البراكين، ثم تكاثف حين برد الكوكب؛ وجاء بعضه من كويكبات غنية بالماء. وقوله تعالى "أخرج منها ماءها" يناسب خروج الماء من باطن الأرض مناسبة حسنة.
+- **ماء أُخرج من الباطن.** توحي كيمياء هذه البلّورات بأن الصخور التي نشأت منها كانت قد لامست الماء السائل، فالأرجح أن المحيطات كانت موجودة قبل نحو 4.4 إلى 4.3 مليار سنة (Wilde et al., 2001; Cameron et al., 2024). وقد خرج كثير من ماء الأرض من باطنها، بخاراً من البراكين، ثم تكاثف حين برد الكوكب؛ وجاء بعضه من كويكبات غنية بالماء. وقوله تعالى "أخرج منها ماءها" يناسب خروج الماء من باطن الأرض مناسبة حسنة.
 - **بسط اليابسة.** كانت الأرض في البداية مغمورة بالمحيط غالباً، لا يبرز منها إلا جزر بركانية. وعلى مدى مئات ملايين السنين تراكمت صخور أخف شبيهة بالغرانيت وانبسطت فكوّنت أول القارات الصغيرة.
 - **المرعى لاحقاً.** لم يظهر "المرعى" في الحال: فلم ينبت النبات على اليابسة إلا قبل نحو 470 مليون سنة. والآية تذكر الأمرين اللذين احتاجتهما اليابسة للحيوان والإنسان، الماء والمرعى، "متاعاً لكم ولأنعامكم".
 
@@ -206,7 +206,7 @@
 ### 7.3 العلم: القارات والصفائح والجبال
 
 - **تكتونية الصفائح.** الغلاف الخارجي للأرض مقسوم إلى نحو اثنتي عشرة **صفيحة** كبيرة تتحرك بضعة سنتيمترات في السنة، أي بسرعة نمو الأظفار تقريباً. وحيث تتباعد الصفائح **تنشق** القشرة وتتكوّن قشرة جديدة (حيود منتصف المحيطات، والأخاديد)؛ وحيث تتصادم ترتفع **الجبال**. ومتى بدأت تكتونية الصفائح مسألة خلافية، تتراوح التقديرات بين أكثر من 4 مليارات ونحو مليار سنة؛ ويرجّح كثير من الجيولوجيين نحو 3 مليارات سنة.
-- **للجبال جذور.** في عام 1855 بيّن جورج إيري أن الجبال قائمة على جذور سميكة من القشرة الأخف تمتد عميقاً في الوشاح الأكثف، كما يطفو جبل الجليد وأكثره تحت الماء (**التوازن الأرضي**، isostasy). وتحت الهيمالايا والتبت يبلغ سمك القشرة نحو 70 كيلومتراً، أي ضعف السمك المعتاد تقريباً. وتشبيه الجبال بـ"أوتاد" مدقوقة في الأرض يناسب هذه البنية العميقة مناسبة لافتة. لكن العلم لا يُثبت أن الجبال تمنع الزلازل؛ فأكبر الزلازل تقع في سلاسل الجبال وعلى حواف الصفائح. والمعنى القديم لـ"أن تميد بكم"، أي إن الأرض جُعلت ثابتة مستقرة لأهلها، أولى أن يُفهم في حق الأرض كلها.
+- **للجبال جذور.** في عام 1855 احتجّ جورج إيري بأن الجبال قائمة على جذور سميكة من القشرة الأخف تمتد عميقاً في الوشاح الأكثف. وشبّهها بطوف من الخشب يطفو على الماء، أعلى جذوعه أعمقها (**التوازن الأرضي**، isostasy). وتحت الهيمالايا والتبت يبلغ سمك القشرة نحو 70 كيلومتراً، أي ضعف السمك المعتاد تقريباً. وتشبيه الجبال بـ"أوتاد" مدقوقة في الأرض يناسب هذه البنية العميقة مناسبة لافتة. لكن العلم لا يُثبت أن الجبال تمنع الزلازل؛ فأكبر الزلازل تقع في سلاسل الجبال وعلى حواف الصفائح. والمعنى القديم لـ"أن تميد بكم"، أي إن الأرض جُعلت ثابتة مستقرة لأهلها، أولى أن يُفهم في حق الأرض كلها.
 - **طبقات الألوان.** "الجدد البيض والحمر ... والغرابيب السود" في الجبال (35:27) تُرى في كل سلسلة جبلية تنكشف فيها طبقات صخرية مختلفة المعادن: الحجر الجيري والرمل الكوارتزي الأبيض، والحجر الرملي الأحمر المصبوغ بالحديد، والبازلت والطَّفل الأسود.
 - **قطع متجاورات.** ﴿وَفِي الْأَرْضِ قِطَعٌ مُّتَجَاوِرَاتٌ﴾ (13:4): ترب تكوّنت من صخور مختلفة تتجاور وتُنبت زروعاً مختلفة، كما تمضي الآية في بيانه.
 
@@ -266,8 +266,8 @@
 
 ويُظهر تاريخ الأرض النمط نفسه، الجدب ثم الإحياء، على نطاق هائل:
 
-- **الأرض كرة الثلج.** بين نحو 720 و635 مليون سنة غطّى الجليد الأرض كلها تقريباً مرتين، حتى قرب خط الاستواء (Hoffman et al., 1998). ونجت الحياة في ملاجئ صغيرة، وبعد ذوبان الجليد بقليل ظهرت أولى الحيوانات الكبيرة.
-- **الانقراضات الكبرى.** خمس مرات في آخر 450 مليون سنة انقرض أكثر الأنواع في زمن قصير جيولوجياً: في نهاية الأوردوفيشي (نحو 445 مليون سنة)، وفي أواخر الديفوني (نحو 372)، وفي نهاية البرمي (252، حين هلك نحو 90 في المئة من الأنواع البحرية)، وفي نهاية الترياسي (201)، وفي نهاية الطباشيري (66، حين اختفت الديناصورات غير الطيور بعد اصطدام كويكب) (Raup and Sepkoski, 1982). وبعد كل منها تعافت الحياة وانتشرت أشكال جديدة تملأ العالم الخالي.
+- **الأرض كرة الثلج.** بين نحو 720 و635 مليون سنة غطّى الجليد الأرض كلها تقريباً مرتين، حتى قرب خط الاستواء (Hoffman et al., 1998؛ والتواريخ من Hoffman et al., 2017). ونجت الحياة في ملاجئ صغيرة، وبعد ذوبان الجليد بقليل ظهرت أولى الحيوانات الكبيرة.
+- **الانقراضات الكبرى.** خمس مرات في آخر 450 مليون سنة انقرض أكثر الأنواع في زمن قصير جيولوجياً: في نهاية الأوردوفيشي (نحو 445 مليون سنة)، وفي أواخر الديفوني (نحو 372)، وفي نهاية البرمي (252، حين هلك نحو 81 في المئة من الأنواع البحرية، وإن شاع ذكر 90 في المئة أو أكثر؛ Stanley, 2016)، وفي نهاية الترياسي (201)، وفي نهاية الطباشيري (66، حين اختفت الديناصورات غير الطيور بعد اصطدام كويكب) (Raup and Sepkoski, 1982). والانقراض الديفوني في بياناتهما أقل وضوحاً من الأربعة الأخرى. وبعد كل منها تعافت الحياة وانتشرت أشكال جديدة تملأ العالم الخالي.
 - **الإحياء بالماء.** وعلى مقياس الزمن الإنساني يحدث الشيء نفسه في كل صحراء بعد المطر: فالبذور الكامنة منذ سنين تنبت في أيام. وصحراء ثار وتشولستان في باكستان تخضرّ بعد أمطار الرياح الموسمية.
 
 ### 9.4 أثره في الحياة والإنسان
@@ -476,7 +476,7 @@
 
 صار نشاط الإنسان اليوم يغيّر الأرض على مقياس كوكبي (Steffen et al., 2015):
 
-- ارتفع ثاني أكسيد الكربون في الهواء من نحو 280 جزءاً في المليون قبل الثورة الصناعية إلى أكثر من 420 اليوم، أكثره من حرق الفحم والنفط والغاز، وارتفع متوسط الحرارة أكثر من 1.2 درجة مئوية؛
+- ارتفع ثاني أكسيد الكربون في الهواء من نحو 280 جزءاً في المليون قبل الثورة الصناعية إلى أكثر من 420 اليوم، أكثره من حرق الفحم والنفط والغاز، وارتفع متوسط الحرارة أكثر من 1.2 درجة مئوية (Forster et al., 2025)؛
 - تُقطع الغابات، وتنجرف التربة، وتُسدّ الأنهار وتُلوّث، ويوجد البلاستيك في كل محيط؛
 - تنقرض الأنواع بأسرع كثيراً من المعدل الطبيعي.
 
@@ -512,7 +512,7 @@
 
 ### 16.3 العلم: مستقبل الأرض البعيد
 
-لا يستطيع العلم أن يتكلم عن يوم الحساب، فهو خارج مناهجه. لكنه يبيّن أن الأرض ليست أبدية على صورتها الحالية. فالشمس تزداد لمعاناً ببطء؛ ويُتوقّع أن تطرد حرارتها المحيطات بعد نحو مليار سنة، وأن تتضخم بعد نحو 5 مليارات سنة فتصير عملاقاً أحمر قد يبتلع الأرض (Schröder and Smith, 2008). فللأرض بداية، ولها في العرض العلمي أيضاً نهاية. فالعلم والإيمان يتفقان على أن الأرض مستقر "إلى حين" (2:36)، وإن تكلما عن نوعين مختلفين من النهاية.
+لا يستطيع العلم أن يتكلم عن يوم الحساب، فهو خارج مناهجه. لكنه يبيّن أن الأرض ليست أبدية على صورتها الحالية. فالشمس تزداد لمعاناً ببطء؛ ويُتوقّع أن تطرد حرارتها المحيطات بعد نحو مليار سنة، وأن تبدأ بعد نحو 5 مليارات سنة بالتضخم لتصير عملاقاً أحمر. وتخلص دراسة مفصّلة إلى أن الأرض لن تنجو من ابتلاع الشمس لها، بعد نحو 7.6 مليارات سنة من الآن (Schröder and Smith, 2008). فللأرض بداية، ولها في العرض العلمي أيضاً نهاية. فالعلم والإيمان يتفقان على أن الأرض مستقر "إلى حين" (2:36)، وإن تكلما عن نوعين مختلفين من النهاية.
 
 ### 16.4 أثره في الإنسان
 
@@ -788,27 +788,31 @@
 21. Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: a problem (mostly) solved. *Geological Society, London, Special Publications*, 190, 205–221.
 22. Canup, R. M. and Asphaug, E. (2001). Origin of the Moon in a giant impact near the end of the Earth's formation. *Nature*, 412, 708–712.
 23. Wilde, S. A., Valley, J. W., Peck, W. H. and Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, 409, 175–178.
-24. Tarduno, J. A. et al. (2010). Geodynamo, solar wind, and magnetopause 3.4 to 3.45 billion years ago. *Science*, 327, 1238–1240.
-25. Laskar, J., Joutel, F. and Robutel, P. (1993). Stabilization of the Earth's obliquity by the Moon. *Nature*, 361, 615–617.
-26. Airy, G. B. (1855). On the computation of the effect of the attraction of mountain-masses. *Philosophical Transactions of the Royal Society of London*, 145, 101–104.
+24. Cameron, E. M. et al. (2024). Evidence for oceans pre-4300 Ma confirmed by preserved igneous compositions in Hadean zircon. *American Mineralogist*, 109, 1670–1681.
+25. Tarduno, J. A. et al. (2010). Geodynamo, solar wind, and magnetopause 3.4 to 3.45 billion years ago. *Science*, 327, 1238–1240.
+26. Laskar, J., Joutel, F. and Robutel, P. (1993). Stabilization of the Earth's obliquity by the Moon. *Nature*, 361, 615–617.
+27. Airy, G. B. (1855). On the computation of the effect of the attraction of mountain-masses. *Philosophical Transactions of the Royal Society of London*, 145, 101–104.
 
 ### الحياة وتاريخها
 
-27. Allwood, A. C. et al. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature*, 441, 714–718.
-28. Lyons, T. W., Reinhard, C. T. and Planavsky, N. J. (2014). The rise of oxygen in Earth's early ocean and atmosphere. *Nature*, 506, 307–315.
-29. Hoffman, P. F., Kaufman, A. J., Halverson, G. P. and Schrag, D. P. (1998). A Neoproterozoic snowball Earth. *Science*, 281, 1342–1346.
-30. Raup, D. M. and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science*, 215, 1501–1503.
-31. Ferris, J. P., Hill, A. R., Liu, R. and Orgel, L. E. (1996). Synthesis of long prebiotic oligomers on mineral surfaces. *Nature*, 381, 59–61.
-32. Cairns-Smith, A. G. (1985). *Seven Clues to the Origin of Life*. Cambridge: Cambridge University Press.
+28. Allwood, A. C. et al. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature*, 441, 714–718.
+29. Lyons, T. W., Reinhard, C. T. and Planavsky, N. J. (2014). The rise of oxygen in Earth's early ocean and atmosphere. *Nature*, 506, 307–315.
+30. Hoffman, P. F., Kaufman, A. J., Halverson, G. P. and Schrag, D. P. (1998). A Neoproterozoic snowball Earth. *Science*, 281, 1342–1346.
+31. Hoffman, P. F. et al. (2017). Snowball Earth climate dynamics and Cryogenian geology-geobiology. *Science Advances*, 3, e1600983.
+32. Raup, D. M. and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science*, 215, 1501–1503.
+33. Stanley, S. M. (2016). Estimates of the magnitudes of major marine mass extinctions in earth history. *PNAS*, 113, E6325–E6334.
+34. Ferris, J. P., Hill, A. R., Liu, R. and Orgel, L. E. (1996). Synthesis of long prebiotic oligomers on mineral surfaces. *Nature*, 381, 59–61.
+35. Cairns-Smith, A. G. (1985). *Seven Clues to the Origin of Life*. Cambridge: Cambridge University Press.
 
 ### تطور الإنسان والحضارة
 
-33. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
-34. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
-35. Possehl, G. L. (2002). *The Indus Civilization: A Contemporary Perspective*. Walnut Creek, California: AltaMira Press.
-36. Mutin, B., Zazzo, A., Bondioli, L. et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports*, 15, 11345.
+36. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
+37. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
+38. Possehl, G. L. (2002). *The Indus Civilization: A Contemporary Perspective*. Walnut Creek, California: AltaMira Press.
+39. Mutin, B., Zazzo, A., Bondioli, L. et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports*, 15, 11345.
 
 ### أثر الإنسان ومستقبل الأرض
 
-37. Steffen, W. et al. (2015). Planetary boundaries: guiding human development on a changing planet. *Science*, 347, 1259855.
-38. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth revisited. *Monthly Notices of the Royal Astronomical Society*, 386, 155–163.
+40. Steffen, W. et al. (2015). Planetary boundaries: guiding human development on a changing planet. *Science*, 347, 1259855.
+41. Forster, P. M. et al. (2025). Indicators of Global Climate Change 2024: annual update of key indicators of the state of the climate system and human influence. *Earth System Science Data*, 17, 2641–2680.
+42. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth revisited. *Monthly Notices of the Royal Astronomical Society*, 386, 155–163.

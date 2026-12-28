@@ -354,7 +354,7 @@ only its iron, so the reading should not be pressed too far.
 ----------------------------------------
 
 The Earth grew to nearly its full size within a few tens of millions of years, and is
-dated to about 4.54 billion years. Its early history included:
+dated to about 4.54 billion years (Dalrymple, 2001). Its early history included:
 
   - Melting and layering. The heat of collisions and of radioactive elements melted much
     of the young Earth. Heavy iron and nickel sank to the centre to form the core, and
@@ -422,9 +422,10 @@ surface was made ready.
   - The first crust. As the magma ocean cooled, a solid crust formed. The oldest known
     minerals on Earth, tiny zircon crystals from the Jack Hills of Western Australia, are
     about 4.4 billion years old (Wilde et al., 2001).
-  - Water brought out from within. The chemistry of those zircons shows that they formed
-    in contact with liquid water, so oceans already existed by about 4.4 to 4.3 billion
-    years ago. Much of the Earth's water was released from inside the Earth, as steam from
+  - Water brought out from within. The chemistry of those zircons suggests that the rocks
+    they came from had been in contact with liquid water, so oceans probably already
+    existed by about 4.4 to 4.3 billion years ago (Wilde et al., 2001; Cameron et al.,
+    2024). Much of the Earth's water was released from inside the Earth, as steam from
     volcanoes, and condensed as the planet cooled; some was delivered by water-rich
     asteroids. The Quranic phrase "He brought out from it its water" fits well with water
     coming from within the earth.
@@ -509,15 +510,15 @@ crust.
     where they collide mountains are raised. When plate tectonics began is debated, with
     estimates from more than 4 to about 1 billion years ago; many geologists favour about
     3 billion years.
-  - Mountains have roots. In 1855 George Airy showed that mountains are held up by thick
-    roots of lighter crust reaching deep into the denser mantle, as an iceberg floats with
-    most of its body below water (isostasy). Under the Himalaya and Tibet the crust is
-    about 70 kilometres thick, roughly twice the normal thickness. The image of mountains
-    as "pegs" driven into the ground fits this deep structure strikingly. Science does
-    not, however, show that mountains stop earthquakes; the largest earthquakes happen at
-    mountain belts and plate edges. The classical meaning of an tamida bikum, that the
-    earth was made firm and steady for its people, is best understood of the earth as a
-    whole.
+  - Mountains have roots. In 1855 George Airy argued that mountains are held up by thick
+    roots of lighter crust reaching deep into the denser mantle. He compared them to a
+    raft of timber floating on water, in which the log that stands highest also reaches
+    deepest (isostasy). Under the Himalaya and Tibet the crust is about 70 kilometres
+    thick, roughly twice the normal thickness. The image of mountains as "pegs" driven
+    into the ground fits this deep structure strikingly. Science does not, however, show
+    that mountains stop earthquakes; the largest earthquakes happen at mountain belts and
+    plate edges. The classical meaning of an tamida bikum, that the earth was made firm
+    and steady for its people, is best understood of the earth as a whole.
   - Layers of colour. The streaks "white and red ... and intensely black" in mountains
     (35:27) are visible in every mountain range where rock layers of different minerals
     are exposed: white limestone and quartz sandstone, red iron-stained sandstone, black
@@ -668,15 +669,18 @@ The history of the Earth shows the same pattern, of barrenness followed by reviv
 vast scale:
 
   - Snowball Earth. Between about 720 and 635 million years ago the Earth was twice almost
-    entirely covered by ice, even near the equator (Hoffman et al., 1998). Life survived
-    in small refuges, and soon after the ice melted the first large animals appeared.
+    entirely covered by ice, even near the equator (Hoffman et al., 1998; dates from
+    Hoffman et al., 2017). Life survived in small refuges, and soon after the ice melted
+    the first large animals appeared.
   - Mass extinctions. Five times in the last 450 million years most species died out
     within a geologically short time: at the end of the Ordovician (about 445 million
     years ago), in the Late Devonian (about 372), at the end of the Permian (252, when
-    about 90 per cent of marine species died), at the end of the Triassic (201), and at
-    the end of the Cretaceous (66, when the dinosaurs other than birds disappeared after
-    an asteroid impact) (Raup and Sepkoski, 1982). After each one, life recovered and new
-    forms spread to fill the empty world.
+    about 81 per cent of marine species died, although 90 per cent or more has often been
+    quoted; Stanley, 2016), at the end of the Triassic (201), and at the end of the
+    Cretaceous (66, when the dinosaurs other than birds disappeared after an asteroid
+    impact) (Raup and Sepkoski, 1982). In their data the Devonian extinction is less
+    clearly marked than the other four. After each one, life recovered and new forms
+    spread to fill the empty world.
   - Revival by water. On a human time scale the same thing happens in every desert after
     rain: seeds that have lain dormant for years sprout within days. The Thar and
     Cholistan deserts of Pakistan turn green after the monsoon rains.
@@ -1153,7 +1157,8 @@ Human activity now changes the Earth on a planetary scale (Steffen et al., 2015)
 
   - carbon dioxide in the air has risen from about 280 parts per million before
     industrialization to more than 420 today, mainly from burning coal, oil and gas, and
-    the average temperature has risen by more than 1.2 degrees Celsius;
+    the average temperature has risen by more than 1.2 degrees Celsius (Forster et al.,
+    2025);
   - forests are cut, soils eroded, rivers dammed and polluted, and plastic is found in
     every ocean;
   - species are disappearing far faster than the natural background rate.
@@ -1231,10 +1236,11 @@ matters of faith (ghayb), known through revelation.
 Science cannot speak about the Day of Judgment, which is beyond its methods. But it does
 show that the earth is not eternal in its present form. The Sun is slowly growing
 brighter; in roughly a billion years its heat is expected to drive off the oceans, and in
-about 5 billion years it will swell into a red giant that may swallow the Earth (Schröder
-and Smith, 2008). The Earth had a beginning and, in the scientific account too, it will
-have an end. Science and faith thus agree that the earth is a home "for a time" (2:36),
-even though they speak of different kinds of ending.
+about 5 billion years it will begin to swell into a red giant. One detailed study
+concludes that the Earth will not escape being swallowed, about 7.6 billion years from now
+(Schröder and Smith, 2008). The Earth had a beginning and, in the scientific account too,
+it will have an end. Science and faith thus agree that the earth is a home "for a time"
+(2:36), even though they speak of different kinds of ending.
 
 16.4 Significance for human beings
 ----------------------------------
@@ -1671,48 +1677,57 @@ The Earth's formation and early history
   23. Wilde, S. A., Valley, J. W., Peck, W. H. and Graham, C. M. (2001). Evidence from
      detrital zircons for the existence of continental crust and oceans on the Earth 4.4
      Gyr ago. Nature, 409, 175–178.
-  24. Tarduno, J. A. et al. (2010). Geodynamo, solar wind, and magnetopause 3.4 to 3.45
+  24. Cameron, E. M. et al. (2024). Evidence for oceans pre-4300 Ma confirmed by preserved
+     igneous compositions in Hadean zircon. American Mineralogist, 109, 1670–1681.
+  25. Tarduno, J. A. et al. (2010). Geodynamo, solar wind, and magnetopause 3.4 to 3.45
      billion years ago. Science, 327, 1238–1240.
-  25. Laskar, J., Joutel, F. and Robutel, P. (1993). Stabilization of the Earth's
+  26. Laskar, J., Joutel, F. and Robutel, P. (1993). Stabilization of the Earth's
      obliquity by the Moon. Nature, 361, 615–617.
-  26. Airy, G. B. (1855). On the computation of the effect of the attraction of
+  27. Airy, G. B. (1855). On the computation of the effect of the attraction of
      mountain-masses. Philosophical Transactions of the Royal Society of London, 145,
      101–104.
 
 Life and its history
 --------------------
 
-  27. Allwood, A. C. et al. (2006). Stromatolite reef from the Early Archaean era of
+  28. Allwood, A. C. et al. (2006). Stromatolite reef from the Early Archaean era of
      Australia. Nature, 441, 714–718.
-  28. Lyons, T. W., Reinhard, C. T. and Planavsky, N. J. (2014). The rise of oxygen in
+  29. Lyons, T. W., Reinhard, C. T. and Planavsky, N. J. (2014). The rise of oxygen in
      Earth's early ocean and atmosphere. Nature, 506, 307–315.
-  29. Hoffman, P. F., Kaufman, A. J., Halverson, G. P. and Schrag, D. P. (1998). A
+  30. Hoffman, P. F., Kaufman, A. J., Halverson, G. P. and Schrag, D. P. (1998). A
      Neoproterozoic snowball Earth. Science, 281, 1342–1346.
-  30. Raup, D. M. and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil
+  31. Hoffman, P. F. et al. (2017). Snowball Earth climate dynamics and Cryogenian
+     geology-geobiology. Science Advances, 3, e1600983.
+  32. Raup, D. M. and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil
      record. Science, 215, 1501–1503.
-  31. Ferris, J. P., Hill, A. R., Liu, R. and Orgel, L. E. (1996). Synthesis of long
+  33. Stanley, S. M. (2016). Estimates of the magnitudes of major marine mass extinctions
+     in earth history. PNAS, 113, E6325–E6334.
+  34. Ferris, J. P., Hill, A. R., Liu, R. and Orgel, L. E. (1996). Synthesis of long
      prebiotic oligomers on mineral surfaces. Nature, 381, 59–61.
-  32. Cairns-Smith, A. G. (1985). Seven Clues to the Origin of Life. Cambridge: Cambridge
+  35. Cairns-Smith, A. G. (1985). Seven Clues to the Origin of Life. Cambridge: Cambridge
      University Press.
 
 Human evolution and civilization
 --------------------------------
 
-  33. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central
+  36. Brunet, M. et al. (2002). A new hominid from the Upper Miocene of Chad, Central
      Africa. Nature, 418, 145–151.
-  34. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the
+  37. Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the
      pan-African origin of Homo sapiens. Nature, 546, 289–292.
-  35. Possehl, G. L. (2002). The Indus Civilization: A Contemporary Perspective. Walnut
+  38. Possehl, G. L. (2002). The Indus Civilization: A Contemporary Perspective. Walnut
      Creek, California: AltaMira Press.
-  36. Mutin, B., Zazzo, A., Bondioli, L. et al. (2025). New radiocarbon dates of human
+  39. Mutin, B., Zazzo, A., Bondioli, L. et al. (2025). New radiocarbon dates of human
      tooth enamel reveal a late appearance of farming life in the Indus Valley. Scientific
      Reports, 15, 11345.
 
 Human impact and the future of the Earth
 ----------------------------------------
 
-  37. Steffen, W. et al. (2015). Planetary boundaries: guiding human development on a
+  40. Steffen, W. et al. (2015). Planetary boundaries: guiding human development on a
      changing planet. Science, 347, 1259855.
-  38. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth
+  41. Forster, P. M. et al. (2025). Indicators of Global Climate Change 2024: annual
+     update of key indicators of the state of the climate system and human influence.
+     Earth System Science Data, 17, 2641–2680.
+  42. Schröder, K.-P. and Smith, R. C. (2008). Distant future of the Sun and Earth
      revisited. Monthly Notices of the Royal Astronomical Society, 386, 155–163.
 
