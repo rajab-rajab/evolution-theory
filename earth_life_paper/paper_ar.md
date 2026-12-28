@@ -433,11 +433,11 @@
 | القمح والشعير | الهلال الخصيب (جنوب غرب آسيا) | قبل 10,500 سنة | القمح وحيد الحبة البري، والقمح ثنائي الحبة البري، والشعير البري، وما زالت تنبت هناك |
 | الأرز | وادي يانغتسي، الصين | قبل 9,000 سنة | الأرز البري (*Oryza rufipogon*) |
 | الذرة | جنوب المكسيك | قبل 9,000 سنة | التيوسنت، عشب بري (Matsuoka et al., 2002) |
-| القطن | مهرغره، بلوشستان (باكستان) | قبل 7,000 سنة وأقدم | القطن البري (Moulherat et al., 2002) |
+| القطن | مهرغره، بلوشستان (باكستان) | قبل نحو 7,000 سنة، أو حتى 8,000 على التأريخ القديم للموقع | القطن البري (Moulherat et al., 2002) |
 | النخل | الخليج وجزيرة العرب | قبل 7,000 سنة | النخل البري |
 | الضأن والمعز | الهلال الخصيب وجبال زاغروس | قبل 10,500 سنة | الموفلون والماعز البري |
 | البقر بلا سنام | جنوب غرب آسيا | قبل 10,500 سنة | الأرخص (الثور البري) |
-| البقر ذو السنام (الزيبو) | مهرغره، بلوشستان (باكستان) | قبل 8,000 سنة | الأرخص الهندي |
+| البقر ذو السنام (الزيبو) | مهرغره، بلوشستان (باكستان) | قبل نحو 7,000 سنة، أو 8,000 على التأريخ القديم للموقع | الأرخص الهندي |
 | الكلب | أوراسيا | قبل أكثر من 15,000 سنة | الذئب الرمادي |
 | القط | الشرق الأدنى | قبل نحو 9,500 سنة (دفن في قبرص) | القط البري (Vigne et al., 2004) |
 | الدجاج | جنوب شرق آسيا وجنوب الصين | قبل 3,500–8,000 سنة | دجاج الأدغال الأحمر (Wang et al., 2020) |
@@ -450,7 +450,7 @@
 
 1. **لكل نبات وحيوان أليف أسلاف برية على الأرض.** لا يُعرف محصول ولا حيوان أليف ليس له قريب بري استُولد منه. والعجوة صنف من النخل؛ وللنخل أقارب برية في الإقليم الذي استُؤنس فيه (الفصل 4.7).
 2. **النبات والحيوان يتغيران.** بالانتخاب البشري صارت الأعشاب البرية ذات الحبوب الصغيرة قمحًا وأرزًا وذرة ذات حبوب كبيرة، وصار الذئب مئات من سلالات الكلاب. وقد بدأ داروين *أصل الأنواع* بهذا «التغير تحت الاستئناس»، وعدّه صورة مصغّرة لما تفعله الطبيعة عبر الدهور.
-3. **إقليم وطن المؤلف جزء من هذا التاريخ.** فمهرغره، عند سفح ممر بولان في بلوشستان، من أقدم القرى الزراعية في جنوب آسيا (نحو 7000 ق م). زرع أهلها الشعير والقمح، وربّوا المعز والضأن وبقر الزيبو، وأنتجوا أقدم قطن معروف (Moulherat et al., 2002).
+3. **إقليم وطن المؤلف جزء من هذا التاريخ.** فمهرغره، عند سفح ممر بولان في بلوشستان، من أقدم القرى الزراعية في جنوب آسيا. وكانت تؤرَّخ عادةً منذ نحو 7000 ق م، لكن تواريخ جديدة بالكربون المشع من أسنان 23 مدفنًا تجعل بداية أقدم مقابرها بين نحو 5200 و4900 ق م (Mutin et al., 2025). زرع أهلها الشعير والقمح، وربّوا المعز والضأن وبقر الزيبو، ووُجد بعض أقدم القطن المعروف في أحد مدافنها من العصر الحجري الحديث (Moulherat et al., 2002). وتاريخ القطن والزيبو فيها تابع لتاريخ الموقع، فهما أيضًا أحدث عهدًا على التأريخ الجديد.
 
 والاستئناس مشاركة الإنسان، بوصفه خليفة في الأرض، في تشكيل النبات والحيوان اللذين خلقهما الله على الأرض. ويُظهر تاريخه في العشرة آلاف سنة الأخيرة النوعَ نفسه من التغير الذي يُظهره السجل الأحفوري عبر مئات الملايين من السنين.
 
@@ -821,7 +821,7 @@
 | قبل 50 مليون سنة | *باكيسيتس*، حوت باكستان الأول |
 | قبل 300,000 سنة | أقدم بقايا الإنسان الحديث |
 | قبل 10,500 سنة | أول زراعة |
-| قبل 9,000 سنة | الزراعة في مهرغره، بلوشستان |
+| قبل نحو 7,000 سنة، أو 9,000 على التأريخ القديم | الزراعة في مهرغره، بلوشستان |
 | اليوم | نحو 374,000 نوع من النبات، و6,500 من الثدييات، و11,000 من الطيور؛ ونحو 8.7 ملايين نوع في الجملة (Mora et al., 2011) |
 
 ## الملحق د: مسرد المصطلحات
@@ -907,43 +907,44 @@
 41. Vavilov, N. I. (1926). Studies on the origin of cultivated plants. *Bulletin of Applied Botany and Plant Breeding* 16, 1–248.
 42. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
 43. Moulherat, C., Tengberg, M., Haquet, J.-F., and Mille, B. (2002). First evidence of cotton at Neolithic Mehrgarh, Pakistan: analysis of mineralized fibres from a copper bead. *Journal of Archaeological Science* 29, 1393–1401.
-44. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. *Science* 304, 259.
-45. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. *Cell Research* 30, 693–701.
-46. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
+44. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports* 15, 11345.
+45. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. *Science* 304, 259.
+46. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. *Cell Research* 30, 693–701.
+47. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
 
 ### الكيمياء والجيولوجيا والسجل الأحفوري
 
-47. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
-48. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
-49. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-50. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
-51. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-52. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
-53. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
-54. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-55. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-56. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
-57. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
+48. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
+49. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
+50. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+51. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
+52. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+53. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
+54. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
+55. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+56. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+57. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
+58. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
 
 ### التطور ونسب الحياة
 
-58. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
-59. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-60. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-61. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-62. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
-63. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
-64. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
-65. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
-66. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
-67. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+59. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
+60. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+61. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+62. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+63. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
+64. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
+65. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
+66. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
+67. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
+68. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
 
 ### الطيور
 
-68. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
-69. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
-70. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
+69. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
+70. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
+71. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
 
 ### صون الطبيعة
 
-71. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.
+72. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.

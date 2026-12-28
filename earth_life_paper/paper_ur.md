@@ -479,11 +479,11 @@
 | گندم اور جو | زرخیز ہلال (جنوب مغربی ایشیا) | 10,500 سال پہلے | جنگلی آئن کورن، جنگلی ایمر اور جنگلی جو، جو آج بھی وہاں اگتے ہیں |
 | چاول | دریائے یانگسی کی وادی، چین | 9,000 سال پہلے | جنگلی چاول (*Oryza rufipogon*) |
 | مکئی | جنوبی میکسیکو | 9,000 سال پہلے | ٹیوسنٹے، ایک جنگلی گھاس (Matsuoka et al., 2002) |
-| کپاس | مہرگڑھ، بلوچستان (پاکستان) | 7,000 سال پہلے اور اس سے پہلے | جنگلی کپاس (Moulherat et al., 2002) |
+| کپاس | مہرگڑھ، بلوچستان (پاکستان) | تقریباً 7,000 سال پہلے، یا مقام کی پرانی تاریخ بندی کے مطابق 8,000 تک | جنگلی کپاس (Moulherat et al., 2002) |
 | کھجور | خلیج اور عرب | 7,000 سال پہلے | جنگلی کھجوریں |
 | بھیڑ اور بکری | زرخیز ہلال اور زاگرس | 10,500 سال پہلے | موفلون اور جنگلی بکری |
 | بغیر کوہان کے مویشی | جنوب مغربی ایشیا | 10,500 سال پہلے | اوراکس (جنگلی بیل) |
-| کوہان والے مویشی (زیبو) | مہرگڑھ، بلوچستان (پاکستان) | 8,000 سال پہلے | ہندی اوراکس |
+| کوہان والے مویشی (زیبو) | مہرگڑھ، بلوچستان (پاکستان) | تقریباً 7,000 سال پہلے، یا مقام کی پرانی تاریخ بندی کے مطابق 8,000 | ہندی اوراکس |
 | کتا | یوریشیا | 15,000 سال سے زیادہ پہلے | سرمئی بھیڑیا |
 | بلی | مشرقِ قریب | تقریباً 9,500 سال پہلے (قبرص میں تدفین) | جنگلی بلی (Vigne et al., 2004) |
 | مرغی | جنوب مشرقی ایشیا اور جنوبی چین | 3,500–8,000 سال پہلے | سرخ جنگلی مرغ (Wang et al., 2020) |
@@ -496,7 +496,7 @@
 
 1. **ہر پالتو پودے اور جانور کے زمین پر جنگلی آبا ہیں۔** کوئی فصل یا پالتو جانور معلوم نہیں جس کا کوئی جنگلی رشتہ دار نہ ہو جس سے اسے نسل در نسل تیار کیا گیا۔ عجوہ کھجور کی ایک قسم ہے؛ کھجور کے جنگلی رشتہ دار اسی خطے میں ہیں جہاں اسے سدھایا گیا (فصل 4.7)۔
 2. **نباتات اور حیوانات بدلتے ہیں۔** انسانی انتخاب کے تحت چھوٹے بیجوں والی جنگلی گھاسیں بڑے دانوں والی گندم، چاول اور مکئی بن گئیں، اور بھیڑیا کتوں کی سیکڑوں نسلیں بن گیا۔ ڈارون نے *On the Origin of Species* کا آغاز اسی "سدھائے جانے میں تغیر" سے کیا، اور اسے اس کی چھوٹی سی تصویر سمجھا جو فطرت طویل زمانوں میں کرتی ہے۔
-3. **مصنف کے وطن کا خطہ اس تاریخ کا حصہ ہے۔** درۂ بولان کے دامن میں بلوچستان کا مہرگڑھ جنوبی ایشیا کے سب سے پرانے کاشتکار دیہات میں سے ہے (تقریباً 7000 ق م)۔ اس کے لوگ جو اور گندم اگاتے، بکریاں، بھیڑیں اور زیبو مویشی پالتے تھے، اور انہوں نے سب سے پرانی معلوم کپاس پیدا کی (Moulherat et al., 2002)۔
+3. **مصنف کے وطن کا خطہ اس تاریخ کا حصہ ہے۔** درۂ بولان کے دامن میں بلوچستان کا مہرگڑھ جنوبی ایشیا کے سب سے پرانے کاشتکار دیہات میں سے ہے۔ اس کی تاریخ عموماً تقریباً 7000 ق م سے بتائی جاتی رہی ہے، لیکن 23 قبروں کے دانتوں کی نئی ریڈیو کاربن تاریخیں اس کے قدیم ترین قبرستان کا آغاز تقریباً 5200 سے 4900 ق م کے درمیان رکھتی ہیں (Mutin et al., 2025)۔ اس کے لوگ جو اور گندم اگاتے اور بکریاں، بھیڑیں اور زیبو مویشی پالتے تھے، اور سب سے پرانی معلوم کپاس میں سے کچھ یہاں کی نوحجری دور کی ایک قبر سے ملی (Moulherat et al., 2002)۔ کپاس اور زیبو کی تاریخیں اس مقام کی تاریخ پر منحصر ہیں، اس لیے نئی تاریخ بندی کے مطابق وہ بھی بعد کی ہیں۔
 
 سدھانا یہ ہے کہ انسان، زمین پر خلیفہ کی حیثیت سے، ان نباتات اور حیوانات کو ڈھالنے میں حصہ لیتے ہیں جنہیں اللہ نے زمین پر پیدا کیا۔ اس کی تاریخ پچھلے دس ہزار برسوں میں اسی قسم کی تبدیلی دکھاتی ہے جو فوسل ریکارڈ کروڑوں برسوں میں دکھاتا ہے۔
 
@@ -867,7 +867,7 @@
 | 5 کروڑ سال پہلے | *پاکیسیٹس*، پاکستان کی ابتدائی وہیل |
 | 3 لاکھ سال پہلے | سب سے پرانی جدید انسانی باقیات |
 | 10,500 سال پہلے | پہلی کھیتی باڑی |
-| 9,000 سال پہلے | مہرگڑھ، بلوچستان میں کھیتی باڑی |
+| تقریباً 7,000 سال پہلے، یا پرانی تاریخ بندی کے مطابق 9,000 | مہرگڑھ، بلوچستان میں کھیتی باڑی |
 | آج | پودوں کی تقریباً 3,74,000، ممالیہ کی 6,500 اور پرندوں کی 11,000 انواع؛ کل ملا کر تقریباً 87 لاکھ انواع (Mora et al., 2011) |
 
 ## ضمیمہ د: اصطلاحات
@@ -953,43 +953,44 @@
 41. Vavilov, N. I. (1926). Studies on the origin of cultivated plants. *Bulletin of Applied Botany and Plant Breeding* 16, 1–248.
 42. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
 43. Moulherat, C., Tengberg, M., Haquet, J.-F., and Mille, B. (2002). First evidence of cotton at Neolithic Mehrgarh, Pakistan: analysis of mineralized fibres from a copper bead. *Journal of Archaeological Science* 29, 1393–1401.
-44. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. *Science* 304, 259.
-45. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. *Cell Research* 30, 693–701.
-46. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
+44. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports* 15, 11345.
+45. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. *Science* 304, 259.
+46. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. *Cell Research* 30, 693–701.
+47. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
 
 ### کیمیا، ارضیات اور فوسل ریکارڈ
 
-47. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
-48. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
-49. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-50. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
-51. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-52. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
-53. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
-54. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-55. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-56. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
-57. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
+48. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
+49. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
+50. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+51. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
+52. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+53. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
+54. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
+55. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+56. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+57. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
+58. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
 
 ### ارتقا اور نسب نامۂ حیات
 
-58. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
-59. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-60. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-61. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-62. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
-63. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
-64. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
-65. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
-66. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
-67. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+59. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
+60. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+61. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+62. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+63. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
+64. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
+65. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
+66. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
+67. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
+68. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
 
 ### پرندے
 
-68. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
-69. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
-70. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
+69. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
+70. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
+71. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
 
 ### تحفظ
 
-71. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.
+72. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.

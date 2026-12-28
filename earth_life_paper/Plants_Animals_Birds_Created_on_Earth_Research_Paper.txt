@@ -1037,14 +1037,14 @@ domestication are found.
   * Rice | The Yangtze valley, China | 9,000 years ago | Wild rice (Oryza rufipogon)
   * Maize | Southern Mexico | 9,000 years ago | Teosinte, a wild grass (Matsuoka et al.,
       2002)
-  * Cotton | Mehrgarh, Balochistan (Pakistan) | 7,000 years ago and earlier | Wild cotton
-      (Moulherat et al., 2002)
+  * Cotton | Mehrgarh, Balochistan (Pakistan) | About 7,000 years ago, or up to 8,000 on
+      the older dating of the site | Wild cotton (Moulherat et al., 2002)
   * Date palm | The Gulf and Arabia | 7,000 years ago | Wild date palms
   * Sheep and goats | The Fertile Crescent and the Zagros | 10,500 years ago | The mouflon
       and the bezoar goat
   * Taurine cattle | South-west Asia | 10,500 years ago | The aurochs
-  * Zebu (humped) cattle | Mehrgarh, Balochistan (Pakistan) | 8,000 years ago | The Indian
-      aurochs
+  * Zebu (humped) cattle | Mehrgarh, Balochistan (Pakistan) | About 7,000 years ago, or
+      8,000 on the older dating of the site | The Indian aurochs
   * Dog | Eurasia | More than 15,000 years ago | The grey wolf
   * Cat | The Near East | About 9,500 years ago (burial in Cyprus) | The wildcat (Vigne et
       al., 2004)
@@ -1071,9 +1071,13 @@ relatives are found. Modern DNA studies have confirmed and refined his centres.
      domestication", and took it as a small-scale picture of what nature does over long
      ages.
   3. The region of the author's homeland is part of this history. Mehrgarh, at the foot of
-     the Bolan Pass in Balochistan, is one of the oldest farming villages in South Asia
-     (about 7000 BCE). Its people grew barley and wheat, kept goats, sheep and zebu
-     cattle, and produced the oldest known cotton (Moulherat et al., 2002).
+     the Bolan Pass in Balochistan, is one of the oldest farming villages in South Asia.
+     It has usually been dated from about 7000 BCE, but new radiocarbon dates from the
+     teeth of 23 burials place the beginning of its earliest cemetery at about 5200–4900
+     BCE (Mutin et al., 2025). Its people grew barley and wheat and kept goats, sheep and
+     zebu cattle, and some of the oldest known cotton was found in one of its Neolithic
+     burials (Moulherat et al., 2002). The dates of the cotton and of the zebu depend on
+     the date of the site, so on the new dating they too are later.
 
 Domestication is human beings, as stewards (khulafa') on the earth, taking part in the
 shaping of the plants and animals that God created on the earth. Its history shows, in the
@@ -1773,7 +1777,7 @@ Appendix C: A timeline of figures
   * 50 million years ago | Pakicetus, the early whale of Pakistan
   * 300,000 years ago | The oldest modern human remains
   * 10,500 years ago | The first farming
-  * 9,000 years ago | Farming at Mehrgarh, Balochistan
+  * About 7,000 years ago, or 9,000 on the older dating | Farming at Mehrgarh, Balochistan
   * Today | About 374,000 plant species, 6,500 mammal species, 11,000 bird species; about
       8.7 million species in all (Mora et al., 2011)
 
@@ -1889,82 +1893,85 @@ Domestication
   43. Moulherat, C., Tengberg, M., Haquet, J.-F., and Mille, B. (2002). First evidence of
      cotton at Neolithic Mehrgarh, Pakistan: analysis of mineralized fibres from a copper
      bead. Journal of Archaeological Science 29, 1393–1401.
-  44. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming
+  44. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human
+     tooth enamel reveal a late appearance of farming life in the Indus Valley. Scientific
+     Reports 15, 11345.
+  45. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming
      of the cat in Cyprus. Science 304, 259.
-  45. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken
+  46. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken
      domestication. Cell Research 30, 693–701.
-  46. Librado, P., et al. (2021). The origins and spread of domestic horses from the
+  47. Librado, P., et al. (2021). The origins and spread of domestic horses from the
      Western Eurasian steppes. Nature 598, 634–640.
 
 Chemistry, geology and the fossil record
 ----------------------------------------
 
-  47. van Helmont, J. B. (1648). Ortus Medicinae. Amsterdam.
-  48. Patterson, C. (1956). Age of meteorites and the earth. Geochimica et Cosmochimica
+  48. van Helmont, J. B. (1648). Ortus Medicinae. Amsterdam.
+  49. Patterson, C. (1956). Age of meteorites and the earth. Geochimica et Cosmochimica
      Acta 10, 230–237.
-  49. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
+  50. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W.
      (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441,
      714–718.
-  50. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on
+  51. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on
      land. Nature 389, 33–39.
-  51. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
+  52. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like
      fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  52. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil
+  53. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil
      record. Science 215, 1501–1503.
-  53. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial
+  54. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial
      cause for the Cretaceous–Tertiary extinction. Science 208, 1095–1108.
-  54. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
+  55. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of
      whales in epicontinental remnant seas: new evidence from the early Eocene of
      Pakistan. Science 220, 403–406.
-  55. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
+  56. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the
      origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  56. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N.
+  57. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N.
      (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India.
      Nature 450, 1190–1194.
-  57. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. Nature
+  58. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. Nature
      295, 232–234.
 
 Evolution and the genealogy of life
 -----------------------------------
 
-  58. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to
+  59. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to
      phyletic gradualism. In T. J. M. Schopf (ed.), Models in Paleobiology, 82–115. San
      Francisco: Freeman, Cooper.
-  59. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
+  60. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of
      Darwin's finches. Science 296, 707–711.
-  60. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
+  61. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and
      the evolution of a key innovation in an experimental population of Escherichia coli.
      Proceedings of the National Academy of Sciences 105, 7899–7906.
-  61. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
+  62. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
      American Journal of Botany 37, 487–499.
-  62. Sagan, L. (1967). On the origin of mitosing cells. Journal of Theoretical Biology
+  63. Sagan, L. (1967). On the origin of mitosing cells. Journal of Theoretical Biology
      14, 225–274.
-  63. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic
+  64. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic
      domain: the primary kingdoms. Proceedings of the National Academy of Sciences 74,
      5088–5090.
-  64. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of
+  65. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of
      organisms: proposal for the domains Archaea, Bacteria, and Eucarya. Proceedings of
      the National Academy of Sciences 87, 4576–4579.
-  65. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and
+  66. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and
      its impact on the early Earth system. Nature Ecology & Evolution 8, 1654–1666.
-  66. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species
+  67. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species
      in the world and its annual increase. Phytotaxa 261, 201–217.
-  67. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
+  68. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How
      many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
 
 Birds
 -----
 
-  68. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved
+  69. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved
      theropod dinosaur from the Yixian Formation of China. Nature 391, 147–152.
-  69. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the
+  70. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the
      tree of life of modern birds. Science 346, 1320–1331.
-  70. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins.
+  71. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins.
      Science 176, 62–64.
 
 Conservation
 ------------
 
-  71. IPBES (2019). Global Assessment Report on Biodiversity and Ecosystem Services. Bonn:
+  72. IPBES (2019). Global Assessment Report on Biodiversity and Ecosystem Services. Bonn:
      IPBES Secretariat.
 
