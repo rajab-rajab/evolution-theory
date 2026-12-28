@@ -253,7 +253,7 @@ This hadith is of great importance for this paper. It explains the variety of hu
 
 > "Allah created Adam, and his height was sixty cubits. When He had created him, He said: 'Go and greet that group of angels who are sitting, and listen to how they greet you, for it will be your greeting and the greeting of your offspring.' He said: 'Peace be upon you.' They said: 'Peace be upon you and the mercy of Allah', adding 'and the mercy of Allah'. Everyone who enters Paradise will be in the form of Adam. People have continued to decrease in stature until now." (Sahih al-Bukhari 3326 and 6227; Sahih Muslim 2841; narrated by Abu Hurayra)
 
-Two points matter here. First, the greeting of peace (*salam*) is called "the greeting of your offspring": all human beings are again Adam's offspring. Second, "people have continued to decrease (*yanqus*) until now" describes a *change* in the human form over the generations after Adam. The scholars noted a difficulty with this: the remains of ancient peoples do not show very tall people. Ibn Hajar al-'Asqalani wrote in *Fath al-Bari* that he had not found anything that removes this difficulty (see section 12.6 and Part Four).
+Two points matter here. First, the greeting of peace (*salam*) is called "the greeting of your offspring": all human beings are again Adam's offspring. Second, "people have continued to decrease (*yanqus*) until now" describes a *change* in the human form over the generations after Adam. The scholars noted a difficulty with this: the remains of ancient peoples do not show very tall people. Ibn Hajar al-'Asqalani wrote in *Fath al-Bari* that he had not found anything that removes this difficulty (see section 14.2).
 
 > "The first group to enter Paradise will be in the form of the moon on the night it is full ... their form will be the form of one man, in the image of their father Adam, sixty cubits tall in the sky." (Sahih al-Bukhari 3327; Sahih Muslim 2834)
 
@@ -404,7 +404,7 @@ From the Church Fathers to the Reformers, Christian theology held that all human
 | After the Flood | Noah's descendants "remained" (37:77) | "Of them was the whole earth overspread" (9:19) |
 | Dates | None given; generations "none knows but Allah" (14:9) | Genealogies giving about 1,656 years from Adam to the Flood (Hebrew text) |
 
-The three accounts agree on the essential point: **all human beings are the descendants of one first pair, made by God.** They differ in details: where Adam was made, how Eve was made, who was to blame, whether sin is inherited, and whether a chronology is given. On the last point, the Quran's silence is significant, as section 7 shows.
+The three accounts agree on the essential point: **all human beings are the descendants of one first pair, made by God.** They differ in details: where Adam was made, how Eve was made, who was to blame, whether sin is inherited, and whether a chronology is given. On the last point, the Quran's silence is significant, as section 8 shows.
 
 ## 6. The traditions of the Muslim historians
 
@@ -684,7 +684,7 @@ The Quran gives no date for the Flood, so a very ancient Noah is not excluded by
 
 The first reading therefore makes a claim that genetics can test, and on the present evidence it requires a Noah far older than the scriptural chronologies allow. The second reading makes no such claim. On both readings Noah was a descendant of Adam, and all human beings are the children of Adam and Eve.
 
-**The author's position.** The author holds the first reading (section 2.6), as a matter of faith, following the verse, the hadith that explains it and the Bible. The other branches of the family must then be explained: Neanderthals, Denisovans and *Homo erectus* were still living 120,000 years ago or later (section 15.7), and any of them who lived after the Flood would also have descended from Noah.
+**The author's position.** The author holds the first reading (section 2.6), as a matter of faith, following the verse, the hadith that explains it and the Bible. The other branches of the family must then be explained: Neanderthals, Denisovans and *Homo erectus* were still living 120,000 years ago or later (section 15.7), and any of them who lived after the Flood would also have descended from Noah. For all of these branches to descend from him, Noah must stand before their lines separated. The author's paper *Noah and His Three Sons in Human History* therefore proposes a date of about 1.9 to 2 million years ago, after the first *Homo erectus* and before the separation of Homo Rotto (section 15.7). This date follows from the author's reading; it has not been measured.
 
 **Dating Noah by the Flood.** The Quran gives no date, but it describes a real flood, and floods leave deposits that can be dated. If the deposit of Noah's Flood were identified, its date would be the date of Noah. The Quran says where the Ark came to rest, on al-Judi (11:44). Two great floods of the wider region have been dated:
 
@@ -693,12 +693,13 @@ The first reading therefore makes a claim that genetics can test, and on the pre
 | Mesopotamia (Kish and Shuruppak) | About 3000 BCE, some 5,000 years ago | A river flood of the plain; the layers in different cities do not all have the same date (Mallowan, 1964; Kramer, 1967) |
 | Black Sea | About 9,400 years ago | The sea entered a lower lake; the rise is put at 5–10 metres, or much more in earlier studies (Giosan et al., 2009) |
 
-Neither has been shown to be the Flood of Noah, and no layer of a flood covering the whole earth has been found. Each date would lead to a different result:
+Neither has been shown to be the Flood of Noah, and no layer of a flood covering the whole earth has been found. Three possible dates lead to different results:
 
 - *A Flood 5,000 to 9,400 years ago.* The three sons could be ancestors of every living person through fathers and mothers together (section 12.8). But the Y chromosomes of all living men could not then come from Noah alone, as shown above, and so other people must also have left descendants.
-- *A Flood more than about 120,000 years ago.* Only the offspring of the three sons could then have continued, as the first reading says, but no deposit of such a flood has yet been identified.
+- *A Flood somewhat more than 120,000 years ago.* On the lowest estimates this could be early enough for the Y chromosomes of living men. It is too late for the author's view, because the lines of the Neanderthals, the Denisovans and *Homo erectus* had separated long before, and some of them lived on after that time.
+- *A Flood about 1.9 to 2 million years ago.* Neanderthals, Denisovans, later *Homo erectus* and *Homo sapiens* could then all descend from the three sons, as the author holds. No deposit of such a flood has yet been identified.
 
-The first reading in its full sense therefore points to a very ancient Flood. The author leaves the date open until the Flood itself is identified.
+The first reading in its full sense therefore points to a very ancient Flood. The evidence itself leaves the date open until the Flood is identified. The author's proposed date, about 1.9 to 2 million years ago, is a working date chosen to agree with this reading.
 
 ### 12.8 Genealogy: everyone shares recent common ancestors
 
@@ -706,7 +707,9 @@ Genetics follows the inheritance of pieces of DNA; **genealogy** follows the fam
 
 Using computer models of human populations and migrations, Douglas Rohde, Steve Olson and Joseph Chang concluded that the most recent common ancestor of **all living people** probably lived only a few thousand years ago (their estimates centred on about 3,000 years ago), and that a few thousand years before that lies the "identical ancestors point": a time at which **every person then alive was either an ancestor of every person living today, or of no one living today** (Rohde, Olson and Chang, 2004; Chang, 1999). A study of European genomes found that any two Europeans share many common ancestors within the last thousand years (Ralph and Coop, 2013).
 
-This has an important consequence. A man and a woman who lived more than several thousand years ago, and whose children did not die out, would be the **genealogical ancestors of every human being alive today**, even though only a small part of our DNA might come from them. The scientist and Christian writer S. Joshua Swamidass has shown that this is consistent with all the genetic evidence (Swamidass, 2019). For the question of this paper, it means that the belief that **every living human being is a child of Adam and Eve** does not conflict with genetics.
+This has an important consequence. A man and a woman who lived more than several thousand years ago, and whose children did not die out, would be the **genealogical ancestors of every human being alive today**, even though only a small part of our DNA might come from them. The scientist and Christian writer S. Joshua Swamidass has shown that this is consistent with all the genetic evidence (Swamidass, 2019). For the question of this paper, it means that the belief that **every living human being is a child of Adam and Eve** does not, in this sense, conflict with genetics.
+
+This argument has a limit. It shows that Adam and Eve can be ancestors of everyone alive. It does not show that they were the *only* first pair, because other people of their time could be ancestors of everyone as well. The author holds the stronger view, that all human beings come from this one pair alone (section 15.2, option (a)). Most population geneticists dispute a single first pair (sections 11.4 and 15.5), and the author holds to it as a matter of faith.
 
 ### 12.9 Summary: what science says about the unity of humankind
 
@@ -932,14 +935,15 @@ A percentage describes the living species well. It does not define a human being
 
 > A human being is a descendant of Adam and Eve, and has the spirit (*ruh*). *Homo erectus*, the Neanderthals, the Denisovans and modern human beings are counted as their children. The human-like beings before them, such as *Australopithecus* and *Homo habilis*, are counted as animals without the spirit.
 
-The Neanderthals and Denisovans are included for a clear reason: they and the ancestors of living people had children together, and those children had descendants. The reasons for including *Homo erectus* are given next. The standard agrees with the window of section 15.5, in which the descent came shortly before *Homo erectus* appeared.
+The Neanderthals and Denisovans are included for a clear reason: on the author's view they are later branches of the same family, whose line separated from that of living people long after the descent (section 15.5). They also had children with the ancestors of living people. That agrees with this view, but does not prove it by itself, because it shows closeness and not descent from one pair. The reasons for including *Homo erectus* are given next. The standard agrees with the window of section 15.5, in which the descent came shortly before *Homo erectus* appeared.
 
-**3. *Homo erectus* among the first children of Adam.** The author holds that life developed from a last universal common ancestor (LUCA) through a long evolution (section 17), and that the last animal stage before Adam and Eve was *Australopithecus* and the first members of the genus *Homo*, such as *Homo habilis*. Adam and Eve did not descend from any of them. *Homo erectus* is counted among their early children for four reasons:
+**3. *Homo erectus* among the first children of Adam.** The author holds that life developed from a last universal common ancestor (LUCA) through a long evolution (section 17), and that the last animal stage before Adam and Eve was *Australopithecus* and the first members of the genus *Homo*, such as *Homo habilis*. Adam and Eve did not descend from any of them. *Homo erectus* is counted among their early children for three reasons:
 
 - **Time.** It appears about 2 million years ago, soon after the window of section 15.5. If it were counted as an animal, the children of Adam would have left no recognised trace for more than a million years.
 - **Form.** It walked fully upright, with bodily proportions close to ours.
 - **Works.** It made well-shaped hand axes and spread from Africa to Georgia, China and Java. A shell from Trinil in Java, about 500,000 years old, bears an engraved pattern attributed to it (Joordens et al., 2015).
-- **Kinship.** If it had children with the ancestors of the Denisovans, as some evidence suggests (point 5 below), it belonged to one family with them.
+
+One more point is consistent with this view, but is not a reason for it. *Homo erectus* may have had children with the ancestors of the Denisovans, as some evidence suggests (point 5 below). If so, the two groups were close enough to have children together. That would fit one family, but it would not prove descent from one pair.
 
 The author also holds that *Homo erectus* stands in the direct line of the family: the later branches, that is, the Neanderthals, the Denisovans and modern human beings, descended from one part of its population, while other groups lived on separately, as in Java. Many scientists likewise place *Homo erectus*, or a close relative of it, among the ancestors of later human beings (for example, Asfaw et al., 2002; Indriati et al., 2011). The exact line is debated, however, and no DNA of *Homo erectus* has been recovered with which to test it. The line is drawn in Figure 1 (section 15.8).
 
@@ -960,12 +964,12 @@ By this standard, the groups of section 11.2 that the author counts among the ch
 
 | Group | Lived (years ago) | Reason for counting it |
 |---|---|---|
-| 11. *Homo erectus*, with *H. ergaster* and the people of Dmanisi in Georgia | about 2 million – 110,000 | The first children known from fossils; the four reasons given above |
+| 11. *Homo erectus*, with *H. ergaster* and the people of Dmanisi in Georgia | about 2 million – 110,000 | The first children known from fossils; the three reasons given above |
 | 12. *Homo antecessor* | about 900,000–800,000 | Its proteins show a close relative of the later branches (Welker et al., 2020) |
 | 13. Thomas Quarry fossils, Morocco | about 773,000 | Near the root of the *Homo sapiens* line (Hublin et al., 2026) |
 | 14. *Homo heidelbergensis* | about 700,000–200,000 | Usually placed between *Homo erectus* and the later branches |
-| 16. Neanderthals | about 400,000–40,000 | Had children with the ancestors of living people |
-| 17. Denisovans, with the Harbin skull if it is rightly linked to them | about 200,000–40,000 | Had children with the ancestors of living people |
+| 16. Neanderthals | about 400,000–40,000 | A later branch; also had children with the ancestors of living people |
+| 17. Denisovans, with the Harbin skull if it is rightly linked to them | about 200,000–40,000 | A later branch; also had children with the ancestors of living people |
 | 15. *Homo sapiens* | about 300,000 to the present | All people living today |
 
 Numbers 13 and 14 are counted because they lived long after *Homo erectus* appeared and are placed on or near the line that leads from it to living people. This is a judgement from their age and form; no DNA has settled it.
@@ -983,6 +987,7 @@ One more population was probably also of the family, although it is known only f
 - **Some beings stand near the line.** *Homo habilis* stands just outside it, and the fossils do not always allow the two to be told apart. *Homo antecessor*, about 800,000–900,000 years old, whose proteins show a close relative of modern human beings, Neanderthals and Denisovans (Welker et al., 2020), falls within the family on this view.
 - **Older mixing.** The ancestors of Neanderthals and Denisovans appear to have had children with a much older population (Rogers et al., 2020). If that population was not of Adam's family, then children of Adam had offspring with beings that this view calls animals. This is the hardest difficulty, and it is answered separately below.
 - **The dates are debated.** The separation of the Neanderthal and modern human lines is placed at about 1.38 million years ago by one study of skulls (Feng et al., 2025), which the new date of the Yunxian skulls makes less certain (Tu et al., 2026), and at about 550,000–765,000 years ago by genetic studies. The window of section 15.5, 2.1 to 2.3 million years ago, comes before all of these. But it rests on the author's choice, and the discovery of an older *Homo erectus* would require it to be moved back.
+- **There are very early tools in China.** Stone tools from Shangchen in China are about 2.1 million years old (Zhu et al., 2018). That is as old as the later end of the author's window and older than the oldest known skull of *Homo erectus*. No bones of human-like beings were found with them, so their makers are unknown. If the makers were children of Adam, they reached China very soon after the descent, and the early end of the window, about 2.3 million years ago, fits better. If they were earlier beings, the tools say nothing about the date of the descent.
 
 **5. Did the children of Adam mix with animals?** The mixing of Neanderthals and Denisovans with modern human beings raises no difficulty on this view, because all three are Adam's children. The question concerns the older population only. This was an unnamed group before: scientists have given it no species name. In this paper the author calls it **"Homo Rotto"**. The name is the author's own and not a recognised scientific name, which would require a published description based on a fossil. That the ancestors of the Neanderthals were Adam's children does not by itself rule out the mixing, since descent tells us who their forefathers were and not with whom they later had children. The genetic evidence for it is considerable: of eight models compared by Rogers et al. (2020), those without this mixing received no support, and a separate study found that about 1% of the Denisovan genome came from an unknown and very distant relative (Hubisz et al., 2020). The population's own DNA has not been recovered. It may have been *Homo erectus*: a study of proteins from six teeth from China, about 400,000 years old and assigned to *Homo erectus*, found a variant shared with the Denisovans, and its authors propose that it passed from *Homo erectus* to them (Fu et al., 2026). The evidence is thin, only two changes in one protein, and at least one researcher argues that the teeth may themselves be Denisovan.
 
@@ -1057,7 +1062,7 @@ Three of the six runs came within 1% of these figures. In two others small error
 
 The conclusion is a modest one. In terms of numbers, one pair 2.1 to 2.3 million years ago could have become the humanity of today; neither the model nor the formula proves that this happened. That a lone pair would often die out by chance is no objection from the side of faith, for the scriptures speak of a pair whom God guided and sustained, which no model can test.
 
-**7. The view as a family tree.** Figure 1 brings sections 15.5, 15.7 and 15.8 together in one tree, from Adam and Eve to 2026. Only the branches and approximate dates can be shown, because the names of almost all the people in between are unknown. The names given by revelation and tradition stand in a separate column without dates, since neither the Quran nor any authentic hadith gives one (section 7.4).
+**7. The view as a family tree.** Figure 1 brings sections 15.5, 15.7 and 15.8 together in one tree, from Adam and Eve to 2026. Only the branches and approximate dates can be shown, because the names of almost all the people in between are unknown. The names given by revelation and tradition stand in a separate column without dates, since neither the Quran nor any authentic hadith gives one (section 8).
 
 ![**Figure 1.** From Adam and Eve to 2026: a summary family tree on the author's view.](family_tree/Figure_Family_Tree_Adam_and_Eve_to_2026.png)
 
@@ -1066,6 +1071,12 @@ The tree shows the author's view, which rests on faith as well as on fossils; mo
 **8. The three lines from Noah to 1973.** After the Flood, on the author's view, only the offspring of Noah's three sons continued (section 2.6). Figures 2, 3 and 4 follow one line through each of them, Sam, Ham and Yafith, down to a person born in 1973. The top of each figure comes from the Quran, hadith, the Bible and tradition. The names below each son are from Genesis 10 and 11; Abraham, Ishmael and Isaac are named in the Quran as well. Then comes a gap, because neither the number nor the names of the generations are known. The last five generations, born from the 1870s to 1973, are a simulated example: a program invented the people and their birth years. All three figures draw on one list of names, so no name points to a nation.
 
 The figures show what such a line could look like. They do not prove anyone's descent, and they give no date for Noah (section 12.7). Each follows only the line from father to son, while everyone has many other lines through mothers. The three lines are those of three brothers and not three ranks of people: the noblest in the sight of Allah is the most righteous (49:13).
+
+![**Figure 2.** From Noah to 1973 through Sam. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Sam_to_1973.png)
+
+![**Figure 3.** From Noah to 1973 through Ham. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Ham_to_1973.png)
+
+![**Figure 4.** From Noah to 1973 through Yafith. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Yafith_to_1973.png)
 
 ## 16. Evidence from nature: the signs
 
@@ -1076,12 +1087,6 @@ The Quran repeatedly calls on its readers to look at the signs (*ayat*) in creat
 - **The fingerprint.** "Yes, We are able to restore even his fingertips" (75:4). No two people, not even identical twins, have the same fingerprints. Each of the billions of the children of Adam is unique, yet all are of one kind.
 - **The womb.** The stages of the embryo (23:12–14; 22:5) are the same in every human being of every people.
 - **Language.** There are about 7,000 languages in the world. Every child of every people can learn any of them, and all of them share deep features of structure. The Quran places the teaching of the names (2:31) at the beginning of human history, and the diversity of languages among the signs (30:22).
-
-![**Figure 2.** From Noah to 1973 through Sam. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Sam_to_1973.png)
-
-![**Figure 3.** From Noah to 1973 through Ham. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Ham_to_1973.png)
-
-![**Figure 4.** From Noah to 1973 through Yafith. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Yafith_to_1973.png)
 
 - **Human universals.** The anthropologist Donald Brown (1991) listed hundreds of features found in every known human society: language, music, marriage and family, mourning the dead, ideas of right and wrong, generosity, a sense of the sacred, and many more. Every people on the earth shares one human nature, the *fitra* (30:30).
 - **The return to the earth.** "From it We created you, and into it We return you, and from it We will bring you out another time" (20:55). The body returns to the elements of the earth from which it was made.
@@ -1226,7 +1231,7 @@ The modern world has expressed the same truth in the Universal Declaration of Hu
 
 ## 19. Common misunderstandings
 
-1. **"Science has proved that there was no Adam and Eve."** Science cannot observe the first human pair. Genetics shows that the whole of our DNA did not pass through two people in the recent past, but it allows that all living people are genealogical descendants of one pair, and an early single pair is still debated (sections 11.4, 12.8).
+1. **"Science has proved that there was no Adam and Eve."** Science cannot observe the first human pair. Genetics shows that the whole of our DNA did not pass through two people in the recent past, but it allows that all living people are genealogical descendants of one pair. That this pair was the only one is a stronger claim: most population geneticists dispute it, and the author holds it by faith (sections 11.4, 12.8, 15.5).
 2. **"Mitochondrial Eve is the Eve of scripture."** She is not; she is the most recent common ancestor on the mother-to-mother line only (section 12.6).
 3. **"The different races have different origins."** This was the theory of polygenism, now abandoned. All living people are one species, and most genetic variation lies within groups (section 12.3).
 4. **"The Quran says the world is six thousand years old."** It does not. The Quran gives no date for Adam or for the world; such figures come from biblical chronologies and the reports of the People of the Book (sections 6.3, 8).
@@ -1240,7 +1245,7 @@ The modern world has expressed the same truth in the Universal Declaration of Hu
 
 The Quran, the authentic Sunnah and the Bible are united in teaching that every human being is a child of Adam and Eve. The Quran says so in its address to "the people" and to "the children of Adam", in its account of the single soul and its mate, of the progeny of Adam made from a fluid, and of "your two parents" driven out of the Garden. The Prophet ﷺ said: "You are the children of Adam, and Adam was from dust", and "your father is one". The Torah calls Eve "the mother of all living", and the New Testament says that God made "of one blood all nations of men".
 
-History shows human beings spreading over the whole earth from one region, and every people that history knows has been fully human and one with the rest. Science shows that all living human beings are one species, nearly identical in their DNA, with their variation spread out from one origin, and that their family trees are all joined in common ancestors. Science cannot see the first pair, and the question of the size of the earliest human population remains a real point of discussion; but the belief that all living human beings are the children of Adam and Eve does not conflict with what science has found.
+History shows human beings spreading over the whole earth from one region, and every people that history knows has been fully human and one with the rest. Science shows that all living human beings are one species, nearly identical in their DNA, with their variation spread out from one origin, and that their family trees are all joined in common ancestors. Science cannot see the first pair, and the question of the size of the earliest human population remains a real point of discussion; but the belief that all living human beings are the children of Adam and Eve, in the sense of descent through family trees, does not conflict with what science has found. The author's stronger view, that they were the only first pair, is disputed by most population geneticists. Present evidence does not establish it, and the author holds it as a matter of faith (sections 11.4, 12.8 and 15.5).
 
 The author's thesis adds that the development of Adam and Eve took place in Paradise: earth from the whole earth, carried through the stages the Quran describes, shaped, given the spirit and knowledge, and paired, so that the human pair came down to the earth complete. The plants and animals, on the author's view, came into being in a different way: on the earth, through a long evolution by the laws that God placed in nature, which prepared the earth as a dwelling for the human pair. The author places the descent between about 2.1 and 2.3 million years ago and counts *Homo erectus*, the Neanderthals, the Denisovans and modern human beings among the children of Adam and Eve. This is a working view, not a measurement, and section 15.7 states its difficulties. Calculation shows that one pair is enough to give the population of today, though it cannot prove that this happened (section 15.8). On this view, the "evolution" that produced the first human beings is the work of God in Paradise, and the history of humanity on the earth is the story of their children, spreading out from one pair into "peoples and tribes, that you may know one another" (49:13).
 
@@ -1320,6 +1325,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | about 3.2 million years | "Lucy" (*Australopithecus afarensis*) |
 | 2.1–2.3 million years | The author's working window for the descent of Adam and Eve (section 15.5) |
 | about 2 million years | *Homo erectus* appears, and soon spreads beyond Africa |
+| about 1.9–2 million years | The author's proposed date for Noah (section 12.7) |
 | about 1.38 million years | Separation of the Neanderthal and modern human lines (estimate from fossil skulls; Feng et al., 2025) |
 | 813,000–930,000 years | Proposed narrowing of the ancestral population (Hu et al., 2023) |
 | 550,000–765,000 years | Separation of the Neanderthal and modern human lines (genetic estimate) |
@@ -1479,19 +1485,20 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 96. Grün, R., and Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. *Quaternary Science Reviews* 322, 108379.
 97. Peyrégne, S., et al. (2025). A high-coverage genome from a 200,000-year-old Denisovan. *bioRxiv* (preprint, not yet peer-reviewed), doi:10.1101/2025.10.20.683404.
 98. Xia, H., et al. (2024). Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave. *Nature* 632, 108–113.
+99. Zhu, Z., et al. (2018). Hominin occupation of the Chinese Loess Plateau since about 2.1 million years ago. *Nature* 559, 608–612.
 
 ### Plants, animals and the history of life
 
-99. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
-100. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
-101. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
-102. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-103. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-104. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-105. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-106. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-107. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-108. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-109. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
-110. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
-111. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+100. al-Jahiz. *Kitab al-Hayawan*, ed. 'A. M. Harun. Cairo: Mustafa al-Babi al-Halabi, 1938–1945.
+101. Ibn Miskawayh. *al-Fawz al-Asghar*. Beirut: Dar Maktabat al-Hayat.
+102. Ikhwan al-Safa. *Rasa'il Ikhwan al-Safa' wa Khullan al-Wafa'*. Beirut: Dar Sadir, 1957.
+103. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+104. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+105. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+106. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+107. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+108. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+109. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+110. Matsuoka, Y., Vigouroux, Y., Goodman, M. M., Sanchez G., J., Buckler, E., and Doebley, J. (2002). A single domestication for maize shown by multilocus microsatellite genotyping. *Proceedings of the National Academy of Sciences* 99, 6080–6084.
+111. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+112. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
