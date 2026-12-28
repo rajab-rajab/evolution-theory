@@ -478,7 +478,7 @@
 1735–1758	كارل لينيوس	Systema Naturae: تصنيف النبات والحيوان والتسمية الثنائية
 1796	جورج كوفييه	الأنواع تنقرض: الماموث الأحفوري ليس فيلًا حيًا
 1809	جان باتيست لامارك	Philosophie zoologique: الأنواع تتغير مع الزمن
-1815	وليم سميث	أول خريطة جيولوجية: لكل طبقة صخرية أحافيرها
+1815	وليم سميث	أول خريطة جيولوجية مفصّلة لمساحة بهذا الاتساع، إنجلترا وويلز: لكل طبقة صخرية أحافيرها
 1830–1833	تشارلز لايل	Principles of Geology: الأرض قديمة جدًا، شكّلتها عمليات بطيئة
 1858–1859	تشارلز داروين وألفرد راسل والاس	التطور بالانتخاب الطبيعي؛ أصل الأنواع
 1866	غريغور مندل	قوانين الوراثة من تجاربه على البازلاء
@@ -510,7 +510,7 @@
 البقر ذو السنام (الزيبو)	مهرغره، بلوشستان (باكستان)	قبل نحو 7,000 سنة، أو 8,000 على التأريخ القديم للموقع	الأرخص الهندي
 الكلب	أوراسيا	قبل أكثر من 15,000 سنة	الذئب الرمادي
 القط	الشرق الأدنى	قبل نحو 9,500 سنة (دفن في قبرص)	القط البري (Vigne et al., 2004)
-الدجاج	جنوب شرق آسيا وجنوب الصين	قبل 3,500–8,000 سنة	دجاج الأدغال الأحمر (Wang et al., 2020)
+الدجاج	جنوب شرق آسيا وجنوب الصين	قبل نحو 3,500 سنة (أقدم العظام المؤكدة؛ Peters et al., 2022)؛ ولعل سلالته انفصلت عن الطيور البرية قبل نحو 9,500 سنة	دجاج الأدغال الأحمر (Wang et al., 2020)
 الحصان	سهوب غرب أوراسيا	قبل 4,200 سنة	الخيل البرية (Librado et al., 2021)
 الجمل (ذو السنام الواحد)	جزيرة العرب	قبل نحو 3,000 سنة	الجمل البري، المنقرض الآن
 
@@ -576,7 +576,7 @@
 9.1 قراءة الصخور
 ------------------------------
 
-تترسب صخور الأرض طبقات، الأقدم في الأسفل (Steno, 1669). ولكل طبقة أحافيرها (Smith, 1815). ويُقاس عمر الطبقات بالتحلل المنتظم للعناصر المشعة في معادنها، كتحلل اليورانيوم إلى رصاص والبوتاسيوم إلى أرغون. وبهذه الطريقة قيس عمر الأرض بنحو 4.54 مليار سنة (Patterson, 1956)، ويمكن تحديد عمر كل طبقة حاملة للأحافير.
+تترسب صخور الأرض طبقات، الأقدم في الأسفل (Steno, 1669). ولكل طبقة أحافيرها (Smith, 1815). ويُقاس عمر الطبقات بالتحلل المنتظم للعناصر المشعة في معادنها، كتحلل اليورانيوم إلى رصاص والبوتاسيوم إلى أرغون. وبهذه الطريقة قاس كلير باترسون عمر الأرض بنحو 4.55 مليار سنة (Patterson, 1956)؛ والقيمة الشائعة اليوم 4.54 مليار سنة (Dalrymple, 2001). وبمثل هذه الطرق يمكن تحديد أعمار الطبقات الحاملة للأحافير.
 
 9.2 تاريخ الحياة على الأرض
 ------------------------------
@@ -596,27 +596,27 @@
 قبل نحو 375 مليون سنة	تيكتاليك، بين السمك ورباعيات الأطراف (Daeschler et al., 2006)
 قبل نحو 360 مليون سنة	النباتات البذرية؛ رباعيات الأطراف على اليابسة
 قبل نحو 310 ملايين سنة	أول الزواحف؛ غابات الفحم
-قبل نحو 252 مليون سنة	أعظم انقراض: اختفاء نحو 90% من أنواع البحر
+قبل نحو 252 مليون سنة	أعظم انقراض: اختفى ما يُقدَّر بـ96% من الأنواع (Barnosky et al., 2011)
 قبل نحو 230 مليون سنة	أول الديناصورات
 قبل نحو 225 مليون سنة	أول الثدييات
 قبل نحو 150 مليون سنة	الأركيوبتركس، بعضه زاحف وبعضه طائر
 قبل نحو 130 مليون سنة	أول النباتات المزهرة
 قبل نحو 66 مليون سنة	كويكب يصطدم بالأرض؛ انقراض الديناصورات غير الطائرة (Alvarez et al., 1980)
-قبل نحو 50 مليون سنة	أول الحيتان، في البحار المحيطة بباكستان والهند
+قبل نحو 50 مليون سنة	أول الحيتان، في أنهار باكستان والهند وبحارهما الضحلة
 قبل نحو 300,000 سنة	أقدم بقايا الإنسان الحديث
 قبل نحو 10,500 سنة	أول زراعة واستئناس
 
 9.3 الانقراضات الكبرى
 ------------------------------
 
-خمس مرات في الخمسمائة مليون سنة الأخيرة هلكت معظم أنواع الأرض، ونشأت أنواع جديدة تخلفها (Raup and Sepkoski, 1982):
+خمس مرات في الخمسمائة مليون سنة الأخيرة هلكت معظم أنواع الأرض، ونشأت أنواع جديدة تخلفها. وقد أحصى Raup and Sepkoski (1982) فصائل حيوانات البحر في السجل الأحفوري، فوجدا أربعة انقراضات تبرز بوضوح عن المعدل المعتاد، وخامسًا، في الديفوني، أقل وضوحًا. أما نسب الأنواع في الجدول فتقديرات لاحقة (Barnosky et al., 2011):
 
-الزمن التقريبي	الانقراض	نسبة أنواع البحر المنقرضة
-قبل 445 مليون سنة	نهاية الأوردوفيشي	نحو 85%
+الزمن التقريبي	الانقراض	النسبة المقدّرة للأنواع المنقرضة
+قبل 445 مليون سنة	نهاية الأوردوفيشي	نحو 86%
 قبل 372 مليون سنة	الديفوني المتأخر	نحو 75%
-قبل 252 مليون سنة	نهاية البرمي	نحو 90%
+قبل 252 مليون سنة	نهاية البرمي	نحو 96%
 قبل 201 مليون سنة	نهاية الترياسي	نحو 80%
-قبل 66 مليون سنة	نهاية الطباشيري	نحو 75%
+قبل 66 مليون سنة	نهاية الطباشيري	نحو 76%
 
 وبعد كل انقراض انتشرت المجموعات الباقية في المواضع الخالية وتنوعت. وثدييات اليوم وطيوره من نسل قليل نجا من انقراض ما قبل 66 مليون سنة. ويقول القرآن: ﴿إِن يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ﴾ (14:19؛ 35:16). ويبيّن تاريخ الحياة أن الله أذهب مخلوقات وأتى بأخرى، مرات كثيرة، على الأرض.
 
@@ -626,7 +626,7 @@
 تحوي أرض باكستان بعضًا من أهم الأحافير في العالم:
 
   - سلسلة الملح (البنجاب) فيها من أفضل السجلات الصخرية لأعظم انقراض، في نهاية البرمي قبل نحو 252 مليون سنة.
-  - الحيتان الأولى. وُجد باكيسيتس، وعمره نحو 50 مليون سنة، قرب كوهات (Gingerich et al., 1983)، وأمبولوسيتس، «الحوت الماشي»، في تلال كالا تشيتا في البنجاب (Thewissen et al., 1994). ومع إندوهيوس من كشمير (Thewissen et al., 2007) تبيّن هذه المراحل التي عادت بها مجموعة من ثدييات اليابسة إلى البحر فصارت حيتانًا.
+  - الحيتان الأولى. وُجد باكيسيتس، وعمره نحو 50 مليون سنة، قرب كوهات، في رواسب أنهار كانت تجري بجوار بحر ضحل (Gingerich et al., 1983)، وأمبولوسيتس، «الحوت الماشي»، في تلال كالا تشيتا في البنجاب (Thewissen et al., 1994). ومع إندوهيوس من كشمير (Thewissen et al., 2007) تبيّن هذه المراحل التي عادت بها مجموعة من ثدييات اليابسة إلى البحر فصارت حيتانًا.
   - باراسيراتيريوم، وحيد قرن بلا قرن عمره نحو 30 مليون سنة، من أكبر ثدييات اليابسة التي عاشت قط، وُجد في تلال بُكتي في بلوشستان.
   - تلال سواليك فيها سجل غني للثدييات من نحو 18 مليون سنة إلى مليون سنة، منها الفيلة والخيل والزرافات وقردة عليا مثل سيفابيثيكوس (Pilbeam, 1982).
 
@@ -722,7 +722,7 @@
 12.1 نسب الطير
 ------------------------------
 
-الطيور من نسل مجموعة من الديناصورات اللاحمة ذات القدمين (الثيروبودات). وأول من اقترح ذلك توماس هكسلي (1868)، حين لاحظ الشبه بين الأركيوبتركس، الذي وُجد في ألمانيا سنة 1861، والديناصورات الصغيرة. وقد أكدته أحافير كثيرة، ولا سيما من لياونينغ في شمال شرق الصين منذ 1996، تُظهر ديناصورات ذات ريش لا تطير، مثل سينوصوروبتركس (Chen et al., 1998). فالريش والعظام المجوفة وعظم الترقوة الملتحم والرقود على البيض ظهرت كلها في الديناصورات قبل الطيور؛ وجاء الطيران بعد ذلك.
+الطيور من نسل مجموعة من الديناصورات اللاحمة ذات القدمين (الثيروبودات). وكان توماس هكسلي (1868) أول من احتج لذلك بتفصيل. فقد أشار إلى البنية الشبيهة بالطيور في الديناصور الصغير كومبسوغناثوس، وكان كارل غيغنباور قد لاحظ شبهه بالطيور من قبل، وإلى الصفات الشبيهة بالزواحف في الطائر القديم الأركيوبتركس، الذي وُجد في ألمانيا سنة 1861. وقد أكدته أحافير كثيرة، ولا سيما من لياونينغ في شمال شرق الصين منذ 1996، تُظهر ديناصورات ذات ريش لا تطير. ومن أوائلها سينوصوروبتركس، الذي كان جسمه مغطى بخيوط دقيقة (Chen et al., 1998)؛ ثم وجدت دراسة لاحقة فيها الحبيبات الحاملة للون نفسها التي في ريش الطيور الأولى، مما يؤيد القول بأنها ريش أولي (Zhang et al., 2010). فالريش والعظام المجوفة وعظم الترقوة الملتحم والرقود على البيض ظهرت كلها في الديناصورات قبل الطيور؛ وجاء الطيران بعد ذلك.
 
 وبعد انقراض ما قبل 66 مليون سنة، الذي اختفت فيه سائر الديناصورات، انتشرت الطيور الناجية وتنوعت سريعًا في رتب الطيور الحية اليوم (Jarvis et al., 2014). وفي العالم اليوم نحو 11,000 نوع من الطيور. وبلغة نسب الحياة، الطيور هي النسل الحي للديناصورات.
 
@@ -746,7 +746,7 @@
 13.2 القارات المتحركة
 ------------------------------
 
-قارات الأرض تتحرك. فقبل نحو 300 مليون سنة كانت متصلة في يابسة واحدة كبرى، بانجيا، ثم تفككت في الـ200 مليون سنة التالية (Wegener, 1915). والنبات الأحفوري نفسه، غلوسوبتيرس، يوجد في أمريكا الجنوبية وأفريقيا والهند وأستراليا والقارة القطبية الجنوبية، والزاحف الصغير نفسه، ميزوصورس، في البرازيل وجنوب أفريقيا، لأن هذه الأراضي كانت متصلة. وقد انفصلت الهند عن أفريقيا والقارة القطبية الجنوبية، وتحركت شمالًا، واصطدمت بآسيا قبل نحو 50 مليون سنة، فارتفعت الهملايا. وكانت حيتان باكستان الأولى تعيش في البحر الضحل، تيثس، الذي كان بين الهند وآسيا قبل التقائهما.
+قارات الأرض تتحرك. وقد رأى ألفرد فيغنر (1915) أنها كانت متصلة في يابسة واحدة كبرى، سُمّيت فيما بعد بانجيا، ثم تفككت. وبحسب التأريخ الحديث كانت متصلة قبل نحو 300 مليون سنة، وتفككت تلك اليابسة في الـ200 مليون سنة التالية. والنبات الأحفوري نفسه، غلوسوبتيرس، يوجد في أمريكا الجنوبية وأفريقيا والهند وأستراليا والقارة القطبية الجنوبية، والزاحف الصغير نفسه، ميزوصورس، في البرازيل وجنوب أفريقيا، لأن هذه الأراضي كانت متصلة. وقد انفصلت الهند عن أفريقيا والقارة القطبية الجنوبية، وتحركت شمالًا، واصطدمت بآسيا قبل نحو 50 مليون سنة، فارتفعت الهملايا. وكانت حيتان باكستان الأولى تعيش في البحر الضحل، تيثس، وعلى شواطئه، ذلك البحر الذي كان بين الهند وآسيا قبل التقائهما.
 
 فتوزّع الأحياء يتبع تاريخ الأرض نفسها: قاراتها المتحركة، وجبالها الصاعدة، وبحارها المتغيرة. ويقول القرآن إن الله يرزق كل دابة في الأرض ﴿وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا﴾ (11:6).
 
@@ -957,7 +957,7 @@
 قبل 300,000 سنة	أقدم بقايا الإنسان الحديث
 قبل 10,500 سنة	أول زراعة
 قبل نحو 7,000 سنة، أو 9,000 على التأريخ القديم	الزراعة في مهرغره، بلوشستان
-اليوم	نحو 374,000 نوع من النبات، و6,500 من الثدييات، و11,000 من الطيور؛ ونحو 8.7 ملايين نوع في الجملة (Mora et al., 2011)
+اليوم	نحو 374,000 نوع من النبات، و6,500 من الثدييات، و11,000 من الطيور؛ ويُقدَّر عدد الأنواع كلها، المعروف منها والمجهول، بنحو 8.7 ملايين نوع، سوى البكتيريا وغيرها من الخلايا التي لا نواة لها (Mora et al., 2011)
 
 
 ==========================================================================================
@@ -1055,47 +1055,51 @@ LUCA	السلف المشترك الأخير لكل الأحياء
   43- Moulherat, C., Tengberg, M., Haquet, J.-F., and Mille, B. (2002). First evidence of cotton at Neolithic Mehrgarh, Pakistan: analysis of mineralized fibres from a copper bead. Journal of Archaeological Science 29, 1393–1401.
   44- Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. Scientific Reports 15, 11345.
   45- Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. Science 304, 259.
-  46- Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. Cell Research 30, 693–701.
-  47- Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. Nature 598, 634–640.
+  46- Wang, M.-S., et al. (2020). 863 genomes reveal the origin and domestication of chicken. Cell Research 30, 693–701.
+  47- Peters, J., Lebrasseur, O., Irving-Pease, E. K., et al. (2022). The biocultural origins and dispersal of domestic chickens. Proceedings of the National Academy of Sciences 119, e2121978119.
+  48- Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. Nature 598, 634–640.
 
 الكيمياء والجيولوجيا والسجل الأحفوري
 ------------------------------
 
-  48- van Helmont, J. B. (1648). Ortus Medicinae. Amsterdam.
-  49- Patterson, C. (1956). Age of meteorites and the earth. Geochimica et Cosmochimica Acta 10, 230–237.
-  50- Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
-  51- Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. Nature 389, 33–39.
-  52- Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
-  53- Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. Science 215, 1501–1503.
-  54- Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. Science 208, 1095–1108.
-  55- Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
-  56- Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
-  57- Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. Nature 450, 1190–1194.
-  58- Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. Nature 295, 232–234.
+  49- van Helmont, J. B. (1648). Ortus Medicinae. Amsterdam.
+  50- Patterson, C. (1956). Age of meteorites and the earth. Geochimica et Cosmochimica Acta 10, 230–237.
+  51- Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: a problem (mostly) solved. Geological Society, London, Special Publications 190, 205–221.
+  52- Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. Nature 441, 714–718.
+  53- Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. Nature 389, 33–39.
+  54- Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. Nature 440, 757–763.
+  55- Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. Science 215, 1501–1503.
+  56- Barnosky, A. D., Matzke, N., Tomiya, S., et al. (2011). Has the Earth's sixth mass extinction already arrived? Nature 471, 51–57.
+  57- Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. Science 208, 1095–1108.
+  58- Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. Science 220, 403–406.
+  59- Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. Science 263, 210–212.
+  60- Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. Nature 450, 1190–1194.
+  61- Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. Nature 295, 232–234.
 
 التطور ونسب الحياة
 ------------------------------
 
-  59- Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), Models in Paleobiology, 82–115. San Francisco: Freeman, Cooper.
-  60- Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
-  61- Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
-  62- Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
-  63- Sagan, L. (1967). On the origin of mitosing cells. Journal of Theoretical Biology 14, 225–274.
-  64- Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. Proceedings of the National Academy of Sciences 74, 5088–5090.
-  65- Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. Proceedings of the National Academy of Sciences 87, 4576–4579.
-  66- Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nature Ecology & Evolution 8, 1654–1666.
-  67- Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. Phytotaxa 261, 201–217.
-  68- Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
+  62- Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), Models in Paleobiology, 82–115. San Francisco: Freeman, Cooper.
+  63- Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. Science 296, 707–711.
+  64- Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. Proceedings of the National Academy of Sciences 105, 7899–7906.
+  65- Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon. American Journal of Botany 37, 487–499.
+  66- Sagan, L. (1967). On the origin of mitosing cells. Journal of Theoretical Biology 14, 225–274.
+  67- Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. Proceedings of the National Academy of Sciences 74, 5088–5090.
+  68- Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. Proceedings of the National Academy of Sciences 87, 4576–4579.
+  69- Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. Nature Ecology & Evolution 8, 1654–1666.
+  70- Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. Phytotaxa 261, 201–217.
+  71- Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? PLoS Biology 9, e1001127.
 
 الطيور
 ------------------------------
 
-  69- Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. Nature 391, 147–152.
-  70- Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. Science 346, 1320–1331.
-  71- Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. Science 176, 62–64.
+  72- Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. Nature 391, 147–152.
+  73- Zhang, F., Kearns, S. L., Orr, P. J., et al. (2010). Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds. Nature 463, 1075–1078.
+  74- Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. Science 346, 1320–1331.
+  75- Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. Science 176, 62–64.
 
 صون الطبيعة
 ------------------------------
 
-  72- IPBES (2019). Global Assessment Report on Biodiversity and Ecosystem Services. Bonn: IPBES Secretariat.
+  76- IPBES (2019). Global Assessment Report on Biodiversity and Ecosystem Services. Bonn: IPBES Secretariat.
 

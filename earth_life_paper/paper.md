@@ -457,7 +457,7 @@ In all of these works, plants and animals are described as beings of the earth, 
 | 1735–1758 | Carl Linnaeus | *Systema Naturae*: the classification and two-part names of plants and animals |
 | 1796 | Georges Cuvier | Species have become extinct: the fossil mammoth is not a living elephant |
 | 1809 | Jean-Baptiste Lamarck | *Philosophie zoologique*: species change over time |
-| 1815 | William Smith | The first geological map: each layer of rock has its own fossils |
+| 1815 | William Smith | The first detailed geological map of so large an area, England and Wales: each layer of rock has its own fossils |
 | 1830–1833 | Charles Lyell | *Principles of Geology*: the earth is very old, shaped by slow processes |
 | 1858–1859 | Charles Darwin and Alfred Russel Wallace | Evolution by natural selection; *On the Origin of Species* |
 | 1866 | Gregor Mendel | The laws of inheritance, from his experiments on peas |
@@ -486,7 +486,7 @@ About 10,000 years ago human beings began to farm and to keep animals. The histo
 | Zebu (humped) cattle | Mehrgarh, Balochistan (Pakistan) | About 7,000 years ago, or 8,000 on the older dating of the site | The Indian aurochs |
 | Dog | Eurasia | More than 15,000 years ago | The grey wolf |
 | Cat | The Near East | About 9,500 years ago (burial in Cyprus) | The wildcat (Vigne et al., 2004) |
-| Chicken | South-east Asia and southern China | 3,500–8,000 years ago | The red junglefowl (Wang et al., 2020) |
+| Chicken | South-east Asia and southern China | About 3,500 years ago (the oldest certain bones; Peters et al., 2022); its line may have separated from the wild birds about 9,500 years ago | The red junglefowl (Wang et al., 2020) |
 | Horse | The steppes of western Eurasia | 4,200 years ago | Wild horses (Librado et al., 2021) |
 | Camel (one-humped) | Arabia | About 3,000 years ago | The wild dromedary, now extinct |
 
@@ -536,7 +536,7 @@ When plants and animals die, they are broken down by fungi, bacteria and other c
 
 ### 9.1 Reading the rocks
 
-The rocks of the earth are laid down in layers, the oldest at the bottom (Steno, 1669). Each layer has its own fossils (Smith, 1815). The age of the layers is measured by the steady decay of radioactive elements in their minerals, such as uranium into lead and potassium into argon. By this method the age of the earth has been measured as about 4.54 billion years (Patterson, 1956), and the age of every fossil-bearing layer can be determined.
+The rocks of the earth are laid down in layers, the oldest at the bottom (Steno, 1669). Each layer has its own fossils (Smith, 1815). The age of the layers is measured by the steady decay of radioactive elements in their minerals, such as uranium into lead and potassium into argon. By this method Clair Patterson measured the age of the earth as about 4.55 billion years (Patterson, 1956); the value in wide use today is 4.54 billion (Dalrymple, 2001). By such methods the age of the fossil-bearing layers can be determined.
 
 ### 9.2 The history of life on the earth
 
@@ -556,27 +556,27 @@ The rocks of the earth are laid down in layers, the oldest at the bottom (Steno,
 | About 375 million years ago | *Tiktaalik*, between fish and four-legged animals (Daeschler et al., 2006) |
 | About 360 million years ago | Seed plants; four-legged animals on land |
 | About 310 million years ago | The first reptiles; the coal forests |
-| About 252 million years ago | The greatest extinction: about 90% of sea species disappear |
+| About 252 million years ago | The greatest extinction: an estimated 96% of species disappear (Barnosky et al., 2011) |
 | About 230 million years ago | The first dinosaurs |
 | About 225 million years ago | The first mammals |
 | About 150 million years ago | *Archaeopteryx*, part reptile and part bird |
 | About 130 million years ago | The first flowering plants |
 | About 66 million years ago | An asteroid strikes the earth; the non-bird dinosaurs become extinct (Alvarez et al., 1980) |
-| About 50 million years ago | The first whales, in the seas around Pakistan and India |
+| About 50 million years ago | The first whales, in the rivers and shallow seas of Pakistan and India |
 | About 300,000 years ago | The oldest remains of modern human beings |
 | About 10,500 years ago | The first farming and domestication |
 
 ### 9.3 Mass extinctions
 
-Five times in the last 500 million years most of the species of the earth were destroyed, and new kinds arose to take their place (Raup and Sepkoski, 1982):
+Five times in the last 500 million years most of the species of the earth were destroyed, and new kinds arose to take their place. Raup and Sepkoski (1982) counted the families of sea animals in the fossil record and found four extinctions that stand out clearly from the ordinary rate, and a fifth, in the Devonian, that stands out less clearly. The shares of species in the table are later estimates (Barnosky et al., 2011):
 
-| Approximate date | Extinction | Share of sea species lost |
+| Approximate date | Extinction | Estimated share of species lost |
 |---|---|---|
-| 445 million years ago | End of the Ordovician | About 85% |
+| 445 million years ago | End of the Ordovician | About 86% |
 | 372 million years ago | Late Devonian | About 75% |
-| 252 million years ago | End of the Permian | About 90% |
+| 252 million years ago | End of the Permian | About 96% |
 | 201 million years ago | End of the Triassic | About 80% |
-| 66 million years ago | End of the Cretaceous | About 75% |
+| 66 million years ago | End of the Cretaceous | About 76% |
 
 After each extinction, the surviving groups spread and diversified into the empty places. The mammals and birds of today descend from the few survivors of the extinction 66 million years ago. The Quran says: "If He wills, He can remove you and bring a new creation" (14:19; 35:16). The history of life shows that God has, many times, removed creatures and brought new ones, on the earth.
 
@@ -585,7 +585,7 @@ After each extinction, the surviving groups spread and diversified into the empt
 The land of Pakistan holds some of the most important fossils in the world:
 
 - **The Salt Range** (Punjab) contains one of the best rock records of the greatest extinction, at the end of the Permian about 252 million years ago.
-- **The early whales.** *Pakicetus*, about 50 million years old, was found near Kohat (Gingerich et al., 1983), and *Ambulocetus*, the "walking whale", in the Kala Chitta Hills of Punjab (Thewissen et al., 1994). With *Indohyus*, from Kashmir (Thewissen et al., 2007), they show the stages by which a group of land mammals returned to the sea and became the whales.
+- **The early whales.** *Pakicetus*, about 50 million years old, was found near Kohat, in the deposits of rivers that flowed beside a shallow sea (Gingerich et al., 1983), and *Ambulocetus*, the "walking whale", in the Kala Chitta Hills of Punjab (Thewissen et al., 1994). With *Indohyus*, from Kashmir (Thewissen et al., 2007), they show the stages by which a group of land mammals returned to the sea and became the whales.
 - ***Paraceratherium*,** a hornless rhinoceros about 30 million years old, among the largest land mammals that ever lived, was found in the Bugti Hills of Balochistan.
 - **The Siwalik Hills** hold a rich record of mammals from about 18 to 1 million years ago, including elephants, horses, giraffes and apes such as *Sivapithecus* (Pilbeam, 1982).
 
@@ -665,7 +665,7 @@ At each step the plants became better fitted to life on land: tubes for water, s
 
 ### 12.1 The genealogy of the birds
 
-The birds descend from a group of two-legged, meat-eating dinosaurs (theropods). This was first suggested by Thomas Huxley (1868), who noticed the likeness between *Archaeopteryx*, found in Germany in 1861, and small dinosaurs. It has been confirmed by many fossils, especially from Liaoning in north-eastern China since 1996, which show dinosaurs with feathers that could not fly, such as *Sinosauropteryx* (Chen et al., 1998). Feathers, hollow bones, the wishbone and the brooding of eggs all appeared in dinosaurs before the birds; flight came later.
+The birds descend from a group of two-legged, meat-eating dinosaurs (theropods). Thomas Huxley (1868) was the first to argue this at length. He pointed to the bird-like build of the small dinosaur *Compsognathus*, whose likeness to birds Carl Gegenbaur had already noticed, and to the reptile-like features of the early bird *Archaeopteryx*, found in Germany in 1861. It has been confirmed by many fossils, especially from Liaoning in north-eastern China since 1996, which show dinosaurs with feathers that could not fly. One of the first was *Sinosauropteryx*, whose body was covered with fine threads (Chen et al., 1998); a later study found in them the same colour-bearing grains as in the feathers of early birds, which supports the view that they were early feathers (Zhang et al., 2010). Feathers, hollow bones, the wishbone and the brooding of eggs all appeared in dinosaurs before the birds; flight came later.
 
 After the extinction 66 million years ago, in which all other dinosaurs disappeared, the surviving birds spread and diversified rapidly into the many orders of birds alive today (Jarvis et al., 2014). There are about 11,000 species of birds in the world today. In the language of the genealogy of life, the birds are the living descendants of the dinosaurs.
 
@@ -683,7 +683,7 @@ If all animals had been made in one place, or sent down together from Paradise, 
 
 ### 13.2 The moving continents
 
-The continents of the earth have moved. About 300 million years ago they were joined in one great land, Pangaea, which broke apart over the following 200 million years (Wegener, 1915). The same fossil plant, *Glossopteris*, is found in South America, Africa, India, Australia and Antarctica, and the same small reptile, *Mesosaurus*, in Brazil and South Africa, because these lands were once joined. India broke away from Africa and Antarctica, moved north, and struck Asia about 50 million years ago, raising the Himalaya. The early whales of Pakistan lived in the shallow sea, the Tethys, that lay between India and Asia before they met.
+The continents of the earth have moved. Alfred Wegener (1915) argued that they were once joined in one great land, later called Pangaea, which broke apart. By modern dating they were joined about 300 million years ago, and the land broke apart over the following 200 million years. The same fossil plant, *Glossopteris*, is found in South America, Africa, India, Australia and Antarctica, and the same small reptile, *Mesosaurus*, in Brazil and South Africa, because these lands were once joined. India broke away from Africa and Antarctica, moved north, and struck Asia about 50 million years ago, raising the Himalaya. The early whales of Pakistan lived in and beside the shallow sea, the Tethys, that lay between India and Asia before they met.
 
 The distribution of living things therefore follows the history of the earth itself: its moving continents, rising mountains and changing seas. The Quran says that God provides for every creature on the earth and "knows its dwelling place and its place of keeping" (11:6).
 
@@ -868,7 +868,7 @@ The author's thesis brings these together: God created the plants, animals and b
 | 300,000 years ago | The oldest modern human remains |
 | 10,500 years ago | The first farming |
 | About 7,000 years ago, or 9,000 on the older dating | Farming at Mehrgarh, Balochistan |
-| Today | About 374,000 plant species, 6,500 mammal species, 11,000 bird species; about 8.7 million species in all (Mora et al., 2011) |
+| Today | About 374,000 plant species, 6,500 mammal species, 11,000 bird species; an estimated 8.7 million species in all, known and unknown, not counting bacteria and other cells without a nucleus (Mora et al., 2011) |
 
 ## Appendix D: Glossary
 
@@ -955,42 +955,46 @@ The author's thesis brings these together: God created the plants, animals and b
 43. Moulherat, C., Tengberg, M., Haquet, J.-F., and Mille, B. (2002). First evidence of cotton at Neolithic Mehrgarh, Pakistan: analysis of mineralized fibres from a copper bead. *Journal of Archaeological Science* 29, 1393–1401.
 44. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports* 15, 11345.
 45. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. *Science* 304, 259.
-46. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. *Cell Research* 30, 693–701.
-47. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
+46. Wang, M.-S., et al. (2020). 863 genomes reveal the origin and domestication of chicken. *Cell Research* 30, 693–701.
+47. Peters, J., Lebrasseur, O., Irving-Pease, E. K., et al. (2022). The biocultural origins and dispersal of domestic chickens. *Proceedings of the National Academy of Sciences* 119, e2121978119.
+48. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
 
 ### Chemistry, geology and the fossil record
 
-48. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
-49. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
-50. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-51. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
-52. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-53. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
-54. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
-55. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-56. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-57. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
-58. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
+49. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
+50. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
+51. Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: a problem (mostly) solved. *Geological Society, London, Special Publications* 190, 205–221.
+52. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+53. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
+54. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+55. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
+56. Barnosky, A. D., Matzke, N., Tomiya, S., et al. (2011). Has the Earth's sixth mass extinction already arrived? *Nature* 471, 51–57.
+57. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
+58. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+59. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+60. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
+61. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
 
 ### Evolution and the genealogy of life
 
-59. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
-60. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-61. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-62. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-63. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
-64. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
-65. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
-66. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
-67. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
-68. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+62. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
+63. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+64. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+65. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+66. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
+67. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
+68. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
+69. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
+70. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
+71. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
 
 ### Birds
 
-69. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
-70. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
-71. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
+72. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
+73. Zhang, F., Kearns, S. L., Orr, P. J., et al. (2010). Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds. *Nature* 463, 1075–1078.
+74. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
+75. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
 
 ### Conservation
 
-72. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.
+76. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.

@@ -457,7 +457,7 @@
 | 1735–1758ء | کارل لینیئس | *Systema Naturae*: نباتات اور حیوانات کی درجہ بندی اور دو حصوں والے نام |
 | 1796ء | ژورژ کووئیے | انواع معدوم ہوئی ہیں: فوسل میمتھ زندہ ہاتھی نہیں |
 | 1809ء | ژاں باتیست لامارک | *Philosophie zoologique*: انواع وقت کے ساتھ بدلتی ہیں |
-| 1815ء | ولیم سمتھ | پہلا ارضیاتی نقشہ: چٹان کی ہر تہ کے اپنے فوسل ہیں |
+| 1815ء | ولیم سمتھ | اتنے بڑے علاقے، انگلستان اور ویلز، کا پہلا تفصیلی ارضیاتی نقشہ: چٹان کی ہر تہ کے اپنے فوسل ہیں |
 | 1830–1833ء | چارلس لائل | *Principles of Geology*: زمین بہت پرانی ہے، آہستہ عملوں سے بنی |
 | 1858–1859ء | چارلس ڈارون اور الفریڈ رسل والس | فطری انتخاب سے ارتقا؛ *On the Origin of Species* |
 | 1866ء | گریگر مینڈل | مٹر پر تجربات سے وراثت کے قوانین |
@@ -486,7 +486,7 @@
 | کوہان والے مویشی (زیبو) | مہرگڑھ، بلوچستان (پاکستان) | تقریباً 7,000 سال پہلے، یا مقام کی پرانی تاریخ بندی کے مطابق 8,000 | ہندی اوراکس |
 | کتا | یوریشیا | 15,000 سال سے زیادہ پہلے | سرمئی بھیڑیا |
 | بلی | مشرقِ قریب | تقریباً 9,500 سال پہلے (قبرص میں تدفین) | جنگلی بلی (Vigne et al., 2004) |
-| مرغی | جنوب مشرقی ایشیا اور جنوبی چین | 3,500–8,000 سال پہلے | سرخ جنگلی مرغ (Wang et al., 2020) |
+| مرغی | جنوب مشرقی ایشیا اور جنوبی چین | تقریباً 3,500 سال پہلے (سب سے پرانی یقینی ہڈیاں؛ Peters et al., 2022)؛ اس کی نسل جنگلی پرندوں سے شاید تقریباً 9,500 سال پہلے الگ ہوئی | سرخ جنگلی مرغ (Wang et al., 2020) |
 | گھوڑا | مغربی یوریشیا کے میدان | 4,200 سال پہلے | جنگلی گھوڑے (Librado et al., 2021) |
 | اونٹ (ایک کوہان والا) | عرب | تقریباً 3,000 سال پہلے | جنگلی اونٹ، اب معدوم |
 
@@ -536,7 +536,7 @@
 
 ### 9.1 چٹانوں کو پڑھنا
 
-زمین کی چٹانیں تہوں میں جمتی ہیں، سب سے پرانی سب سے نیچے (Steno, 1669)۔ ہر تہ کے اپنے فوسل ہیں (Smith, 1815)۔ تہوں کی عمر ان کی معدنیات میں تابکار عناصر کے مسلسل ٹوٹنے سے ناپی جاتی ہے، جیسے یورینیم کا سیسے میں اور پوٹاشیم کا آرگان میں بدلنا۔ اس طریقے سے زمین کی عمر تقریباً 4.54 ارب سال ناپی گئی ہے (Patterson, 1956)، اور فوسل رکھنے والی ہر تہ کی عمر معلوم کی جا سکتی ہے۔
+زمین کی چٹانیں تہوں میں جمتی ہیں، سب سے پرانی سب سے نیچے (Steno, 1669)۔ ہر تہ کے اپنے فوسل ہیں (Smith, 1815)۔ تہوں کی عمر ان کی معدنیات میں تابکار عناصر کے مسلسل ٹوٹنے سے ناپی جاتی ہے، جیسے یورینیم کا سیسے میں اور پوٹاشیم کا آرگان میں بدلنا۔ اس طریقے سے کلیئر پیٹرسن نے زمین کی عمر تقریباً 4.55 ارب سال ناپی (Patterson, 1956)؛ آج عام طور پر 4.54 ارب سال کی قدر استعمال ہوتی ہے (Dalrymple, 2001)۔ ایسے طریقوں سے فوسل رکھنے والی تہوں کی عمر معلوم کی جا سکتی ہے۔
 
 ### 9.2 زمین پر زندگی کی تاریخ
 
@@ -556,27 +556,27 @@
 | تقریباً 37.5 کروڑ سال پہلے | *ٹکٹالک*، مچھلی اور چار پاؤں والے جانوروں کے درمیان (Daeschler et al., 2006) |
 | تقریباً 36 کروڑ سال پہلے | بیج والے پودے؛ خشکی پر چار پاؤں والے جانور |
 | تقریباً 31 کروڑ سال پہلے | پہلے رینگنے والے جانور؛ کوئلے کے جنگلات |
-| تقریباً 25.2 کروڑ سال پہلے | سب سے بڑی معدومیت: سمندری انواع کا تقریباً 90 فیصد غائب |
+| تقریباً 25.2 کروڑ سال پہلے | سب سے بڑی معدومیت: اندازاً 96 فیصد انواع ختم ہو گئیں (Barnosky et al., 2011) |
 | تقریباً 23 کروڑ سال پہلے | پہلے ڈائنوسار |
 | تقریباً 22.5 کروڑ سال پہلے | پہلے ممالیہ |
 | تقریباً 15 کروڑ سال پہلے | *آرکیوپٹیرکس*، کچھ رینگنے والا اور کچھ پرندہ |
 | تقریباً 13 کروڑ سال پہلے | پہلے پھول دار پودے |
 | تقریباً 6.6 کروڑ سال پہلے | ایک سیارچہ زمین سے ٹکراتا ہے؛ غیر پرندہ ڈائنوسار معدوم (Alvarez et al., 1980) |
-| تقریباً 5 کروڑ سال پہلے | پہلی وہیلیں، پاکستان اور ہندوستان کے آس پاس کے سمندروں میں |
+| تقریباً 5 کروڑ سال پہلے | پہلی وہیلیں، پاکستان اور ہندوستان کے دریاؤں اور کم گہرے سمندروں میں |
 | تقریباً 3 لاکھ سال پہلے | جدید انسانوں کی سب سے پرانی باقیات |
 | تقریباً 10,500 سال پہلے | پہلی کھیتی باڑی اور سدھانا |
 
 ### 9.3 بڑی معدومیتیں
 
-پچھلے 50 کروڑ برسوں میں پانچ بار زمین کی زیادہ تر انواع ختم ہوئیں، اور ان کی جگہ لینے کے لیے نئی قسمیں پیدا ہوئیں (Raup and Sepkoski, 1982):
+پچھلے 50 کروڑ برسوں میں پانچ بار زمین کی زیادہ تر انواع ختم ہوئیں، اور ان کی جگہ لینے کے لیے نئی قسمیں پیدا ہوئیں۔ Raup and Sepkoski (1982) نے فوسل ریکارڈ میں سمندری جانوروں کے خاندان گنے اور چار ایسی معدومیتیں پائیں جو عام شرح سے صاف الگ نظر آتی ہیں، اور ایک پانچویں، ڈیوونین کی، جو کم واضح ہے۔ جدول میں انواع کے حصے بعد کے تخمینے ہیں (Barnosky et al., 2011):
 
-| تقریبی زمانہ | معدومیت | ختم ہونے والی سمندری انواع |
+| تقریبی زمانہ | معدومیت | ختم ہونے والی انواع کا تخمینی حصہ |
 |---|---|---|
-| 44.5 کروڑ سال پہلے | آرڈووشین کا اختتام | تقریباً 85 فیصد |
+| 44.5 کروڑ سال پہلے | آرڈووشین کا اختتام | تقریباً 86 فیصد |
 | 37.2 کروڑ سال پہلے | آخری ڈیوونین | تقریباً 75 فیصد |
-| 25.2 کروڑ سال پہلے | پرمین کا اختتام | تقریباً 90 فیصد |
+| 25.2 کروڑ سال پہلے | پرمین کا اختتام | تقریباً 96 فیصد |
 | 20.1 کروڑ سال پہلے | ٹرائیسک کا اختتام | تقریباً 80 فیصد |
-| 6.6 کروڑ سال پہلے | کریٹیشس کا اختتام | تقریباً 75 فیصد |
+| 6.6 کروڑ سال پہلے | کریٹیشس کا اختتام | تقریباً 76 فیصد |
 
 ہر معدومیت کے بعد بچ جانے والے گروہ خالی جگہوں میں پھیلے اور متنوع ہوئے۔ آج کے ممالیہ اور پرندے 6.6 کروڑ سال پہلے کی معدومیت کے چند بچ جانے والوں کی نسل ہیں۔ قرآن کہتا ہے: "اگر وہ چاہے تو تمہیں لے جائے اور نئی مخلوق لے آئے" (14:19؛ 35:16)۔ زندگی کی تاریخ دکھاتی ہے کہ اللہ نے کئی بار مخلوقات کو ہٹایا اور زمین پر نئی لایا۔
 
@@ -585,7 +585,7 @@
 پاکستان کی سرزمین دنیا کے بعض اہم ترین فوسل رکھتی ہے:
 
 - **سالٹ رینج** (پنجاب) میں تقریباً 25.2 کروڑ سال پہلے، پرمین کے اختتام پر، سب سے بڑی معدومیت کا بہترین چٹانی ریکارڈ ہے۔
-- **ابتدائی وہیلیں۔** *پاکیسیٹس*، تقریباً 5 کروڑ سال پرانی، کوہاٹ کے قریب ملی (Gingerich et al., 1983)، اور *ایمبولوسیٹس*، "چلنے والی وہیل"، پنجاب کی کالا چٹا پہاڑیوں میں (Thewissen et al., 1994)۔ کشمیر سے ملنے والے *انڈوہیس* (Thewissen et al., 2007) کے ساتھ یہ ان مراحل کو دکھاتے ہیں جن سے خشکی کے ممالیہ کا ایک گروہ سمندر میں لوٹا اور وہیلیں بنا۔
+- **ابتدائی وہیلیں۔** *پاکیسیٹس*، تقریباً 5 کروڑ سال پرانی، کوہاٹ کے قریب، ایک کم گہرے سمندر کے کنارے بہنے والے دریاؤں کی تہوں میں ملی (Gingerich et al., 1983)، اور *ایمبولوسیٹس*، "چلنے والی وہیل"، پنجاب کی کالا چٹا پہاڑیوں میں (Thewissen et al., 1994)۔ کشمیر سے ملنے والے *انڈوہیس* (Thewissen et al., 2007) کے ساتھ یہ ان مراحل کو دکھاتے ہیں جن سے خشکی کے ممالیہ کا ایک گروہ سمندر میں لوٹا اور وہیلیں بنا۔
 - ***پیراسیراتھیریم*،** تقریباً 3 کروڑ سال پرانا بغیر سینگ کا گینڈا، خشکی پر رہنے والے سب سے بڑے ممالیہ میں سے ایک، بلوچستان کی بگٹی پہاڑیوں میں ملا۔
 - **سوالک پہاڑیاں** تقریباً 1.8 کروڑ سے 10 لاکھ سال پہلے تک کے ممالیہ کا بھرپور ریکارڈ رکھتی ہیں، جن میں ہاتھی، گھوڑے، زرافے اور *سیواپتھیکس* جیسے بن مانس شامل ہیں (Pilbeam, 1982)۔
 
@@ -665,7 +665,7 @@
 
 ### 12.1 پرندوں کا نسب نامہ
 
-پرندے دو پاؤں پر چلنے والے، گوشت خور ڈائنوساروں (تھیروپوڈ) کے ایک گروہ کی نسل ہیں۔ یہ سب سے پہلے تھامس ہکسلے (1868) نے تجویز کیا، جنہوں نے 1861ء میں جرمنی میں ملنے والے *آرکیوپٹیرکس* اور چھوٹے ڈائنوساروں کی مشابہت دیکھی۔ اس کی تصدیق بہت سے فوسلز سے ہوئی ہے، خاص طور پر 1996ء سے شمال مشرقی چین کے لیاؤننگ سے، جو ایسے پر دار ڈائنوسار دکھاتے ہیں جو اڑ نہیں سکتے تھے، جیسے *سائنوسوروپٹیرکس* (Chen et al., 1998)۔ پر، کھوکھلی ہڈیاں، ہنسلی کی جڑی ہوئی ہڈی اور انڈوں پر بیٹھنا سب پرندوں سے پہلے ڈائنوساروں میں ظاہر ہوئے؛ اڑان بعد میں آئی۔
+پرندے دو پاؤں پر چلنے والے، گوشت خور ڈائنوساروں (تھیروپوڈ) کے ایک گروہ کی نسل ہیں۔ تھامس ہکسلے (1868) نے سب سے پہلے اس کے حق میں تفصیل سے دلائل دیے۔ انہوں نے چھوٹے ڈائنوسار *کومپسوگنیتھس* کی پرندوں جیسی ساخت کی طرف توجہ دلائی، جس کی پرندوں سے مشابہت کارل گیگن باؤر پہلے ہی دیکھ چکے تھے، اور ابتدائی پرندے *آرکیوپٹیرکس* کی رینگنے والے جانوروں جیسی خصوصیات کی طرف، جو 1861ء میں جرمنی میں ملا۔ اس کی تصدیق بہت سے فوسلز سے ہوئی ہے، خاص طور پر 1996ء سے شمال مشرقی چین کے لیاؤننگ سے، جو ایسے پر دار ڈائنوسار دکھاتے ہیں جو اڑ نہیں سکتے تھے۔ ان میں سے اولین میں *سائنوسوروپٹیرکس* تھا، جس کا جسم باریک ریشوں سے ڈھکا ہوا تھا (Chen et al., 1998)؛ بعد کی ایک تحقیق نے ان میں رنگ کے وہی ذرات پائے جو ابتدائی پرندوں کے پروں میں ہیں، جس سے اس رائے کی تائید ہوتی ہے کہ یہ ابتدائی پر تھے (Zhang et al., 2010)۔ پر، کھوکھلی ہڈیاں، ہنسلی کی جڑی ہوئی ہڈی اور انڈوں پر بیٹھنا سب پرندوں سے پہلے ڈائنوساروں میں ظاہر ہوئے؛ اڑان بعد میں آئی۔
 
 6.6 کروڑ سال پہلے کی معدومیت کے بعد، جس میں باقی تمام ڈائنوسار غائب ہو گئے، بچ جانے والے پرندے تیزی سے پھیلے اور آج کے پرندوں کے بہت سے گروہوں میں متنوع ہوئے (Jarvis et al., 2014)۔ آج دنیا میں پرندوں کی تقریباً 11,000 انواع ہیں۔ نسب نامۂ حیات کی زبان میں، پرندے ڈائنوساروں کی زندہ نسل ہیں۔
 
@@ -683,7 +683,7 @@
 
 ### 13.2 حرکت کرتے براعظم
 
-زمین کے براعظم حرکت کرتے رہے ہیں۔ تقریباً 30 کروڑ سال پہلے وہ ایک بڑی خشکی، پینجیا، میں جڑے ہوئے تھے، جو اگلے 20 کروڑ برسوں میں ٹوٹ گئی (Wegener, 1915)۔ ایک ہی فوسل پودا، *گلوسوپٹیرس*، جنوبی امریکہ، افریقہ، ہندوستان، آسٹریلیا اور انٹارکٹکا میں ملتا ہے، اور ایک ہی چھوٹا رینگنے والا جانور، *میسوسورس*، برازیل اور جنوبی افریقہ میں، کیونکہ یہ خشکیاں کبھی جڑی ہوئی تھیں۔ ہندوستان افریقہ اور انٹارکٹکا سے الگ ہوا، شمال کی طرف بڑھا، اور تقریباً 5 کروڑ سال پہلے ایشیا سے ٹکرایا، جس سے ہمالیہ اٹھا۔ پاکستان کی ابتدائی وہیلیں اس کم گہرے سمندر، ٹیتھس، میں رہتی تھیں جو ہندوستان اور ایشیا کے ملنے سے پہلے ان کے درمیان تھا۔
+زمین کے براعظم حرکت کرتے رہے ہیں۔ الفریڈ ویگنر (1915) نے دلیل دی کہ وہ کبھی ایک بڑی خشکی میں جڑے ہوئے تھے، جسے بعد میں پینجیا کہا گیا، اور جو ٹوٹ گئی۔ جدید تاریخ بندی کے مطابق وہ تقریباً 30 کروڑ سال پہلے جڑے ہوئے تھے، اور یہ خشکی اگلے 20 کروڑ برسوں میں ٹوٹی۔ ایک ہی فوسل پودا، *گلوسوپٹیرس*، جنوبی امریکہ، افریقہ، ہندوستان، آسٹریلیا اور انٹارکٹکا میں ملتا ہے، اور ایک ہی چھوٹا رینگنے والا جانور، *میسوسورس*، برازیل اور جنوبی افریقہ میں، کیونکہ یہ خشکیاں کبھی جڑی ہوئی تھیں۔ ہندوستان افریقہ اور انٹارکٹکا سے الگ ہوا، شمال کی طرف بڑھا، اور تقریباً 5 کروڑ سال پہلے ایشیا سے ٹکرایا، جس سے ہمالیہ اٹھا۔ پاکستان کی ابتدائی وہیلیں اس کم گہرے سمندر، ٹیتھس، میں اور اس کے کنارے رہتی تھیں جو ہندوستان اور ایشیا کے ملنے سے پہلے ان کے درمیان تھا۔
 
 اس طرح جانداروں کی تقسیم خود زمین کی تاریخ کے پیچھے چلتی ہے: اس کے حرکت کرتے براعظم، اٹھتے پہاڑ اور بدلتے سمندر۔ قرآن کہتا ہے کہ اللہ زمین کے ہر جاندار کو روزی دیتا ہے اور "اس کے ٹھہرنے کی جگہ اور اس کے سونپے جانے کی جگہ کو جانتا ہے" (11:6)۔
 
@@ -868,7 +868,7 @@
 | 3 لاکھ سال پہلے | سب سے پرانی جدید انسانی باقیات |
 | 10,500 سال پہلے | پہلی کھیتی باڑی |
 | تقریباً 7,000 سال پہلے، یا پرانی تاریخ بندی کے مطابق 9,000 | مہرگڑھ، بلوچستان میں کھیتی باڑی |
-| آج | پودوں کی تقریباً 3,74,000، ممالیہ کی 6,500 اور پرندوں کی 11,000 انواع؛ کل ملا کر تقریباً 87 لاکھ انواع (Mora et al., 2011) |
+| آج | پودوں کی تقریباً 3,74,000، ممالیہ کی 6,500 اور پرندوں کی 11,000 انواع؛ کل ملا کر معلوم اور نامعلوم تقریباً 87 لاکھ انواع کا تخمینہ، جس میں بیکٹیریا اور مرکزے کے بغیر دوسرے خلیے شامل نہیں (Mora et al., 2011) |
 
 ## ضمیمہ د: اصطلاحات
 
@@ -955,42 +955,46 @@
 43. Moulherat, C., Tengberg, M., Haquet, J.-F., and Mille, B. (2002). First evidence of cotton at Neolithic Mehrgarh, Pakistan: analysis of mineralized fibres from a copper bead. *Journal of Archaeological Science* 29, 1393–1401.
 44. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports* 15, 11345.
 45. Vigne, J.-D., Guilaine, J., Debue, K., Haye, L., and Gérard, P. (2004). Early taming of the cat in Cyprus. *Science* 304, 259.
-46. Wang, M.-S., et al. (2020). 863 genomes provide a panoramic view of chicken domestication. *Cell Research* 30, 693–701.
-47. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
+46. Wang, M.-S., et al. (2020). 863 genomes reveal the origin and domestication of chicken. *Cell Research* 30, 693–701.
+47. Peters, J., Lebrasseur, O., Irving-Pease, E. K., et al. (2022). The biocultural origins and dispersal of domestic chickens. *Proceedings of the National Academy of Sciences* 119, e2121978119.
+48. Librado, P., et al. (2021). The origins and spread of domestic horses from the Western Eurasian steppes. *Nature* 598, 634–640.
 
 ### کیمیا، ارضیات اور فوسل ریکارڈ
 
-48. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
-49. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
-50. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
-51. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
-52. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
-53. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
-54. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
-55. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
-56. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
-57. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
-58. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
+49. van Helmont, J. B. (1648). *Ortus Medicinae*. Amsterdam.
+50. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta* 10, 230–237.
+51. Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: a problem (mostly) solved. *Geological Society, London, Special Publications* 190, 205–221.
+52. Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P., and Burch, I. W. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature* 441, 714–718.
+53. Kenrick, P., and Crane, P. R. (1997). The origin and early evolution of plants on land. *Nature* 389, 33–39.
+54. Daeschler, E. B., Shubin, N. H., and Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature* 440, 757–763.
+55. Raup, D. M., and Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science* 215, 1501–1503.
+56. Barnosky, A. D., Matzke, N., Tomiya, S., et al. (2011). Has the Earth's sixth mass extinction already arrived? *Nature* 471, 51–57.
+57. Alvarez, L. W., Alvarez, W., Asaro, F., and Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science* 208, 1095–1108.
+58. Gingerich, P. D., Wells, N. A., Russell, D. E., and Shah, S. M. I. (1983). Origin of whales in epicontinental remnant seas: new evidence from the early Eocene of Pakistan. *Science* 220, 403–406.
+59. Thewissen, J. G. M., Hussain, S. T., and Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete whales. *Science* 263, 210–212.
+60. Thewissen, J. G. M., Cooper, L. N., Clementz, M. T., Bajpai, S., and Tiwari, B. N. (2007). Whales originated from aquatic artiodactyls in the Eocene epoch of India. *Nature* 450, 1190–1194.
+61. Pilbeam, D. (1982). New hominoid skull material from the Miocene of Pakistan. *Nature* 295, 232–234.
 
 ### ارتقا اور نسب نامۂ حیات
 
-59. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
-60. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
-61. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
-62. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
-63. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
-64. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
-65. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
-66. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
-67. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
-68. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
+62. Eldredge, N., and Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism. In T. J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
+63. Grant, P. R., and Grant, B. R. (2002). Unpredictable evolution in a 30-year study of Darwin's finches. *Science* 296, 707–711.
+64. Blount, Z. D., Borland, C. Z., and Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of *Escherichia coli*. *Proceedings of the National Academy of Sciences* 105, 7899–7906.
+65. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus *Tragopogon*. *American Journal of Botany* 37, 487–499.
+66. Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology* 14, 225–274.
+67. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *Proceedings of the National Academy of Sciences* 74, 5088–5090.
+68. Woese, C. R., Kandler, O., and Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences* 87, 4576–4579.
+69. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution* 8, 1654–1666.
+70. Christenhusz, M. J. M., and Byng, J. W. (2016). The number of known plants species in the world and its annual increase. *Phytotaxa* 261, 201–217.
+71. Mora, C., Tittensor, D. P., Adl, S., Simpson, A. G. B., and Worm, B. (2011). How many species are there on Earth and in the ocean? *PLoS Biology* 9, e1001127.
 
 ### پرندے
 
-69. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
-70. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
-71. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
+72. Chen, P.-J., Dong, Z.-M., and Zhen, S.-N. (1998). An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China. *Nature* 391, 147–152.
+73. Zhang, F., Kearns, S. L., Orr, P. J., et al. (2010). Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds. *Nature* 463, 1075–1078.
+74. Jarvis, E. D., et al. (2014). Whole-genome analyses resolve early branches in the tree of life of modern birds. *Science* 346, 1320–1331.
+75. Wiltschko, W., and Wiltschko, R. (1972). Magnetic compass of European robins. *Science* 176, 62–64.
 
 ### تحفظ
 
-72. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.
+76. IPBES (2019). *Global Assessment Report on Biodiversity and Ecosystem Services*. Bonn: IPBES Secretariat.
