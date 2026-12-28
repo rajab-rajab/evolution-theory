@@ -137,9 +137,9 @@ Until the twentieth century, most scientists assumed that the universe was etern
 Physics changed its view between 1915 and 1965:
 
 - In 1915 Albert Einstein published general relativity, which describes gravity as the curving of space and time. His equations naturally describe a universe that expands or contracts, not one that stays still.
-- In 1922 Alexander Friedmann, and in 1927 Georges Lemaître, a Belgian priest and physicist, showed that the equations allow an expanding universe. Lemaître proposed that the universe began from a "primeval atom" (Lemaître, 1927, 1931).
+- In 1922 Alexander Friedmann, and in 1927 Georges Lemaître, a Belgian priest and physicist, showed that the equations allow an expanding universe (Lemaître, 1927). In 1931 Lemaître proposed that the universe began from a "primeval atom" (Lemaître, 1931).
 - In 1929 Edwin Hubble showed that distant galaxies are moving away from us, and the farther away they are, the faster they recede (Hubble, 1929). This is what an expanding universe looks like from inside.
-- In 1948 Ralph Alpher, Hans Bethe and George Gamow calculated how the light elements would have formed in a hot early universe (Alpher, Bethe & Gamow, 1948).
+- In 1948 Ralph Alpher, Hans Bethe and George Gamow proposed that the chemical elements were built up in a hot early universe (Alpher, Bethe & Gamow, 1948). Later work showed that this holds only for the lightest elements, mainly hydrogen and helium; the heavier ones are made in stars (section 5).
 - In 1965 Arno Penzias and Robert Wilson discovered a faint microwave glow coming equally from every direction in the sky: the cosmic microwave background, the cooled light from the hot early universe (Penzias & Wilson, 1965).
 
 The rival "steady-state" theory, which held that the universe had no beginning, could not explain the microwave background and was abandoned by most scientists by the late 1960s. The name "Big Bang" was coined by its opponent Fred Hoyle in 1949.
@@ -280,8 +280,8 @@ In the 1920s Alexander Oparin (1924) and J. B. S. Haldane (1929) independently p
 
 - **Miller–Urey (1953).** Stanley Miller, working with Harold Urey, passed electric sparks (as lightning) through a mixture of methane, ammonia, hydrogen and water. Within days the water contained amino acids, the building blocks of proteins (Miller, 1953). Re-analysis of his preserved samples in 2008 found more than 20 amino acids (Johnson et al., 2008).
 - **Nucleobases.** In 1960 Joan Oró made adenine, one of the "letters" of DNA and RNA, from hydrogen cyanide and ammonia.
-- **RNA nucleotides.** In 2009 John Sutherland's group showed how RNA building blocks can form under plausible early-Earth conditions by a route that earlier chemists had missed (Powner, Gerland & Sutherland, 2009). Later work showed that the precursors of RNA, proteins and fats can arise from the same simple starting chemistry (Patel et al., 2015).
-- **From space.** The Murchison meteorite that fell in Australia in 1969 contained dozens of amino acids (Kvenvolden et al., 1970). The Japanese Hayabusa2 mission brought back samples from the asteroid Ryugu in which the nucleobase uracil was found (Oba et al., 2023). NASA's OSIRIS-REx mission brought samples from the asteroid Bennu that contained 14 of the 20 amino acids used by life and all five nucleobases of DNA and RNA (Glavin et al., 2025).
+- **RNA nucleotides.** In 2009 John Sutherland's group showed how two of the four building blocks of RNA can form under plausible early-Earth conditions by a route that earlier chemists had missed (Powner, Gerland & Sutherland, 2009). Later work showed that the precursors of RNA, proteins and fats can arise from the same simple starting chemistry (Patel et al., 2015).
+- **From space.** The Murchison meteorite that fell in Australia in 1969 contained amino acids that had formed in space (Kvenvolden et al., 1970); more than 70 kinds are now known from it (Bernstein et al., 2002). The Japanese Hayabusa2 mission brought back samples from the asteroid Ryugu in which the nucleobase uracil was found (Oba et al., 2023). NASA's OSIRIS-REx mission brought samples from the asteroid Bennu that contained 14 of the 20 amino acids used by life and all five nucleobases of DNA and RNA (Glavin et al., 2025).
 
 So the building blocks of life form readily wherever the right simple chemicals, water and energy are present, and they fell onto the young Earth from space.
 
@@ -340,7 +340,7 @@ LUCA was not the first living thing. It was the latest population from which all
 
 ### 8.2 The three domains of life
 
-In 1977 Carl Woese and George Fox compared the RNA of ribosomes from many organisms and found that life falls into three great groups, or **domains** (Woese & Fox, 1977):
+In 1977 Carl Woese and George Fox compared the RNA of ribosomes from many organisms and found that life falls into three great lines of descent (Woese & Fox, 1977). In 1990 Woese and his colleagues named them **domains** (Woese, Kandler & Wheelis, 1990):
 
 - **Bacteria**, single cells without a nucleus;
 - **Archaea**, also single cells without a nucleus, but chemically quite different from bacteria; many live in extreme places such as hot springs;
@@ -350,7 +350,7 @@ LUCA sits at the root of this tree, before bacteria and archaea separated.
 
 ### 8.3 What LUCA was like
 
-By finding genes shared by bacteria and archaea, scientists can reconstruct features of LUCA. Weiss et al. (2016) identified 355 protein families that probably go back to LUCA and pictured it as an organism living without oxygen, using hydrogen, carbon dioxide and nitrogen, in a hot environment like a hydrothermal vent. A larger study by Moody et al. (2024) estimated that LUCA lived about **4.2 billion years ago**, had a genome of about 2.5 million DNA letters coding for some 2,600 proteins, was already as complex as many bacteria today, probably had an early immune system against viruses, and lived as part of an ecosystem with other organisms. If this is right, life was already well established within about 300 million years of the Earth's formation.
+By finding genes shared by bacteria and archaea, scientists can reconstruct features of LUCA. Weiss et al. (2016) identified 355 protein families that probably go back to LUCA and pictured it as an organism living without oxygen, using hydrogen, carbon dioxide and nitrogen, in a hot environment like a hydrothermal vent. A larger study by Moody et al. (2024) estimated that LUCA lived about **4.2 billion years ago**, had a genome of about 2.5 million DNA letters coding for some 2,600 proteins, was already as complex as many bacteria today, probably had an early immune system against viruses, and lived as part of an ecosystem with other organisms. If this is right, life was already well established within about 340 million years of the Earth's formation.
 
 ### 8.4 Reflection
 
@@ -393,12 +393,12 @@ The evidence for common descent over long periods comes from several independent
 | about 225 to 200 million years | The first mammals. |
 | about 150 million years | Birds evolve from small feathered dinosaurs (*Archaeopteryx*). |
 | about 130 million years | Flowering plants. |
-| 66 million years | An asteroid strikes Chicxulub in Mexico; the non-bird dinosaurs die out (Alvarez et al., 1980). Mammals spread into the empty niches. |
+| 66 million years | An asteroid strikes Chicxulub in Mexico; the non-bird dinosaurs die out. The impact was first proposed from iridium in the rocks (Alvarez et al., 1980), and the crater was identified later (Hildebrand et al., 1991). Mammals spread into the empty niches. |
 | about 66 to 55 million years | The first primates. |
 | about 25 million years | Apes separate from Old World monkeys. |
 | about 7 to 6 million years | The human lineage separates from the lineage leading to chimpanzees and bonobos. |
 
-Earth has gone through five great mass extinctions (about 445, 372, 252, 201 and 66 million years ago; Raup & Sepkoski, 1982). Each removed many forms of life and opened the way for new ones. In the Quranic picture, the rise and fall of living communities has a parallel in the rise and fall of human nations: "And how many a generation (*qarn*) have We destroyed before them... and We produced after them another generation" (6:6).
+Earth has gone through five great mass extinctions (about 445, 372, 252, 201 and 66 million years ago, by present dating). In a statistical study of marine fossils, four stood out clearly from the normal rate of extinction, and the second, in the Devonian, less clearly (Raup & Sepkoski, 1982). Each removed many forms of life and opened the way for new ones. In the Quranic picture, the rise and fall of living communities has a parallel in the rise and fall of human nations: "And how many a generation (*qarn*) have We destroyed before them... and We produced after them another generation" (6:6).
 
 ### 9.3 Reflections from the Quran and Muslim scholars
 
@@ -458,7 +458,7 @@ The oldest fossils with mainly modern features are from Jebel Irhoud in Morocco,
 
 Archaeologists distinguish being anatomically modern from showing the full range of modern human behaviour, which includes:
 
-- symbolic objects, such as engraved pieces of ochre from Blombos Cave in South Africa, about 75,000 to 100,000 years old (Henshilwood et al., 2002);
+- symbolic objects, such as engraved pieces of ochre from Blombos Cave in South Africa, about 77,000 years old (Henshilwood et al., 2002); a workshop for making ochre pigment in the same cave is about 100,000 years old (Henshilwood et al., 2011);
 - personal ornaments, such as shell beads, from about 100,000 years ago in North Africa and the Levant;
 - planned long-distance trade in raw materials;
 - complex, multi-part tools such as bows and arrows;
@@ -912,7 +912,7 @@ The Quran then names **Noah** (Nuh), whom God chose with Adam above the worlds (
 
 The Quran presents the spread of humanity into many peoples, languages and colours as a sign of God, and it teaches that none is superior to another except in righteousness. The Prophet said in his Farewell Sermon that "an Arab has no superiority over a non-Arab, nor a non-Arab over an Arab, nor a red (fair-skinned) person over a black, nor a black over a red, except by righteousness" (Ahmad, *Musnad*, hadith 23489).
 
-Science describes the same spread: from Africa across the whole world over tens of thousands of years (section 11.3). Differences in skin colour developed largely as adaptations to the amount of sunlight: darker skin protects against strong ultraviolet light near the equator, and lighter skin allows the body to make enough vitamin D where sunlight is weaker (Jablonski & Chaplin, 2000). All human populations are very closely related: about 85 per cent of all human genetic variation is found *within* any single population, and only about 15 per cent *between* populations. There are about 7,000 languages spoken today, all of them fully complex, and all developed from the human capacity for language that the Quran links with the "teaching of the names".
+Science describes the same spread: from Africa across the whole world over tens of thousands of years (section 11.3). Differences in skin colour developed largely as adaptations to the amount of sunlight: darker skin protects against strong ultraviolet light near the equator, and lighter skin allows the body to make enough vitamin D where sunlight is weaker (Jablonski & Chaplin, 2000). All human populations are very closely related: about 85 per cent of all human genetic variation is found *within* any single population, and only about 15 per cent *between* populations (Lewontin, 1972). There are about 7,000 languages spoken today, all of them fully complex, and all developed from the human capacity for language that the Quran links with the "teaching of the names".
 
 ### 15.4 Guidance to every people
 
@@ -1070,92 +1070,98 @@ Science answers *how* and *when*. Revelation answers *who* and *why*. When each 
 ### Cosmology and astronomy
 
 21. Lemaître, G. (1927). Un univers homogène de masse constante et de rayon croissant. *Annales de la Société Scientifique de Bruxelles*, 47, 49–59.
-22. Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. *PNAS*, 15, 168–173.
-23. Alpher, R. A., Bethe, H., & Gamow, G. (1948). The origin of chemical elements. *Physical Review*, 73, 803–804.
-24. Penzias, A. A., & Wilson, R. W. (1965). A measurement of excess antenna temperature at 4080 Mc/s. *Astrophysical Journal*, 142, 419–421.
-25. Burbidge, E. M., Burbidge, G. R., Fowler, W. A., & Hoyle, F. (1957). Synthesis of the elements in stars. *Reviews of Modern Physics*, 29, 547–650.
-26. Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy & Astrophysics*, 641, A6.
-27. Carniani, S., et al. (2024). A shining cosmic dawn: spectroscopic confirmation of two luminous galaxies at z ≈ 14. *Nature*, 633, 318–322.
-28. Barnes, L. A. (2012). The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 29, 529–564.
-29. Craig, W. L. (1979). *The Kalam Cosmological Argument*. London: Macmillan.
+22. Lemaître, G. (1931). The beginning of the world from the point of view of quantum theory. *Nature*, 127, 706.
+23. Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. *PNAS*, 15, 168–173.
+24. Alpher, R. A., Bethe, H., & Gamow, G. (1948). The origin of chemical elements. *Physical Review*, 73, 803–804.
+25. Penzias, A. A., & Wilson, R. W. (1965). A measurement of excess antenna temperature at 4080 Mc/s. *Astrophysical Journal*, 142, 419–421.
+26. Burbidge, E. M., Burbidge, G. R., Fowler, W. A., & Hoyle, F. (1957). Synthesis of the elements in stars. *Reviews of Modern Physics*, 29, 547–650.
+27. Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy & Astrophysics*, 641, A6.
+28. Carniani, S., et al. (2024). Spectroscopic confirmation of two luminous galaxies at a redshift of 14. *Nature*, 633, 318–322.
+29. Barnes, L. A. (2012). The fine-tuning of the universe for intelligent life. *Publications of the Astronomical Society of Australia*, 29, 529–564.
+30. Craig, W. L. (1979). *The Kalam Cosmological Argument*. London: Macmillan.
 
 ### The solar system and the early Earth
 
-30. ALMA Partnership (2015). The 2014 ALMA long baseline campaign: first results from high angular resolution observations toward the HL Tau region. *Astrophysical Journal Letters*, 808, L3.
-31. Connelly, J. N., et al. (2012). The absolute chronology and thermal processing of solids in the solar protoplanetary disk. *Science*, 338, 651–655.
-32. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta*, 10, 230–237.
-33. Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: a problem (mostly) solved. *Geological Society, London, Special Publications*, 190, 205–221.
-34. Canup, R. M., & Asphaug, E. (2001). Origin of the Moon in a giant impact near the end of the Earth's formation. *Nature*, 412, 708–712.
-35. Wilde, S. A., Valley, J. W., Peck, W. H., & Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, 409, 175–178.
+31. ALMA Partnership (2015). The 2014 ALMA long baseline campaign: first results from high angular resolution observations toward the HL Tau region. *Astrophysical Journal Letters*, 808, L3.
+32. Connelly, J. N., et al. (2012). The absolute chronology and thermal processing of solids in the solar protoplanetary disk. *Science*, 338, 651–655.
+33. Patterson, C. (1956). Age of meteorites and the earth. *Geochimica et Cosmochimica Acta*, 10, 230–237.
+34. Dalrymple, G. B. (2001). The age of the Earth in the twentieth century: a problem (mostly) solved. *Geological Society, London, Special Publications*, 190, 205–221.
+35. Canup, R. M., & Asphaug, E. (2001). Origin of the Moon in a giant impact near the end of the Earth's formation. *Nature*, 412, 708–712.
+36. Wilde, S. A., Valley, J. W., Peck, W. H., & Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, 409, 175–178.
 
 ### The origin of life and LUCA
 
-36. Oparin, A. I. (1924). *Proiskhozhdenie zhizni* (The Origin of Life). Moscow.
-37. Haldane, J. B. S. (1929). The origin of life. *Rationalist Annual*, 148, 3–10.
-38. Miller, S. L. (1953). A production of amino acids under possible primitive Earth conditions. *Science*, 117, 528–529.
-39. Johnson, A. P., et al. (2008). The Miller volcanic spark discharge experiment. *Science*, 322, 404.
-40. Kvenvolden, K., et al. (1970). Evidence for extraterrestrial amino-acids and hydrocarbons in the Murchison meteorite. *Nature*, 228, 923–926.
-41. Kruger, K., et al. (1982). Self-splicing RNA: autoexcision and autocyclization of the ribosomal RNA intervening sequence of Tetrahymena. *Cell*, 31, 147–157.
-42. Guerrier-Takada, C., et al. (1983). The RNA moiety of ribonuclease P is the catalytic subunit of the enzyme. *Cell*, 35, 849–857.
-43. Gilbert, W. (1986). The RNA world. *Nature*, 319, 618.
-44. Hanczyc, M. M., Fujikawa, S. M., & Szostak, J. W. (2003). Experimental models of primitive cellular compartments: encapsulation, growth, and division. *Science*, 302, 618–622.
-45. Martin, W., Baross, J., Kelley, D., & Russell, M. J. (2008). Hydrothermal vents and the origin of life. *Nature Reviews Microbiology*, 6, 805–814.
-46. Powner, M. W., Gerland, B., & Sutherland, J. D. (2009). Synthesis of activated pyrimidine ribonucleotides in prebiotically plausible conditions. *Nature*, 459, 239–242.
-47. Patel, B. H., et al. (2015). Common origins of RNA, protein and lipid precursors in a cyanosulfidic protometabolism. *Nature Chemistry*, 7, 301–307.
-48. Damer, B., & Deamer, D. (2020). The hot spring hypothesis for an origin of life. *Astrobiology*, 20, 429–452.
-49. Oba, Y., et al. (2023). Uracil in the carbonaceous asteroid (162173) Ryugu. *Nature Communications*, 14, 1292.
-50. Glavin, D. P., et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. *Nature Astronomy*, 9, 199–210.
-51. Allwood, A. C., et al. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature*, 441, 714–718.
-52. Bell, E. A., et al. (2015). Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon. *PNAS*, 112, 14518–14521.
-53. Nutman, A. P., et al. (2016). Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures. *Nature*, 537, 535–538.
-54. Djokic, T., et al. (2017). Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits. *Nature Communications*, 8, 15263.
-55. Woese, C. R., & Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *PNAS*, 74, 5088–5090.
-56. Weiss, M. C., et al. (2016). The physiology and habitat of the last universal common ancestor. *Nature Microbiology*, 1, 16116.
-57. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
+37. Oparin, A. I. (1924). *Proiskhozhdenie zhizni* (The Origin of Life). Moscow.
+38. Haldane, J. B. S. (1929). The origin of life. *Rationalist Annual*, 148, 3–10.
+39. Miller, S. L. (1953). A production of amino acids under possible primitive Earth conditions. *Science*, 117, 528–529.
+40. Johnson, A. P., et al. (2008). The Miller volcanic spark discharge experiment. *Science*, 322, 404.
+41. Kvenvolden, K., et al. (1970). Evidence for extraterrestrial amino-acids and hydrocarbons in the Murchison meteorite. *Nature*, 228, 923–926.
+42. Bernstein, M. P., et al. (2002). Racemic amino acids from the ultraviolet photolysis of interstellar ice analogues. *Nature*, 416, 401–403.
+43. Kruger, K., et al. (1982). Self-splicing RNA: autoexcision and autocyclization of the ribosomal RNA intervening sequence of Tetrahymena. *Cell*, 31, 147–157.
+44. Guerrier-Takada, C., et al. (1983). The RNA moiety of ribonuclease P is the catalytic subunit of the enzyme. *Cell*, 35, 849–857.
+45. Gilbert, W. (1986). The RNA world. *Nature*, 319, 618.
+46. Hanczyc, M. M., Fujikawa, S. M., & Szostak, J. W. (2003). Experimental models of primitive cellular compartments: encapsulation, growth, and division. *Science*, 302, 618–622.
+47. Martin, W., Baross, J., Kelley, D., & Russell, M. J. (2008). Hydrothermal vents and the origin of life. *Nature Reviews Microbiology*, 6, 805–814.
+48. Powner, M. W., Gerland, B., & Sutherland, J. D. (2009). Synthesis of activated pyrimidine ribonucleotides in prebiotically plausible conditions. *Nature*, 459, 239–242.
+49. Patel, B. H., et al. (2015). Common origins of RNA, protein and lipid precursors in a cyanosulfidic protometabolism. *Nature Chemistry*, 7, 301–307.
+50. Damer, B., & Deamer, D. (2020). The hot spring hypothesis for an origin of life. *Astrobiology*, 20, 429–452.
+51. Oba, Y., et al. (2023). Uracil in the carbonaceous asteroid (162173) Ryugu. *Nature Communications*, 14, 1292.
+52. Glavin, D. P., et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. *Nature Astronomy*, 9, 199–210.
+53. Allwood, A. C., et al. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature*, 441, 714–718.
+54. Bell, E. A., et al. (2015). Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon. *PNAS*, 112, 14518–14521.
+55. Nutman, A. P., et al. (2016). Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures. *Nature*, 537, 535–538.
+56. Djokic, T., et al. (2017). Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits. *Nature Communications*, 8, 15263.
+57. Woese, C. R., & Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain: the primary kingdoms. *PNAS*, 74, 5088–5090.
+58. Woese, C. R., Kandler, O., & Wheelis, M. L. (1990). Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya. *PNAS*, 87, 4576–4579.
+59. Weiss, M. C., et al. (2016). The physiology and habitat of the last universal common ancestor. *Nature Microbiology*, 1, 16116.
+60. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
 
 ### Evolution of life
 
-58. Wallace, A. R. (1858). On the tendency of varieties to depart indefinitely from the original type. *Journal of the Proceedings of the Linnean Society, Zoology*, 3, 53–62.
-59. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
-60. Margulis (Sagan), L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
-61. Lyons, T. W., Reinhard, C. T., & Planavsky, N. J. (2014). The rise of oxygen in Earth's early ocean and atmosphere. *Nature*, 506, 307–315.
-62. Imachi, H., et al. (2020). Isolation of an archaeon at the prokaryote–eukaryote interface. *Nature*, 577, 519–525.
-63. Daeschler, E. B., Shubin, N. H., & Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, 440, 757–763.
-64. Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science*, 208, 1095–1108.
-65. Raup, D. M., & Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science*, 215, 1501–1503.
-66. Grant, P. R., & Grant, B. R. (2006). Evolution of character displacement in Darwin's finches. *Science*, 313, 224–226.
-67. Blount, Z. D., Borland, C. Z., & Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. *PNAS*, 105, 7899–7906.
+61. Wallace, A. R. (1858). On the tendency of varieties to depart indefinitely from the original type. *Journal of the Proceedings of the Linnean Society, Zoology*, 3, 53–62.
+62. Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. London: John Murray.
+63. Margulis (Sagan), L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
+64. Lyons, T. W., Reinhard, C. T., & Planavsky, N. J. (2014). The rise of oxygen in Earth's early ocean and atmosphere. *Nature*, 506, 307–315.
+65. Imachi, H., et al. (2020). Isolation of an archaeon at the prokaryote–eukaryote interface. *Nature*, 577, 519–525.
+66. Daeschler, E. B., Shubin, N. H., & Jenkins, F. A. (2006). A Devonian tetrapod-like fish and the evolution of the tetrapod body plan. *Nature*, 440, 757–763.
+67. Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous–Tertiary extinction. *Science*, 208, 1095–1108.
+68. Hildebrand, A. R., et al. (1991). Chicxulub crater: a possible Cretaceous/Tertiary boundary impact crater on the Yucatán Peninsula, Mexico. *Geology*, 19, 867–871.
+69. Raup, D. M., & Sepkoski, J. J. (1982). Mass extinctions in the marine fossil record. *Science*, 215, 1501–1503.
+70. Grant, P. R., & Grant, B. R. (2006). Evolution of character displacement in Darwin's finches. *Science*, 313, 224–226.
+71. Blount, Z. D., Borland, C. Z., & Lenski, R. E. (2008). Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli. *PNAS*, 105, 7899–7906.
 
 ### Human origins
 
-68. Johanson, D. C., & White, T. D. (1979). A systematic assessment of early African hominids. *Science*, 203, 321–330.
-69. Leakey, M. D., & Hay, R. L. (1979). Pliocene footprints in the Laetolil Beds at Laetoli, northern Tanzania. *Nature*, 278, 317–323.
-70. Brunet, M., et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
-71. White, T. D., et al. (2009). *Ardipithecus ramidus* and the paleobiology of early hominids. *Science*, 326, 64–86.
-72. Harmand, S., et al. (2015). 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. *Nature*, 521, 310–315.
-73. Berna, F., et al. (2012). Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave. *PNAS*, 109, E1215–E1220.
-74. Dirks, P. H. G. M., et al. (2017). The age of *Homo naledi* and associated sediments in the Rising Star Cave, South Africa. *eLife*, 6, e24231.
-75. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
-76. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. *Nature*, 546, 293–296.
-77. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science*, 359, 456–459.
-78. McBrearty, S., & Brooks, A. S. (2000). The revolution that wasn't: a new interpretation of the origin of modern human behavior. *Journal of Human Evolution*, 39, 453–563.
-79. Henshilwood, C. S., et al. (2002). Emergence of modern human behavior: Middle Stone Age engravings from South Africa. *Science*, 295, 1278–1280.
-80. Oktaviana, A. A., et al. (2024). Narrative cave art in Indonesia by 51,200 years ago. *Nature*, 631, 814–818.
-81. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
-82. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
-83. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
-84. Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals into Southeast Asia and Oceania. *American Journal of Human Genetics*, 89, 516–528.
-85. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution*, 39, 57–106.
-86. Zeder, M. A. (2011). The origins of agriculture in the Near East. *Current Anthropology*, 52, S221–S235.
+72. Johanson, D. C., & White, T. D. (1979). A systematic assessment of early African hominids. *Science*, 203, 321–330.
+73. Leakey, M. D., & Hay, R. L. (1979). Pliocene footprints in the Laetolil Beds at Laetoli, northern Tanzania. *Nature*, 278, 317–323.
+74. Brunet, M., et al. (2002). A new hominid from the Upper Miocene of Chad, Central Africa. *Nature*, 418, 145–151.
+75. White, T. D., et al. (2009). *Ardipithecus ramidus* and the paleobiology of early hominids. *Science*, 326, 64, 75–86.
+76. Harmand, S., et al. (2015). 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. *Nature*, 521, 310–315.
+77. Berna, F., et al. (2012). Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave. *PNAS*, 109, E1215–E1220.
+78. Dirks, P. H. G. M., et al. (2017). The age of *Homo naledi* and associated sediments in the Rising Star Cave, South Africa. *eLife*, 6, e24231.
+79. Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*. *Nature*, 546, 289–292.
+80. Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. *Nature*, 546, 293–296.
+81. Hershkovitz, I., et al. (2018). The earliest modern humans outside Africa. *Science*, 359, 456–459.
+82. McBrearty, S., & Brooks, A. S. (2000). The revolution that wasn't: a new interpretation of the origin of modern human behavior. *Journal of Human Evolution*, 39, 453–563.
+83. Henshilwood, C. S., et al. (2002). Emergence of modern human behavior: Middle Stone Age engravings from South Africa. *Science*, 295, 1278–1280.
+84. Henshilwood, C. S., et al. (2011). A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa. *Science*, 334, 219–222.
+85. Oktaviana, A. A., et al. (2024). Narrative cave art in Indonesia by 51,200 years ago. *Nature*, 631, 814–818.
+86. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science*, 328, 710–722.
+87. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature*, 505, 43–49.
+88. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature*, 468, 1053–1060.
+89. Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals into Southeast Asia and Oceania. *American Journal of Human Genetics*, 89, 516–528.
+90. Jablonski, N. G., & Chaplin, G. (2000). The evolution of human skin coloration. *Journal of Human Evolution*, 39, 57–106.
+91. Lewontin, R. C. (1972). The apportionment of human diversity. *Evolutionary Biology*, 6, 381–398.
+92. Zeder, M. A. (2011). The origins of agriculture in the Near East. *Current Anthropology*, 52, S221–S235.
 
 ### Human genetics and Adam and Eve
 
-87. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
-88. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. *Proceedings of the National Academy of Sciences*, 91(15), 6787–6794.
-89. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
-90. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. *Nature Genetics*, 18, 237–242.
-91. Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature*, 475, 493–496.
-92. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
-93. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
-94. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
-95. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
+93. Cann, R. L., Stoneking, M., & Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature*, 325, 31–36.
+94. Ayala, F. J., Escalante, A., O'Huigin, C., & Klein, J. (1994). Molecular genetics of speciation and human origins. *Proceedings of the National Academy of Sciences*, 91(15), 6787–6794.
+95. Ayala, F. J. (1995). The myth of Eve: molecular biology and human origins. *Science*, 270, 1930–1936.
+96. Bergström, T. F., et al. (1998). Recent origin of HLA-DRB1 alleles and implications for human evolution. *Nature Genetics*, 18, 237–242.
+97. Li, H., & Durbin, R. (2011). Inference of human population history from individual whole-genome sequences. *Nature*, 475, 493–496.
+98. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science*, 341, 562–565.
+99. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics*, 92, 454–459.
+100. Rohde, D. L. T., Olson, S., & Chang, J. T. (2004). Modelling the recent common ancestry of all living humans. *Nature*, 431, 562–566.
+101. Swamidass, S. J. (2019). *The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry*. Downers Grove: IVP Academic.
