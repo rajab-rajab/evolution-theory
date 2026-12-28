@@ -163,7 +163,7 @@ The Planck satellite's final results give the age of the universe as 13.787 ± 0
 | about 380,000 years | Recombination: the universe cools to about 3,000 degrees; electrons join nuclei to form neutral atoms; light travels freely for the first time. This light is the CMB we see today. |
 | 380,000 to about 100 million years | The "dark ages": no stars yet, only cooling gas and dark matter slowly gathering under gravity. |
 | about 100 to 200 million years | The first stars ignite ("cosmic dawn"). |
-| about 300 million years | Galaxies already exist; the James Webb Space Telescope has observed a galaxy, JADES-GS-z14-0, as it was about 290 million years after the beginning (Carniani et al., 2024). |
+| about 300 million years | Galaxies already exist; the James Webb Space Telescope has observed a galaxy, JADES-GS-z14-0, as it was about 300 million years after the beginning (Carniani et al., 2024). |
 | about 1 billion years | The universe is fully reionised by the light of stars and early galaxies. |
 | about 9.2 billion years | The Sun and the Earth form. |
 | 13.8 billion years | Today. |
