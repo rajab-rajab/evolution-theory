@@ -210,7 +210,8 @@ for (const b of blocks) {
           children: r.map((c, j) => new TableCell({ borders, width: { size: w[j], type: WidthType.DXA },
             margins: { top: 40, bottom: 40, left: 80, right: 80 },
             shading: ri === 0 ? { type: ShadingType.CLEAR, fill: "E3E8EF", color: "auto" } : undefined,
-            children: [new Paragraph({ bidirectional: L.rtl || isRtl(c), alignment: L.rtl || isRtl(c) ? AlignmentType.START : undefined,
+            children: [new Paragraph({ keepNext: rows.length <= 9 && ri < rows.length - 1,   // a short table stays on one page (LibreOffice can lose rows at a page break)
+              bidirectional: L.rtl || isRtl(c), alignment: L.rtl || isRtl(c) ? AlignmentType.START : undefined,
               spacing: { line: L.rtl ? 300 : 240 }, children: runs(c, { size: TABLE, bold: ri === 0 }) })] })) })),
       }));
       children.push(new Paragraph({ spacing: { after: 120 }, children: [] }));

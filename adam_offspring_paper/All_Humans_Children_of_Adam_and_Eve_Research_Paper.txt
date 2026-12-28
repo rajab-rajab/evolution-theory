@@ -2104,14 +2104,21 @@ specially created, the thesis must say where the line falls. This section sets o
 author's answer, the standards that were considered and set aside, and the difficulties
 that remain.
 
-1. A percentage of DNA is not enough. Living people are about 99.9% alike (section 12.2),
-and it may seem natural to call every being below some such figure an animal. The groups
-compare as follows, counting only DNA that can be aligned letter by letter:
+1. A percentage of DNA is not enough. Two kinds of similarity in DNA must be kept apart.
+The first is likeness: how much of the DNA of two groups matches, letter by letter. The
+second is inheritance through mixing: how much DNA one group received from another by
+having children with it.
+
+The first kind: likeness. Living people are about 99.9% alike (section 12.2), and it may
+seem natural to call every being below some such figure an animal. The groups compare as
+follows, counting only DNA that can be aligned letter by letter:
 
   * Group | Likeness to living people
   * Living people, to one another | About 99.9%
   * Neanderthals | About 99.7% (Green et al., 2010)
   * Denisovans | Close to the Neanderthal figure
+  * Homo Rotto (point 5 below) | Not measured: it is known only from traces in other
+      genomes
   * Homo erectus | Unknown: no DNA has been recovered
   * Chimpanzee and bonobo | About 98.8%
 
@@ -2125,6 +2132,36 @@ compare as follows, counting only DNA that can be aligned letter by letter:
   - No figure can be tested on the oldest beings. No DNA of Homo erectus, or of the beings
     before it, has been recovered, so no one can say on which side of a chosen number they
     would fall.
+
+The second kind: inheritance through mixing. These percentages answer a different
+question:
+
+  * Who carries the DNA | From whom | How much
+  * People outside Africa | Neanderthals | About 1–2% (Prüfer et al., 2014)
+  * People of Papua New Guinea and Aboriginal Australians | Denisovans | Several per cent
+      (Reich et al., 2010)
+  * Denisovans | Homo Rotto | About 1% (Hubisz et al., 2020)
+  * Some living people | Homo Rotto, through the Denisovans | A very small amount (Hubisz
+      et al., 2020)
+  * Any group | Homo erectus | Not proven: it has no DNA to compare
+
+The two kinds do not conflict. Neanderthals are about 99.7% like living people, and yet
+only about 1–2% of the DNA of people outside Africa came from them. Two copies of a book
+may agree in almost every letter, although only a few pages of one were taken from the
+other.
+
+The two kinds also have different uses here:
+
+  - Likeness does not draw the line. Chimpanzees are about 98.8% like living people, and
+    no one counts them as human. Most biologists read this likeness as a sign of common
+    descent; the author's answer is given in section 15.2.
+  - Inheritance through mixing shows that two groups had children together. The second
+    rule in point 2 rests on it. It is known for the Neanderthals, the Denisovans and Homo
+    Rotto. No such mixing is known between living people and chimpanzees.
+  - The chromosomes give a further difference. Living people, Neanderthals and Denisovans
+    share the fused chromosome 2, while chimpanzees and the other apes have two separate
+    chromosomes in its place (sections 11.2 and 15.5). Which form Homo erectus had is not
+    known.
 
 A percentage describes the living species well. It does not define a human being.
 
