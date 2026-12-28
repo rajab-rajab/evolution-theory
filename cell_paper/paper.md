@@ -534,7 +534,7 @@ The differences between plant, animal and human cells are real, but they are var
 
 ### Evolution of cells
 
-45. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 225–274.
+45. Margulis, L. (as Sagan, L.) (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14, 255–274.
 46. Lane, N. and Martin, W. (2010). The energetics of genome complexity. *Nature*, 467, 929–934.
 47. Archibald, J. M. (2015). Endosymbiosis and eukaryotic cell evolution. *Current Biology*, 25, R911–R921.
 48. Knoll, A. H. (2014). Paleobiological perspectives on early eukaryotic evolution. *Cold Spring Harbor Perspectives in Biology*, 6, a016121.

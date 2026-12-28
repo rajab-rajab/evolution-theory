@@ -1976,7 +1976,7 @@ Evolution and the genealogy of life
   65. Ownbey, M. (1950). Natural hybridization and amphiploidy in the genus Tragopogon.
      American Journal of Botany 37, 487–499.
   66. Sagan, L. (1967). On the origin of mitosing cells. Journal of Theoretical Biology
-     14, 225–274.
+     14, 255–274.
   67. Woese, C. R., and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic
      domain: the primary kingdoms. Proceedings of the National Academy of Sciences 74,
      5088–5090.
