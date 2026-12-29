@@ -17,6 +17,8 @@ Rules
     Growth slows as the population nears its ceiling (logistic growth).
     Good and bad times: random variation every generation.
     Disasters (stage 1): on average one in 10,000 years, killing 50-95%.
+    The Flood (section 4 only): in one generation everyone is lost except three
+    couples, Noah's three sons and their wives, from whom all later people come.
     Not included: harm from marriage between close relatives, migration,
     separate branches of the family.
 
@@ -28,6 +30,7 @@ Fair test
 Usage:
     python population_model.py                 # all scenarios, 100 runs each
     python population_model.py --runs 20 --seed 5
+    python population_model.py --flood-runs 200    # fewer runs of the Flood part
     python population_model.py --check         # test the program itself
 """
 import argparse
@@ -60,6 +63,17 @@ SCENARIOS = {
     "D pair, 2.1 Ma, late ceiling": (2, -2_100_000, "late", False),
     "E pair, 0.3 Ma, late ceiling": (2, -300_000, "late", False),
     "F 10,000 people, 2.3 Ma, late": (10_000, -2_300_000, "late", False),
+}
+
+# The paper's view (12.7): the Flood came about 1.9-2.0 million years ago.
+COUPLES = 3                       # Noah's sons and their wives
+# name: (people at start, start year, ceiling shape, squeeze?, Flood year)
+FLOOD_SCENARIOS = {
+    "G pair, 2.3 Ma, no Flood": (2, -2_300_000, "late", False, None),
+    "H pair, 2.3 Ma, Flood 2.0 Ma": (2, -2_300_000, "late", False, -2_000_000),
+    "I pair, 2.3 Ma, Flood 1.9 Ma": (2, -2_300_000, "late", False, -1_900_000),
+    "J pair, 2.1 Ma, Flood 1.9 Ma": (2, -2_100_000, "late", False, -1_900_000),
+    "K three couples only, 1.9 Ma": (2 * COUPLES, -1_900_000, "late", False, None),
 }
 
 
@@ -95,12 +109,14 @@ def next_generation(rng, women, men, factor):
     return total // 2, total - total // 2
 
 
-def run(people, start, shape, squeeze, seed, growth=GROWTH):
+def run(people, start, shape, squeeze, seed, growth=GROWTH, flood=None):
     """One history. Returns None if the family dies out."""
     rng = random.Random(seed)
     women, men = people // 2, people - people // 2
     lowest, inverse, gens = None, 0.0, 0
     for year in range(start, FARMING, GEN):
+        if year == flood:
+            women, men = min(women, COUPLES), min(men, COUPLES)
         n = women + men
         inverse += 1 / n
         gens += 1
@@ -139,17 +155,17 @@ def steady(start, years):
     return {y: 2 * math.exp(rate * (y - start)) for y in years}
 
 
-def family_survives(growth, seed):
-    """Does one couple's family reach 1,000 people? (no disasters)"""
+def family_survives(growth, seed, couples=1):
+    """Does the family of one couple, or more, reach 1,000 people? (no disasters)"""
     rng = random.Random(seed)
-    women = men = 1
+    women = men = couples
     while 0 < women + men < 1000:
         factor = math.exp(growth * GEN + rng.gauss(0, NOISE))
         women, men = next_generation(rng, women, men, factor)
     return women + men >= 1000
 
 
-def exact_survival(growth, most=150):
+def exact_survival(growth, most=150, women=1):
     """The same chance worked out exactly, without random trials.
 
     h[w] = chance that a family with w women (and a man) survives. The next
@@ -178,7 +194,7 @@ def exact_survival(growth, most=150):
         h = new
         if change < 1e-7:
             break
-    return h[1]
+    return h[women]
 
 
 def middle(values):
@@ -198,6 +214,11 @@ def job(args):
     return run(*args)
 
 
+def flood_job(args):
+    *scenario, flood, seed = args
+    return run(*scenario, seed, flood=flood)
+
+
 def check():
     ok = True
 
@@ -214,6 +235,15 @@ def check():
         margin = 4 * math.sqrt(exact * (1 - exact) / trials)
         test(f"survival of one couple at {g:.2%}", abs(m - exact) < margin,
              f"model {m:.4f}, exact calculation {exact:.4f}, allowed +/-{margin:.4f}")
+    exact, trials = exact_survival(GROWTH, women=COUPLES), 20_000
+    m = sum(family_survives(GROWTH, i, COUPLES) for i in range(trials)) / trials
+    margin = 4 * math.sqrt(exact * (1 - exact) / trials)
+    test(f"survival of {COUPLES} couples at {GROWTH:.2%}", abs(m - exact) < margin,
+         f"model {m:.4f}, exact calculation {exact:.4f}, allowed +/-{margin:.4f}")
+    alive = [x for x in (run(10_000, -200_000, "late", False, i, flood=-150_000)
+                         for i in range(20)) if x]
+    test("the Flood leaves three couples", bool(alive)
+         and all(x["lowest"] <= 2 * COUPLES for x in alive), f"{len(alive)} of 20 came through")
     low = sum(family_survives(-0.01, i) for i in range(500))
     test("a shrinking family always dies out", low == 0, f"{low} of 500 survived")
     test("ceiling meets the set figures",
@@ -227,6 +257,7 @@ def check():
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--runs", type=int, default=100)
+    ap.add_argument("--flood-runs", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--csv", help="also save every run to this file")
@@ -273,6 +304,26 @@ def main():
         print(f"      long-term breeding size (harmonic mean x {BREEDING_SHARE:.2f}): "
               f"{short(BREEDING_SHARE * middle([r['harmonic'] for r in alive]))}"
               f"  (DNA studies: roughly 10,000)")
+
+    print(f"\n4. WITH THE FLOOD OF NOAH ({a.flood_runs} runs each)")
+    print(f"   At the Flood only {COUPLES} couples are left to have children.")
+    jobs = [(*sc, a.seed * 100_000 + i) for sc in FLOOD_SCENARIOS.values()
+            for i in range(a.flood_runs)]
+    with ProcessPoolExecutor(max(1, min(6, (os.cpu_count() or 2) - 2))) as pool:
+        done = list(pool.map(flood_job, jobs, chunksize=20))
+    for k, name in enumerate(FLOOD_SCENARIOS):
+        alive = [r for r in done[k * a.flood_runs:(k + 1) * a.flood_runs] if r]
+        share = len(alive) / a.flood_runs
+        margin = 196 * math.sqrt(share * (1 - share) / a.flood_runs)
+        print(f"\n   {name}")
+        print(f"      families that survived: {len(alive)} of {a.flood_runs}"
+              f" ({100 * share:.1f}%, give or take {margin:.1f})")
+        if alive:
+            print(f"      2026: {short(middle([r['seen'][END] for r in alive]))}; "
+                  f"error factor before 1804 "
+                  f"{middle([error_factor(r['seen'], old) for r in alive]):.2f}; "
+                  f"long-term breeding size "
+                  f"{short(BREEDING_SHARE * middle([r['harmonic'] for r in alive]))}")
     if a.csv:
         with open(a.csv, "w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)

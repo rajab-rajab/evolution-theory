@@ -152,4 +152,5 @@ Raw output: `results/population_model_check.txt`, `results/population_model.txt`
 - **Result:** possible, not proved. A pair at 2.3, 2.1 or 0.3 million years ago, and a group of 10,000, all give nearly the same error, so the head counts cannot tell them apart.
 - **Weakness:** the model gives nearly twice the known population between 1 CE and 1500.
 - **Read with care:** scenarios A to E use the same random seeds, so their equal survival (21 of 100) is one result, not five.
+- **With the Flood of Noah (section 4 of the output, 1,000 runs each):** if only three couples have children after 1.9 or 2.0 million years ago, 13-14% of families survive, against 19% without the Flood. The population of 2026 and the error do not change, so the head counts say nothing for or against the Flood. Added later; sections 1 to 3 give exactly the same results as before.
 - **Changed after the first trial run:** the survival check only. It compared the model with a theory that ignored the need for a man; it now uses an exact calculation. The model's rules were not changed.

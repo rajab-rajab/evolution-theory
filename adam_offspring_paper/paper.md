@@ -295,7 +295,7 @@ The first hadith distinguishes three kinds of rational creation by their origin.
 
 > "A man said: 'O Messenger of Allah, was Adam a prophet?' He said: 'Yes, one who was spoken to.' He said: 'How long was there between him and Noah?' He said: 'Ten centuries (*qurun*).'" (*Sahih Ibn Hibban* 6190; al-Hakim, *al-Mustadrak*, graded authentic by al-Hakim and al-Dhahabi and by al-Albani; narrated by Abu Umama)
 
-The word *qarn* can mean a century or a generation; the scholars differed which is meant here. On either meaning, the hadith presents Noah as Adam's descendant after a known number of generations or centuries.
+The word *qarn* can mean a century or a generation; the scholars differed which is meant here. On either meaning, the hadith presents Noah as Adam's descendant after a known number of generations or centuries. Section 15.7 states the difficulty that this hadith raises for the author's dates.
 
 > The Prophet ﷺ said, about the words of Allah "And We made his descendants those who remained" (37:77): "Ham, Sam and Yafith." (Jami' al-Tirmidhi 3230; narrated by Samura ibn Jundub)
 
@@ -1079,6 +1079,9 @@ One more population was probably also of the family, although it is known only f
 - **Older mixing.** The ancestors of Neanderthals and Denisovans appear to have had children with a much older population (Rogers et al., 2020). If that population was not of Adam's family, then children of Adam had offspring with beings that this view calls animals. This is the hardest difficulty, and it is answered separately below.
 - **The dates are debated.** The separation of the Neanderthal and modern human lines is placed at about 1.38 million years ago by one study of skulls (Feng et al., 2025), which the new date of the Yunxian skulls makes less certain (Tu et al., 2026), and at about 550,000–765,000 years ago by genetic studies. The window of section 15.5, 2.1 to 2.3 million years ago, comes before all of these. But it rests on the author's choice, and the discovery of an older *Homo erectus* would require it to be moved back.
 - **There are very early tools in China.** Stone tools from Shangchen in China are about 2.1 million years old (Zhu et al., 2018). That is as old as the later end of the author's window and older than the oldest known skull of *Homo erectus*. No bones of human-like beings were found with them, so their makers are unknown. If the makers were children of Adam, they reached China very soon after the descent, and the early end of the window, about 2.3 million years ago, fits better. If they were earlier beings, the tools say nothing about the date of the descent.
+- **The ten *qurun* do not fit easily.** The Prophet ﷺ said that there were ten *qurun* between Adam and Noah (section 3.11). The author places Adam's descent 2.1 to 2.3 million years ago and Noah about 1.9 to 2 million years ago (section 12.7), so about 100,000 to 400,000 years lie between them, and each *qarn* would be about 10,000 to 40,000 years. If the word means a century, the interval is only a thousand years; if it means a generation, even of men who lived as long as Noah, it is about ten thousand. The proposed dates fit neither. The author takes *qarn* here as an age of unstated length, and admits that this is not an ordinary meaning of the word. This is the most serious difficulty from the hadith. A reader who finds the answer too stretched has good reason to change the date of Adam, of Noah, or of both.
+- **The Ark and the life of Noah's people.** The Quran describes an Ark of planks and *dusur* (54:13), a word usually explained as nails and by some as cords. It names the idols of Noah's people (71:23), and Noah promises them gardens (71:12). From about 2 million years ago only simple stone tools are known; farming, large boats and metal nails appear very much later. Little can be said in reply. Two shaped and fitted logs at Kalambo Falls in Zambia are at least 476,000 years old (Barham et al., 2023), which shows that woodworking is older than was once thought, but they are still about 1.5 million years later than the proposed date. Wood of such an age is rarely preserved; yet missing evidence is not evidence. The author's paper *Noah and His Three Sons in Human History* discusses this at greater length.
+- **The burial of Adam's son.** After the first murder the Quran says: ﴿فَبَعَثَ اللَّهُ غُرَابًا يَبْحَثُ فِي الْأَرْضِ لِيُرِيَهُ كَيْفَ يُوَارِي سَوْءَةَ أَخِيهِ﴾ (5:31), "Then Allah sent a crow scratching in the earth, to show him how to hide the body of his brother." On the author's dates this took place more than two million years ago, but the oldest burials in the table of section 7.1, at Skhul and Qafzeh, are only about 90,000 to 120,000 years old. The author's answer is that the verse tells of one burial and does not say that the custom spread, and that a single grave of such an age could hardly be expected to survive or to be recognised. This explains why nothing has been found; it is not evidence that the burial took place at that time.
 
 **5. Did the children of Adam mix with animals?** The mixing of Neanderthals and Denisovans with modern human beings raises no difficulty on this view, because all three are Adam's children. The question concerns the older population only. This was an unnamed group before: scientists have given it no species name. In this paper the author calls it **"Homo Rotto"**. The name is the author's own and not a recognised scientific name, which would require a published description based on a fossil. That the ancestors of the Neanderthals were Adam's children does not by itself rule out the mixing, since descent tells us who their forefathers were and not with whom they later had children. The genetic evidence for it is considerable: of eight models compared by Rogers et al. (2020), those without this mixing received no support, and a separate study found that about 1% of the Denisovan genome came from an unknown and very distant relative (Hubisz et al., 2020). The population's own DNA has not been recovered. It may have been *Homo erectus*: a study of proteins from six teeth from China, about 400,000 years old and assigned to *Homo erectus*, found a variant shared with the Denisovans, and its authors propose that it passed from *Homo erectus* to them (Fu et al., 2026). The evidence is thin, only two changes in one protein, and at least one researcher argues that the teeth may themselves be Denisovan.
 
@@ -1117,6 +1120,7 @@ The view of sections 15.5 and 15.7 raises a simple question of numbers: could on
 - **It does not prove a first pair, or a date.** A pair 300,000 years ago and a group of 10,000 people fit the known figures about equally well. The number of people today cannot tell these beginnings apart, as section 7.3 also says.
 - **The 2026 figure is not evidence,** because it was used to set the model.
 - **The model is rough.** It gives nearly twice the known population between the years 1 and 1500.
+- **It leaves out the Flood.** Point 9 gives the results with the Flood.
 - **It rests on assumptions,** such as how many hunter-gatherers the land could feed. It also leaves out the harm that comes when close relatives have children together, which would lower the chance of survival.
 
 **5. A proof by formula that one pair is enough.** The same question can be answered with a short calculation. If each couple raises *c* children who have families of their own, the population is multiplied by c ÷ 2 in every generation. Starting from two people, the population after *g* generations is therefore:
@@ -1168,6 +1172,22 @@ The figures show what such a line could look like. They do not prove anyone's de
 ![**Figure 3.** From Noah to 1973 through Ham. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Ham_to_1973.png)
 
 ![**Figure 4.** From Noah to 1973 through Yafith. The last five generations are a simulated example.](family_tree/Figure_Noah_Tree_Yafith_to_1973.png)
+
+**9. The model with the Flood.** The results in point 2 leave out the Flood. On the author's view the human family became very small a second time, because all later people come from Noah's three sons (section 2.6). The model was therefore run again with one change: about 1.9 or 2 million years ago, everyone is lost except three couples, the three sons and their wives. Each case was run 1,000 times, so its figures are steadier than those of point 2.
+
+| Starting point | Flood | Families that survived | Population in 2026 | Error |
+|---|---|---|---|---|
+| One pair, 2.3 million years ago | None | 191 of 1,000 (19%) | 7.9 billion | 1.90 |
+| One pair, 2.3 million years ago | 2 million years ago | 136 of 1,000 (14%) | 7.8 billion | 1.90 |
+| One pair, 2.3 million years ago | 1.9 million years ago | 132 of 1,000 (13%) | 7.9 billion | 1.90 |
+| One pair, 2.1 million years ago | 1.9 million years ago | 129 of 1,000 (13%) | 7.9 billion | 1.90 |
+| Three couples only, 1.9 million years ago | Not applied | 659 of 1,000 (66%) | 7.9 billion | 1.91 |
+
+- **The Flood makes survival less likely, but not impossible.** The chance falls from about 19% to about 13%. Three couples who begin again survive in about two cases out of three.
+- **It leaves no mark on the number of people today.** Families that came through the Flood reach about the same population, with the same error. The figures therefore neither support nor exclude such a Flood, or its date.
+- **One weakness grows.** The model leaves out the harm that comes when close relatives have children together. With the Flood the family passes through this danger twice, so the true chance would be lower than the table shows.
+
+As with the first pair, the scriptures speak of people whom God saved and blessed (11:48), which no model can test.
 
 ## 16. Evidence from nature: the signs
 
@@ -1349,7 +1369,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | 2:213; 10:19 | People were one community |
 | 3:59 | Adam from dust by the word "Be" |
 | 4:1 | A single soul, its mate, and many men and women |
-| 5:27, 32 | The two sons of Adam; the killing of one soul |
+| 5:27, 31, 32 | The two sons of Adam; the crow and the burial; the killing of one soul |
 | 6:38 | Animals and birds are communities like you |
 | 6:98 | Produced from a single soul |
 | 7:11 | Created, shaped, then the prostration |
@@ -1377,6 +1397,7 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 | 41:9–10; 22:47; 70:4 | Creation in periods; a day like a thousand or fifty thousand years |
 | 49:13 | A male and a female; peoples and tribes |
 | 53:38 | No soul bears another's burden |
+| 54:13; 71:12, 23 | The Ark of planks; the gardens promised to Noah's people, and their idols |
 | 55:14 | Ringing clay like pottery |
 | 56:63–64 | "Is it you who make it grow, or are We the grower?" |
 | 71:14, 17 | In stages; grown from the earth |
@@ -1609,3 +1630,4 @@ The author's thesis adds that the development of Adam and Eve took place in Para
 125. Mutin, B., Zazzo, A., Bondioli, L., et al. (2025). New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley. *Scientific Reports* 15, 11345.
 126. National Human Genome Research Institute (2010). Complete Neanderthal genome sequenced. News release. Bethesda: National Institutes of Health.
 127. Reich, D., et al. (2011). Denisova admixture and the first modern human dispersals into Southeast Asia and Oceania. *American Journal of Human Genetics* 89, 516–528.
+128. Barham, L., et al. (2023). Evidence for the earliest structural use of wood at least 476,000 years ago. *Nature* 622, 107–111.

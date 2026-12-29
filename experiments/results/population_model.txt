@@ -53,3 +53,25 @@
       fewest people after the first 5,000 years: 1,213
       long-term breeding size (harmonic mean x 0.33): 9,626  (DNA studies: roughly 10,000)
 
+4. WITH THE FLOOD OF NOAH (1000 runs each)
+   At the Flood only 3 couples are left to have children.
+
+   G pair, 2.3 Ma, no Flood
+      families that survived: 191 of 1000 (19.1%, give or take 2.4)
+      2026: 7.89 billion; error factor before 1804 1.90; long-term breeding size 6,530
+
+   H pair, 2.3 Ma, Flood 2.0 Ma
+      families that survived: 136 of 1000 (13.6%, give or take 2.1)
+      2026: 7.75 billion; error factor before 1804 1.90; long-term breeding size 5,499
+
+   I pair, 2.3 Ma, Flood 1.9 Ma
+      families that survived: 132 of 1000 (13.2%, give or take 2.1)
+      2026: 7.88 billion; error factor before 1804 1.90; long-term breeding size 5,467
+
+   J pair, 2.1 Ma, Flood 1.9 Ma
+      families that survived: 129 of 1000 (12.9%, give or take 2.1)
+      2026: 7.85 billion; error factor before 1804 1.90; long-term breeding size 5,308
+
+   K three couples only, 1.9 Ma
+      families that survived: 659 of 1000 (65.9%, give or take 2.9)
+      2026: 7.89 billion; error factor before 1804 1.91; long-term breeding size 7,554
