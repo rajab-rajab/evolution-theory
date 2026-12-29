@@ -32,7 +32,7 @@ Chemical evolution differs from biological evolution in one main way. Biological
 
 ### 1.2 Why it is a scientific question
 
-The origin of life happened once, more than 3.5 billion years ago, and left no direct record. But its steps can be studied scientifically in three ways:
+Life began at least once, more than 3.5 billion years ago, and left no direct record. But its steps can be studied scientifically in three ways:
 
 1. **Laboratory experiments** test whether a given molecule can form, or a given step can happen, under conditions thought to have existed on the early Earth.
 2. **Observations of space and meteorites** show which molecules nature makes without life.
@@ -72,7 +72,7 @@ Charles Darwin avoided the origin of life in *On the Origin of Species* (1859). 
 
 The first full scientific theories came independently from two scientists:
 
-- The Russian biochemist **Alexander Oparin** published *The Origin of Life* in **1924** (expanded in 1936; English translation 1938). He proposed that the early atmosphere contained no free oxygen but was **reducing**, rich in methane, ammonia, hydrogen and water vapour. Energy from the Sun and lightning turned these gases into organic molecules, which built up in the sea. These came together in droplets (**coacervates**) that could grow, compete and eventually become the first cells.
+- The Russian biochemist **Alexander Oparin** published a short book, *The Origin of Life*, in **1924**. In it he proposed that organic substances formed on the young Earth before there was life, beginning with hydrocarbons made when iron carbides met steam. In a much fuller book of **1936** (English translation 1938) he proposed that the early atmosphere contained no free oxygen but was **reducing**, rich in methane, ammonia, hydrogen and water vapour. Simple organic molecules formed and built up in the sea. These came together in droplets (**coacervates**) that could grow, compete and eventually become the first cells.
 - The British biologist **J. B. S. Haldane** published a short essay, "The origin of life", in **1929**. He argued that ultraviolet light acting on water, carbon dioxide and ammonia would have made organic compounds that collected in the oceans until they reached "the consistency of hot dilute soup".
 
 The **Oparin–Haldane hypothesis** became the starting point for experiments. Its key idea, that the early Earth had no oxygen, has been confirmed: free oxygen appeared only about 2.4 billion years ago, made by photosynthesis (Section 4.2).
@@ -95,12 +95,12 @@ The **Oparin–Haldane hypothesis** became the starting point for experiments. I
 
 ### 3.1 The elements of life
 
-About 96% of the mass of a living cell (apart from its water, which is itself hydrogen and oxygen) is made of six elements, often remembered as **CHNOPS**: carbon, hydrogen, nitrogen, oxygen, phosphorus and sulphur. Cells also need smaller amounts of sodium, potassium, magnesium, calcium, chlorine, iron, zinc and other metals.
+More than 95% of the mass of a living cell is made of six elements, often remembered as **CHNOPS**: carbon, hydrogen, nitrogen, oxygen, phosphorus and sulphur. Cells also need smaller amounts of sodium, potassium, magnesium, calcium, chlorine, iron, zinc and other metals.
 
 | Element | Role in life | Where it was made |
 |---|---|---|
 | Hydrogen (H) | In water and all organic molecules | The Big Bang, in the first few minutes |
-| Carbon (C) | The backbone of all organic molecules | Helium fusion in red giant stars |
+| Carbon (C) | The backbone of all organic molecules | Helium fusion in red giants and in massive stars |
 | Nitrogen (N) | Amino acids, nucleobases | The carbon–nitrogen–oxygen (CNO) cycle in stars |
 | Oxygen (O) | Water, sugars, phosphates | Fusion in massive stars |
 | Phosphorus (P) | The backbone of DNA and RNA; ATP; membranes | Fusion in massive stars, released by supernovae |
@@ -111,7 +111,7 @@ About 96% of the mass of a living cell (apart from its water, which is itself hy
 
 In the first few minutes after the **Big Bang**, 13.8 billion years ago, the universe was hot enough for nuclear reactions. They made almost all the hydrogen and most of the helium in the universe today, with traces of lithium. No carbon, oxygen or other heavier elements could form then.
 
-The heavier elements were made later inside **stars**, by **nuclear fusion**. How this happens was set out in 1957 in a famous paper by **Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle**, known as **B²FH** (Burbidge et al., 1957). Stars fuse hydrogen into helium, and in later stages helium into carbon and oxygen. Massive stars go on to make neon, magnesium, silicon, sulphur, phosphorus and iron. When massive stars explode as **supernovae**, and when neutron stars collide, these elements are thrown into space, together with heavier elements made in the explosion. In 1953 Fred Hoyle predicted that, for stars to make as much carbon as there is, carbon-12 must have an energy level at about 7.65 MeV. Fowler's group found it in the laboratory soon after. This "Hoyle state" is often given as an example of how finely the conditions for life depend on the laws of physics.
+The heavier elements were made later inside **stars**, by **nuclear fusion**. How this happens was set out in 1957 in a famous paper by **Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle**, known as **B²FH** (Burbidge et al., 1957). Stars fuse hydrogen into helium, and in later stages helium into carbon and oxygen. Massive stars go on to make neon, magnesium, silicon, sulphur, phosphorus and iron. When massive stars explode as **supernovae**, these elements are thrown into space. Many of the heaviest elements, such as gold, are made when neutron stars collide. In 1953 Fred Hoyle predicted that, for stars to make as much carbon as there is, carbon-12 must have an energy level at about 7.65 MeV. A group at Caltech led by **Ward Whaling** soon confirmed it (Dunbar et al., 1953; Hoyle, 1954). This "Hoyle state" is often given as an example of how finely the conditions for life depend on the laws of physics.
 
 The atoms of carbon, nitrogen and oxygen in every living thing were therefore made inside stars that lived and died before the Sun was born, about 4.6 billion years ago.
 
@@ -134,14 +134,14 @@ Some meteorites, the **carbonaceous chondrites**, are pieces of primitive astero
 
 - The **Murchison meteorite** fell near Murchison, Australia, on **28 September 1969**, and over 100 kg were collected. The next year Keith Kvenvolden and colleagues at NASA reported amino acids in it, including some that living things do not use, and in nearly equal left- and right-handed forms, a sign that they were made without life and not by contamination (Kvenvolden et al., 1970). More than 80 different amino acids have since been identified in Murchison, as well as nucleobases such as uracil and xanthine (Martins et al., 2008), fatty acids, sugar-related compounds and many thousands of other organic molecules.
 - In **2019** a Japanese and American team reported **ribose**, the sugar of RNA, in the Murchison and NWA 801 meteorites (Furukawa et al., 2019).
-- The Japanese *Hayabusa2* mission brought 5.4 grams of the asteroid **Ryugu** back to Earth in **December 2020**. Ryugu samples contain amino acids and the nucleobase **uracil** (Oba et al., 2023).
-- NASA's *OSIRIS-REx* mission brought about 120 grams of the asteroid **Bennu** back in **September 2023**. The first analyses, published in **January 2025**, found **14 of the 20 amino acids** used in proteins, **all five nucleobases** of DNA and RNA, a lot of **ammonia**, and salts left by evaporating brines (Glavin et al., 2025).
+- The Japanese *Hayabusa2* mission brought 5.4 grams of the asteroid **Ryugu** back to Earth in **December 2020**. Ryugu samples contain amino acids (Naraoka et al., 2023) and the nucleobase **uracil** (Oba et al., 2023), and in **2026** all five nucleobases of DNA and RNA were reported in them (Koga et al., 2026).
+- NASA's *OSIRIS-REx* mission brought about 120 grams of the asteroid **Bennu** back in **September 2023**. The first analyses, published in **January 2025**, found **14 of the 20 amino acids** used in proteins, **all five nucleobases** of DNA and RNA, a lot of **ammonia** (Glavin et al., 2025), and salts left by evaporating brines (McCoy et al., 2025). Later in 2025 **ribose** and **glucose** were reported in them too (Furukawa et al., 2025).
 
 | Building block of life | Found in meteorites or asteroids? | Example |
 |---|---|---|
 | Amino acids | Yes, more than 80 kinds | Murchison, Ryugu, Bennu |
-| Nucleobases | Yes, all five | Murchison, Bennu |
-| Sugars, including ribose | Yes | Murchison, NWA 801 |
+| Nucleobases | Yes, all five (Oba et al., 2022) | Murchison, Ryugu, Bennu |
+| Sugars, including ribose | Yes | Murchison, NWA 801, Bennu |
 | Fatty acids and other membrane-forming molecules | Yes | Murchison |
 | Phosphorus minerals | Yes (schreibersite) | Iron meteorites |
 
@@ -160,7 +160,7 @@ None of this shows that life came from space. It shows that the **building block
 
 Oparin, Haldane and Miller assumed a **strongly reducing** atmosphere of methane, ammonia and hydrogen. Most geologists now think the atmosphere was mainly **carbon dioxide, nitrogen and water vapour**, with some hydrogen and carbon monoxide: a "neutral" atmosphere, made by volcanoes. In such an atmosphere spark experiments make far fewer amino acids. However:
 
-- In **2008** H. James Cleaves and colleagues showed that neutral atmospheres still give good yields of amino acids if the water contains minerals that stop it becoming too acidic (Cleaves et al., 2008).
+- In **2008** H. James Cleaves and colleagues showed that neutral atmospheres still give good yields of amino acids if substances that prevent oxidation, such as dissolved iron, protect the products (Cleaves et al., 2008).
 - Large impacts of iron-rich asteroids could have made the atmosphere **reducing for millions of years at a time**, rich in hydrogen and methane, favouring the formation of hydrogen cyanide and other key molecules (Zahnle et al., 2020).
 - In any case there was **no free oxygen**. Oxygen would have destroyed many of the fragile molecules of chemical evolution. Free oxygen built up only after the **Great Oxidation Event**, about 2.4 billion years ago, long after life began.
 
@@ -209,9 +209,9 @@ The first step of chemical evolution is to make these small units without life.
 
 ### 5.1 The Miller–Urey experiment (1953)
 
-Stanley Miller, aged 23, built a closed glass apparatus. A flask of boiling water (the "ocean") sent water vapour into a second flask filled with **methane, ammonia and hydrogen** (the "atmosphere"), where two electrodes made **electric sparks** ("lightning"). A condenser cooled the gases, and the liquid ran back into the ocean flask. After one week the water had turned deep red-brown. Miller found **glycine**, **alanine** and other amino acids in it (Miller, 1953). His paper, published on 15 May 1953, appeared just weeks after Watson and Crick's paper on the structure of DNA.
+In 1952 Stanley Miller, then 22 years old, built a closed glass apparatus. A flask of boiling water (the "ocean") sent water vapour into a second flask filled with **methane, ammonia and hydrogen** (the "atmosphere"), where two electrodes made **electric sparks** ("lightning"). A condenser cooled the gases, and the liquid ran back into the ocean flask. After one week the water had turned deep red and cloudy. Miller found **glycine**, **alanine** and other amino acids in it (Miller, 1953). His paper, published on 15 May 1953, appeared just weeks after Watson and Crick's paper on the structure of DNA.
 
-The experiment showed that amino acids, the units of proteins, form easily and quickly from simple gases and energy. In **2008**, after Miller's death, his former student Jeffrey Bada and colleagues re-examined vials he had kept from a 1958 experiment that imitated a **volcanic eruption** with steam and lightning. With modern instruments they found **22 amino acids** (Johnson et al., 2008), and in **2011** they found **23** in vials from another 1958 experiment that included hydrogen sulphide (Parker et al., 2011).
+The experiment showed that amino acids, the units of proteins, form easily and quickly from simple gases and energy. In **2008**, after Miller's death, his former student Jeffrey Bada and colleagues re-examined vials he had kept from an experiment of the early 1950s that imitated a **volcanic eruption** with steam and lightning. With modern instruments they found **22 amino acids** (Johnson et al., 2008), and in **2011** they found **23** in vials from a 1958 experiment that included hydrogen sulphide (Parker et al., 2011).
 
 Most amino acids form through the **Strecker synthesis**, a reaction found by Adolph Strecker in 1850: an aldehyde, ammonia and hydrogen cyanide react in water to give an amino acid.
 
@@ -223,7 +223,7 @@ In **1960** **Joan Oró** heated a concentrated solution of ammonium cyanide and
 
 ### 5.3 Sugars and the ribose problem
 
-The **formose reaction** discovered by Butlerov in 1861 turns **formaldehyde** (HCHO) into sugars in the presence of a mineral catalyst such as lime. It makes **ribose**, the sugar of RNA, but only as a small part of a messy mixture of dozens of sugars, and ribose breaks down within hours to weeks in warm water. This "ribose problem" was long a major difficulty for the RNA world.
+The **formose reaction** discovered by Butlerov in 1861 turns **formaldehyde** (HCHO) into sugars in the presence of a mineral catalyst such as lime. It makes **ribose**, the sugar of RNA, but only as a small part of a messy mixture of dozens of sugars, and ribose breaks down quickly in hot water: at neutral pH half of it is gone in 73 minutes at 100 °C, though only after 44 years at 0 °C (Larralde et al., 1995). This "ribose problem" was long a major difficulty for the RNA world.
 
 Several solutions have been found:
 
@@ -233,14 +233,14 @@ Several solutions have been found:
 
 ### 5.4 Nucleotides: joining base, sugar and phosphate
 
-For decades chemists could not join a base to ribose to make a **nucleoside**, especially for the bases C and U. In **2009** **Matthew Powner, Béatrice Gerland and John Sutherland** at the University of Manchester found a different route. Instead of making the sugar and base separately and joining them, they built the nucleotide from small molecules (cyanamide, cyanoacetylene, glycolaldehyde, glyceraldehyde and phosphate) so that the parts formed together, in an order in which the sugar and base are joined from the start. UV light then destroyed most of the wrong products (Powner et al., 2009). In **2019** Thomas Carell's group in Munich described conditions that make both kinds of bases, the pyrimidines (C, U) and the purines (A, G), in linked steps from simple starting materials, with wet–dry cycles (Becker et al., 2019).
+For decades chemists could not find a good way to join a base to ribose to make a **nucleoside**: the yields were low for A and G, and the reaction failed for C and U. In **2009** **Matthew Powner, Béatrice Gerland and John Sutherland** at the University of Manchester found a different route. Instead of making the sugar and base separately and joining them, they built the nucleotide from small molecules (cyanamide, cyanoacetylene, glycolaldehyde, glyceraldehyde and phosphate) so that the parts formed together, in an order in which the sugar and base are joined from the start. UV light then destroyed most of the wrong products (Powner et al., 2009). In **2019** Thomas Carell's group in Munich described conditions that make both kinds of bases, the pyrimidines (C, U) and the purines (A, G), in linked steps from simple starting materials, with wet–dry cycles (Becker et al., 2019).
 
 ### 5.5 Phosphorus
 
-All nucleic acids and membranes, and ATP, contain **phosphate**. But phosphate on Earth is mostly locked in the mineral **apatite**, which hardly dissolves in water, and it reacts poorly. This "phosphorus problem" has several proposed answers:
+All nucleic acids, ATP and most cell membranes contain **phosphate**. But phosphate on Earth is mostly locked in the mineral **apatite**, which hardly dissolves in water, and it reacts poorly. This "phosphorus problem" has several proposed answers:
 
 - **Schreibersite**, an iron–nickel phosphide mineral common in iron meteorites, releases reactive forms of phosphorus when it corrodes in water (Pasek and Lauretta, 2005).
-- Lakes rich in carbonate, like some soda lakes today, can hold high concentrations of dissolved phosphate.
+- Lakes rich in carbonate, like some soda lakes today, can hold high concentrations of dissolved phosphate (Toner and Catling, 2020).
 - Volcanic gases and lightning can make reactive phosphorus compounds.
 
 ### 5.6 Lipids
@@ -264,8 +264,8 @@ Amino acids join into proteins, and nucleotides into RNA, by **condensation** re
 ### 6.2 Proposed solutions
 
 - **Heat and drying.** In **1958** **Sidney Fox** heated dry mixtures of amino acids to about 170 °C and obtained protein-like chains, which he called **proteinoids** (Fox and Harada, 1958). In water they formed tiny spheres (**microspheres**).
-- **Wet–dry cycles.** When a pool dries, molecules are concentrated and water is removed, so chains form; when it is wetted again, the chains are redistributed and can be exposed to new building blocks. Experiments by Deamer and others have made RNA-like chains of up to around 100 units this way, especially in the presence of lipids, which arrange the nucleotides in layers.
-- **Clay minerals.** In **1996** **James Ferris, Leslie Orgel and colleagues** showed that on the clay **montmorillonite**, activated nucleotides join into RNA chains of about 50 units (Ferris et al., 1996). Clays attract and line up the building blocks.
+- **Wet–dry cycles.** When a pool dries, molecules are concentrated and water is removed, so chains form; when it is wetted again, the chains are redistributed and can be exposed to new building blocks. Experiments by Deamer and others have made RNA-like chains of up to around 100 units this way, especially in the presence of lipids, which arrange the nucleotides in layers (Rajamani et al., 2008).
+- **Clay minerals.** In **1996** **James Ferris, Leslie Orgel and colleagues** showed that on the clay **montmorillonite**, activated nucleotides join into RNA chains of up to 55 units when fresh nucleotides are added again and again (Ferris et al., 1996). Clays attract and line up the building blocks.
 - **Activating molecules.** Nucleotides carrying an energy-rich group (such as an imidazole) join much more easily. Some such activating chemistry has been shown to work under plausible conditions.
 - **Ice.** In the small pockets of liquid between ice crystals, molecules are concentrated and protected, and RNA chains form more easily than in warm water.
 - **Salt.** In strong salt solutions with copper, amino acids join into short peptides ("salt-induced peptide formation", studied by Bernd Rode and colleagues from the 1990s).
@@ -300,9 +300,9 @@ Other "molecular fossils" of the RNA world are found in all cells: many essentia
 If RNA was once the basis of life, RNA molecules should be able to evolve by natural selection. They can:
 
 - **Spiegelman's monster (1965 to 1967).** **Sol Spiegelman** put the RNA of a virus (Qβ) into a test tube with the enzyme that copies it, building blocks and salts. Every 20 minutes or so he transferred a drop to a new tube. RNAs that were copied faster took over. After 74 transfers the RNA had shrunk from about 4,500 units to a few hundred: it had dropped everything not needed for fast copying (Mills et al., 1967). This was the first experiment in **evolution outside a cell**.
-- **In vitro selection (1990).** **Andrew Ellington and Jack Szostak**, and independently **Craig Tuerk and Larry Gold**, made huge random collections of RNA molecules (around 10¹³ to 10¹⁵ different sequences), selected those that bound a chosen molecule, copied them, and repeated the cycle (Ellington and Szostak, 1990; Tuerk and Gold, 1990). Within a few rounds rare, useful molecules were found.
+- **In vitro selection (1990).** **Andrew Ellington and Jack Szostak**, and independently **Craig Tuerk and Larry Gold**, made large collections of different RNA molecules, selected those that bound a chosen molecule, copied them, and repeated the cycle. Ellington and Szostak found that about one in 10¹⁰ random RNA molecules can bind a given dye (Ellington and Szostak, 1990). Tuerk and Gold picked out the two best binders to a protein from 65,536 variants of one short RNA region (Tuerk and Gold, 1990).
 - **New ribozymes from random sequences (1993).** **David Bartel and Jack Szostak** used this method to find RNA enzymes that join RNA chains (**ligases**), starting from purely random sequences (Bartel and Szostak, 1993).
-- **RNA that copies RNA (2001 onward).** Starting from such a ligase, **Wendy Johnston, David Bartel and colleagues** made a **polymerase ribozyme** that could add 14 units to an RNA strand by copying a template (Johnston et al., 2001). Later versions, from the groups of Philipp Holliger and Gerald Joyce, copy much longer stretches and even make other working ribozymes. But no ribozyme yet copies a strand as long and complex as itself, which is what a self-replicating RNA world would need.
+- **RNA that copies RNA (2001 onward).** Starting from such a ligase, **Wendy Johnston, David Bartel and colleagues** made a **polymerase ribozyme** that could add 14 units to an RNA strand by copying a template (Johnston et al., 2001). Later versions, from the groups of Philipp Holliger and Gerald Joyce, copy much longer stretches and even make other working ribozymes. In **2026** Holliger's group described **QT45**, a ribozyme of only 45 units that can make both its complementary strand and a copy of itself. But the yield was only about 0.2% in 72 days, and the two steps used different sets of building blocks (Gianni et al., 2026). No ribozyme yet copies itself again and again without help, which is what a self-replicating RNA world would need.
 
 ### 7.5 Self-replicating molecules
 
@@ -317,16 +317,16 @@ RNA is a complicated and fragile molecule. Some researchers think a simpler **pr
 
 ### 8.1 The iron–sulphur world
 
-Some scientists argue that self-copying molecules are too complex to have come first. Instead, **metabolism**, a self-sustaining network of reactions that captures energy and builds molecules, came first, and genes came later. In **1988** the German chemist and patent lawyer **Günter Wächtershäuser** proposed that life began as a **"surface metabolism"** on the surface of the iron sulphide mineral **pyrite** at volcanic vents, with energy from the reaction of iron sulphide with hydrogen sulphide (Wächtershäuser, 1988). In **1997** **Claudia Huber and Wächtershäuser** showed that carbon monoxide and methyl sulphide on nickel and iron sulphides at 100 °C make **activated acetic acid** (a thioester), a key molecule in the metabolism of all cells (Huber and Wächtershäuser, 1997).
+Some scientists argue that self-copying molecules are too complex to have come first. Instead, **metabolism**, a self-sustaining network of reactions that captures energy and builds molecules, came first, and genes came later. In **1988** the German chemist and patent lawyer **Günter Wächtershäuser** proposed that life began as a **"surface metabolism"** on the surface of the iron sulphide mineral **pyrite** at volcanic vents, with energy from the reaction of iron sulphide with hydrogen sulphide (Wächtershäuser, 1988). In **1997** **Claudia Huber and Wächtershäuser** showed that carbon monoxide and methanethiol (CH₃SH) on nickel and iron sulphides at 100 °C make **activated acetic acid** (a thioester), a key molecule in the metabolism of all cells (Huber and Wächtershäuser, 1997).
 
 ### 8.2 Alkaline hydrothermal vents
 
-In **1977** the deep-sea submersible *Alvin* found hot springs on the Galápagos Rift, surrounded by giant tube worms, clams and bacteria that live on chemical energy (Corliss et al., 1979). In **December 2000** an expedition in the mid-Atlantic found the **Lost City** vent field, with white carbonate chimneys up to 60 metres tall, venting warm (40 to 90 °C), **alkaline** water rich in **hydrogen** (Kelley et al., 2001). Such water is made when sea water reacts with rocks of the Earth's mantle, a process called **serpentinisation**.
+In **1977** the deep-sea submersible *Alvin* found hot springs on the Galápagos Rift, surrounded by giant tube worms, clams and bacteria that live on chemical energy (Corliss et al., 1979). In **December 2000** an expedition in the mid-Atlantic found the **Lost City** vent field, with white carbonate chimneys up to 60 metres tall, venting warm (40 to 90 °C), **alkaline** water rich in **hydrogen** (Kelley et al., 2001, 2005). Such water is made when sea water reacts with rocks of the Earth's mantle, a process called **serpentinisation**.
 
 **Michael Russell** and **William Martin** proposed that life began inside the tiny pores of such chimneys (Martin and Russell, 2007):
 
 - The thin mineral walls, containing iron and nickel sulphides, separate alkaline vent water from more acidic sea water, creating a natural **proton gradient**, a difference in acidity across a barrier.
-- All living cells today make their energy currency, ATP, using a proton gradient across a membrane. This mechanism, **chemiosmosis**, was proposed by **Peter Mitchell** in **1961** (Mitchell, 1961) and won him the 1978 Nobel Prize in Chemistry. Its universality suggests that it is very ancient.
+- Almost all living cells today can make their energy currency, ATP, using a gradient of protons (in some microbes, of sodium ions) across a membrane. This mechanism, **chemiosmosis**, was proposed by **Peter Mitchell** in **1961** (Mitchell, 1961) and won him the 1978 Nobel Prize in Chemistry. That it is so widespread suggests that it is very ancient.
 - The hydrogen in the vent water could reduce carbon dioxide to organic molecules, as some of the most ancient microbes (methane-making archaea and acetate-making bacteria) still do using the **acetyl-CoA pathway**.
 
 ### 8.3 Metabolism without enzymes
@@ -334,7 +334,7 @@ In **1977** the deep-sea submersible *Alvin* found hot springs on the Galápagos
 Experiments have found parts of metabolism that run without enzymes:
 
 - In **2014** **Markus Ralser** and colleagues found that many reactions of **glycolysis** and the **pentose phosphate pathway**, the central sugar-processing pathways of cells, occur without enzymes in water containing iron(II), as in the Archean ocean (Keller et al., 2014).
-- In **2019** **Joseph Moran** and colleagues in Strasbourg showed that iron and simple metal ions drive a network of reactions very like the **Krebs cycle** (the central energy cycle of cells) and its reverse, producing 9 of its 11 intermediates (Muchowska et al., 2019).
+- In **2019** **Joseph Moran** and colleagues in Strasbourg showed that dissolved iron turns two simple molecules, pyruvate and glyoxylate, into a network of reactions very like the **Krebs cycle** (the central energy cycle of cells) and its reverse, producing 9 of its 11 intermediates (Muchowska et al., 2019).
 - **Stuart Kauffman** (1986) showed mathematically that in a large enough mix of molecules that speed up each other's formation, a self-sustaining **autocatalytic set** is likely to arise.
 
 ### 8.4 Genes first or metabolism first?
@@ -353,14 +353,14 @@ Many molecules of life come in two mirror-image forms, like left and right hands
 
 Life is almost entirely **homochiral**:
 
-- proteins are built only from **left-handed (L) amino acids**;
+- proteins are built only from **left-handed (L) amino acids** (and glycine, which has no handedness);
 - RNA and DNA contain only **right-handed (D) sugars**.
 
 Ordinary chemistry makes equal amounts of both forms (a **racemic** mixture). Chains with mixed handedness do not fold or pair properly, so early life had to select one form. How did this happen?
 
-- **A small excess from space.** In **1997** **John Cronin and Sandra Pizzarello** found that some amino acids in the Murchison meteorite, especially **isovaline**, which life does not use and so cannot come from contamination, have an excess of the left-handed form of up to several per cent (Cronin and Pizzarello, 1997). Circularly polarised light in star-forming regions may produce such small excesses.
+- **A small excess from space.** In **1997** **John Cronin and Sandra Pizzarello** found that some amino acids in the Murchison meteorite, such as **isovaline**, which are unknown or rare in living things and so are unlikely to come from contamination, have an excess of the left-handed form of up to about 9% (Cronin and Pizzarello, 1997). Circularly polarised light in star-forming regions may produce such small excesses. In the samples from Bennu, however, amino acids of this kind were equal or nearly equal mixtures of both forms (Glavin et al., 2025), which weakens the idea that the bias came from space.
 - **Amplification.** In **1995** **Kenso Soai** found a reaction in which a small excess of one form is multiplied, because each product molecule helps to make more of its own handedness (Soai et al., 1995). In **2005** **Cristobal Viedma** showed that grinding a mixture of left- and right-handed crystals in solution can turn it entirely into one form (Viedma, 2005).
-- **Magnetic minerals.** In **2023** a Harvard group showed that a precursor of RNA crystallising on the magnetic mineral **magnetite** can become entirely one-handed, because electrons of one spin pass more easily through chiral molecules (Ozturk et al., 2023).
+- **Magnetic minerals.** In **2023** a Harvard group showed that a precursor of RNA crystallising on the magnetic mineral **magnetite** gains an excess of one hand of about 60%, and becomes entirely one-handed when it is crystallised again, because electrons of one spin pass more easily through chiral molecules (Ozturk et al., 2023).
 
 Once one handedness gained an advantage, molecules built from the other would no longer fit, and the choice would be locked in. How the first advantage arose is still not settled.
 
@@ -415,7 +415,7 @@ LUCA was not the first living thing. It was already the product of a long chemic
 | 2. Small molecules in space | HCN, formaldehyde, amino acids | Observed in space, comets, meteorites |
 | 3. Building blocks on Earth | Amino acids, nucleotides, sugars, lipids | Yes, by several routes |
 | 4. Chains | Peptides, RNA chains | Yes, short chains (tens of units) |
-| 5. Self-copying | RNA that copies RNA | Partly: replicating ribozymes, polymerase ribozymes |
+| 5. Self-copying | RNA that copies RNA | Partly: replicating ribozymes, polymerase ribozymes, one of which can copy itself with a very low yield |
 | 6. Metabolism | Energy-capturing reaction networks | Partly: parts of core metabolism without enzymes |
 | 7. Protocells | Membrane compartments that grow and divide | Yes, simple ones |
 | 8. Integration | A protocell with self-copying genes and metabolism | **Not yet** |
@@ -425,10 +425,10 @@ LUCA was not the first living thing. It was already the product of a long chemic
 
 If chemical evolution follows natural laws, it may have happened elsewhere. Several places in the solar system are being studied:
 
-- **Mars** had lakes and rivers more than 3.5 billion years ago. NASA's *Curiosity* rover found organic molecules in 3-billion-year-old mudstones in Gale Crater (reported 2018). In **July 2024** the *Perseverance* rover found a rock in Jezero Crater, nicknamed "**Cheyava Falls**", with small spots of iron phosphate and iron sulphide minerals around organic matter; in **2025** scientists described these as a "**potential biosignature**", features that on Earth are often made by microbes but could also have non-living causes (Hurowitz et al., 2025). Samples have been collected for possible return to Earth.
+- **Mars** had lakes and rivers more than 3.5 billion years ago. NASA's *Curiosity* rover found organic molecules in mudstones more than 3 billion years old in Gale Crater (Eigenbrode et al., 2018). In **July 2024** the *Perseverance* rover found a rock in Jezero Crater, nicknamed "**Cheyava Falls**", with small spots of iron phosphate and iron sulphide minerals around organic matter; in **2025** scientists described these as a "**potential biosignature**", features that on Earth are often made by microbes but could also have non-living causes (Hurowitz et al., 2025). Samples have been collected for possible return to Earth.
 - **Enceladus**, a small moon of Saturn, sprays water from an ocean under its ice. The *Cassini* spacecraft (2004 to 2017) found salts, hydrogen, organic molecules and, as reported in **2023**, **phosphates** in this spray (Postberg et al., 2023). It may have hydrothermal vents on its sea floor.
-- **Europa**, a moon of Jupiter, has a salty ocean under its ice. NASA's *Europa Clipper* spacecraft, launched in October 2024, will study it from 2030.
-- **Titan**, Saturn's largest moon, has a thick nitrogen atmosphere in which sunlight makes complex organic molecules, which fall onto lakes of liquid methane. NASA's *Dragonfly* rotorcraft is planned to launch in 2028 to study its chemistry.
+- **Europa**, a moon of Jupiter, very probably has a salty ocean under its ice. NASA's *Europa Clipper* spacecraft, launched in October 2024, will study it from 2030.
+- **Titan**, Saturn's largest moon, has a thick nitrogen atmosphere in which sunlight makes complex organic molecules, which fall to the surface, where there are lakes of liquid methane. NASA's *Dragonfly* rotorcraft is planned to launch in 2028 to study its chemistry.
 
 Finding even simple life, or advanced prebiotic chemistry, that arose separately elsewhere would show how easily chemical evolution happens. So far no life has been found beyond the Earth.
 
@@ -458,7 +458,7 @@ Researchers reply that no serious theory proposes that a cell, or even a single 
 |---|---|
 | The elements of life are made in stars | How the first self-copying system arose in nature |
 | The building blocks of life form readily without life, on Earth and in space | A continuous path from simple chemicals to a cell |
-| RNA can be both gene and enzyme, and the ribosome's core is RNA | A ribozyme that fully copies itself |
+| RNA can be both gene and enzyme, and the ribosome's core is RNA | A ribozyme that copies itself again and again without help |
 | RNA molecules can evolve by selection in a test tube | How handedness was first chosen |
 | Parts of core metabolism run without enzymes | Where exactly life began |
 | Simple protocells grow, compete and divide | The making of a living cell from simple chemicals |
@@ -474,7 +474,7 @@ Many scientists who worked on these questions were religious believers, and many
 1. **Where did life begin:** in land pools, at deep-sea vents, in ice, or in several places linked together?
 2. **What came first:** self-copying molecules, metabolism, compartments, or all three together?
 3. **Was RNA the first genetic molecule**, or was it preceded by a simpler one?
-4. **How did the first self-copying system arise**, and can a ribozyme be made that fully copies itself?
+4. **How did the first self-copying system arise**, and can a ribozyme be made that copies itself again and again without help?
 5. **How was handedness chosen?**
 6. **How did the genetic code and the ribosome arise?**
 7. **How fast was it?** Did life arise in a few million years or a few hundred million?
@@ -533,7 +533,7 @@ Chemical evolution is the bridge between the evolution of the stars and the evol
 | 1986 | "RNA world" named by Gilbert; first self-replicating molecule (von Kiedrowski) |
 | 1988 | Wächtershäuser's iron–sulphur world |
 | 1990 | In vitro selection of RNA |
-| 1996 | RNA chains of about 50 units made on clay |
+| 1996 | RNA chains of up to 55 units made on clay |
 | 1997 | Left-handed excess in meteorite amino acids; activated acetic acid on metal sulphides |
 | 2000 | Ribosome structure shows it is a ribozyme; Lost City vents discovered |
 | 2001 | First polymerase ribozyme |
@@ -546,6 +546,7 @@ Chemical evolution is the bridge between the evolution of the stars and the evol
 | 2023 | Bennu samples returned; phosphates in Enceladus's ocean spray |
 | 2024 | "Cheyava Falls" rock found on Mars |
 | 2025 | All five nucleobases and 14 protein amino acids reported in Bennu samples |
+| 2026 | All five nucleobases reported in Ryugu samples; a small ribozyme (QT45) that can make a copy of itself |
 
 ## APPENDIX B. GLOSSARY
 
@@ -592,106 +593,119 @@ Chemical evolution is the bridge between the evolution of the stars and the evol
 
 ### Elements and molecules in space
 
-11. Burbidge, E. M., Burbidge, G. R., Fowler, W. A. and Hoyle, F. (1957). Synthesis of the elements in stars. *Reviews of Modern Physics*, 29, 547–650.
-12. Cheung, A. C., Rank, D. M., Townes, C. H., Thornton, D. D. and Welch, W. J. (1968). Detection of NH₃ molecules in the interstellar medium by their microwave emission. *Physical Review Letters*, 21, 1701–1705.
-13. McGuire, B. A. (2022). 2021 census of interstellar, circumstellar, extragalactic, protoplanetary disk, and exoplanetary molecules. *Astrophysical Journal Supplement Series*, 259, 30.
-14. Elsila, J. E., Glavin, D. P. and Dworkin, J. P. (2009). Cometary glycine detected in samples returned by Stardust. *Meteoritics & Planetary Science*, 44, 1323–1330.
-15. Altwegg, K. et al. (2016). Prebiotic chemicals—amino acid and phosphorus—in the coma of comet 67P/Churyumov-Gerasimenko. *Science Advances*, 2, e1600285.
+11. Dunbar, D. N. F., Pixley, R. E., Wenzel, W. A. and Whaling, W. (1953). The 7.68-MeV state in C12. *Physical Review*, 92, 649–650.
+12. Hoyle, F. (1954). On nuclear reactions occurring in very hot stars. I. The synthesis of elements from carbon to nickel. *Astrophysical Journal Supplement Series*, 1, 121–146.
+13. Burbidge, E. M., Burbidge, G. R., Fowler, W. A. and Hoyle, F. (1957). Synthesis of the elements in stars. *Reviews of Modern Physics*, 29, 547–650.
+14. Cheung, A. C., Rank, D. M., Townes, C. H., Thornton, D. D. and Welch, W. J. (1968). Detection of NH₃ molecules in the interstellar medium by their microwave emission. *Physical Review Letters*, 21, 1701–1705.
+15. McGuire, B. A. (2022). 2021 census of interstellar, circumstellar, extragalactic, protoplanetary disk, and exoplanetary molecules. *Astrophysical Journal Supplement Series*, 259, 30.
+16. Elsila, J. E., Glavin, D. P. and Dworkin, J. P. (2009). Cometary glycine detected in samples returned by Stardust. *Meteoritics & Planetary Science*, 44, 1323–1330.
+17. Altwegg, K. et al. (2016). Prebiotic chemicals—amino acid and phosphorus—in the coma of comet 67P/Churyumov-Gerasimenko. *Science Advances*, 2, e1600285.
 
 ### Meteorites and asteroids
 
-16. Kvenvolden, K. et al. (1970). Evidence for extraterrestrial amino-acids and hydrocarbons in the Murchison meteorite. *Nature*, 228, 923–926.
-17. Deamer, D. W. (1985). Boundary structures are formed by organic components of the Murchison carbonaceous chondrite. *Nature*, 317, 792–794.
-18. Cronin, J. R. and Pizzarello, S. (1997). Enantiomeric excesses in meteoritic amino acids. *Science*, 275, 951–955.
-19. Martins, Z. et al. (2008). Extraterrestrial nucleobases in the Murchison meteorite. *Earth and Planetary Science Letters*, 270, 130–136.
-20. Furukawa, Y. et al. (2019). Extraterrestrial ribose and other sugars in primitive meteorites. *PNAS*, 116, 24440–24445.
-21. Oba, Y. et al. (2023). Uracil in the carbonaceous asteroid (162173) Ryugu. *Nature Communications*, 14, 1292.
-22. Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. *Nature Astronomy*, 9, 199–210.
-23. Pasek, M. A. and Lauretta, D. S. (2005). Aqueous corrosion of phosphide minerals from iron meteorites: a highly reactive source of prebiotic phosphorus on the surface of the early Earth. *Astrobiology*, 5, 515–535.
+18. Kvenvolden, K. et al. (1970). Evidence for extraterrestrial amino-acids and hydrocarbons in the Murchison meteorite. *Nature*, 228, 923–926.
+19. Deamer, D. W. (1985). Boundary structures are formed by organic components of the Murchison carbonaceous chondrite. *Nature*, 317, 792–794.
+20. Cronin, J. R. and Pizzarello, S. (1997). Enantiomeric excesses in meteoritic amino acids. *Science*, 275, 951–955.
+21. Martins, Z. et al. (2008). Extraterrestrial nucleobases in the Murchison meteorite. *Earth and Planetary Science Letters*, 270, 130–136.
+22. Furukawa, Y. et al. (2019). Extraterrestrial ribose and other sugars in primitive meteorites. *PNAS*, 116, 24440–24445.
+23. Oba, Y. et al. (2022). Identifying the wide diversity of extraterrestrial purine and pyrimidine nucleobases in carbonaceous meteorites. *Nature Communications*, 13, 2008.
+24. Naraoka, H. et al. (2023). Soluble organic molecules in samples of the carbonaceous asteroid (162173) Ryugu. *Science*, 379, eabn9033.
+25. Oba, Y. et al. (2023). Uracil in the carbonaceous asteroid (162173) Ryugu. *Nature Communications*, 14, 1292.
+26. Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. *Nature Astronomy*, 9, 199–210.
+27. McCoy, T. J. et al. (2025). An evaporite sequence from ancient brine recorded in Bennu samples. *Nature*, 637, 1072–1077.
+28. Furukawa, Y. et al. (2025). Bio-essential sugars in samples from asteroid Bennu. *Nature Geoscience*, 19, 19–24.
+29. Koga, T. et al. (2026). A complete set of canonical nucleobases in the carbonaceous asteroid (162173) Ryugu. *Nature Astronomy*, 10, 655–663.
+30. Pasek, M. A. and Lauretta, D. S. (2005). Aqueous corrosion of phosphide minerals from iron meteorites: a highly reactive source of prebiotic phosphorus on the surface of the early Earth. *Astrobiology*, 5, 515–535.
 
 ### The early Earth
 
-24. Wilde, S. A., Valley, J. W., Peck, W. H. and Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, 409, 175–178.
-25. Bell, E. A., Boehnke, P., Harrison, T. M. and Mao, W. L. (2015). Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon. *PNAS*, 112, 14518–14521.
-26. Djokic, T., Van Kranendonk, M. J., Campbell, K. A., Walter, M. R. and Ward, C. R. (2017). Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits. *Nature Communications*, 8, 15263.
-27. Zahnle, K. J., Lupu, R., Catling, D. C. and Wogan, N. (2020). Creation and evolution of impact-generated reduced atmospheres of early Earth. *Planetary Science Journal*, 1, 11.
-28. Damer, B. and Deamer, D. (2020). The hot spring hypothesis for an origin of life. *Astrobiology*, 20, 429–452.
+31. Wilde, S. A., Valley, J. W., Peck, W. H. and Graham, C. M. (2001). Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago. *Nature*, 409, 175–178.
+32. Bell, E. A., Boehnke, P., Harrison, T. M. and Mao, W. L. (2015). Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon. *PNAS*, 112, 14518–14521.
+33. Djokic, T., Van Kranendonk, M. J., Campbell, K. A., Walter, M. R. and Ward, C. R. (2017). Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits. *Nature Communications*, 8, 15263.
+34. Zahnle, K. J., Lupu, R., Catling, D. C. and Wogan, N. (2020). Creation and evolution of impact-generated reduced atmospheres of early Earth. *Planetary Science Journal*, 1, 11.
+35. Damer, B. and Deamer, D. (2020). The hot spring hypothesis for an origin of life. *Astrobiology*, 20, 429–452.
 
 ### Building blocks and polymers
 
-29. Miller, S. L. (1953). A production of amino acids under possible primitive earth conditions. *Science*, 117, 528–529.
-30. Miller, S. L. and Urey, H. C. (1959). Organic compound synthesis on the primitive earth. *Science*, 130, 245–251.
-31. Fox, S. W. and Harada, K. (1958). Thermal copolymerization of amino acids to a product resembling protein. *Science*, 128, 1214.
-32. Oró, J. (1960). Synthesis of adenine from ammonium cyanide. *Biochemical and Biophysical Research Communications*, 2, 407–412.
-33. Johnson, A. P. et al. (2008). The Miller volcanic spark discharge experiment. *Science*, 322, 404.
-34. Cleaves, H. J., Chalmers, J. H., Lazcano, A., Miller, S. L. and Bada, J. L. (2008). A reassessment of prebiotic organic synthesis in neutral planetary atmospheres. *Origins of Life and Evolution of Biospheres*, 38, 105–115.
-35. Parker, E. T. et al. (2011). Primordial synthesis of amines and amino acids in a 1958 Miller H₂S-rich spark discharge experiment. *PNAS*, 108, 5526–5531.
-36. Ricardo, A., Carrigan, M. A., Olcott, A. N. and Benner, S. A. (2004). Borate minerals stabilize ribose. *Science*, 303, 196.
-37. Powner, M. W., Gerland, B. and Sutherland, J. D. (2009). Synthesis of activated pyrimidine ribonucleotides in prebiotically plausible conditions. *Nature*, 459, 239–242.
-38. Saladino, R., Crestini, C., Pino, S., Costanzo, G. and Di Mauro, E. (2012). Formamide and the origin of life. *Physics of Life Reviews*, 9, 84–104.
-39. Benner, S. A., Kim, H.-J. and Carrigan, M. A. (2012). Asphalt, water, and the prebiotic synthesis of ribose, ribonucleosides, and RNA. *Accounts of Chemical Research*, 45, 2025–2034.
-40. Patel, B. H., Percivalle, C., Ritson, D. J., Duffy, C. D. and Sutherland, J. D. (2015). Common origins of RNA, protein and lipid precursors in a cyanosulfidic protometabolism. *Nature Chemistry*, 7, 301–307.
-41. Becker, S. et al. (2019). Unified prebiotically plausible synthesis of pyrimidine and purine RNA ribonucleotides. *Science*, 366, 76–82.
-42. Ferris, J. P., Hill, A. R., Liu, R. and Orgel, L. E. (1996). Synthesis of long prebiotic oligomers on mineral surfaces. *Nature*, 381, 59–61.
+36. Miller, S. L. (1953). A production of amino acids under possible primitive earth conditions. *Science*, 117, 528–529.
+37. Miller, S. L. and Urey, H. C. (1959). Organic compound synthesis on the primitive earth. *Science*, 130, 245–251.
+38. Fox, S. W. and Harada, K. (1958). Thermal copolymerization of amino acids to a product resembling protein. *Science*, 128, 1214.
+39. Oró, J. (1960). Synthesis of adenine from ammonium cyanide. *Biochemical and Biophysical Research Communications*, 2, 407–412.
+40. Larralde, R., Robertson, M. P. and Miller, S. L. (1995). Rates of decomposition of ribose and other sugars: implications for chemical evolution. *PNAS*, 92, 8158–8160.
+41. Johnson, A. P. et al. (2008). The Miller volcanic spark discharge experiment. *Science*, 322, 404.
+42. Cleaves, H. J., Chalmers, J. H., Lazcano, A., Miller, S. L. and Bada, J. L. (2008). A reassessment of prebiotic organic synthesis in neutral planetary atmospheres. *Origins of Life and Evolution of Biospheres*, 38, 105–115.
+43. Rajamani, S. et al. (2008). Lipid-assisted synthesis of RNA-like polymers from mononucleotides. *Origins of Life and Evolution of Biospheres*, 38, 57–74.
+44. Parker, E. T. et al. (2011). Primordial synthesis of amines and amino acids in a 1958 Miller H₂S-rich spark discharge experiment. *PNAS*, 108, 5526–5531.
+45. Ricardo, A., Carrigan, M. A., Olcott, A. N. and Benner, S. A. (2004). Borate minerals stabilize ribose. *Science*, 303, 196.
+46. Powner, M. W., Gerland, B. and Sutherland, J. D. (2009). Synthesis of activated pyrimidine ribonucleotides in prebiotically plausible conditions. *Nature*, 459, 239–242.
+47. Saladino, R., Crestini, C., Pino, S., Costanzo, G. and Di Mauro, E. (2012). Formamide and the origin of life. *Physics of Life Reviews*, 9, 84–104.
+48. Benner, S. A., Kim, H.-J. and Carrigan, M. A. (2012). Asphalt, water, and the prebiotic synthesis of ribose, ribonucleosides, and RNA. *Accounts of Chemical Research*, 45, 2025–2034.
+49. Patel, B. H., Percivalle, C., Ritson, D. J., Duffy, C. D. and Sutherland, J. D. (2015). Common origins of RNA, protein and lipid precursors in a cyanosulfidic protometabolism. *Nature Chemistry*, 7, 301–307.
+50. Becker, S. et al. (2019). Unified prebiotically plausible synthesis of pyrimidine and purine RNA ribonucleotides. *Science*, 366, 76–82.
+51. Toner, J. D. and Catling, D. C. (2020). A carbonate-rich lake solution to the phosphate problem of the origin of life. *PNAS*, 117, 883–888.
+52. Ferris, J. P., Hill, A. R., Liu, R. and Orgel, L. E. (1996). Synthesis of long prebiotic oligomers on mineral surfaces. *Nature*, 381, 59–61.
 
 ### The RNA world
 
-43. Crick, F. H. C. (1968). The origin of the genetic code. *Journal of Molecular Biology*, 38, 367–379.
-44. Orgel, L. E. (1968). Evolution of the genetic apparatus. *Journal of Molecular Biology*, 38, 381–393.
-45. Mills, D. R., Peterson, R. L. and Spiegelman, S. (1967). An extracellular Darwinian experiment with a self-duplicating nucleic acid molecule. *PNAS*, 58, 217–224.
-46. Kruger, K. et al. (1982). Self-splicing RNA: autoexcision and autocyclization of the ribosomal RNA intervening sequence of *Tetrahymena*. *Cell*, 31, 147–157.
-47. Guerrier-Takada, C., Gardiner, K., Marsh, T., Pace, N. and Altman, S. (1983). The RNA moiety of ribonuclease P is the catalytic subunit of the enzyme. *Cell*, 35, 849–857.
-48. Gilbert, W. (1986). Origin of life: The RNA world. *Nature*, 319, 618.
-49. von Kiedrowski, G. (1986). A self-replicating hexadeoxynucleotide. *Angewandte Chemie International Edition*, 25, 932–935.
-50. Ellington, A. D. and Szostak, J. W. (1990). In vitro selection of RNA molecules that bind specific ligands. *Nature*, 346, 818–822.
-51. Tuerk, C. and Gold, L. (1990). Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase. *Science*, 249, 505–510.
-52. Bartel, D. P. and Szostak, J. W. (1993). Isolation of new ribozymes from a large pool of random sequences. *Science*, 261, 1411–1418.
-53. Nissen, P., Hansen, J., Ban, N., Moore, P. B. and Steitz, T. A. (2000). The structural basis of ribosome activity in peptide bond synthesis. *Science*, 289, 920–930.
-54. Johnston, W. K., Unrau, P. J., Lawrence, M. S., Glasner, M. E. and Bartel, D. P. (2001). RNA-catalyzed RNA polymerization: accurate and general RNA-templated primer extension. *Science*, 292, 1319–1325.
-55. Joyce, G. F. (2002). The antiquity of RNA-based evolution. *Nature*, 418, 214–221.
-56. Orgel, L. E. (2004). Prebiotic chemistry and the origin of the RNA world. *Critical Reviews in Biochemistry and Molecular Biology*, 39, 99–123.
-57. Lincoln, T. A. and Joyce, G. F. (2009). Self-sustained replication of an RNA enzyme. *Science*, 323, 1229–1232.
+53. Crick, F. H. C. (1968). The origin of the genetic code. *Journal of Molecular Biology*, 38, 367–379.
+54. Orgel, L. E. (1968). Evolution of the genetic apparatus. *Journal of Molecular Biology*, 38, 381–393.
+55. Mills, D. R., Peterson, R. L. and Spiegelman, S. (1967). An extracellular Darwinian experiment with a self-duplicating nucleic acid molecule. *PNAS*, 58, 217–224.
+56. Kruger, K. et al. (1982). Self-splicing RNA: autoexcision and autocyclization of the ribosomal RNA intervening sequence of *Tetrahymena*. *Cell*, 31, 147–157.
+57. Guerrier-Takada, C., Gardiner, K., Marsh, T., Pace, N. and Altman, S. (1983). The RNA moiety of ribonuclease P is the catalytic subunit of the enzyme. *Cell*, 35, 849–857.
+58. Gilbert, W. (1986). Origin of life: The RNA world. *Nature*, 319, 618.
+59. von Kiedrowski, G. (1986). A self-replicating hexadeoxynucleotide. *Angewandte Chemie International Edition*, 25, 932–935.
+60. Ellington, A. D. and Szostak, J. W. (1990). In vitro selection of RNA molecules that bind specific ligands. *Nature*, 346, 818–822.
+61. Tuerk, C. and Gold, L. (1990). Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase. *Science*, 249, 505–510.
+62. Bartel, D. P. and Szostak, J. W. (1993). Isolation of new ribozymes from a large pool of random sequences. *Science*, 261, 1411–1418.
+63. Nissen, P., Hansen, J., Ban, N., Moore, P. B. and Steitz, T. A. (2000). The structural basis of ribosome activity in peptide bond synthesis. *Science*, 289, 920–930.
+64. Johnston, W. K., Unrau, P. J., Lawrence, M. S., Glasner, M. E. and Bartel, D. P. (2001). RNA-catalyzed RNA polymerization: accurate and general RNA-templated primer extension. *Science*, 292, 1319–1325.
+65. Joyce, G. F. (2002). The antiquity of RNA-based evolution. *Nature*, 418, 214–221.
+66. Orgel, L. E. (2004). Prebiotic chemistry and the origin of the RNA world. *Critical Reviews in Biochemistry and Molecular Biology*, 39, 99–123.
+67. Lincoln, T. A. and Joyce, G. F. (2009). Self-sustained replication of an RNA enzyme. *Science*, 323, 1229–1232.
+68. Gianni, E. et al. (2026). A small polymerase ribozyme that can synthesize itself and its complementary strand. *Science*, 391, 1022–1028.
 
 ### Metabolism, vents and energy
 
-58. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
-59. Corliss, J. B. et al. (1979). Submarine thermal springs on the Galápagos Rift. *Science*, 203, 1073–1083.
-60. Kauffman, S. A. (1986). Autocatalytic sets of proteins. *Journal of Theoretical Biology*, 119, 1–24.
-61. Wächtershäuser, G. (1988). Before enzymes and templates: theory of surface metabolism. *Microbiological Reviews*, 52, 452–484.
-62. Huber, C. and Wächtershäuser, G. (1997). Activated acetic acid by carbon fixation on (Fe,Ni)S under primordial conditions. *Science*, 276, 245–247.
-63. Kelley, D. S. et al. (2001). An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 30° N. *Nature*, 412, 145–149.
-64. Martin, W. and Russell, M. J. (2007). On the origin of biochemistry at an alkaline hydrothermal vent. *Philosophical Transactions of the Royal Society B*, 362, 1887–1925.
-65. Keller, M. A., Turchyn, A. V. and Ralser, M. (2014). Non-enzymatic glycolysis and pentose phosphate pathway-like reactions in a plausible Archean ocean. *Molecular Systems Biology*, 10, 725.
-66. Muchowska, K. B., Varma, S. J. and Moran, J. (2019). Synthesis and breakdown of universal metabolic precursors promoted by iron. *Nature*, 569, 104–107.
+69. Mitchell, P. (1961). Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism. *Nature*, 191, 144–148.
+70. Corliss, J. B. et al. (1979). Submarine thermal springs on the Galápagos Rift. *Science*, 203, 1073–1083.
+71. Kauffman, S. A. (1986). Autocatalytic sets of proteins. *Journal of Theoretical Biology*, 119, 1–24.
+72. Wächtershäuser, G. (1988). Before enzymes and templates: theory of surface metabolism. *Microbiological Reviews*, 52, 452–484.
+73. Huber, C. and Wächtershäuser, G. (1997). Activated acetic acid by carbon fixation on (Fe,Ni)S under primordial conditions. *Science*, 276, 245–247.
+74. Kelley, D. S. et al. (2001). An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 30° N. *Nature*, 412, 145–149.
+75. Kelley, D. S. et al. (2005). A serpentinite-hosted ecosystem: the Lost City hydrothermal field. *Science*, 307, 1428–1434.
+76. Martin, W. and Russell, M. J. (2007). On the origin of biochemistry at an alkaline hydrothermal vent. *Philosophical Transactions of the Royal Society B*, 362, 1887–1925.
+77. Keller, M. A., Turchyn, A. V. and Ralser, M. (2014). Non-enzymatic glycolysis and pentose phosphate pathway-like reactions in a plausible Archean ocean. *Molecular Systems Biology*, 10, 725.
+78. Muchowska, K. B., Varma, S. J. and Moran, J. (2019). Synthesis and breakdown of universal metabolic precursors promoted by iron. *Nature*, 569, 104–107.
 
 ### Handedness
 
-67. Soai, K., Shibata, T., Morioka, H. and Choji, K. (1995). Asymmetric autocatalysis and amplification of enantiomeric excess of a chiral molecule. *Nature*, 378, 767–768.
-68. Viedma, C. (2005). Chiral symmetry breaking during crystallization: complete chiral purity induced by nonlinear autocatalysis and recycling. *Physical Review Letters*, 94, 065504.
-69. Ozturk, S. F. et al. (2023). Origin of biological homochirality by crystallization of an RNA precursor on a magnetic surface. *Science Advances*, 9, eadg8274.
+79. Soai, K., Shibata, T., Morioka, H. and Choji, K. (1995). Asymmetric autocatalysis and amplification of enantiomeric excess of a chiral molecule. *Nature*, 378, 767–768.
+80. Viedma, C. (2005). Chiral symmetry breaking during crystallization: complete chiral purity induced by nonlinear autocatalysis and recycling. *Physical Review Letters*, 94, 065504.
+81. Ozturk, S. F. et al. (2023). Origin of biological homochirality by crystallization of an RNA precursor on a magnetic surface. *Science Advances*, 9, eadg8274.
 
 ### Protocells, the genetic code and LUCA
 
-70. Wong, J. T.-F. (1975). A co-evolution theory of the genetic code. *PNAS*, 72, 1909–1912.
-71. Freeland, S. J. and Hurst, L. D. (1998). The genetic code is one in a million. *Journal of Molecular Evolution*, 47, 238–248.
-72. Woese, C. R. (2002). On the evolution of cells. *PNAS*, 99, 8742–8747.
-73. Hanczyc, M. M., Fujikawa, S. M. and Szostak, J. W. (2003). Experimental models of primitive cellular compartments: encapsulation, growth, and division. *Science*, 302, 618–622.
-74. Chen, I. A., Roberts, R. W. and Szostak, J. W. (2004). The emergence of competition between model protocells. *Science*, 305, 1474–1476.
-75. Zhu, T. F. and Szostak, J. W. (2009). Coupled growth and division of model protocell membranes. *Journal of the American Chemical Society*, 131, 5705–5713.
-76. Adamala, K. and Szostak, J. W. (2013). Nonenzymatic template-directed RNA synthesis inside model protocells. *Science*, 342, 1098–1100.
-77. Weiss, M. C. et al. (2016). The physiology and habitat of the last universal common ancestor. *Nature Microbiology*, 1, 16116.
-78. Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
+82. Wong, J. T.-F. (1975). A co-evolution theory of the genetic code. *PNAS*, 72, 1909–1912.
+83. Freeland, S. J. and Hurst, L. D. (1998). The genetic code is one in a million. *Journal of Molecular Evolution*, 47, 238–248.
+84. Woese, C. R. (2002). On the evolution of cells. *PNAS*, 99, 8742–8747.
+85. Hanczyc, M. M., Fujikawa, S. M. and Szostak, J. W. (2003). Experimental models of primitive cellular compartments: encapsulation, growth, and division. *Science*, 302, 618–622.
+86. Chen, I. A., Roberts, R. W. and Szostak, J. W. (2004). The emergence of competition between model protocells. *Science*, 305, 1474–1476.
+87. Zhu, T. F. and Szostak, J. W. (2009). Coupled growth and division of model protocell membranes. *Journal of the American Chemical Society*, 131, 5705–5713.
+88. Adamala, K. and Szostak, J. W. (2013). Nonenzymatic template-directed RNA synthesis inside model protocells. *Science*, 342, 1098–1100.
+89. Weiss, M. C. et al. (2016). The physiology and habitat of the last universal common ancestor. *Nature Microbiology*, 1, 16116.
+90. Moody, E. R. R. et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
 
 ### Beyond the Earth
 
-79. Postberg, F. et al. (2023). Detection of phosphates originating from Enceladus's ocean. *Nature*, 618, 489–493.
-80. Hurowitz, J. A. et al. (2025). Redox-driven mineral and organic associations in Jezero Crater, Mars. *Nature*, 645.
+91. Eigenbrode, J. L. et al. (2018). Organic matter preserved in 3-billion-year-old mudstones at Gale crater, Mars. *Science*, 360, 1096–1101.
+92. Postberg, F. et al. (2023). Detection of phosphates originating from Enceladus's ocean. *Nature*, 618, 489–493.
+93. Hurowitz, J. A. et al. (2025). Redox-driven mineral and organic associations in Jezero Crater, Mars. *Nature*, 645, 332–340.
 
 ### Reviews, books and criticism
 
-81. Hoyle, F. (1983). *The Intelligent Universe*. London: Michael Joseph.
-82. Shapiro, R. (1986). *Origins: A Skeptic's Guide to the Creation of Life on Earth*. New York: Summit Books.
-83. Lane, N. (2015). *The Vital Question: Why Is Life the Way It Is?* London: Profile Books.
-84. Sutherland, J. D. (2016). The origin of life—out of the blue. *Angewandte Chemie International Edition*, 55, 104–121.
-85. Kitadai, N. and Maruyama, S. (2018). Origins of building blocks of life: A review. *Geoscience Frontiers*, 9, 1117–1153.
-86. Deamer, D. (2019). *Assembling Life: How Can Life Begin on Earth and Other Habitable Planets?* Oxford: Oxford University Press.
+94. Hoyle, F. (1983). *The Intelligent Universe*. London: Michael Joseph.
+95. Shapiro, R. (1986). *Origins: A Skeptic's Guide to the Creation of Life on Earth*. New York: Summit Books.
+96. Lane, N. (2015). *The Vital Question: Why Is Life the Way It Is?* London: Profile Books.
+97. Sutherland, J. D. (2016). The origin of life—out of the blue. *Angewandte Chemie International Edition*, 55, 104–121.
+98. Kitadai, N. and Maruyama, S. (2018). Origins of building blocks of life: A review. *Geoscience Frontiers*, 9, 1117–1153.
+99. Deamer, D. (2019). *Assembling Life: How Can Life Begin on Earth and Other Habitable Planets?* Oxford: Oxford University Press.
