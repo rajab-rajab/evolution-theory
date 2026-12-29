@@ -16,7 +16,7 @@ The review then sets out the open questions, including why life uses only left-h
 
 The origin of life is one of the deepest unsolved questions in science. Every living thing on Earth, from bacteria to human beings, shares the same basic chemistry: DNA and RNA carry information, proteins do the work, and a fatty membrane encloses each cell. This shared chemistry points to a single origin. But how did non-living matter first become alive?
 
-For most of history, people believed life could arise easily from mud, rotting meat or dew. That belief was disproved in the 17th to 19th centuries. Since the 1920s, scientists have instead asked how the first life could have formed once, slowly, under the conditions of the early Earth. Their work has filled in many steps, though not yet the whole path.
+For most of history, people believed life could arise easily from mud, rotting meat or dew. That belief was disproved in the 17th to 19th centuries. Since the 1920s, scientists have instead asked how the first life could have formed, slowly, under the conditions of the early Earth. Their work has filled in many steps, though not yet the whole path.
 
 This paper has four aims:
 1. To trace how ideas about the origin of life developed, from spontaneous generation to modern chemistry.
@@ -30,7 +30,7 @@ Section 2 explains the method. Sections 3 to 8 cover early ideas, the early Eart
 
 This is a narrative review of established findings in geology, chemistry, biology and the history of science, read beside the sacred texts of the major religions. Sources include the original papers of the scientists named, standard textbooks, results from space missions that returned asteroid samples (Hayabusa2 and OSIRIS-REx), and the Qur'an, the Bible and Hindu scriptures.
 
-**Limitations.** No one observed the origin of life, and the oldest rocks have been heavily altered, so much of the story is reconstructed from chemistry experiments and the features shared by living things today. Different researchers favour different models, and this review presents the main ones without claiming that any is proven. Statements about God are presented as matters of faith, not as results of science. References were compiled from established literature without live lookup and should be checked before formal publication.
+**Limitations.** No one observed the origin of life, and the oldest rocks have been heavily altered, so much of the story is reconstructed from chemistry experiments and the features shared by living things today. Different researchers favour different models, and this review presents the main ones without claiming that any is proven. Statements about God are presented as matters of faith, not as results of science. The journal articles in the reference list were checked against online records in December 2026; the older historical works and books were not.
 
 ## 3. Early ideas about the origin of life
 
@@ -38,7 +38,7 @@ For about 2,000 years most scholars believed that life arose constantly from non
 
 ### 3.1 Spontaneous generation
 
-Aristotle (384–322 BCE) taught that some living things form directly from non-living matter: flies from rotting meat, frogs from mud, insects from morning dew. This idea, called spontaneous generation, was accepted by most scholars until the 17th century. In 1668 the Italian physician Francesco Redi showed that maggots appear on meat only when flies can lay eggs on it: meat covered with fine gauze stayed free of maggots.
+Aristotle (384–322 BCE) taught that some living things form directly from non-living matter: flies from rotting meat, eels from mud, insects from morning dew. This idea, called spontaneous generation, was accepted by most scholars until the 17th century. In 1668 the Italian physician Francesco Redi showed that maggots appear on meat only when flies can lay eggs on it: meat covered with fine gauze stayed free of maggots.
 
 ### 3.2 Pasteur's experiment
 
@@ -46,7 +46,7 @@ After microscopes revealed tiny microbes, many still believed these at least aro
 
 ### 3.3 The primordial soup
 
-Pasteur's result raised a new problem: if life comes only from life, how did the first life begin? Charles Darwin suggested in an 1871 letter that life might have started in "some warm little pond" rich in chemicals, but he did not pursue it. In 1924 the Russian biochemist Alexander Oparin, and in 1929 the British scientist J. B. S. Haldane, proposed independently that the early Earth had an atmosphere without oxygen. Energy from lightning and sunlight could then build organic molecules that collected in the oceans as a "primordial soup", from which the first living systems slowly arose. Their idea turned the origin of life into a question that chemistry could test.
+Pasteur's result raised a new problem: if life comes only from life, how did the first life begin? Charles Darwin suggested in an 1871 letter that life might have started in "some warm little pond" rich in chemicals, but he did not pursue it. In 1924 the Russian biochemist Alexander Oparin, and in 1929 the British scientist J. B. S. Haldane, proposed independently that organic substances formed on the early Earth before there was life. Haldane, and Oparin in a fuller book of 1936, argued that the early atmosphere had no oxygen. Energy, such as ultraviolet light from the Sun, could then build organic molecules that collected in the oceans as a "primordial soup", from which the first living systems slowly arose. Their idea turned the origin of life into a question that chemistry could test.
 
 ## 4. The early Earth and the first evidence of life
 
@@ -67,7 +67,7 @@ The early atmosphere was very different from today's. It was mostly carbon dioxi
 | 3.95 | Labrador, Canada | Graphite with a biological carbon signature (Tashiro and colleagues, 2017) | Possible; debated |
 | 3.7 | Isua, Greenland | Layered structures that may be stromatolites (Nutman and colleagues, 2016) | Disputed |
 | 3.48 | Dresser Formation, Pilbara, Western Australia | Stromatolites and fossil microbial mats near ancient hot springs (Djokic and colleagues, 2017) | Widely accepted |
-| 3.43 | Strelley Pool, Pilbara, Western Australia | A reef of varied stromatolites built by microbes | Widely accepted |
+| 3.43 | Strelley Pool, Pilbara, Western Australia | A reef of varied stromatolites, probably built by microbes (Allwood and colleagues, 2006) | Widely accepted |
 
 Stromatolites are layered rocks built by mats of microbes that trap sediment, and they still form today in places such as Shark Bay, Australia. The early dates suggest that once conditions allowed, life arose within a few hundred million years, perhaps less. Many scientists read this speed as a sign that the origin of life follows readily from the chemistry of a young, wet planet.
 
@@ -77,7 +77,7 @@ The molecules that life is built from form readily without life: in laboratory e
 
 ### 5.1 The Miller–Urey experiment (1953)
 
-In 1952 Stanley Miller, a student of Harold Urey at the University of Chicago, filled a sealed glass apparatus with water, methane, ammonia and hydrogen, the gases then thought to make up the early atmosphere. He heated the water and passed electric sparks through the gases to imitate lightning. Within a week the water turned brown, and it contained amino acids, including glycine and alanine, the building blocks of proteins. The result, published in 1953, showed for the first time that life's molecules can form from simple gases.
+In 1952 Stanley Miller, a student of Harold Urey at the University of Chicago, filled a sealed glass apparatus with water, methane, ammonia and hydrogen, the gases then thought to make up the early atmosphere. He heated the water and passed electric sparks through the gases to imitate lightning. Within a week the water turned deep red and cloudy, and it contained amino acids, including glycine and alanine, the building blocks of proteins. The result, published in 1953, showed for the first time that life's molecules can form from simple gases.
 
 Later work found that the early atmosphere probably held more carbon dioxide and nitrogen and less methane than Miller assumed, which makes amino acids form less easily. But in 2008 scientists re-examined Miller's stored samples with modern instruments and found more than 20 amino acids in one version that imitated a volcanic eruption cloud. Volcanoes, impacts and hot springs could have provided the right local conditions.
 
@@ -87,15 +87,15 @@ Later work found that the early atmosphere probably held more carbon dioxide and
 |---|---|---|
 | Amino acids | Build proteins | Sparks in gases (Miller, 1953); found in meteorites and asteroid samples |
 | Nucleobases (A, G, C, U, T) | The "letters" of RNA and DNA | Adenine forms from hydrogen cyanide and ammonia (Joan Oró, 1960); all five found in meteorites and asteroid samples |
-| Sugars, including ribose | The backbone of RNA | The formose reaction turns formaldehyde into sugars (Butlerov, 1861); ribose found in meteorites (2019) |
+| Sugars, including ribose | The backbone of RNA | The formose reaction turns formaldehyde into sugars (Butlerov, 1861); ribose found in meteorites (Furukawa and colleagues, 2019) and in samples from asteroid Bennu (Furukawa and colleagues, 2025) |
 | Nucleotides | The full units of RNA | Made from simple chemicals with ultraviolet light, avoiding the hard step of joining sugar to base (Powner, Gerland and Sutherland, 2009) |
 | Fatty acids and lipids | Form cell membranes | Found in meteorites; form in hot-spring and vent chemistry |
 
-In 2015 John Sutherland's team showed that just two simple molecules, hydrogen cyanide and hydrogen sulfide, driven by ultraviolet light, can produce the starting materials for nucleotides, amino acids and lipids together. This "cyanosulfidic" chemistry suggests that the three main classes of life's molecules could have formed side by side in one setting.
+In 2015 John Sutherland's team showed that a single network of reactions, built mainly on two simple molecules, hydrogen cyanide and hydrogen sulfide, and driven by ultraviolet light, can produce the starting materials for nucleotides, amino acids and lipids together. This "cyanosulfidic" chemistry suggests that the three main classes of life's molecules could have formed side by side in one setting.
 
 ### 5.3 Delivered from space
 
-The Murchison meteorite, which fell in Australia in 1969, contains more than 90 different amino acids, as well as nucleobases and sugars. Two space missions have since brought back samples collected directly from asteroids, free of Earth contamination. Japan's Hayabusa2 returned material from asteroid Ryugu in 2020, in which amino acids and the nucleobase uracil were found. NASA's OSIRIS-REx returned samples from asteroid Bennu in 2023. Analyses published in 2025 found 14 of the 20 amino acids used in proteins, all five nucleobases of DNA and RNA, and abundant ammonia, in minerals left by salty water.
+The Murchison meteorite, which fell in Australia in 1969, contains more than 90 different amino acids, as well as nucleobases and sugars. Two space missions have since brought back samples collected directly from asteroids, free of Earth contamination. Japan's Hayabusa2 returned material from asteroid Ryugu in 2020, in which amino acids and the nucleobase uracil were found, and in 2026 all five nucleobases of DNA and RNA (Koga and colleagues, 2026). NASA's OSIRIS-REx returned samples from asteroid Bennu in 2023. Analyses published in 2025 found 14 of the 20 amino acids used in proteins, all five nucleobases of DNA and RNA, and abundant ammonia (Glavin and colleagues, 2025), along with salts left when salty water evaporated (McCoy and colleagues, 2025).
 
 These results show that the raw materials of life are common in the solar system. Early Earth may have received large amounts from meteorites and comets, as well as making its own.
 
@@ -107,7 +107,7 @@ Two settings lead the debate today, deep-sea hydrothermal vents and hot pools on
 
 In 1977 scientists in the submarine *Alvin* found hot springs on the sea floor near the Galápagos Islands, teeming with life that depends on chemical energy rather than sunlight. In 2000 a different kind of vent field, Lost City, was found on the Mid-Atlantic Ridge. Its towers of white rock release warm, alkaline water rich in hydrogen, and they are riddled with tiny connected pores.
 
-Michael Russell and William Martin argue that such alkaline vents were the cradle of life. Where alkaline vent fluid meets the more acidic early ocean, a natural difference in charge forms across thin mineral walls. Every living cell today makes its energy from a similar difference across its membrane. The pores could have concentrated molecules, and iron-sulfur minerals in the walls resemble the metal clusters at the heart of many ancient enzymes. Studies of the genes shared by bacteria and archaea suggest that LUCA lived in a hot, hydrogen-rich place without oxygen, which fits this setting (Weiss and colleagues, 2016).
+Michael Russell and William Martin argue that such alkaline vents were the cradle of life. Where alkaline vent fluid meets the more acidic early ocean, a natural difference in acidity (a proton gradient) forms across thin mineral walls. Almost every living cell today can make its energy from a similar difference across its membrane. The pores could have concentrated molecules, and iron-sulfur minerals in the walls resemble the metal clusters at the heart of many ancient enzymes. Studies of the genes shared by bacteria and archaea suggest that LUCA lived in a hot, hydrogen-rich place without oxygen, which fits this setting (Weiss and colleagues, 2016).
 
 ### 6.2 Warm little ponds on land
 
@@ -117,7 +117,7 @@ Others, including David Deamer and Bruce Damer, favour hot-spring pools on volca
 
 | Setting | Strengths | Weaknesses |
 |---|---|---|
-| Alkaline hydrothermal vents | Steady energy and chemicals; natural charge differences like those cells use; matches the likely lifestyle of LUCA | Water breaks down RNA chains; no ultraviolet light for some key reactions |
+| Alkaline hydrothermal vents | Steady energy and chemicals; natural proton gradients like those cells use; matches the likely lifestyle of LUCA | Water breaks down RNA chains; no ultraviolet light for some key reactions |
 | Hot-spring pools on land | Wet-dry cycles build long chains; ultraviolet light drives nucleotide chemistry; supported by 3.48-billion-year-old fossils | Little dry land may have existed early on; strong ultraviolet light can also destroy molecules |
 | Clay and mineral surfaces | Clays such as montmorillonite help join nucleotides into RNA chains (Ferris, 1996) | Works best as part of another setting, not on its own |
 | Ice | Freezing concentrates molecules between ice crystals and protects them | Cold slows most reactions |
@@ -137,7 +137,7 @@ In living cells today, DNA holds the instructions for making proteins, but prote
 - **RNA enzymes exist.** In 1982 Thomas Cech found an RNA molecule that cuts and rejoins itself, and in 1983 Sidney Altman found another that cuts other RNA. These RNA enzymes, called ribozymes, earned them the 1989 Nobel Prize in Chemistry.
 - **The ribosome is a ribozyme.** The ribosome builds every protein in every cell. In 2000 its structure was solved, showing that the site where amino acids are joined is made of RNA, not protein. The machine that makes proteins is, at its heart, an RNA machine, a likely relic of the RNA world. This work was recognised by the 2009 Nobel Prize in Chemistry.
 - **Molecular fossils.** Many of the oldest helper molecules in metabolism, such as ATP, NAD and coenzyme A, contain pieces of RNA.
-- **RNA can copy RNA.** Laboratory evolution has produced ribozymes that join RNA pieces or copy RNA strands. In 2009 Tracey Lincoln and Gerald Joyce made a pair of RNA enzymes that copy each other and keep growing in number, without any protein.
+- **RNA can copy RNA.** Laboratory evolution has produced ribozymes that join RNA pieces or copy RNA strands. In 2009 Tracey Lincoln and Gerald Joyce made a pair of RNA enzymes that copy each other and keep growing in number, without any protein, as long as RNA pieces are supplied. In 2026 Philipp Holliger's group described QT45, a small RNA enzyme that can make a copy of itself, though with a yield of only about 0.2 % in 72 days (Gianni and colleagues, 2026).
 
 ### 7.3 Alternatives
 
@@ -147,7 +147,7 @@ Some scientists favour "metabolism first". Günter Wächtershäuser (1988) propo
 
 The genetic code links the RNA alphabet to proteins. Each group of three letters (a codon) stands for one amino acid. There are 64 codons for 20 amino acids plus "stop" signals, and the code is almost the same in all living things, strong evidence that all life descends from one ancestor.
 
-How the code arose is still unknown. Francis Crick (1968) suggested it is a "frozen accident": once fixed, any change would have been harmful. Other researchers point to direct chemical attraction between some amino acids and their codons, and to the code's remarkable resistance to errors. Stephen Freeland and Laurence Hurst (1998) calculated that the natural code limits the harm from copying mistakes better than about one in a million random codes. The simplest amino acids, such as glycine and alanine, are also the ones made most easily in Miller's experiment, which suggests that the earliest code used a smaller set of amino acids and grew over time.
+How the code arose is still unknown. Francis Crick (1968) suggested it is a "frozen accident": once fixed, any change would have been harmful. Other researchers point to direct chemical attraction between some amino acids and their codons, and to the code's remarkable resistance to errors. Stephen Freeland and Laurence Hurst (1998) calculated that only about one in a million random codes limits the harm from mistakes better than the natural code does. The simplest amino acids, such as glycine and alanine, are also the ones made most easily in Miller's experiment, which suggests that the earliest code used a smaller set of amino acids and grew over time.
 
 ### 7.5 From RNA to DNA
 
@@ -155,7 +155,7 @@ DNA is RNA's more stable cousin: its sugar lacks one oxygen atom, which makes th
 
 ## 8. The path to life: from protocells to LUCA
 
-The evidence fits into a sequence of seven steps, from simple gases and water to the common ancestor of all life; each step is supported by experiments, though the links between them are not yet complete.
+The evidence fits into a sequence of seven steps, from simple gases and water to the common ancestor of all life; most of the steps are supported by experiments, though the links between them are not yet complete.
 
 [FIGURE 1]
 
@@ -165,11 +165,11 @@ LUCA then divided into the two great branches of simple life, bacteria and archa
 
 ### 8.1 Protocells
 
-A cell needs a boundary. Fatty acids, simple relatives of the fats in our cell membranes, form hollow bubbles (vesicles) on their own when placed in water. Jack Szostak and colleagues showed in the 2000s that such vesicles can take in nucleotides from outside, let RNA copying happen inside, grow by absorbing more fatty acids, and divide when shaken or squeezed. A vesicle holding a self-copying RNA would be a protocell: a simple package that keeps its useful molecules together and competes with others. Clay minerals that speed up RNA formation also speed up the formation of vesicles, so the two could have arisen together.
+A cell needs a boundary. Fatty acids, simple relatives of the fats in our cell membranes, form hollow bubbles (vesicles) on their own when placed in water. Jack Szostak and colleagues showed between 2003 and 2013 that such vesicles can take in nucleotides from outside, let RNA copying happen inside, grow by absorbing more fatty acids, and divide when shaken or squeezed. A vesicle holding a self-copying RNA would be a protocell: a simple package that keeps its useful molecules together and competes with others. Clay minerals that speed up RNA formation also speed up the formation of vesicles, so the two could have arisen together.
 
 ### 8.2 LUCA, the last universal common ancestor
 
-All living things share hundreds of the same genes, the same genetic code and the same basic machinery. By comparing these genes, scientists can reconstruct the last universal common ancestor. A 2024 study by Edmund Moody and colleagues estimated that LUCA lived about 4.2 billion years ago and had about 2,600 genes. It was already a fairly complex single cell with a membrane, DNA genes, ribosomes and a full genetic code. It probably lived in a hot environment, used hydrogen and carbon dioxide for energy, and was part of a community of early microbes.
+All living things share hundreds of the same genes, the same genetic code and the same basic machinery. By comparing these genes, scientists can reconstruct the last universal common ancestor. A 2024 study by Edmund Moody and colleagues estimated that LUCA lived about 4.2 billion years ago and had genes for about 2,600 proteins. It was already a fairly complex single cell with a membrane, DNA genes, ribosomes and a full genetic code. It may have lived in a hot environment. It probably used hydrogen and carbon dioxide for energy, and was part of a community of early microbes.
 
 LUCA was not the first life, but the last ancestor shared by everything alive today. Earlier forms of life, and other branches that died out, left no descendants. From LUCA came bacteria and archaea; about 2 billion years ago an archaeon took in a bacterium that became the mitochondrion, giving rise to the complex cells of plants, animals and fungi.
 
@@ -179,7 +179,7 @@ Scientists can now make most of life's building blocks and show how several late
 
 ### 9.1 Why is life one-handed?
 
-Many molecules come in two mirror-image forms, like left and right hands. Chemistry without life makes both forms in equal amounts. Yet life uses almost only left-handed amino acids and right-handed sugars. How this single-handedness (homochirality) arose is unknown. Clues include a slight excess of left-handed amino acids in some meteorites, and experiments showing that magnetic mineral surfaces can favour one hand of RNA precursors (Ozturk and Sasselov, 2023).
+Many molecules come in two mirror-image forms, like left and right hands. Chemistry without life makes both forms in equal amounts. Yet life uses almost only left-handed amino acids and right-handed sugars. How this single-handedness (homochirality) arose is unknown. Clues include a slight excess of left-handed amino acids in some meteorites, though not in the samples from Bennu (Glavin and colleagues, 2025), and experiments showing that magnetic mineral surfaces can favour one hand of RNA precursors (Ozturk and colleagues, 2023).
 
 ### 9.2 How did the genetic code begin?
 
@@ -187,7 +187,7 @@ Scientists understand why the code works well, but not how RNA first came to dir
 
 ### 9.3 The gap between chemistry and cells
 
-Each step has been shown to be possible on its own, often under carefully controlled laboratory conditions. Linking them into one continuous path, in one realistic setting, has not yet been achieved. The simplest living cells today are still very complex: the smallest synthetic bacterium, made in 2016 by the J. Craig Venter Institute, needs 473 genes, and it was built inside an existing cell.
+Many of the steps have been shown to be possible on their own, often under carefully controlled laboratory conditions. Linking them into one continuous path, in one realistic setting, has not yet been achieved. The simplest living cells today are still very complex: the smallest synthetic bacterium, made in 2016 by the J. Craig Venter Institute, needs 473 genes, and it was built inside an existing cell.
 
 ### 9.4 Can life be made in the laboratory?
 
@@ -195,7 +195,7 @@ Researchers are building ever more lifelike protocells that grow, divide and cop
 
 ### 9.5 Is there life elsewhere?
 
-Finding a second, independent origin of life would show whether life arises easily. Mars once had lakes and rivers, and NASA's Perseverance rover found rocks in 2024 with features that could have been made by ancient microbes, though they may also have non-living causes. Jupiter's moon Europa and Saturn's moon Enceladus have oceans under their ice; Enceladus sprays water into space that contains organic molecules and phosphorus. NASA's Europa Clipper, launched in 2024, will study Europa from 2030. Claims of a possible sign of life in the atmosphere of the distant planet K2-18b (2025) remain unconfirmed.
+Finding a second, independent origin of life would show whether life arises easily. Mars once had lakes and rivers, and NASA's Perseverance rover found rocks in 2024 with features that could have been made by ancient microbes, though they may also have non-living causes. Saturn's moon Enceladus has an ocean under its ice, and Jupiter's moon Europa very probably has one too; Enceladus sprays water into space that contains organic molecules and phosphorus. NASA's Europa Clipper, launched in 2024, will study Europa from 2030. Claims of a possible sign of life in the atmosphere of the distant planet K2-18b (2025) remain unconfirmed.
 
 ## 10. The origin of life and faith
 
@@ -242,7 +242,7 @@ For the believer, the deepest answer lies beyond chemistry: life is a gift, and 
 ## References
 1. Redi, F. (1668). *Esperienze intorno alla generazione degl'insetti*. Florence.
 2. Pasteur, L. (1862). Mémoire sur les corpuscules organisés qui existent dans l'atmosphère. *Annales des Sciences Naturelles*, 16, 5–98.
-3. Oparin, A. I. (1924). *Proiskhozhdenie zhizni* (The Origin of Life). Moscow.
+3. Oparin, A. I. (1924). *Proiskhozhdenie zhizni* (The Origin of Life). Moscow. Expanded edition 1936; English translation, New York: Macmillan, 1938.
 4. Haldane, J. B. S. (1929). The origin of life. *Rationalist Annual*, 148, 3–10.
 5. Miller, S. L. (1953). A production of amino acids under possible primitive Earth conditions. *Science*, 117, 528–529.
 6. Johnson, A. P., et al. (2008). The Miller volcanic spark discharge experiment. *Science*, 322, 404.
@@ -258,8 +258,8 @@ For the believer, the deepest answer lies beyond chemistry: life is a gift, and 
 16. Kelley, D. S., et al. (2001). An off-axis hydrothermal vent field near the Mid-Atlantic Ridge at 30° N. *Nature*, 412, 145–149.
 17. Damer, B., & Deamer, D. (2020). The hot spring hypothesis for an origin of life. *Astrobiology*, 20, 429–452.
 18. Ferris, J. P., et al. (1996). Synthesis of long prebiotic oligomers on mineral surfaces. *Nature*, 381, 59–61.
-19. Gilbert, W. (1986). The RNA world. *Nature*, 319, 618.
-20. Kruger, K., et al. (1982). Self-splicing RNA. *Cell*, 31, 147–157.
+19. Gilbert, W. (1986). Origin of life: The RNA world. *Nature*, 319, 618.
+20. Kruger, K., et al. (1982). Self-splicing RNA: autoexcision and autocyclization of the ribosomal RNA intervening sequence of Tetrahymena. *Cell*, 31, 147–157.
 21. Ban, N., Nissen, P., Hansen, J., Moore, P. B., & Steitz, T. A. (2000). The complete atomic structure of the large ribosomal subunit at 2.4 Å resolution. *Science*, 289, 905–920.
 22. Lincoln, T. A., & Joyce, G. F. (2009). Self-sustained replication of an RNA enzyme. *Science*, 323, 1229–1232.
 23. Wächtershäuser, G. (1988). Before enzymes and templates: theory of surface metabolism. *Microbiological Reviews*, 52, 452–484.
@@ -269,10 +269,18 @@ For the believer, the deepest answer lies beyond chemistry: life is a gift, and 
 27. Moody, E. R. R., et al. (2024). The nature of the last universal common ancestor and its impact on the early Earth system. *Nature Ecology & Evolution*, 8, 1654–1666.
 28. Szostak, J. W., Bartel, D. P., & Luisi, P. L. (2001). Synthesizing life. *Nature*, 409, 387–390.
 29. Hutchison, C. A., et al. (2016). Design and synthesis of a minimal bacterial genome. *Science*, 351, aad6253.
-30. Ozturk, S. F., et al. (2023). Origins of biological homochirality through chiral-induced spin selectivity. *Science Advances*, 9, eadg8274.
-31. The Holy Qur'an: 2:30–38; 4:1; 7:11–25; 7:189; 15:26–29; 17:70; 21:30; 23:12; 24:45; 38:71–72; 49:13.
-32. The Holy Bible: Genesis 1:20–28; 2:7–23; 3:20–24; Ezekiel 28:13; Luke 3:38; Acts 17:26; 1 Corinthians 15:45.
-33. Rig Veda 10.121 (Hiranyagarbha Sūkta).
-34. The Mishnah, Sanhedrin 4:5.
+30. Ozturk, S. F., et al. (2023). Origin of biological homochirality by crystallization of an RNA precursor on a magnetic surface. *Science Advances*, 9, eadg8274.
+31. Butlerow, A. (1861). Bildung einer zuckerartigen Substanz durch Synthese. *Annalen der Chemie und Pharmacie*, 120, 295–298.
+32. Allwood, A. C., et al. (2006). Stromatolite reef from the Early Archaean era of Australia. *Nature*, 441, 714–718.
+33. Tashiro, T., et al. (2017). Early trace of life from 3.95 Ga sedimentary rocks in Labrador, Canada. *Nature*, 549, 516–518.
+34. Furukawa, Y., et al. (2019). Extraterrestrial ribose and other sugars in primitive meteorites. *PNAS*, 116, 24440–24445.
+35. McCoy, T. J., et al. (2025). An evaporite sequence from ancient brine recorded in Bennu samples. *Nature*, 637, 1072–1077.
+36. Furukawa, Y., et al. (2025). Bio-essential sugars in samples from asteroid Bennu. *Nature Geoscience*, 19, 19–24.
+37. Koga, T., et al. (2026). A complete set of canonical nucleobases in the carbonaceous asteroid (162173) Ryugu. *Nature Astronomy*, 10, 655–663.
+38. Gianni, E., et al. (2026). A small polymerase ribozyme that can synthesize itself and its complementary strand. *Science*, 391, 1022–1028.
+39. The Holy Qur'an: 2:30–38; 4:1; 7:11–25; 7:189; 15:26–29; 17:70; 21:30; 23:12; 24:45; 38:71–72; 49:13.
+40. The Holy Bible: Genesis 1:20–28; 2:7–23; 3:20–24; Ezekiel 28:13; Luke 3:38; Acts 17:26; 1 Corinthians 15:45.
+41. Rig Veda 10.121 (Hiranyagarbha Sūkta).
+42. The Mishnah, Sanhedrin 4:5.
 
-*Note: references were compiled from established literature without live lookup; please check page numbers and editions before formal submission.*
+*Note: the journal articles were checked against online records in December 2026; please check the older historical works and the editions of books before formal submission.*

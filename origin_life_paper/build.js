@@ -1,5 +1,5 @@
 // Build this paper from Markdown into docx and txt.
-//   node origin_life_paper/build.js        English  (paper.md)
+//   English: the .docx and .txt hold Figure 1 and are edited directly; building paper.md here would lose the figure.
 //   node origin_life_paper/build.js ur     Urdu     (paper_ur.md)
 //   node origin_life_paper/build.js ar     Arabic   (paper_ar.md)
 // Then make the PDF with LibreOffice:
@@ -190,9 +190,10 @@ for (const b of blocks) {
       const tRtl = L.rtl && b.rows.some((r) => r.some((c) => ARABIC_RE.test(c)));
       const rows = tRtl ? b.rows.map((r) => [...r].reverse()) : b.rows;
       if (tRtl) w.reverse();
+      // With cantSplit on, LibreOffice dropped rows of an Arabic table from the PDF, so it is off for Arabic.
       children.push(new Table({
         width: { size: TEXT_W, type: WidthType.DXA }, columnWidths: w,
-        rows: rows.map((r, ri) => new TableRow({ tableHeader: ri === 0, cantSplit: true,
+        rows: rows.map((r, ri) => new TableRow({ tableHeader: ri === 0, cantSplit: L !== LANGS.ar,
           children: r.map((c, j) => new TableCell({ borders, width: { size: w[j], type: WidthType.DXA },
             margins: { top: 40, bottom: 40, left: 80, right: 80 },
             shading: ri === 0 ? { type: ShadingType.CLEAR, fill: "E3E8EF", color: "auto" } : undefined,
