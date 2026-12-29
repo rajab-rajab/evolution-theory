@@ -274,7 +274,7 @@ The question of the origin of life is how the first system with these features a
 
 For most of history many people believed in **spontaneous generation**: that maggots arose from rotting meat or mice from grain. Francesco Redi (1668) showed that maggots do not appear in meat if flies are kept away, and Louis Pasteur (1862) showed with his swan-necked flasks that even microbes come only from earlier microbes. This raised a sharper question: if life comes only from life today, how did the first life begin?
 
-In the 1920s Alexander Oparin (1924) and J. B. S. Haldane (1929) independently proposed that on the early Earth, with no oxygen in the air, simple gases and energy could have formed organic molecules that gathered in the oceans as a "primordial soup", from which the first life gradually arose.
+In the 1920s Alexander Oparin (1924) and J. B. S. Haldane (1929) independently proposed that simple substances and energy on the early Earth could have formed organic molecules that gathered in the oceans as a "primordial soup", from which the first life gradually arose. Haldane, and Oparin in a fuller book of 1936, argued that the air then had no oxygen.
 
 ### 7.3 The building blocks
 
@@ -1092,7 +1092,7 @@ Science answers *how* and *when*. Revelation answers *who* and *why*. When each 
 
 ### The origin of life and LUCA
 
-38. Oparin, A. I. (1924). *Proiskhozhdenie zhizni* (The Origin of Life). Moscow.
+38. Oparin, A. I. (1924). *Proiskhozhdenie zhizni* (The Origin of Life). Moscow. Expanded edition 1936; English translation, New York: Macmillan, 1938.
 39. Haldane, J. B. S. (1929). The origin of life. *Rationalist Annual*, 148, 3–10.
 40. Miller, S. L. (1953). A production of amino acids under possible primitive Earth conditions. *Science*, 117, 528–529.
 41. Johnson, A. P., et al. (2008). The Miller volcanic spark discharge experiment. *Science*, 322, 404.

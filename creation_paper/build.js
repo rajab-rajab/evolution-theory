@@ -184,9 +184,10 @@ for (const b of blocks) {
       const tRtl = L.rtl && b.rows.some((r) => r.some((c) => ARABIC_RE.test(c)));
       const rows = tRtl ? b.rows.map((r) => [...r].reverse()) : b.rows;
       if (tRtl) w.reverse();
+      // With cantSplit on, LibreOffice dropped rows of an Arabic table from the PDF, so it is off for Arabic.
       children.push(new Table({
         width: { size: TEXT_W, type: WidthType.DXA }, columnWidths: w,
-        rows: rows.map((r, ri) => new TableRow({ tableHeader: ri === 0, cantSplit: true,
+        rows: rows.map((r, ri) => new TableRow({ tableHeader: ri === 0, cantSplit: L !== LANGS.ar,
           children: r.map((c, j) => new TableCell({ borders, width: { size: w[j], type: WidthType.DXA },
             margins: { top: 40, bottom: 40, left: 80, right: 80 },
             shading: ri === 0 ? { type: ShadingType.CLEAR, fill: "E3E8EF", color: "auto" } : undefined,
