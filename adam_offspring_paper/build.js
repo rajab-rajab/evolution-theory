@@ -43,6 +43,8 @@ const ltrRanges = (t) => (L.rtl ? t.replace(/\d[\d:.,]*–\d[\d:.,]*/g, (m) => "
 function scriptParts(t) {
   // English paper: Arabic passages (Quran verses, hadith) are set right-to-left in Amiri.
   if (!L.rtl) {
+    // Keep the reference after a verse, "(53:45–46)", in left-to-right order and in one piece.
+    t = t.replace(/(﴾\s*)(\(\d+:\d[\d:.,–]*\))/g, "$1\u2066$2\u2069");
     const out = []; let last = 0, m;
     AR_RUN.lastIndex = 0;
     while ((m = AR_RUN.exec(t))) {
