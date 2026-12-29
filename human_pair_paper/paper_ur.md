@@ -252,7 +252,7 @@
 | بھیڑیا اور کویوٹ | 78 اور 78 | بارآور بچے |
 | گھوڑا اور پرزیوالسکی گھوڑا | 64 اور 66 | بارآور بچے |
 
-چند مادہ خچروں کے ہاں بچے بھی ہوئے ہیں (Ryder et al., 1985؛ Rong et al., 1988)۔ اس لیے کروموسوم کی تعداد کا فرق کوئی مطلق رکاوٹ نہیں۔ اسی لیے مقالہ یہ دلیل نہیں دیتا کہ "46 اور 48 برابر نہیں، اس لیے بچہ ناممکن ہے"۔ یہ تعداد ایک بڑے فرق کا صرف ایک حصہ ہے۔
+چند مادہ خچروں کے ہاں بچے بھی ہوئے ہیں (Ryder et al., 1985؛ Rong et al., 1988)۔ اس لیے کروموسوم کی تعداد کا فرق کوئی مطلق رکاوٹ نہیں۔ اسی لیے مقالہ یہ دلیل نہیں دیتا کہ "46 اور 48 برابر نہیں، اس لیے بچہ ناممکن ہے"۔ یہ تعداد ایک بڑے فرق کا صرف ایک حصہ ہے۔ فصل 10.8 میں اس کا حساب دیا گیا ہے۔
 
 ایسے ملاپ قریبی رشتہ داروں کے درمیان ہوتے ہیں۔ آج انسانوں کا ایسا کوئی قریبی رشتہ دار زندہ نہیں۔ سب سے قریب چمپینزی ہیں، جو ماہرینِ حیاتیات کے حساب سے ہم سے دسیوں لاکھ سال پہلے الگ ہوئے؛ مصنف کی رائے میں وہ سرے سے رشتہ دار ہی نہیں بلکہ اسی خالق کی ایک اور تخلیق ہیں (فصل 8)۔ دونوں صورتوں میں انسان جاندار مخلوقات میں اکیلا کھڑا ہے۔
 
@@ -463,7 +463,79 @@
 
 مادری سلسلوں کے ملنے کا امکان 1 ہے اگر پہلا جوڑا تھا، اور فصل 10.4 کے مطابق تقریباً 1 ہے اگر نہیں تھا۔ یہ نسبت تقریباً 1 ہے، اس لیے امکانی تناسب مشکل ہی سے بدلتا ہے۔ یہ دریافت عقیدے سے موافق ہے لیکن اس کے وزن میں تقریباً کوئی اضافہ نہیں کرتی۔ دوسری دریافتیں، جیسے انسانی ڈی این اے میں تنوع کی مقدار، اکثر ماہرینِ جینیات کے نزدیک پچھلے چند لاکھ سال میں ایک جوڑے کے خلاف جاتی ہیں؛ مصنف کے پہلے مقالے کی فصل 11.4 میں اس پر بات ہوئی ہے۔
 
-### 10.8 ثبوتوں کا خلاصہ
+### 10.8 انسان اور جانور کے کروموسوم
+
+یہ فصل پوچھتی ہے کہ جب انسان اور جانور کے کروموسوم مختلف ہیں تو ریاضی ان کے بارے میں کیا دکھا سکتی ہے۔ دو سوالوں کو الگ رکھنا ضروری ہے۔
+
+- **فعل۔** انسان اور جانور کے درمیان جنسی فعل ہو سکتا ہے یا نہیں، یہ ان کے جسموں پر منحصر ہے، کروموسوم پر نہیں۔ کوئی فارمولا اس کا فیصلہ نہیں کرتا۔ یہ فعل ممکن ہے، اور حرام ہے (فصل 4)۔
+- **بچہ۔** اس سے بچہ ہو سکتا ہے یا نہیں، یہ کروموسوم اور جینز پر منحصر ہے۔ یہاں ریاضی بہت کچھ بتاتی ہے۔
+
+دلیل پانچ قدموں میں ہے۔
+
+**قدم 1: گنتی۔** انسانی سپرم یا بیضہ 23 کروموسوم لاتا ہے۔ جانور کا سپرم یا بیضہ اس جانور کی تعداد کا آدھا لاتا ہے؛ اس آدھے کو *a* کہیں۔ اگر دونوں خلیے مل جاتے تو پہلے خلیے میں یہ تعداد ہوتی:
+
+> n = 23 + a
+
+انسانی باپ اور ماں کے لیے a = 23 اور n = 46 ہے۔ انسان اور چمپینزی کے لیے a = 24 اور n = 47، اور انسان اور کتے کے لیے a = 39 اور n = 62۔ نتیجہ نہ انسان کی تعداد ہے نہ جانور کی، سوائے اس کے کہ جانور کے کروموسوم بھی 46 ہوں۔
+
+**قدم 2: بغیر ساتھی کے کروموسوم۔** انسانی بچے میں باپ کے ہر کروموسوم کا ساتھی ماں سے آتا ہے: پہلے کا پہلا، دوسرے کا دوسرا، اور اسی طرح آگے۔ یوں 23 جوڑے بنتے ہیں۔ انسان اور جانور کی صورت میں ایک طرف 23 کروموسوم ہیں اور دوسری طرف *a*۔ اگر ہر ایک کو دوسری طرف ایک ساتھی مل بھی جائے تو کچھ بچ جائیں گے۔ ان کی تعداد کم از کم 23 اور *a* کے فرق کے برابر ہے:
+
+> **بغیر ساتھی کے کروموسوم = 23 اور a کا فرق، یا اس سے زیادہ**
+
+یہ سادہ حساب ہے، جیسے 23 مرد اور 39 عورتیں سب کے سب جوڑے نہیں بنا سکتے۔ جب تک کروموسوم ایک ایک کر کے جوڑے بنائیں، یہ بات یقینی ہے۔ حقیقت میں جو ساتھی مل جاتے وہ بھی ٹھیک طرح نہ ملتے، کیونکہ مختلف جانوروں میں جینز کی ترتیب مختلف ہوتی ہے۔
+
+| انسان اور | جانور کے کروموسوم | ملا ہوا خلیہ | بغیر ساتھی کے، کم از کم | مکمل سیٹ کا امکان (قدم 3): تقریباً اتنے میں ایک |
+|---|---|---|---|---|
+| انسان | 46 | 23 + 23 = 46 | 0 | لاگو نہیں: سب کے جوڑے ہیں |
+| چمپینزی | 48 | 23 + 24 = 47 | 1 | 70,000,000,000,000 |
+| ریسس بندر | 42 | 23 + 21 = 44 | 2 | 8,800,000,000,000 |
+| چوہا | 40 | 23 + 20 = 43 | 3 | 4,400,000,000,000 |
+| بلی | 38 | 23 + 19 = 42 | 4 | 2,200,000,000,000 |
+| بھیڑ | 54 | 23 + 27 = 50 | 4 | 560,000,000,000,000 |
+| گائے | 60 | 23 + 30 = 53 | 7 | 4,500,000,000,000,000 |
+| گھوڑا | 64 | 23 + 32 = 55 | 9 | 18,000,000,000,000,000 |
+| کتا | 78 | 23 + 39 = 62 | 16 | 2,300,000,000,000,000,000 |
+
+جانوروں کی تعدادیں ہر جنس کی عام تعدادیں ہیں (O'Brien et al., 2006)۔
+
+**قدم 3: نسل نہیں چلتی۔** فرض کریں، تمام معلومات کے برخلاف، کہ ایسی مخلوق پیدا ہو کر بڑی بھی ہو جائے۔ کیا اس کی اولاد ہو سکتی ہے؟ سپرم یا بیضہ بنانے کے لیے جسم اپنے کروموسوم کو دو حصوں میں بانٹتا ہے، اور اس کے لیے جوڑوں سے کام لیتا ہے۔ جہاں جوڑے نہ ہوں وہاں ہر کروموسوم اتفاق سے ایک یا دوسری طرف جاتا ہے، جیسے سکہ اچھالا جائے۔ مکمل سیٹ، یعنی سارے انسانی کروموسوم اور کوئی دوسرا نہیں، یا سارے جانور کے اور کوئی دوسرا نہیں، ملنے کا امکان یہ ہے:
+
+> C = 2 × (1 ÷ 2)^n
+
+انسان اور گائے کے لیے n = 53 ہے، اور ہر خلیے کے لیے یہ امکان تقریباً 4,500,000,000,000,000 میں ایک ہے۔ جدول کا آخری خانہ باقی جانوروں کے اعداد دیتا ہے۔ اس لیے اگر ایسی ایک مخلوق پیدا بھی ہو جاتی تو اس سے خاندان چلنے کی توقع نہیں کی جا سکتی۔ یہ حساب فرض کرتا ہے کہ کوئی جوڑا سرے سے نہیں بنتا۔ کتے اور گائے جیسے دور کے جانوروں کے لیے یہ مناسب تصویر ہے۔ چمپینزی کے کروموسوم انسانی کروموسوم سے بہت ملتے ہیں، اس لیے ان میں سے کئی کے جوڑے بن سکتے ہیں، اور چمپینزی کے لیے یہ عدد حد سے زیادہ سخت ہے۔
+
+**قدم 4: جینز۔** کروموسوم کی تعداد معاملے کا صرف ظاہر ہے۔ جسم ہزاروں جینز سے بنتا ہے جنہیں مل کر کام کرنا ہوتا ہے۔ انسانی بچے میں دونوں سیٹ ایک ہی ہدایات رکھتے ہیں، ذرا مختلف نقلوں میں۔ انسان اور جانور کے ملے ہوئے خلیے میں دو مختلف ہدایت ناموں کو ایک جسم بنانا پڑتا۔ فرض کریں کہ جینز کے درمیان *k* شراکتیں ضروری ہیں، اور ہر ایک کے کام کرنے کا امکان *q* ہے۔ سب کے کام کرنے کا امکان یہ ہے:
+
+> W = q^k
+
+یہ عدد بہت تیزی سے گرتا ہے۔ اگر k = 1,000 ہو:
+
+| ایک شراکت کے کام کرنے کا امکان (*q*) | سب 1,000 کے کام کرنے کا امکان |
+|---|---|
+| 99.9 فیصد | 37 فیصد، تقریباً 3 میں ایک |
+| 99 فیصد | تقریباً 23,000 میں ایک |
+| 95 فیصد | 10,000,000,000,000,000,000,000 میں ایک سے بھی کم |
+
+*q* اور *k* کی قدریں مثالیں ہیں، کیونکہ انسان اور جانور کے لیے انہیں کسی نے ناپا نہیں۔ جو بات ثابت ہے وہ قاعدے کی شکل ہے: ناکامی کے بہت سے چھوٹے چھوٹے امکان مل کر کامیابی کا تقریباً کوئی امکان نہیں چھوڑتے۔
+
+ممکنہ خرابیاں بھی فرق سے زیادہ تیزی سے بڑھتی ہیں۔ اگر دو جنسیں *K* جگہوں پر مختلف ہوں تو فرق کے ایسے جوڑوں کی تعداد جو آپس میں ٹکرا سکتے ہیں یہ ہے:
+
+> K × (K − 1) ÷ 2
+
+فرق دگنا ہو تو جوڑے تقریباً چار گنا ہو جاتے ہیں (Orr, 1995)۔ انسانوں اور چمپینزیوں میں ڈی این اے کے تقریباً 3 کروڑ 50 لاکھ حروف مختلف ہیں (Chimpanzee Sequencing and Analysis Consortium, 2005)، جس سے تقریباً 600,000,000,000,000 جوڑے بنتے ہیں۔ ان میں سے اکثر کوئی نقصان نہ کرتے، لیکن ہر ایک ایسی جگہ ہے جہاں خرابی ہو سکتی ہے۔ کتے، گائے اور گھوڑے سے ہمارا فرق اس سے کہیں زیادہ ہے۔
+
+**قدم 5: پورا سلسلہ۔** فصل 6.1 میں رکاوٹیں گنوائی گئی تھیں: چپکنا، جڑنا، مطابقت، نشوونما اور بارآوری۔ بچہ ہونے کے لیے ان میں سے ہر ایک کو پار کرنا ضروری ہے۔ اس لیے پورے سلسلے کا امکان سب سے مشکل رکاوٹ کے امکان سے کبھی زیادہ نہیں ہوتا۔ اگر ایک رکاوٹ بھی مکمل بند ہو تو بچے کا امکان صفر ہے، باقی رکاوٹیں کتنی ہی کھلی ہوں۔
+
+**کیا ثابت ہے اور کیا نہیں۔**
+
+- **ثابت:** اگر تعدادیں مختلف ہوں تو انسان اور جانور کے سب کروموسوم ایک ایک کر کے جوڑے نہیں بنا سکتے۔ اس ملاپ سے انسان کے 23 ہم آہنگ جوڑے نہیں بن سکتے۔
+- **ثابت، بیان کی گئی شرط پر:** جہاں کروموسوم کے جوڑے نہ بنیں وہاں مکمل سپرم یا بیضہ بننے کا امکان تقریباً نہ ہونے کے برابر ہے، اس لیے نسل چلنے کی توقع نہیں کی جا سکتی۔
+- **ثابت نہیں:** کہ صرف تعداد کا فرق بچے کو ناممکن بنا دیتا ہے۔ گھوڑے اور گدھے کی تعدادیں مختلف ہیں، 64 اور 62، پھر بھی خچر پیدا ہوتا ہے (فصل 6.5)۔
+- **برابر تعداد بھی مدد نہ کرتی۔** ایک چھوٹے ہرن، ریوز منٹجیک، کے کروموسوم 46 ہیں، بالکل انسان کے برابر (Liming et al., 1980)، یعنی 23 + 23 = 46۔ پھر بھی کوئی اسے انسان نہیں کہے گا۔ انسانی جوڑا 46 کے عدد سے نہیں بنتا، بلکہ اس سے جو کروموسوم میں لکھا ہے۔
+
+مصنف کو اس میں "تم ہی میں سے" (16:72) کے الفاظ کی حکمت نظر آتی ہے۔ مرد اور عورت دو ایسے سیٹ لاتے ہیں جو ایک دوسرے کے لیے بنائے گئے ہیں، کروموسوم کے مقابل کروموسوم اور جین کے مقابل جین۔ انسان اور جانور ایسا نہیں کرتے۔ ریاضی دکھاتی ہے کہ ان سے بچے کی توقع کیوں نہیں ہونی چاہیے، اور انسان کا پورا تجربہ اس سے متفق ہے کہ کوئی بچہ نہیں ہوا۔
+
+### 10.9 ثبوتوں کا خلاصہ
 
 | بات | کیا ریاضی سے ثابت ہے؟ | کس شرط پر |
 |---|---|---|
@@ -473,7 +545,8 @@
 | اگر ایک پہلا جوڑا تھا تو سب مادری اور پدری سلسلے ملتے ہیں | ہاں | "اگر" کے سوا کوئی شرط نہیں |
 | ایک جوڑے سے شروع ہونے والی دنیا میں سلسلوں کا پیچھا اسی جوڑے تک پہنچاتا ہے | ہاں، اور 200 فرضی دنیاؤں میں تصدیق ہوئی | دنیا ایک جوڑے سے شروع ہوئی ہو |
 | سلسلے ملتے ہیں، اس لیے ایک پہلا جوڑا تھا | نہیں | سلسلے دونوں صورتوں میں مل سکتے ہیں |
-| انسان اور جانور کا بچہ ناممکن ہے | نہیں | صرف بالائی حد بتائی جا سکتی ہے |
+| تعدادیں مختلف ہوں تو انسان اور جانور کے سب کروموسوم جوڑے نہیں بنا سکتے | ہاں | کروموسوم ایک ایک کر کے جوڑے بنائیں |
+| انسان اور جانور کا بچہ ناممکن ہے | نہیں | صرف بالائی حد بتائی جا سکتی ہے؛ کروموسوم کا فرق اسے بہت بعید بناتا ہے |
 | آدم و حوا کو اللہ نے پیدا کیا | نہیں | ریاضی اور سائنس سے باہر؛ ایمان سے معلوم |
 
 یوں ریاضی کئی نکات پر مصنف کی رائے کی تائید کرتی ہے، اور یہاں دیکھے گئے نکات میں سے کسی پر اس کی تردید نہیں کرتی۔ وہ پوری رائے کو سائنسی ثبوت نہیں بنا دیتی۔
@@ -489,7 +562,7 @@
 
 | سوال | جواب |
 |---|---|
-| "کیا دوسری جنس سے جنسی فعل ناممکن ہے؟" | فعل ممکن ہے، لیکن حرام ہے اور جانور کے لیے نقصان دہ۔ اس سے کوئی اولاد نہیں ہوتی۔ |
+| "کیا دوسری جنس سے جنسی فعل ناممکن ہے؟" | فعل ممکن ہے، لیکن حرام ہے اور جانور کے لیے نقصان دہ۔ اس سے کوئی اولاد نہیں ہوتی۔ کروموسوم کا فرق بچے سے تعلق رکھتا ہے، فعل سے نہیں (فصل 10.8)۔ |
 | "کیا سائنس نے ثابت کر دیا ہے کہ انسان اور بن مانس کا بچہ ناممکن ہے؟" | نہیں۔ اس کی کبھی تصدیق نہیں ہوئی، ایک چھوٹی کوشش ناکام رہی، اور حیاتیاتی فرق اسے بہت بعید بناتے ہیں۔ مکمل آزمائش غیر اخلاقی ہوگی۔ |
 | "اگر انسانوں اور بن مانسوں کی مشترک اولاد نہیں ہو سکتی تو کیا وہ رشتہ دار نہیں؟" | مصنف کی رائے میں وہ رشتہ دار نہیں۔ لیکن صرف اولاد کا نہ ہونا اسے ثابت نہیں کرتا، کیونکہ ماہرینِ حیاتیات بھی بہت پہلے الگ ہونے والی انواع سے یہی توقع رکھتے ہیں۔ مصنف کا عقیدہ صحیفوں پر قائم ہے (فصل 8)۔ |
 | "کیا آدھے انسان والی مخلوقات کی پرانی کہانیاں معتبر ہیں؟" | نہیں۔ وہ افسانے یا غلط فہمیاں ہیں۔ معائنے سے ان میں سے کسی کی تصدیق نہیں ہوئی۔ |
@@ -576,33 +649,36 @@
 39. Allen, W. R., and Short, R. V. (1997). Interspecific and extraspecific pregnancies in equids: anything goes. *Journal of Heredity* 88, 384–392.
 40. Ryder, O. A., et al. (1985). Male mule foal qualifies as the offspring of a female mule and jack donkey. *Journal of Heredity* 76, 379–381.
 41. Rong, R., et al. (1988). A fertile mule and hinny in China. *Cytogenetics and Cell Genetics* 47, 134–139.
+42. Liming, S., Yingying, Y., and Xingsheng, D. (1980). Comparative cytogenetic studies on the red muntjac, Chinese muntjac, and their F1 hybrids. *Cytogenetics and Cell Genetics* 26, 22–27.
+43. O'Brien, S. J., Menninger, J. C., and Nash, W. G., eds. (2006). *Atlas of Mammalian Chromosomes*. Hoboken: Wiley-Liss.
 
 ### انسان اور بن مانس
 
-42. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
-43. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
+44. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
+45. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
 
 ### مائٹوکونڈریائی حوا اور وائی کروموسومی آدم
 
-44. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
-45. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-46. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-47. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
-48. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-49. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+46. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
+47. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+48. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+49. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
+50. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+51. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
 
 ### ریاضی
 
-50. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
-51. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
-52. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
+52. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
+53. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
+54. Orr, H. A. (1995). The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139, 1805–1813.
+55. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
 
 ### قدیم انسانی گروہ
 
-53. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-54. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-55. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-56. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
-57. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
-58. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
-59. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
+56. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+57. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+58. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+59. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
+60. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
+61. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
+62. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.

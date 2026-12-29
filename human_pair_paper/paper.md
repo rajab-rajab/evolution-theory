@@ -252,7 +252,7 @@ An honest account must add that the boundary between species is not always close
 | Wolf and coyote | 78 and 78 | Fertile young |
 | Horse and Przewalski's horse | 64 and 66 | Fertile young |
 
-A few female mules have even had foals (Ryder et al., 1985; Rong et al., 1988). A difference in the number of chromosomes is therefore not an absolute barrier. This is why the paper does not argue: "46 is not 48, so a child is impossible". The number is one part of a larger difference.
+A few female mules have even had foals (Ryder et al., 1985; Rong et al., 1988). A difference in the number of chromosomes is therefore not an absolute barrier. This is why the paper does not argue: "46 is not 48, so a child is impossible". The number is one part of a larger difference. Section 10.8 works this out in figures.
 
 Such crosses take place between close relatives. Human beings have no such close relative alive today. The nearest, the chimpanzees, are separated from us by several million years on the reckoning of biologists; on the author's view they are not relatives at all but another creation of the same Creator (section 8). On either account human beings stand alone among living creatures.
 
@@ -463,7 +463,79 @@ The rule of Bayes shows how far a finding should change a belief:
 
 For the meeting of the mother-lines, the chance is 1 if there was a first pair, and by section 10.4 also nearly 1 if there was not. The ratio is about 1, and the odds hardly change. This finding agrees with the belief but adds almost no weight to it. Other findings, such as the amount of variety in human DNA, are considered by most geneticists to weigh against a single pair in the last few hundred thousand years; the author's earlier paper discusses this in its section 11.4.
 
-### 10.8 Summary of the proofs
+### 10.8 The chromosomes of a human being and an animal
+
+This section asks what mathematics can show about a human being and an animal, given that their chromosomes differ. Two questions must be kept apart.
+
+- **The act.** Whether a human being and an animal can have intercourse depends on their bodies, not on their chromosomes. No formula decides it. The act is possible, and it is forbidden (section 4).
+- **The child.** Whether a child can come from it depends on the chromosomes and the genes. Here mathematics has much to say.
+
+The argument goes in five steps.
+
+**Step 1. The count.** A human sperm or egg brings 23 chromosomes. An animal's sperm or egg brings half of that animal's number; call this half *a*. If the two cells joined, the first cell would have:
+
+> n = 23 + a
+
+For a human father and mother, a = 23 and n = 46. For a human being and a chimpanzee, a = 24 and n = 47. For a human being and a dog, a = 39 and n = 62. The result is neither the human number nor the number of the animal, except where the animal also has 46.
+
+**Step 2. Chromosomes without a partner.** In a human child every chromosome from the father has its partner from the mother: 1 with 1, 2 with 2, and so on. That gives 23 pairs. Between a human being and an animal, 23 chromosomes stand on one side and *a* on the other. Even if each found one partner on the other side, some would be left over. Their number is at least the difference between 23 and *a*:
+
+> chromosomes without a partner = the difference between 23 and *a*, or more
+
+This is simple arithmetic, like 23 men and 39 women who cannot all form couples. It is certain, as long as chromosomes pair one with one. In fact the partners themselves would also not match well, because the genes are arranged in a different order in different animals.
+
+| Human being and | Animal's chromosomes | Joined cell | Without a partner, at least | Chance of a complete set (step 3): one in about |
+|---|---|---|---|---|
+| Human being | 46 | 23 + 23 = 46 | 0 | Does not apply: all pair |
+| Chimpanzee | 48 | 23 + 24 = 47 | 1 | 70,000,000,000,000 |
+| Rhesus monkey | 42 | 23 + 21 = 44 | 2 | 8,800,000,000,000 |
+| Mouse | 40 | 23 + 20 = 43 | 3 | 4,400,000,000,000 |
+| Cat | 38 | 23 + 19 = 42 | 4 | 2,200,000,000,000 |
+| Sheep | 54 | 23 + 27 = 50 | 4 | 560,000,000,000,000 |
+| Cow | 60 | 23 + 30 = 53 | 7 | 4,500,000,000,000,000 |
+| Horse | 64 | 23 + 32 = 55 | 9 | 18,000,000,000,000,000 |
+| Dog | 78 | 23 + 39 = 62 | 16 | 2,300,000,000,000,000,000 |
+
+The animals' numbers are the usual ones for each kind (O'Brien et al., 2006).
+
+**Step 3. No line of descent.** Suppose, against all that is known, that such a creature were born and grew up. Could it have children? To make sperm or eggs, a body sorts its chromosomes into two halves, and it uses the pairs to do so. Where there are no pairs, each chromosome goes to one side or the other by chance, like the toss of a coin. A complete set, all the human chromosomes and no others, or all the animal's and no others, then has the chance:
+
+> C = 2 × (1 ÷ 2)^n
+
+For a human being and a cow, n = 53, and the chance is about one in 4,500,000,000,000,000 for each cell. The last column of the table gives the others. So even if one such creature were born, no family could be expected to come from it. This calculation supposes that no pairs are formed at all. That is a fair picture for distant animals such as the dog and the cow. The chromosomes of the chimpanzee are much like the human ones, so many of them might pair, and for the chimpanzee the figure is too severe.
+
+**Step 4. The genes.** The number of chromosomes is only the outside of the matter. A body is built by thousands of genes that must work together. In a human child both sets carry the same instructions, in slightly different copies. In a cell from a human being and an animal, two different sets of instructions would have to build one body. Suppose that *k* partnerships between genes are necessary, and that each one works with the chance *q*. The chance that all of them work is:
+
+> W = q^k
+
+This number falls very fast. With k = 1,000:
+
+| Chance that one partnership works (*q*) | Chance that all 1,000 work |
+|---|---|
+| 99.9% | 37%, about one in 3 |
+| 99% | about one in 23,000 |
+| 95% | less than one in 10,000,000,000,000,000,000,000 |
+
+The values of *q* and *k* are examples, since nobody has measured them for a human being and an animal. What is proved is the shape of the rule: many small chances of failure, multiplied together, leave almost no chance of success.
+
+The possible faults also grow faster than the differences. If two kinds differ at *K* places, the number of pairs of differences that might clash is:
+
+> K × (K − 1) ÷ 2
+
+Double the differences, and there are about four times as many pairs (Orr, 1995). Human beings and chimpanzees differ at about 35 million single letters of DNA (Chimpanzee Sequencing and Analysis Consortium, 2005), which gives about 600,000,000,000,000 pairs. Most of these would do no harm, but each is a place where something could go wrong. From the dog, the cow and the horse we differ far more.
+
+**Step 5. The whole chain.** Section 6.1 listed the barriers: binding, fusion, matching, growth and fertility. For a child to come, every one of them must be passed. The chance of the whole is therefore never greater than the chance at the hardest barrier. If even one barrier is completely closed, the chance of a child is zero, however open the others may be.
+
+**What is proved, and what is not.**
+
+- **Proved:** if the numbers differ, the chromosomes of a human being and an animal cannot all pair one with one. The union cannot give the 23 matched pairs of a human being.
+- **Proved, on the condition stated:** where the chromosomes do not pair, the chance of a complete sperm or egg is almost nothing, so no line of descent can be expected.
+- **Not proved:** that a different number alone makes a child impossible. The horse and the donkey have different numbers, 64 and 62, and the mule is born all the same (section 6.5).
+- **An equal number would not help either.** A small deer, Reeves's muntjac, has 46 chromosomes, exactly as many as a human being (Liming et al., 1980), so that 23 + 23 = 46. Yet nobody would call it human. What makes the human pair is not the number 46, but what is written in the chromosomes.
+
+The author sees in this the wisdom of the words "from yourselves" (16:72). Man and woman bring two sets that were made to match, chromosome by chromosome and gene by gene. A human being and an animal do not. Mathematics shows why no child should be expected from them, and the whole of human experience agrees that none has come.
+
+### 10.9 Summary of the proofs
 
 | Statement | Proved by mathematics? | On what condition |
 |---|---|---|
@@ -473,7 +545,8 @@ For the meeting of the mother-lines, the chance is 1 if there was a first pair, 
 | If there was one first pair, all mother-lines and father-lines meet | Yes | None beyond the "if" |
 | In a world that began with one pair, following the lines back reaches that pair | Yes, and confirmed in 200 simulated worlds | The world began with one pair |
 | Because the lines meet, there was one first pair | No | The lines can meet in either case |
-| A child of a human being and an animal is impossible | No | Only an upper limit can be given |
+| If their numbers differ, the chromosomes of a human being and an animal cannot all pair | Yes | Chromosomes pair one with one |
+| A child of a human being and an animal is impossible | No | Only an upper limit can be given; a difference in chromosomes makes it very improbable |
 | Adam and Eve were created by God | No | Outside mathematics and science; known by faith |
 
 Mathematics thus supports the author's view at several points and contradicts it at none of those examined here. It does not turn the whole of it into a scientific proof.
@@ -489,7 +562,7 @@ Mathematics thus supports the author's view at several points and contradicts it
 
 | Question | Answer |
 |---|---|
-| "Is intercourse with another kind impossible?" | The act is possible, but it is forbidden, and it is harmful to the animal. No offspring comes from it. |
+| "Is intercourse with another kind impossible?" | The act is possible, but it is forbidden, and it is harmful to the animal. No offspring comes from it. The difference in chromosomes concerns the child, not the act (section 10.8). |
 | "Has science proved that a human-ape child is impossible?" | No. It has never been confirmed, one small attempt failed, and the biological differences make it very unlikely. An exhaustive test would be unethical. |
 | "If human beings and apes cannot have offspring together, are they unrelated?" | In the author's view, yes. But the lack of offspring alone does not prove it, since biologists expect the same of species that separated long ago. The author's belief rests on scripture (section 8). |
 | "Do old stories of half-human creatures count?" | No. They are legends or misunderstandings. None has been confirmed by examination. |
@@ -576,33 +649,36 @@ The scriptures teach that God created human beings from a male and a female, gav
 39. Allen, W. R., and Short, R. V. (1997). Interspecific and extraspecific pregnancies in equids: anything goes. *Journal of Heredity* 88, 384–392.
 40. Ryder, O. A., et al. (1985). Male mule foal qualifies as the offspring of a female mule and jack donkey. *Journal of Heredity* 76, 379–381.
 41. Rong, R., et al. (1988). A fertile mule and hinny in China. *Cytogenetics and Cell Genetics* 47, 134–139.
+42. Liming, S., Yingying, Y., and Xingsheng, D. (1980). Comparative cytogenetic studies on the red muntjac, Chinese muntjac, and their F1 hybrids. *Cytogenetics and Cell Genetics* 26, 22–27.
+43. O'Brien, S. J., Menninger, J. C., and Nash, W. G., eds. (2006). *Atlas of Mammalian Chromosomes*. Hoboken: Wiley-Liss.
 
 ### Human beings and apes
 
-42. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
-43. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
+44. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
+45. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
 
 ### Mitochondrial Eve and Y-chromosomal Adam
 
-44. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
-45. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-46. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-47. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
-48. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-49. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+46. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
+47. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+48. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+49. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
+50. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+51. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
 
 ### Mathematics
 
-50. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
-51. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
-52. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
+52. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
+53. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
+54. Orr, H. A. (1995). The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139, 1805–1813.
+55. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
 
 ### Ancient human groups
 
-53. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-54. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-55. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-56. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
-57. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
-58. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
-59. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
+56. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+57. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+58. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+59. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
+60. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
+61. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
+62. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.

@@ -236,7 +236,7 @@
 | الذئب والقيوط | 78 و78 | صغار خصبة |
 | الحصان وحصان برزوالسكي | 64 و66 | صغار خصبة |
 
-بل إن إناثًا قليلة من البغال ولدت مهارًا (Ryder et al., 1985؛ Rong et al., 1988). فاختلاف عدد الكروموسومات ليس حاجزًا مطلقًا. ولذلك لا يقول البحث: "46 ليست 48، فالطفل مستحيل". فالعدد جزء واحد من فرق أكبر.
+بل إن إناثًا قليلة من البغال ولدت مهارًا (Ryder et al., 1985؛ Rong et al., 1988). فاختلاف عدد الكروموسومات ليس حاجزًا مطلقًا. ولذلك لا يقول البحث: "46 ليست 48، فالطفل مستحيل". فالعدد جزء واحد من فرق أكبر. ويحسب الفصل 10.8 ذلك بالأرقام.
 
 وتقع مثل هذه التهجينات بين أقارب قريبين. وليس للإنسان اليوم قريب حي بهذا القرب. وأقربها الشمبانزي، ويفصلنا عنها عدة ملايين من السنين بحساب علماء الأحياء؛ وفي رأي المؤلف ليست من أقاربنا أصلًا، بل خلق آخر للخالق نفسه (الفصل 8). وعلى القولين يقف الإنسان وحده بين الأحياء.
 
@@ -447,7 +447,79 @@
 
 واحتمال التقاء خطوط الأمهات هو 1 إن كان هناك زوج أول، وهو أيضًا نحو 1 إن لم يكن، بمقتضى الفصل 10.4. فالنسبة بينهما نحو 1، ولا تكاد الأرجحية تتغير. فهذه النتيجة توافق العقيدة، لكنها لا تكاد تضيف إليها وزنًا. وثمة نتائج أخرى، كمقدار التنوع في الحمض النووي البشري، يعدّها أكثر علماء الوراثة مرجِّحة ضد وجود زوج واحد في مئات الآلاف القليلة الأخيرة من السنين؛ ويناقش بحث المؤلف السابق ذلك في فصله 11.4.
 
-### 10.8 خلاصة البراهين
+### 10.8 كروموسومات الإنسان والحيوان
+
+يسأل هذا الفصل ماذا تستطيع الرياضيات أن تبيّن في شأن الإنسان والحيوان، وكروموسوماتهما مختلفة. ولا بد من التفريق بين سؤالين.
+
+- **الفعل.** هل يمكن أن يقع جماع بين إنسان وحيوان؟ هذا يتوقف على جسميهما لا على كروموسوماتهما، ولا تفصل فيه أي صيغة. فالفعل ممكن، وهو محرّم (الفصل 4).
+- **الولد.** هل يمكن أن يأتي منه ولد؟ هذا يتوقف على الكروموسومات والجينات، وهنا للرياضيات كلام كثير.
+
+والحجة في خمس خطوات.
+
+**الخطوة 1: العدد.** يحمل الحيوان المنوي البشري أو البويضة البشرية 23 كروموسومًا. وتحمل الخلية المقابلة من الحيوان نصف عدد كروموسوماته؛ ولنسمِّ هذا النصف *a*. فلو التحمت الخليتان لكان في الخلية الأولى:
+
+> n = 23 + a
+
+فللأب والأم من البشر a = 23 والمجموع n = 46. وللإنسان والشمبانزي a = 24 والمجموع n = 47. وللإنسان والكلب a = 39 والمجموع n = 62. فليس الناتج عدد الإنسان ولا عدد الحيوان، إلا إذا كان للحيوان أيضًا 46.
+
+**الخطوة 2: كروموسومات بلا قرين.** في الطفل البشري لكل كروموسوم من الأب قرينه من الأم: الأول مع الأول، والثاني مع الثاني، وهكذا، فتتكون 23 زوجًا. أما بين الإنسان والحيوان ففي جهة 23 كروموسومًا وفي الجهة الأخرى *a*. ولو وجد كل منها قرينًا في الجهة الأخرى لبقي بعضها بلا قرين. وعدد الباقي لا يقل عن الفرق بين 23 و*a*:
+
+> **الكروموسومات التي بلا قرين = الفرق بين 23 وa، أو أكثر**
+
+وهذا حساب بسيط، كما أن 23 رجلًا و39 امرأة لا يمكن أن يكوّنوا كلهم أزواجًا. وهو يقيني ما دامت الكروموسومات تقترن واحدًا بواحد. والواقع أن القرناء أنفسهم لن يتطابقوا جيدًا، لأن ترتيب الجينات يختلف من حيوان إلى آخر.
+
+| الإنسان مع | كروموسومات الحيوان | الخلية الملتحمة | بلا قرين، على الأقل | احتمال مجموعة كاملة (الخطوة 3): واحد في نحو |
+|---|---|---|---|---|
+| الإنسان | 46 | 23 + 23 = 46 | 0 | لا ينطبق: كلها مقترنة |
+| الشمبانزي | 48 | 23 + 24 = 47 | 1 | 70,000,000,000,000 |
+| قرد الريسوس | 42 | 23 + 21 = 44 | 2 | 8,800,000,000,000 |
+| الفأر | 40 | 23 + 20 = 43 | 3 | 4,400,000,000,000 |
+| القط | 38 | 23 + 19 = 42 | 4 | 2,200,000,000,000 |
+| الغنم | 54 | 23 + 27 = 50 | 4 | 560,000,000,000,000 |
+| البقر | 60 | 23 + 30 = 53 | 7 | 4,500,000,000,000,000 |
+| الحصان | 64 | 23 + 32 = 55 | 9 | 18,000,000,000,000,000 |
+| الكلب | 78 | 23 + 39 = 62 | 16 | 2,300,000,000,000,000,000 |
+
+وأعداد الحيوانات هي الأعداد المعتادة لكل جنس (O'Brien et al., 2006).
+
+**الخطوة 3: لا ذرية.** لنفترض، خلافًا لكل ما هو معروف، أن مخلوقًا كهذا وُلد وكبر. فهل يمكن أن يكون له أولاد؟ لكي يصنع الجسم الحيوانات المنوية أو البويضات يوزّع كروموسوماته على نصفين، مستعينًا بالأزواج. وحيث لا أزواج يذهب كل كروموسوم إلى إحدى الجهتين بالمصادفة، كرمي قطعة نقد. فاحتمال مجموعة كاملة، أي كل الكروموسومات البشرية ولا شيء غيرها، أو كل كروموسومات الحيوان ولا شيء غيرها، هو:
+
+> C = 2 × (1 ÷ 2)^n
+
+فللإنسان والبقر n = 53، والاحتمال نحو واحد في 4,500,000,000,000,000 لكل خلية. ويعطي العمود الأخير من الجدول بقية الأعداد. فحتى لو وُلد مخلوق واحد كهذا لم يُتوقع أن تأتي منه عائلة. ويفترض هذا الحساب أنه لا يتكون أي زوج أصلًا. وهي صورة مناسبة للحيوانات البعيدة كالكلب والبقر. أما كروموسومات الشمبانزي فتشبه البشرية كثيرًا، فقد يقترن كثير منها، والرقم في حالة الشمبانزي أشد مما ينبغي.
+
+**الخطوة 4: الجينات.** ليس عدد الكروموسومات إلا ظاهر الأمر. فالجسم تبنيه آلاف الجينات التي يجب أن تعمل معًا. وفي الطفل البشري تحمل المجموعتان التعليمات نفسها، في نسخ مختلفة قليلًا. أما في خلية من إنسان وحيوان فكان على مجموعتين مختلفتين من التعليمات أن تبنيا جسمًا واحدًا. لنفترض أن *k* من الشراكات بين الجينات لازمة، وأن كل شراكة تنجح باحتمال *q*. فاحتمال نجاحها كلها:
+
+> W = q^k
+
+وهذا العدد يهبط بسرعة كبيرة. فإذا كان k = 1,000:
+
+| احتمال نجاح شراكة واحدة (*q*) | احتمال نجاح الـ1,000 كلها |
+|---|---|
+| 99.9% | 37%، أي نحو واحد في 3 |
+| 99% | نحو واحد في 23,000 |
+| 95% | أقل من واحد في 10,000,000,000,000,000,000,000 |
+
+وقيمتا *q* و*k* مثالان، إذ لم يقسهما أحد في إنسان وحيوان. والذي ثبت هو صورة القاعدة: احتمالات إخفاق صغيرة كثيرة، إذا ضُرب بعضها في بعض، لا تكاد تترك احتمالًا للنجاح.
+
+وتزداد العيوب الممكنة أيضًا أسرع من الفروق. فإذا اختلف جنسان في *K* من المواضع، كان عدد أزواج الفروق التي قد تتعارض:
+
+> K × (K − 1) ÷ 2
+
+فإذا تضاعفت الفروق صارت الأزواج نحو أربعة أمثالها (Orr, 1995). ويختلف الإنسان والشمبانزي في نحو 35 مليون حرف من حروف الحمض النووي (Chimpanzee Sequencing and Analysis Consortium, 2005)، وهذا يعطي نحو 600,000,000,000,000 زوج. ولن يضر أكثرها، لكن كل واحد منها موضع قد يقع فيه خلل. وفروقنا عن الكلب والبقر والحصان أكثر من ذلك بكثير.
+
+**الخطوة 5: السلسلة كلها.** عدّد الفصل 6.1 الحواجز: الالتصاق، والالتحام، والتوافق، والنمو، والخصوبة. ولكي يأتي ولد يجب اجتياز كل واحد منها. فاحتمال السلسلة كلها لا يزيد أبدًا على احتمال اجتياز أصعب حاجز. وإذا كان حاجز واحد مغلقًا تمامًا فاحتمال الولد صفر، مهما كانت الحواجز الأخرى مفتوحة.
+
+**ما ثبت وما لم يثبت.**
+
+- **ثبت:** إذا اختلف العددان لم يمكن أن تقترن كروموسومات الإنسان والحيوان كلها واحدًا بواحد. ولا يمكن أن يعطي هذا الالتحام أزواج الإنسان الـ23 المتطابقة.
+- **ثبت، بالشرط المذكور:** حيث لا تقترن الكروموسومات يكاد ينعدم احتمال حيوان منوي كامل أو بويضة كاملة، فلا يُتوقع أن تكون ذرية.
+- **لم يثبت:** أن اختلاف العدد وحده يجعل الولد مستحيلًا. فعددا الحصان والحمار مختلفان، 64 و62، ومع ذلك يولد البغل (الفصل 6.5).
+- **وتساوي العدد لا ينفع أيضًا.** فلأيل صغير، هو مونتجاك ريفز، 46 كروموسومًا، كالإنسان تمامًا (Liming et al., 1980)، أي 23 + 23 = 46. ومع ذلك لا يسميه أحد إنسانًا. فالذي يصنع الزوج البشري ليس العدد 46، بل ما هو مكتوب في الكروموسومات.
+
+ويرى المؤلف في هذا حكمة قوله تعالى "من أنفسكم" (16:72). فالرجل والمرأة يأتيان بمجموعتين جُعلتا متطابقتين، كروموسومًا بكروموسوم وجينًا بجين. وليس الإنسان والحيوان كذلك. فالرياضيات تبيّن لماذا لا ينبغي أن يُتوقع منهما ولد، وتجربة البشر كلها توافق على أنه لم يأتِ منهما ولد.
+
+### 10.9 خلاصة البراهين
 
 | القول | هل تثبته الرياضيات؟ | بأي شرط |
 |---|---|---|
@@ -457,7 +529,8 @@
 | إن كان هناك زوج أول واحد التقت خطوط الأمهات والآباء كلها | نعم | لا شرط بعد "إن" |
 | في عالم بدأ بزوج واحد يوصل تتبّع الخطوط إلى ذلك الزوج | نعم، وتأكد في 200 عالم محاكى | أن يكون العالم بدأ بزوج واحد |
 | الخطوط تلتقي، فكان هناك زوج أول واحد | لا | يمكن أن تلتقي الخطوط في الحالتين |
-| الطفل من إنسان وحيوان مستحيل | لا | لا يمكن إعطاء أكثر من حد أعلى |
+| إذا اختلف العددان لم تقترن كروموسومات الإنسان والحيوان كلها | نعم | أن تقترن الكروموسومات واحدًا بواحد |
+| الطفل من إنسان وحيوان مستحيل | لا | لا يمكن إعطاء أكثر من حد أعلى؛ واختلاف الكروموسومات يجعله بعيد الاحتمال جدًا |
 | آدم وحواء خلقهما الله | لا | خارج الرياضيات والعلم؛ يُعرف بالإيمان |
 
 فالرياضيات تؤيد رأي المؤلف في عدة نقاط، ولا تناقضه في أي من النقاط المفحوصة هنا. لكنها لا تجعل الرأي كله برهانًا علميًا.
@@ -473,7 +546,7 @@
 
 | السؤال | الجواب |
 |---|---|
-| "هل الجماع مع جنس آخر مستحيل؟" | الفعل ممكن، لكنه محرّم، ومؤذٍ للحيوان. ولا يأتي منه نسل. |
+| "هل الجماع مع جنس آخر مستحيل؟" | الفعل ممكن، لكنه محرّم، ومؤذٍ للحيوان. ولا يأتي منه نسل. واختلاف الكروموسومات يتعلق بالولد لا بالفعل (الفصل 10.8). |
 | "هل أثبت العلم أن الطفل من إنسان وقرد من القردة العليا مستحيل؟" | لا. لم يثبت وجوده قط، وأخفقت محاولة صغيرة واحدة، والفروق الحيوية تجعله بعيد الاحتمال جدًا. والاختبار الكامل مخالف للأخلاق. |
 | "إذا لم يمكن أن يكون للبشر والقردة العليا نسل مشترك، فهل لا قرابة بينهم؟" | في رأي المؤلف لا قرابة بينهم. لكن غياب النسل وحده لا يثبت ذلك، لأن علماء الأحياء يتوقعون الشيء نفسه من أنواع انفصلت منذ زمن بعيد. وعقيدة المؤلف قائمة على الكتب المقدسة (الفصل 8). |
 | "هل يُعتد بالقصص القديمة عن مخلوقات نصفها إنسان؟" | لا. فهي أساطير أو سوء فهم. ولم يثبت الفحص شيئًا منها. |
@@ -560,33 +633,36 @@
 39. Allen, W. R., and Short, R. V. (1997). Interspecific and extraspecific pregnancies in equids: anything goes. *Journal of Heredity* 88, 384–392.
 40. Ryder, O. A., et al. (1985). Male mule foal qualifies as the offspring of a female mule and jack donkey. *Journal of Heredity* 76, 379–381.
 41. Rong, R., et al. (1988). A fertile mule and hinny in China. *Cytogenetics and Cell Genetics* 47, 134–139.
+42. Liming, S., Yingying, Y., and Xingsheng, D. (1980). Comparative cytogenetic studies on the red muntjac, Chinese muntjac, and their F1 hybrids. *Cytogenetics and Cell Genetics* 26, 22–27.
+43. O'Brien, S. J., Menninger, J. C., and Nash, W. G., eds. (2006). *Atlas of Mammalian Chromosomes*. Hoboken: Wiley-Liss.
 
 ### الإنسان والقردة العليا
 
-42. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
-43. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
+44. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
+45. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
 
 ### حواء الميتوكوندرية وآدم الكروموسوم Y
 
-44. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
-45. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-46. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-47. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
-48. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-49. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+46. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
+47. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+48. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+49. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
+50. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+51. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
 
 ### الرياضيات
 
-50. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
-51. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
-52. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
+52. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
+53. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
+54. Orr, H. A. (1995). The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139, 1805–1813.
+55. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
 
 ### الجماعات البشرية القديمة
 
-53. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-54. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-55. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-56. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
-57. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
-58. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
-59. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
+56. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+57. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+58. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+59. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
+60. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
+61. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
+62. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
