@@ -33,7 +33,7 @@ The second claim is about *offspring*, not about the act. Sexual acts between hu
 
 ### 1.3 Method and sources
 
-The Arabic of the verses is taken from the Tanzil Project's text by a program and is not typed by hand. The translations of the Quran are the author's own, and the Bible is quoted from the King James Version. The classical commentaries were read in Arabic in an online collection, at the verses named, and are summarised in the author's words. The passage of Ibn Hazm in section 4 was read in the same way, in the Arabic Wikisource, and the modern gradings of Abu Dawud's report in online hadith collections. None of these has been compared with the printed editions. The scientific papers were checked in December 2026 against online records, in most cases through their abstracts and not their full texts. Statements of faith are marked as such and kept apart from the results of science.
+The Arabic of the verses is taken from the Tanzil Project's text by a program and is not typed by hand. The translations of the Quran are the author's own, and the Bible is quoted from the King James Version. The classical commentaries were read in Arabic in an online collection, at the verses named, and are summarised in the author's words. The passage of Ibn Hazm in section 4 was read in the same way, in the Arabic Wikisource and in al-Maktaba al-Shamela, whose page numbers follow the Beirut edition, and the modern gradings of Abu Dawud's report in online hadith collections. None of these has been compared with the printed editions. The scientific papers were checked in December 2026 against online records, in most cases through their abstracts and not their full texts. Statements of faith are marked as such and kept apart from the results of science.
 
 ### 1.4 Relation to the author's other papers
 
@@ -602,7 +602,7 @@ The scriptures teach that God created human beings from a male and a female, gav
 4. Abu Dawud al-Sijistani. *Sunan Abi Dawud*. Hadith 4464.
 5. Ahmad ibn Hanbal. *Al-Musnad*. Edited by Ahmad Muhammad Shakir (d. 1958). Vol. 4, p. 137.
 6. al-Albani, Muhammad Nasir al-Din (d. 1999). *Sahih Sunan Abi Dawud*. Hadith 4464.
-7. Ibn Hazm, 'Ali ibn Ahmad (d. 1064). *Maratib al-Ijma'*. Book of Legal Punishments (*Kitab al-Hudud*).
+7. Ibn Hazm, 'Ali ibn Ahmad (d. 1064). *Maratib al-Ijma'*. Beirut: Dar al-Kutub al-'Ilmiyya. Book of Legal Punishments (*Kitab al-Hudud*), p. 131.
 8. *The Holy Bible*, King James Version (1611). Genesis 1:24–28; 2:20–23; 4:1; 5:3; 6:1–4; Leviticus 18:23; 20:15–16; Mark 10:6.
 9. Aristotle. *Generation of Animals*.
 
