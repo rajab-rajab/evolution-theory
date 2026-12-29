@@ -496,7 +496,7 @@ This is simple arithmetic, like 23 men and 39 women who cannot all form couples.
 | Horse | 64 | 23 + 32 = 55 | 9 | 18,000,000,000,000,000 |
 | Dog | 78 | 23 + 39 = 62 | 16 | 2,300,000,000,000,000,000 |
 
-The animals' numbers are the usual ones for each kind (O'Brien et al., 2006).
+The animals' numbers are the usual ones for each kind. They are taken from published sources: chimpanzee (Kasai et al., 2000), rhesus monkey (Gregory, 2026), mouse (Britton-Davidian et al., 2012), cat (Nie et al., 2002), sheep and cow (Pauciullo et al., 2014), horse (Myka et al., 2003) and dog (Szczerbal and Switonski, 2021).
 
 **Step 3. No line of descent.** Suppose, against all that is known, that such a creature were born and grew up. Could it have children? To make sperm or eggs, a body sorts its chromosomes into two halves, and it uses the pairs to do so. Where there are no pairs, each chromosome goes to one side or the other by chance, like the toss of a coin. A complete set, all the human chromosomes and no others, or all the animal's and no others, then has the chance:
 
@@ -650,35 +650,41 @@ The scriptures teach that God created human beings from a male and a female, gav
 40. Ryder, O. A., et al. (1985). Male mule foal qualifies as the offspring of a female mule and jack donkey. *Journal of Heredity* 76, 379–381.
 41. Rong, R., et al. (1988). A fertile mule and hinny in China. *Cytogenetics and Cell Genetics* 47, 134–139.
 42. Liming, S., Yingying, Y., and Xingsheng, D. (1980). Comparative cytogenetic studies on the red muntjac, Chinese muntjac, and their F1 hybrids. *Cytogenetics and Cell Genetics* 26, 22–27.
-43. O'Brien, S. J., Menninger, J. C., and Nash, W. G., eds. (2006). *Atlas of Mammalian Chromosomes*. Hoboken: Wiley-Liss.
+43. Kasai, F., et al. (2000). Comparative FISH mapping of the ancestral fusion point of human chromosome 2. *Chromosome Research* 8, 727–735.
+44. Gregory, T. R. (2026). *Animal Genome Size Database*. Record for *Macaca mulatta*. www.genomesize.com.
+45. Britton-Davidian, J., Cazaux, B., and Catalan, J. (2012). Chromosomal dynamics of nucleolar organizer regions (NORs) in the house mouse: micro-evolutionary insights. *Heredity* 108, 68–74.
+46. Nie, W., et al. (2002). The genome phylogeny of domestic cat, red panda and five mustelid species revealed by comparative chromosome painting and G-banding. *Chromosome Research* 10, 209–222.
+47. Pauciullo, A., et al. (2014). Sequential cross-species chromosome painting among river buffalo, cattle, sheep and goat: a useful tool for chromosome abnormalities diagnosis within the family Bovidae. *PLoS ONE* 9, e110297.
+48. Myka, J. L., et al. (2003). FISH analysis comparing genome organization in the domestic horse (*Equus caballus*) to that of the Mongolian wild horse (*E. przewalskii*). *Cytogenetic and Genome Research* 102, 222–225.
+49. Szczerbal, I., and Switonski, M. (2021). Clinical cytogenetics of the dog: a review. *Animals* 11, 947.
 
 ### Human beings and apes
 
-44. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
-45. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
+50. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
+51. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
 
 ### Mitochondrial Eve and Y-chromosomal Adam
 
-46. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
-47. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-48. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-49. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
-50. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-51. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+52. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
+53. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+54. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+55. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
+56. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+57. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
 
 ### Mathematics
 
-52. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
-53. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
-54. Orr, H. A. (1995). The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139, 1805–1813.
-55. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
+58. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
+59. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
+60. Orr, H. A. (1995). The population genetics of speciation: the evolution of hybrid incompatibilities. *Genetics* 139, 1805–1813.
+61. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
 
 ### Ancient human groups
 
-56. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-57. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-58. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-59. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
-60. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
-61. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
-62. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
+62. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+63. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+64. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+65. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
+66. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
+67. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
+68. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
