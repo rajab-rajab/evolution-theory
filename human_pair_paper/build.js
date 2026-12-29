@@ -42,7 +42,7 @@ const AR_RUN = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿](?:[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿\s0-9:.!"'
 // A verse reference is wrapped together with its brackets, "(7:64)", so that LibreOffice cannot move the closing bracket to the next line.
 // All-English references are left alone.
 const ltrRanges = (t) => (L.rtl && (ARABIC_RE.test(t) || !/[A-Za-z]{3}/.test(t))
-  ? t.replace(/\(\d+:\d[\d:.,–]*\)|\d[\d:.,]*–\d[\d:.,]*/g, (m) => "\u2066" + m + "\u2069") : t);
+  ? t.replace(/\(\d+:\d[\d:.,–]*\)|\d[\d:.,]*–\d[\d:.,]*/g, (m) => "\u2066" + m.replace(/–/g, "\u2060–\u2060") + "\u2069") : t);   // word joiners: no line break inside a range
 function scriptParts(t) {
   // English paper: Arabic passages (Quran verses, hadith) are set right-to-left in Amiri.
   if (!L.rtl) {

@@ -33,7 +33,7 @@
 
 ### 1.3 طریقہ اور مآخذ
 
-آیات کا عربی متن ایک پروگرام کے ذریعے تنزیل پروجیکٹ کے متن سے لیا گیا ہے، ہاتھ سے نہیں لکھا گیا۔ قرآن کے ترجمے مصنف کے اپنے ہیں، اور بائبل کے اقتباسات انگریزی کنگ جیمز ورژن سے ترجمہ کیے گئے ہیں۔ قدیم تفسیریں ایک آن لائن مجموعے میں عربی میں، بتائی گئی آیات کے مقام پر، پڑھی گئیں اور ان کا خلاصہ مصنف کے الفاظ میں دیا گیا ہے؛ ان کا مطبوعہ نسخوں سے مقابلہ نہیں کیا گیا۔ سائنسی مقالات کی دسمبر 2026 میں آن لائن ریکارڈ سے جانچ کی گئی، اکثر صورتوں میں مکمل متن سے نہیں بلکہ خلاصوں سے۔ ایمان کی باتوں کو ایمان ہی کہا گیا ہے اور انہیں سائنس کے نتائج سے الگ رکھا گیا ہے۔
+آیات کا عربی متن ایک پروگرام کے ذریعے تنزیل پروجیکٹ کے متن سے لیا گیا ہے، ہاتھ سے نہیں لکھا گیا۔ قرآن کے ترجمے مصنف کے اپنے ہیں، اور بائبل کے اقتباسات انگریزی کنگ جیمز ورژن سے ترجمہ کیے گئے ہیں۔ قدیم تفسیریں ایک آن لائن مجموعے میں عربی میں، بتائی گئی آیات کے مقام پر، پڑھی گئیں اور ان کا خلاصہ مصنف کے الفاظ میں دیا گیا ہے۔ فصل 4 میں ابنِ حزم کی عبارت بھی اسی طرح عربی ویکی ماخذ میں پڑھی گئی۔ ان میں سے کسی کا مطبوعہ نسخوں سے مقابلہ نہیں کیا گیا۔ سائنسی مقالات کی دسمبر 2026 میں آن لائن ریکارڈ سے جانچ کی گئی، اکثر صورتوں میں مکمل متن سے نہیں بلکہ خلاصوں سے۔ ایمان کی باتوں کو ایمان ہی کہا گیا ہے اور انہیں سائنس کے نتائج سے الگ رکھا گیا ہے۔
 
 ### 1.4 مصنف کے دوسرے مقالات سے تعلق
 
@@ -148,7 +148,7 @@
 - **پہلی پیدائش۔** "اور آدم اپنی بیوی حوا کے پاس گیا، اور وہ حاملہ ہوئی اور اس سے قائن پیدا ہوا" (4:1)۔ شیث کے بارے میں کہا گیا کہ آدم کے ہاں "اس کی اپنی شکل پر، اس کی صورت کے مطابق ایک بیٹا پیدا ہوا" (5:3)۔
 - **حضرت عیسیٰ کے الفاظ۔** "لیکن تخلیق کے آغاز سے خدا نے انہیں نر اور مادہ بنایا" (مرقس 10:6)۔
 
-**یہ فعل حرام ہے۔** تورات جانوروں سے ملاپ کو منع کرتی ہے اور اسے "خلطِ ملط" کہتی ہے (احبار 18:23؛ نیز 20:15–16)۔ قرآن جنسی تعلق کو نکاح اور اس کے ساتھ جو حلال تھا اس تک محدود کرتا ہے، اور کہتا ہے کہ "جو اس کے سوا کچھ چاہے تو وہی حد سے گزرنے والے ہیں" (23:5–7)۔ مسلمان فقہا اس فعل کے حرام ہونے پر متفق ہیں۔ ان کا اختلاف اس کی سزا میں اور اس بارے کی روایات کی صحت میں ہے: ابوداؤد نے ایک روایت درج کی (4464) اور اسے قوی نہیں کہا، جبکہ بعد کے بعض علما نے اسے حسن قرار دیا۔
+**یہ فعل حرام ہے۔** تورات جانوروں سے ملاپ کو منع کرتی ہے اور اسے "خلطِ ملط" کہتی ہے (احبار 18:23؛ نیز 20:15–16)۔ قرآن جنسی تعلق کو نکاح اور اس کے ساتھ جو حلال تھا اس تک محدود کرتا ہے، اور کہتا ہے کہ "جو اس کے سوا کچھ چاہے تو وہی حد سے گزرنے والے ہیں" (23:5–7)۔ مسلمان فقہا اس فعل کے حرام ہونے پر متفق ہیں۔ ابنِ حزم (وفات 1064ء) اجماعی مسائل پر اپنی کتاب میں لکھتے ہیں کہ علما اس کے حرام ہونے پر متفق ہیں، اور اس کی سزا میں ان کا اختلاف ہے (*مراتب الاجماع*، کتاب الحدود)۔ اس بارے کی روایات کی صحت میں بھی اختلاف ہے: ابوداؤد نے ایک روایت درج کی (4464) اور اسے قوی نہیں کہا، جبکہ بعد کے بعض علما نے اسے حسن قرار دیا۔
 
 **دو سوال۔** پیدائش 6:1–4 میں ہے کہ "خدا کے بیٹوں" کی "آدمیوں کی بیٹیوں" سے اولاد ہوئی۔ بعض قدیم قارئین نے ان سے فرشتے مراد لیے؛ دوسروں نے انسان، جیسے شیث کی اولاد۔ بعض مسلمان علما نے بھی بحث کی کہ کیا انسان اور جن نکاح کر سکتے ہیں یا ان کی اولاد ہو سکتی ہے۔ قرطبی 16:72 پر کہتے ہیں کہ "تم ہی میں سے" کے الفاظ ان عربوں کا رد ہیں جو سمجھتے تھے کہ انہوں نے جنوں سے شادی کی ہے۔ ایسی باتیں غیب سے تعلق رکھتی ہیں اور سائنس انہیں پرکھ نہیں سکتی۔ یہ مقالہ ان پر کسی بات کی بنیاد نہیں رکھتا، اور اس کا دوسرا دعویٰ زمین کی جاندار مخلوقات کے بارے میں ہے۔
 
@@ -521,85 +521,86 @@
 
 ## مآخذ
 
-### صحیفے اور حدیث
+### صحیفے، حدیث اور فقہ
 
 1. *قرآنِ مجید*۔ عربی متن تنزیل پروجیکٹ (tanzil.net) سے، سادہ متن۔ آیات 3:47، 59؛ 4:1؛ 6:38؛ 7:189؛ 16:72؛ 19:20–21؛ 23:5–7؛ 25:54؛ 30:21؛ 42:11، 49–50؛ 49:13؛ 53:45–46؛ 75:39؛ 76:2۔
 2. بخاری، محمد بن اسماعیل۔ *صحیح بخاری*۔ احادیث 130، 2053، 3208، 3329، 3938، 6750۔
 3. مسلم بن حجاج۔ *صحیح مسلم*۔ احادیث 311، 315 (عبدالباقی کی ترقیم)۔
 4. ابوداؤد سجستانی۔ *سنن ابی داؤد*۔ حدیث 4464۔
-5. *The Holy Bible*, King James Version (1611)۔ پیدائش 1:24–28؛ 2:20–23؛ 4:1؛ 5:3؛ 6:1–4؛ احبار 18:23؛ 20:15–16؛ مرقس 10:6۔
-6. ارسطو۔ *Generation of Animals* (حیوانات کی پیدائش)۔
+5. ابنِ حزم، علی بن احمد (وفات 1064ء)۔ *مراتب الاجماع*۔ کتاب الحدود۔
+6. *The Holy Bible*, King James Version (1611)۔ پیدائش 1:24–28؛ 2:20–23؛ 4:1؛ 5:3؛ 6:1–4؛ احبار 18:23؛ 20:15–16؛ مرقس 10:6۔
+7. ارسطو۔ *Generation of Animals* (حیوانات کی پیدائش)۔
 
 ### قرآن کی تفسیریں
 
-7. طبری (وفات 923ء)۔ *جامع البیان عن تاویل آی القرآن*۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13؛ 76:2 کی تفسیر۔
-8. بغوی (وفات 1122ء)۔ *معالم التنزیل*۔ آیات 16:72؛ 30:21 کی تفسیر۔
-9. زمخشری (وفات 1144ء)۔ *الکشاف*۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13 کی تفسیر۔
-10. فخر الدین رازی (وفات 1210ء)۔ *مفاتیح الغیب* (*التفسیر الکبیر*)۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13؛ 76:2 کی تفسیر۔
-11. قرطبی (وفات 1273ء)۔ *الجامع لاحکام القرآن*۔ آیات 16:72؛ 30:21؛ 49:13 کی تفسیر۔
-12. ابنِ کثیر (وفات 1373ء)۔ *تفسیر القرآن العظیم*۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13؛ 76:2 کی تفسیر۔
+8. طبری (وفات 923ء)۔ *جامع البیان عن تاویل آی القرآن*۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13؛ 76:2 کی تفسیر۔
+9. بغوی (وفات 1122ء)۔ *معالم التنزیل*۔ آیات 16:72؛ 30:21 کی تفسیر۔
+10. زمخشری (وفات 1144ء)۔ *الکشاف*۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13 کی تفسیر۔
+11. فخر الدین رازی (وفات 1210ء)۔ *مفاتیح الغیب* (*التفسیر الکبیر*)۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13؛ 76:2 کی تفسیر۔
+12. قرطبی (وفات 1273ء)۔ *الجامع لاحکام القرآن*۔ آیات 16:72؛ 30:21؛ 49:13 کی تفسیر۔
+13. ابنِ کثیر (وفات 1373ء)۔ *تفسیر القرآن العظیم*۔ آیات 16:72؛ 30:21؛ 42:11؛ 49:13؛ 76:2 کی تفسیر۔
 
 ### بارآوری اور نشوونما
 
-13. Tjio, J. H., and Levan, A. (1956). The chromosome number of man. *Hereditas* 42, 1–6.
-14. Bianchi, E., Doe, B., Goulding, D., and Wright, G. J. (2014). Juno is the egg Izumo receptor and is essential for mammalian fertilization. *Nature* 508, 483–487.
-15. McGrath, J., and Solter, D. (1984). Completion of mouse embryogenesis requires both the maternal and paternal genomes. *Cell* 37, 179–183.
-16. Surani, M. A., Barton, S. C., and Norris, M. L. (1984). Development of reconstituted mouse eggs suggests imprinting of the genome during gametogenesis. *Nature* 308, 548–550.
-17. Kajii, T., and Ohama, K. (1977). Androgenetic origin of hydatidiform mole. *Nature* 268, 633–634.
-18. Strain, L., Warner, J. P., Johnston, T., and Bonthron, D. T. (1995). A human parthenogenetic chimaera. *Nature Genetics* 11, 164–169.
-19. Steptoe, P. C., and Edwards, R. G. (1978). Birth after the reimplantation of a human embryo. *Lancet* 2, 366.
-20. Hyslop, L. A., et al. (2025). Mitochondrial donation and preimplantation genetic testing for mtDNA disease. *New England Journal of Medicine* 393, 438–449.
-21. Kono, T., et al. (2004). Birth of parthenogenetic mice that can develop to adulthood. *Nature* 428, 860–864.
-22. Kawahara, M., et al. (2007). High-frequency generation of viable mice from engineered bi-maternal embryos. *Nature Biotechnology* 25, 1045–1050.
-23. Murakami, K., et al. (2023). Generation of functional oocytes from male mice in vitro. *Nature* 615, 900–906.
-24. Ma, S., et al. (2026). Engineered bipaternal mice reveal the consequences of life without a maternal genomic contribution. *PLoS Biology* 24, e3003871.
+14. Tjio, J. H., and Levan, A. (1956). The chromosome number of man. *Hereditas* 42, 1–6.
+15. Bianchi, E., Doe, B., Goulding, D., and Wright, G. J. (2014). Juno is the egg Izumo receptor and is essential for mammalian fertilization. *Nature* 508, 483–487.
+16. McGrath, J., and Solter, D. (1984). Completion of mouse embryogenesis requires both the maternal and paternal genomes. *Cell* 37, 179–183.
+17. Surani, M. A., Barton, S. C., and Norris, M. L. (1984). Development of reconstituted mouse eggs suggests imprinting of the genome during gametogenesis. *Nature* 308, 548–550.
+18. Kajii, T., and Ohama, K. (1977). Androgenetic origin of hydatidiform mole. *Nature* 268, 633–634.
+19. Strain, L., Warner, J. P., Johnston, T., and Bonthron, D. T. (1995). A human parthenogenetic chimaera. *Nature Genetics* 11, 164–169.
+20. Steptoe, P. C., and Edwards, R. G. (1978). Birth after the reimplantation of a human embryo. *Lancet* 2, 366.
+21. Hyslop, L. A., et al. (2025). Mitochondrial donation and preimplantation genetic testing for mtDNA disease. *New England Journal of Medicine* 393, 438–449.
+22. Kono, T., et al. (2004). Birth of parthenogenetic mice that can develop to adulthood. *Nature* 428, 860–864.
+23. Kawahara, M., et al. (2007). High-frequency generation of viable mice from engineered bi-maternal embryos. *Nature Biotechnology* 25, 1045–1050.
+24. Murakami, K., et al. (2023). Generation of functional oocytes from male mice in vitro. *Nature* 615, 900–906.
+25. Ma, S., et al. (2026). Engineered bipaternal mice reveal the consequences of life without a maternal genomic contribution. *PLoS Biology* 24, e3003871.
 
 ### ڈی این اے اور ولدیت
 
-25. Jeffreys, A. J., Brookfield, J. F. Y., and Semeonoff, R. (1985). Positive identification of an immigration test-case using human DNA fingerprints. *Nature* 317, 818–819.
-26. Jobling, M. A., and Tyler-Smith, C. (2003). The human Y chromosome: an evolutionary marker comes of age. *Nature Reviews Genetics* 4, 598–612.
-27. Pemberton, T. J., et al. (2012). Genomic patterns of homozygosity in worldwide human populations. *American Journal of Human Genetics* 91, 275–292.
-28. Jónsson, H., et al. (2017). Parental influence on human germline de novo mutations in 1,548 trios from Iceland. *Nature* 549, 519–522.
-29. Lee, W., et al. (2023). Molecular basis for maternal inheritance of human mitochondrial DNA. *Nature Genetics* 55, 1632–1639.
+26. Jeffreys, A. J., Brookfield, J. F. Y., and Semeonoff, R. (1985). Positive identification of an immigration test-case using human DNA fingerprints. *Nature* 317, 818–819.
+27. Jobling, M. A., and Tyler-Smith, C. (2003). The human Y chromosome: an evolutionary marker comes of age. *Nature Reviews Genetics* 4, 598–612.
+28. Pemberton, T. J., et al. (2012). Genomic patterns of homozygosity in worldwide human populations. *American Journal of Human Genetics* 91, 275–292.
+29. Jónsson, H., et al. (2017). Parental influence on human germline de novo mutations in 1,548 trios from Iceland. *Nature* 549, 519–522.
+30. Lee, W., et al. (2023). Molecular basis for maternal inheritance of human mitochondrial DNA. *Nature Genetics* 55, 1632–1639.
 
 ### جنسوں کے درمیان حد
 
-30. Bedford, J. M. (1977). Sperm/egg interaction: the specificity of human spermatozoa. *Anatomical Record* 188, 477–487.
-31. Yanagimachi, R., Yanagimachi, H., and Rogers, B. J. (1976). The use of zona-free animal ova as a test-system for the assessment of the fertilizing capacity of human spermatozoa. *Biology of Reproduction* 15, 471–476.
-32. IJdo, J. W., et al. (1991). Origin of human chromosome 2: an ancestral telomere-telomere fusion. *PNAS* 88, 9051–9055.
-33. Rossiianov, K. (2002). Beyond species: Il'ya Ivanov and his experiments on cross-breeding humans and anthropoid apes. *Science in Context* 15, 277–316.
-34. Etkind, A. (2008). Beyond eugenics: the forgotten scandal of hybridizing humans and apes. *Studies in History and Philosophy of Biological and Biomedical Sciences* 39, 205–210.
-35. Tan, T., et al. (2021). Chimeric contribution of human extended pluripotent stem cells to monkey embryos ex vivo. *Cell* 184, 2020–2032.
-36. Allen, W. R., and Short, R. V. (1997). Interspecific and extraspecific pregnancies in equids: anything goes. *Journal of Heredity* 88, 384–392.
-37. Ryder, O. A., et al. (1985). Male mule foal qualifies as the offspring of a female mule and jack donkey. *Journal of Heredity* 76, 379–381.
-38. Rong, R., et al. (1988). A fertile mule and hinny in China. *Cytogenetics and Cell Genetics* 47, 134–139.
+31. Bedford, J. M. (1977). Sperm/egg interaction: the specificity of human spermatozoa. *Anatomical Record* 188, 477–487.
+32. Yanagimachi, R., Yanagimachi, H., and Rogers, B. J. (1976). The use of zona-free animal ova as a test-system for the assessment of the fertilizing capacity of human spermatozoa. *Biology of Reproduction* 15, 471–476.
+33. IJdo, J. W., et al. (1991). Origin of human chromosome 2: an ancestral telomere-telomere fusion. *PNAS* 88, 9051–9055.
+34. Rossiianov, K. (2002). Beyond species: Il'ya Ivanov and his experiments on cross-breeding humans and anthropoid apes. *Science in Context* 15, 277–316.
+35. Etkind, A. (2008). Beyond eugenics: the forgotten scandal of hybridizing humans and apes. *Studies in History and Philosophy of Biological and Biomedical Sciences* 39, 205–210.
+36. Tan, T., et al. (2021). Chimeric contribution of human extended pluripotent stem cells to monkey embryos ex vivo. *Cell* 184, 2020–2032.
+37. Allen, W. R., and Short, R. V. (1997). Interspecific and extraspecific pregnancies in equids: anything goes. *Journal of Heredity* 88, 384–392.
+38. Ryder, O. A., et al. (1985). Male mule foal qualifies as the offspring of a female mule and jack donkey. *Journal of Heredity* 76, 379–381.
+39. Rong, R., et al. (1988). A fertile mule and hinny in China. *Cytogenetics and Cell Genetics* 47, 134–139.
 
 ### انسان اور بن مانس
 
-39. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
-40. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
+40. Chimpanzee Sequencing and Analysis Consortium (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature* 437, 69–87.
+41. Johnson, W. E., and Coffin, J. M. (1999). Constructing primate phylogenies from ancient retrovirus sequences. *PNAS* 96, 10254–10260.
 
 ### مائٹوکونڈریائی حوا اور وائی کروموسومی آدم
 
-41. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
-42. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
-43. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
-44. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
-45. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
-46. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
+42. Cann, R. L., Stoneking, M., and Wilson, A. C. (1987). Mitochondrial DNA and human evolution. *Nature* 325, 31–36.
+43. Poznik, G. D., et al. (2013). Sequencing Y chromosomes resolves discrepancy in time to common ancestor of males versus females. *Science* 341, 562–565.
+44. Mendez, F. L., et al. (2013). An African American paternal lineage adds an extremely ancient root to the human Y chromosome phylogenetic tree. *American Journal of Human Genetics* 92, 454–459.
+45. Mendez, F. L., et al. (2016). The divergence of Neandertal and modern human Y chromosomes. *American Journal of Human Genetics* 98, 728–734.
+46. Petr, M., et al. (2020). The evolutionary history of Neanderthal and Denisovan Y chromosomes. *Science* 369, 1653–1656.
+47. Meyer, M., et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. *Nature* 531, 504–507.
 
 ### ریاضی
 
-47. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
-48. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
-49. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
+48. Hössjer, O., and Gauger, A. (2019). A single-couple human origin is possible. *BIO-Complexity* 2019 (1), 1–20.
+49. Kingman, J. F. C. (1982). On the genealogy of large populations. *Journal of Applied Probability* 19, 27–43.
+50. UK Biobank Whole-Genome Sequencing Consortium (2025). Whole-genome sequencing of 490,640 UK Biobank participants. *Nature* 645, 692–701.
 
 ### قدیم انسانی گروہ
 
-50. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
-51. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
-52. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
-53. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
-54. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
-55. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
-56. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
+51. Green, R. E., et al. (2010). A draft sequence of the Neandertal genome. *Science* 328, 710–722.
+52. Reich, D., et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. *Nature* 468, 1053–1060.
+53. Prüfer, K., et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains. *Nature* 505, 43–49.
+54. Slon, V., et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father. *Nature* 561, 113–116.
+55. Sankararaman, S., et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans. *Nature* 507, 354–357.
+56. Patterson, N., et al. (2006). Genetic evidence for complex speciation of humans and chimpanzees. *Nature* 441, 1103–1108.
+57. Yamamichi, M., Gojobori, J., and Innan, H. (2012). An autosomal analysis gives no genetic evidence for complex speciation of humans and chimpanzees. *Molecular Biology and Evolution* 29, 145–156.
