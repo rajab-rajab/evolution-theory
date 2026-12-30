@@ -1023,10 +1023,10 @@ Most of these would do no harm, but each is a place where something could go wro
 the dog, the cow and the horse we differ far more.
 
 Step 5. The whole chain. Section 6.1 listed the barriers: binding, fusion, matching,
-growth and fertility. For a child to come, every one of them must be passed. The chance of
-the whole is therefore never greater than the chance at the hardest barrier. If even one
-barrier is completely closed, the chance of a child is zero, however open the others may
-be.
+growth and fertility. For a child to come, the first four must all be passed; for a line
+of descent, the fifth as well. The chance of a child is therefore never greater than the
+chance at the hardest of the first four. If even one of these four is completely closed,
+the chance of a child is zero, however open the others may be.
 
 What is proved, and what is not.
 
