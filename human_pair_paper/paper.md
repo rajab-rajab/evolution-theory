@@ -363,7 +363,7 @@ Let *m* be the chromosomes in the egg and *f* those in the sperm. Then the child
 
 > n = m + f = 23 + 23 = 46
 
-Each parent gives half of the pairs. Going back *k* generations a person has 2^k places for ancestors, and the average share of DNA from each place is:
+Each parent gives one chromosome of every pair. Going back *k* generations a person has 2^k places for ancestors, and the average share of DNA from each place is:
 
 > s = (1 ÷ 2)^k
 
