@@ -176,7 +176,7 @@ const border = { style: BorderStyle.SINGLE, size: 4, color: "999999" };
 const borders = { top: border, bottom: border, left: border, right: border };
 // A paragraph is right-to-left if the language is and the text has Arabic letters
 // (so an all-English reference stays left-to-right).
-const isRtl = (t) => (L.rtl ? ARABIC_RE.test(t) : ARABIC_RE.test(t.trim().charAt(0)));
+const isRtl = (t) => (L.rtl ? ARABIC_RE.test(t) : ARABIC_RE.test(t.trim().replace(/^«/, "").charAt(0)));
 const just = (t) => (isRtl(t) || !L.rtl ? AlignmentType.JUSTIFIED : AlignmentType.LEFT);
 const children = [];
 for (const b of blocks) {
