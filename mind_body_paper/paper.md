@@ -53,7 +53,7 @@ By **mind** the paper means what thinks, feels, remembers and chooses, as each p
 - **Quran.** The Arabic of every verse is taken from the Tanzil Project's Simple text by a program and is not typed by hand. The translations are explanatory.
 - **Hadith.** The hadith quoted are from *Sahih al-Bukhari* and *Sahih Muslim*. The Arabic was taken from an online edition.
 - **Commentaries.** Al-Tabari (d. 923), al-Qurtubi (d. 1273) and Ibn Kathir (d. 1373) were read on the main verses in online editions.
-- **Scholars.** The passages of Ibn Sina, al-Ghazali and Ibn al-Qayyim were read in digital Arabic texts of their books. Al-Ghazali's *Tahafut*, al-Balkhi and Mulla Sadra are cited through modern studies.
+- **Scholars.** The passages of Ibn Sina, al-Ghazali, Ibn Taymiyya and Ibn al-Qayyim were read in digital Arabic texts of their books. Al-Ghazali's *Tahafut*, al-Balkhi and Mulla Sadra are cited through modern studies.
 - **Science.** The figures were taken from the published abstracts of the studies, and not from the full articles.
 
 ## 2. The words of the Quran
@@ -352,7 +352,19 @@ What is shown is dependence. In this life the mind works with and through the br
 
 The Quran does not teach contempt for the body, and it does not teach that we are only a body. The prayer shows this well. It needs intention, attention and humility, and also washing, standing, bowing and placing the forehead on the ground. Fasting trains the will through the stomach. In pilgrimage the whole person travels. Islamic worship addresses mind and body together, because the worshipper is one.
 
-### 9.3 Illness of the mind
+### 9.3 Is life a union of body and spirit?
+
+It may be said: "Life is a synthesis of matter (body) and spirit." For human life in this world, the heart of this is sound. The Quran speaks of a body formed from clay and a spirit breathed into it (15:28–29; 32:7–9). But the sentence needs care in five places.
+
+1. **Not all life.** The Quran says that every living thing was made from water (21:30). It does not say that a spirit was breathed into plants. Biology counts plants and single cells as living.
+2. **Not only this life.** God is the Ever-Living (2:255), and His life is not like ours. Ibn al-Qayyim held that the human spirit remains after it leaves the body. Ibn Taymiyya reports that the early Muslims agreed on this, and that some theologians denied it.
+3. **"Matter" and "spirit".** If the two are set against each other, the spirit must be immaterial. Ibn Sina held this of the soul. Ibn al-Qayyim held that the spirit is a subtle body. "Body and spirit" leaves the question open.
+4. **"Synthesis".** The word can suggest two ingredients that make a third thing, as in chemistry. The Quran speaks of an act of God, and how the two are joined is unknown. "Union" is safer.
+5. **Not a finding of science.** Biology describes life by what living things do, such as using energy, growing and reproducing. It has not measured a spirit. The sentence belongs to faith and philosophy.
+
+A more careful sentence is this: **human life in this world is the union of a body formed from the earth and a spirit that God breathed into it.** A human being in this life is neither the body alone nor the spirit alone.
+
+### 9.4 Illness of the mind
 
 If mind and body are so closely joined, three things follow.
 
@@ -436,32 +448,33 @@ And God knows best.
 9. Ibn Sina (d. 1037). *al-Qanun fi al-Tibb*, chapter on lovesickness.
 10. al-Ghazali (d. 1111). *Ihya' 'Ulum al-Din*, book of the marvels of the heart.
 11. al-Ghazali (d. 1111). *Tahafut al-Falasifa*, on cause and effect.
-12. Ibn al-Qayyim (d. 1350). *Kitab al-Ruh*.
-13. Mulla Sadra (d. 1640). *al-Hikma al-'Arshiyya* (*The Wisdom of the Throne*).
+12. Ibn Taymiyya (d. 1328). *Majmu' al-Fatawa*, vol. 4, on the punishment of the grave.
+13. Ibn al-Qayyim (d. 1350). *Kitab al-Ruh*.
+14. Mulla Sadra (d. 1640). *al-Hikma al-'Arshiyya* (*The Wisdom of the Throne*).
 
 ### Modern works
 
-14. Descartes, R. (1637). *Discourse on the Method*, part V.
-15. Elisabeth of Bohemia (1643). Letters to Descartes, May and June 1643.
-16. Harlow, J. M. (1848). Passage of an iron rod through the head. Reprinted in *Journal of Neuropsychiatry and Clinical Neurosciences* 11 (1999), 281–283.
-17. Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. *American Psychologist* 23, 723–733.
-18. Nagel, T. (1974). What is it like to be a bat? *Philosophical Review* 83, 435–450.
-19. Levine, J. D., Gordon, N. C., and Fields, H. L. (1978). The mechanism of placebo analgesia. *Lancet* 2, 654–657.
-20. Libet, B., Gleason, C. A., Wright, E. W., and Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). *Brain* 106, 623–642.
-21. Cohen, S., Tyrrell, D. A. J., and Smith, A. P. (1991). Psychological stress and susceptibility to the common cold. *New England Journal of Medicine* 325, 606–612.
-22. Damasio, H., et al. (1994). The return of Phineas Gage: clues about the brain from the skull of a famous patient. *Science* 264, 1102–1105.
-23. Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies* 2, 200–219.
-24. Kiecolt-Glaser, J. K., et al. (1995). Slowing of wound healing by psychological stress. *Lancet* 346, 1194–1196.
-25. Ramachandran, V. S., and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. *Proceedings of the Royal Society B* 263, 377–386.
-26. Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. *Proceedings of the National Academy of Sciences* 97, 4398–4403.
-27. Hróbjartsson, A., and Gøtzsche, P. C. (2001). Is the placebo powerless? *New England Journal of Medicine* 344, 1594–1602.
-28. Wittstein, I. S., et al. (2005). Neurohumoral features of myocardial stunning due to sudden emotional stress. *New England Journal of Medicine* 352, 539–548.
-29. Owen, A. M., et al. (2006). Detecting awareness in the vegetative state. *Science* 313, 1402.
-30. Kaptchuk, T. J., et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. *PLoS ONE* 5, e15591.
-31. Woollett, K., and Maguire, E. A. (2011). Acquiring "the Knowledge" of London's layout drives structural brain changes. *Current Biology* 21, 2109–2114.
-32. Schurger, A., Sitt, J. D., and Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *Proceedings of the National Academy of Sciences* 109, E2904–E2913.
-33. Parnia, S., et al. (2014). AWARE: awareness during resuscitation, a prospective study. *Resuscitation* 85, 1799–1805.
-34. Awaad, R., and Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. *Journal of Affective Disorders* 180, 185–189.
-35. Bodien, Y. G., et al. (2024). Cognitive motor dissociation in disorders of consciousness. *New England Journal of Medicine* 391, 598–608.
-36. Noetel, M., et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. *BMJ* 384, e075847.
-37. Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature* 642, 133–142.
+15. Descartes, R. (1637). *Discourse on the Method*, part V.
+16. Elisabeth of Bohemia (1643). Letters to Descartes, May and June 1643.
+17. Harlow, J. M. (1848). Passage of an iron rod through the head. Reprinted in *Journal of Neuropsychiatry and Clinical Neurosciences* 11 (1999), 281–283.
+18. Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. *American Psychologist* 23, 723–733.
+19. Nagel, T. (1974). What is it like to be a bat? *Philosophical Review* 83, 435–450.
+20. Levine, J. D., Gordon, N. C., and Fields, H. L. (1978). The mechanism of placebo analgesia. *Lancet* 2, 654–657.
+21. Libet, B., Gleason, C. A., Wright, E. W., and Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). *Brain* 106, 623–642.
+22. Cohen, S., Tyrrell, D. A. J., and Smith, A. P. (1991). Psychological stress and susceptibility to the common cold. *New England Journal of Medicine* 325, 606–612.
+23. Damasio, H., et al. (1994). The return of Phineas Gage: clues about the brain from the skull of a famous patient. *Science* 264, 1102–1105.
+24. Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies* 2, 200–219.
+25. Kiecolt-Glaser, J. K., et al. (1995). Slowing of wound healing by psychological stress. *Lancet* 346, 1194–1196.
+26. Ramachandran, V. S., and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. *Proceedings of the Royal Society B* 263, 377–386.
+27. Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. *Proceedings of the National Academy of Sciences* 97, 4398–4403.
+28. Hróbjartsson, A., and Gøtzsche, P. C. (2001). Is the placebo powerless? *New England Journal of Medicine* 344, 1594–1602.
+29. Wittstein, I. S., et al. (2005). Neurohumoral features of myocardial stunning due to sudden emotional stress. *New England Journal of Medicine* 352, 539–548.
+30. Owen, A. M., et al. (2006). Detecting awareness in the vegetative state. *Science* 313, 1402.
+31. Kaptchuk, T. J., et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. *PLoS ONE* 5, e15591.
+32. Woollett, K., and Maguire, E. A. (2011). Acquiring "the Knowledge" of London's layout drives structural brain changes. *Current Biology* 21, 2109–2114.
+33. Schurger, A., Sitt, J. D., and Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *Proceedings of the National Academy of Sciences* 109, E2904–E2913.
+34. Parnia, S., et al. (2014). AWARE: awareness during resuscitation, a prospective study. *Resuscitation* 85, 1799–1805.
+35. Awaad, R., and Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. *Journal of Affective Disorders* 180, 185–189.
+36. Bodien, Y. G., et al. (2024). Cognitive motor dissociation in disorders of consciousness. *New England Journal of Medicine* 391, 598–608.
+37. Noetel, M., et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. *BMJ* 384, e075847.
+38. Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature* 642, 133–142.

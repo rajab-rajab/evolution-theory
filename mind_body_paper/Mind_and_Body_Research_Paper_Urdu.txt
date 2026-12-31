@@ -66,7 +66,7 @@
   - قرآن۔ ہر آیت کا عربی متن ایک پروگرام کے ذریعے تنزیل پروجیکٹ کے سادہ متن سے لیا گیا ہے، ہاتھ سے نہیں لکھا گیا۔ ترجمے تشریحی ہیں۔
   - حدیث۔ نقل کی گئی احادیث صحیح بخاری اور صحیح مسلم کی ہیں۔ عربی متن ایک آن لائن نسخے سے لیا گیا۔
   - تفاسیر۔ طبری (وفات 923)، قرطبی (وفات 1273) اور ابنِ کثیر (وفات 1373) کو اہم آیات کے تحت آن لائن نسخوں میں پڑھا گیا۔
-  - علما۔ ابنِ سینا، غزالی اور ابنِ قیم کی عبارتیں ان کی کتابوں کے ڈیجیٹل عربی متن میں پڑھی گئیں۔ غزالی کی تہافت، بلخی اور ملا صدرا کا حوالہ جدید تحقیقات کے واسطے سے ہے۔
+  - علما۔ ابنِ سینا، غزالی، ابنِ تیمیہ اور ابنِ قیم کی عبارتیں ان کی کتابوں کے ڈیجیٹل عربی متن میں پڑھی گئیں۔ غزالی کی تہافت، بلخی اور ملا صدرا کا حوالہ جدید تحقیقات کے واسطے سے ہے۔
   - سائنس۔ اعداد تحقیقات کے شائع شدہ خلاصوں سے لیے گئے، پورے مقالات سے نہیں۔
 
 
@@ -420,7 +420,20 @@
 
 قرآن نہ جسم کی حقارت سکھاتا ہے، اور نہ یہ کہ ہم صرف جسم ہیں۔ نماز اس کی اچھی مثال ہے۔ اس میں نیت، توجہ اور عاجزی چاہیے، اور وضو، قیام، رکوع اور پیشانی زمین پر رکھنا بھی۔ روزہ پیٹ کے ذریعے ارادے کی تربیت کرتا ہے۔ حج میں پورا انسان سفر کرتا ہے۔ اسلامی عبادت ذہن اور جسم دونوں سے ایک ساتھ خطاب کرتی ہے، کیونکہ عبادت کرنے والا ایک ہے۔
 
-9.3 ذہنی بیماری
+9.3 کیا زندگی جسم اور روح کا ملاپ ہے؟
+------------------------------
+
+کہا جا سکتا ہے: "زندگی مادے (جسم) اور روح کا مرکب ہے۔" دنیا میں انسان کی زندگی کے بارے میں اس بات کا مرکزی خیال درست ہے۔ قرآن مٹی سے بنے ہوئے جسم اور اس میں پھونکی گئی روح کا ذکر کرتا ہے (15:28–29؛ 32:7–9)۔ لیکن اس جملے میں پانچ جگہ احتیاط چاہیے۔
+
+  1۔ ہر زندگی نہیں۔ قرآن کہتا ہے کہ ہر زندہ چیز پانی سے بنائی گئی (21:30)۔ وہ یہ نہیں کہتا کہ پودوں میں روح پھونکی گئی۔ حیاتیات پودوں اور اکیلے خلیوں کو بھی زندہ شمار کرتی ہے۔
+  2۔ صرف یہی زندگی نہیں۔ اللہ ہمیشہ زندہ ہے (2:255)، اور اس کی زندگی ہماری زندگی جیسی نہیں۔ ابنِ قیم کے نزدیک انسان کی روح جسم سے نکلنے کے بعد باقی رہتی ہے۔ ابنِ تیمیہ کہتے ہیں کہ سلف کا اس پر اتفاق تھا، اور یہ کہ بعض متکلمین نے اس کا انکار کیا۔
+  3۔ "مادہ" اور "روح"۔ اگر دونوں کو ایک دوسرے کی ضد مانا جائے تو روح کو غیر مادی ماننا پڑے گا۔ ابنِ سینا نفس کو ایسا ہی مانتے تھے۔ ابنِ قیم کے نزدیک روح ایک لطیف جسم ہے۔ "جسم اور روح" کہنے سے یہ سوال کھلا رہتا ہے۔
+  4۔ "مرکب"۔ اس لفظ سے یہ خیال ہو سکتا ہے کہ دو اجزا مل کر کوئی تیسری چیز بناتے ہیں، جیسے کیمیا میں ہوتا ہے۔ قرآن اللہ کے ایک فعل کا ذکر کرتا ہے، اور یہ نامعلوم ہے کہ دونوں کیسے جڑے ہیں۔ "ملاپ" زیادہ محتاط لفظ ہے۔
+  5۔ سائنس کی دریافت نہیں۔ حیاتیات زندگی کو جانداروں کے کاموں سے بیان کرتی ہے، جیسے توانائی استعمال کرنا، بڑھنا اور نسل چلانا۔ اس نے کسی روح کو نہیں ناپا۔ یہ جملہ ایمان اور فلسفے کا ہے۔
+
+زیادہ محتاط جملہ یہ ہے: دنیا میں انسان کی زندگی جسم اور روح کا ملاپ ہے: جسم جو مٹی سے بنا، اور روح جو اللہ نے اس میں پھونکی۔ اس زندگی میں انسان نہ صرف جسم ہے اور نہ صرف روح۔
+
+9.4 ذہنی بیماری
 ------------------------------
 
 اگر ذہن اور جسم اتنے قریب سے جڑے ہیں تو تین باتیں نکلتی ہیں۔
@@ -520,34 +533,35 @@
   9۔ ابنِ سینا (وفات 1037)۔ القانون فی الطب، عشق کی فصل۔
   10۔ الغزالی (وفات 1111)۔ احیاء علوم الدین، کتاب عجائب القلب۔
   11۔ الغزالی (وفات 1111)۔ تہافت الفلاسفہ، سبب اور اثر کے بارے میں۔
-  12۔ ابنِ قیم الجوزیہ (وفات 1350)۔ کتاب الروح۔
-  13۔ ملا صدرا (وفات 1640)۔ الحکمۃ العرشیۃ۔
+  12۔ ابنِ تیمیہ (وفات 1328)۔ مجموع الفتاویٰ، جلد 4، عذابِ قبر کے بارے میں۔
+  13۔ ابنِ قیم الجوزیہ (وفات 1350)۔ کتاب الروح۔
+  14۔ ملا صدرا (وفات 1640)۔ الحکمۃ العرشیۃ۔
 
 جدید کتابیں اور مقالات
 ------------------------------
 
-  14۔ Descartes, R. (1637). Discourse on the Method, part V.
-  15۔ Elisabeth of Bohemia (1643). Letters to Descartes, May and June 1643.
-  16۔ Harlow, J. M. (1848). Passage of an iron rod through the head. Reprinted in Journal of Neuropsychiatry and Clinical Neurosciences 11 (1999), 281–283.
-  17۔ Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. American Psychologist 23, 723–733.
-  18۔ Nagel, T. (1974). What is it like to be a bat? Philosophical Review 83, 435–450.
-  19۔ Levine, J. D., Gordon, N. C., and Fields, H. L. (1978). The mechanism of placebo analgesia. Lancet 2, 654–657.
-  20۔ Libet, B., Gleason, C. A., Wright, E. W., and Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). Brain 106, 623–642.
-  21۔ Cohen, S., Tyrrell, D. A. J., and Smith, A. P. (1991). Psychological stress and susceptibility to the common cold. New England Journal of Medicine 325, 606–612.
-  22۔ Damasio, H., et al. (1994). The return of Phineas Gage: clues about the brain from the skull of a famous patient. Science 264, 1102–1105.
-  23۔ Chalmers, D. J. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies 2, 200–219.
-  24۔ Kiecolt-Glaser, J. K., et al. (1995). Slowing of wound healing by psychological stress. Lancet 346, 1194–1196.
-  25۔ Ramachandran, V. S., and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. Proceedings of the Royal Society B 263, 377–386.
-  26۔ Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences 97, 4398–4403.
-  27۔ Hróbjartsson, A., and Gøtzsche, P. C. (2001). Is the placebo powerless? New England Journal of Medicine 344, 1594–1602.
-  28۔ Wittstein, I. S., et al. (2005). Neurohumoral features of myocardial stunning due to sudden emotional stress. New England Journal of Medicine 352, 539–548.
-  29۔ Owen, A. M., et al. (2006). Detecting awareness in the vegetative state. Science 313, 1402.
-  30۔ Kaptchuk, T. J., et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. PLoS ONE 5, e15591.
-  31۔ Woollett, K., and Maguire, E. A. (2011). Acquiring "the Knowledge" of London's layout drives structural brain changes. Current Biology 21, 2109–2114.
-  32۔ Schurger, A., Sitt, J. D., and Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. Proceedings of the National Academy of Sciences 109, E2904–E2913.
-  33۔ Parnia, S., et al. (2014). AWARE: awareness during resuscitation, a prospective study. Resuscitation 85, 1799–1805.
-  34۔ Awaad, R., and Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. Journal of Affective Disorders 180, 185–189.
-  35۔ Bodien, Y. G., et al. (2024). Cognitive motor dissociation in disorders of consciousness. New England Journal of Medicine 391, 598–608.
-  36۔ Noetel, M., et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ 384, e075847.
-  37۔ Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature 642, 133–142.
+  15۔ Descartes, R. (1637). Discourse on the Method, part V.
+  16۔ Elisabeth of Bohemia (1643). Letters to Descartes, May and June 1643.
+  17۔ Harlow, J. M. (1848). Passage of an iron rod through the head. Reprinted in Journal of Neuropsychiatry and Clinical Neurosciences 11 (1999), 281–283.
+  18۔ Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. American Psychologist 23, 723–733.
+  19۔ Nagel, T. (1974). What is it like to be a bat? Philosophical Review 83, 435–450.
+  20۔ Levine, J. D., Gordon, N. C., and Fields, H. L. (1978). The mechanism of placebo analgesia. Lancet 2, 654–657.
+  21۔ Libet, B., Gleason, C. A., Wright, E. W., and Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). Brain 106, 623–642.
+  22۔ Cohen, S., Tyrrell, D. A. J., and Smith, A. P. (1991). Psychological stress and susceptibility to the common cold. New England Journal of Medicine 325, 606–612.
+  23۔ Damasio, H., et al. (1994). The return of Phineas Gage: clues about the brain from the skull of a famous patient. Science 264, 1102–1105.
+  24۔ Chalmers, D. J. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies 2, 200–219.
+  25۔ Kiecolt-Glaser, J. K., et al. (1995). Slowing of wound healing by psychological stress. Lancet 346, 1194–1196.
+  26۔ Ramachandran, V. S., and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. Proceedings of the Royal Society B 263, 377–386.
+  27۔ Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences 97, 4398–4403.
+  28۔ Hróbjartsson, A., and Gøtzsche, P. C. (2001). Is the placebo powerless? New England Journal of Medicine 344, 1594–1602.
+  29۔ Wittstein, I. S., et al. (2005). Neurohumoral features of myocardial stunning due to sudden emotional stress. New England Journal of Medicine 352, 539–548.
+  30۔ Owen, A. M., et al. (2006). Detecting awareness in the vegetative state. Science 313, 1402.
+  31۔ Kaptchuk, T. J., et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. PLoS ONE 5, e15591.
+  32۔ Woollett, K., and Maguire, E. A. (2011). Acquiring "the Knowledge" of London's layout drives structural brain changes. Current Biology 21, 2109–2114.
+  33۔ Schurger, A., Sitt, J. D., and Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. Proceedings of the National Academy of Sciences 109, E2904–E2913.
+  34۔ Parnia, S., et al. (2014). AWARE: awareness during resuscitation, a prospective study. Resuscitation 85, 1799–1805.
+  35۔ Awaad, R., and Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. Journal of Affective Disorders 180, 185–189.
+  36۔ Bodien, Y. G., et al. (2024). Cognitive motor dissociation in disorders of consciousness. New England Journal of Medicine 391, 598–608.
+  37۔ Noetel, M., et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ 384, e075847.
+  38۔ Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature 642, 133–142.
 

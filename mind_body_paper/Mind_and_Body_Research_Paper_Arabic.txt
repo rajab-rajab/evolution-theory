@@ -66,7 +66,7 @@
   - القرآن. أُخذت الآيات التي ينقلها البحث من النص البسيط لمشروع تنزيل بواسطة برنامج، ولم تُكتب باليد.
   - الحديث. الأحاديث المنقولة من صحيح البخاري وصحيح مسلم، وأُخذ نصها من نسخة على الإنترنت.
   - التفاسير. قُرئ الطبري (ت 923م) والقرطبي (ت 1273م) وابن كثير (ت 1373م) عند أهم الآيات في نسخ على الإنترنت.
-  - العلماء. قُرئت عبارات ابن سينا والغزالي وابن القيم في النصوص العربية الرقمية لكتبهم. أما تهافت الغزالي والبلخي وملا صدرا فالإحالة إليهم من خلال دراسات حديثة.
+  - العلماء. قُرئت عبارات ابن سينا والغزالي وابن تيمية وابن القيم في النصوص العربية الرقمية لكتبهم. أما تهافت الغزالي والبلخي وملا صدرا فالإحالة إليهم من خلال دراسات حديثة.
   - العلم التجريبي. أُخذت الأرقام من الملخصات المنشورة للدراسات، لا من نصوصها الكاملة.
 
 
@@ -396,7 +396,20 @@
 
 لا يعلّم القرآن احتقار الجسد، ولا يعلّم أننا جسد فقط. والصلاة تبيّن ذلك خير بيان. ففيها النية والانتباه والخشوع، وفيها أيضًا الوضوء والقيام والركوع ووضع الجبهة على الأرض. والصوم يربي الإرادة عن طريق المعدة. وفي الحج يسافر الإنسان كله. فالعبادة في الإسلام تخاطب العقل والجسد معًا، لأن العابد واحد.
 
-9.3 المرض النفسي
+9.3 هل الحياة اجتماع الجسد والروح؟
+------------------------------
+
+قد يقال: "الحياة مركّب من المادة (الجسد) والروح". وأصل هذا القول صحيح في حياة الإنسان في الدنيا. فالقرآن يذكر جسدًا خُلق من طين وروحًا نُفخت فيه (15:28–29؛ 32:7–9). لكن العبارة تحتاج إلى احتياط في خمسة مواضع.
+
+  1- ليست كل حياة كذلك. قال تعالى: ﴿وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ﴾ (21:30). ولم يذكر القرآن أن روحًا نُفخت في النبات. وعلم الأحياء يعدّ النبات والخلية الواحدة من الأحياء.
+  2- وليست الحياة هذه وحدها. فالله هو الحي القيوم (2:255)، وليست حياته كحياتنا. ويرى ابن القيم أن روح الإنسان تبقى بعد مفارقتها الجسد. وذكر ابن تيمية أن سلف الأمة اتفقوا على ذلك، وأن بعض المتكلمين أنكروه.
+  3- "المادة" و"الروح". إذا جُعلت الروح في مقابل المادة لزم أن تكون مجردة عنها. وهذا قول ابن سينا في النفس. أما ابن القيم فالروح عنده جسم لطيف. وعبارة "الجسد والروح" تترك المسألة مفتوحة.
+  4- "المركّب". قد يوحي هذا اللفظ بعنصرين ينتج منهما شيء ثالث، كما في الكيمياء. والقرآن يذكر فعلًا من أفعال الله، وكيفية اتصال الجسد والروح مجهولة. فلفظ "الاجتماع" أحوط.
+  5- وليست نتيجة للعلم التجريبي. يصف علم الأحياء الحياة بما تفعله الكائنات الحية، كاستعمال الطاقة والنمو والتكاثر. ولم يقس روحًا. فالعبارة من باب الإيمان والفلسفة.
+
+والعبارة الأحوط هي: حياة الإنسان في الدنيا اجتماع جسد خُلق من الأرض وروح نفخها الله فيه. فليس الإنسان في هذه الحياة جسدًا وحده ولا روحًا وحدها.
+
+9.4 المرض النفسي
 ------------------------------
 
 إذا كان العقل والجسد متصلين هذا الاتصال الوثيق لزمت عن ذلك ثلاثة أمور.
@@ -494,34 +507,35 @@
   9- ابن سينا (ت 1037م). القانون في الطب، فصل في العشق.
   10- الغزالي (ت 1111م). إحياء علوم الدين، كتاب عجائب القلب.
   11- الغزالي (ت 1111م). تهافت الفلاسفة، في السبب والمسبَّب.
-  12- ابن قيم الجوزية (ت 1350م). كتاب الروح.
-  13- ملا صدرا (ت 1640م). الحكمة العرشية.
+  12- ابن تيمية (ت 1328م). مجموع الفتاوى، المجلد 4، في عذاب القبر.
+  13- ابن قيم الجوزية (ت 1350م). كتاب الروح.
+  14- ملا صدرا (ت 1640م). الحكمة العرشية.
 
 الأعمال الحديثة
 ------------------------------
 
-  14- Descartes, R. (1637). Discourse on the Method, part V.
-  15- Elisabeth of Bohemia (1643). Letters to Descartes, May and June 1643.
-  16- Harlow, J. M. (1848). Passage of an iron rod through the head. Reprinted in Journal of Neuropsychiatry and Clinical Neurosciences 11 (1999), 281–283.
-  17- Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. American Psychologist 23, 723–733.
-  18- Nagel, T. (1974). What is it like to be a bat? Philosophical Review 83, 435–450.
-  19- Levine, J. D., Gordon, N. C., and Fields, H. L. (1978). The mechanism of placebo analgesia. Lancet 2, 654–657.
-  20- Libet, B., Gleason, C. A., Wright, E. W., and Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). Brain 106, 623–642.
-  21- Cohen, S., Tyrrell, D. A. J., and Smith, A. P. (1991). Psychological stress and susceptibility to the common cold. New England Journal of Medicine 325, 606–612.
-  22- Damasio, H., et al. (1994). The return of Phineas Gage: clues about the brain from the skull of a famous patient. Science 264, 1102–1105.
-  23- Chalmers, D. J. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies 2, 200–219.
-  24- Kiecolt-Glaser, J. K., et al. (1995). Slowing of wound healing by psychological stress. Lancet 346, 1194–1196.
-  25- Ramachandran, V. S., and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. Proceedings of the Royal Society B 263, 377–386.
-  26- Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences 97, 4398–4403.
-  27- Hróbjartsson, A., and Gøtzsche, P. C. (2001). Is the placebo powerless? New England Journal of Medicine 344, 1594–1602.
-  28- Wittstein, I. S., et al. (2005). Neurohumoral features of myocardial stunning due to sudden emotional stress. New England Journal of Medicine 352, 539–548.
-  29- Owen, A. M., et al. (2006). Detecting awareness in the vegetative state. Science 313, 1402.
-  30- Kaptchuk, T. J., et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. PLoS ONE 5, e15591.
-  31- Woollett, K., and Maguire, E. A. (2011). Acquiring "the Knowledge" of London's layout drives structural brain changes. Current Biology 21, 2109–2114.
-  32- Schurger, A., Sitt, J. D., and Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. Proceedings of the National Academy of Sciences 109, E2904–E2913.
-  33- Parnia, S., et al. (2014). AWARE: awareness during resuscitation, a prospective study. Resuscitation 85, 1799–1805.
-  34- Awaad, R., and Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. Journal of Affective Disorders 180, 185–189.
-  35- Bodien, Y. G., et al. (2024). Cognitive motor dissociation in disorders of consciousness. New England Journal of Medicine 391, 598–608.
-  36- Noetel, M., et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ 384, e075847.
-  37- Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature 642, 133–142.
+  15- Descartes, R. (1637). Discourse on the Method, part V.
+  16- Elisabeth of Bohemia (1643). Letters to Descartes, May and June 1643.
+  17- Harlow, J. M. (1848). Passage of an iron rod through the head. Reprinted in Journal of Neuropsychiatry and Clinical Neurosciences 11 (1999), 281–283.
+  18- Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. American Psychologist 23, 723–733.
+  19- Nagel, T. (1974). What is it like to be a bat? Philosophical Review 83, 435–450.
+  20- Levine, J. D., Gordon, N. C., and Fields, H. L. (1978). The mechanism of placebo analgesia. Lancet 2, 654–657.
+  21- Libet, B., Gleason, C. A., Wright, E. W., and Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). Brain 106, 623–642.
+  22- Cohen, S., Tyrrell, D. A. J., and Smith, A. P. (1991). Psychological stress and susceptibility to the common cold. New England Journal of Medicine 325, 606–612.
+  23- Damasio, H., et al. (1994). The return of Phineas Gage: clues about the brain from the skull of a famous patient. Science 264, 1102–1105.
+  24- Chalmers, D. J. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies 2, 200–219.
+  25- Kiecolt-Glaser, J. K., et al. (1995). Slowing of wound healing by psychological stress. Lancet 346, 1194–1196.
+  26- Ramachandran, V. S., and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. Proceedings of the Royal Society B 263, 377–386.
+  27- Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences 97, 4398–4403.
+  28- Hróbjartsson, A., and Gøtzsche, P. C. (2001). Is the placebo powerless? New England Journal of Medicine 344, 1594–1602.
+  29- Wittstein, I. S., et al. (2005). Neurohumoral features of myocardial stunning due to sudden emotional stress. New England Journal of Medicine 352, 539–548.
+  30- Owen, A. M., et al. (2006). Detecting awareness in the vegetative state. Science 313, 1402.
+  31- Kaptchuk, T. J., et al. (2010). Placebos without deception: a randomized controlled trial in irritable bowel syndrome. PLoS ONE 5, e15591.
+  32- Woollett, K., and Maguire, E. A. (2011). Acquiring "the Knowledge" of London's layout drives structural brain changes. Current Biology 21, 2109–2114.
+  33- Schurger, A., Sitt, J. D., and Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. Proceedings of the National Academy of Sciences 109, E2904–E2913.
+  34- Parnia, S., et al. (2014). AWARE: awareness during resuscitation, a prospective study. Resuscitation 85, 1799–1805.
+  35- Awaad, R., and Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. Journal of Affective Disorders 180, 185–189.
+  36- Bodien, Y. G., et al. (2024). Cognitive motor dissociation in disorders of consciousness. New England Journal of Medicine 391, 598–608.
+  37- Noetel, M., et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ 384, e075847.
+  38- Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature 642, 133–142.
 
