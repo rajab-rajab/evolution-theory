@@ -410,7 +410,7 @@ No living thing known to biology is made of flame. All known life is built of ce
 | The jinn are plasma | Plasma is gas with separated electric charges. The Sun and lightning are examples. Nothing suggests that it thinks |
 | The jinn are dark matter | Dark matter is known only through its gravity. Its nature is not known, and "both are unseen" is not an argument |
 | The jinn live in another dimension | This has not been shown, and the Quran does not say it |
-| The jinn are germs | The school of *Tafsir al-Manar*, about a hundred years ago, connected jinn with microbes. The word can mean "hidden", but germs do not listen to the Quran and believe |
+| The jinn are germs | *Tafsir al-Manar* (on 2:275), about a hundred years ago, said that microbes may be a kind of jinn. Its author, Rashid Rida, later denied saying that the jinn are only microbes. The word can mean "hidden", but germs do not listen to the Quran and believe |
 
 These claims are often made with good intentions. But they tie the Quran to ideas that may change, and they give it meanings that its early readers did not know.
 
@@ -527,7 +527,7 @@ And God knows best.
 ### Modern works
 
 10. Faraday, M. (1861). *A Course of Six Lectures on the Chemical History of a Candle*. Griffin, Bohn.
-11. Rida, M. R. *Tafsir al-Manar*. Cairo.
+11. Rida, M. R. *Tafsir al-Manar*. Cairo. On 2:275. Also his reply on the jinn in the journal *al-Manar* 32, 767.
 12. Khalifa, N., and Hardie, T. (2005). Possession and jinn. *Journal of the Royal Society of Medicine* 98, 351–353.
 13. El-Zein, A. (2009). *Islam, Arabs, and the Intelligent World of the Jinn*. Syracuse University Press. (For further reading.)
 14. Sharpless, B. A., and Barber, J. P. (2011). Lifetime prevalence rates of sleep paralysis: a systematic review. *Sleep Medicine Reviews* 15, 311–315.
